@@ -1,0 +1,94 @@
+_id: 6b0b13f3c9f8ad3219a17a5c
+id: Adiutant/unified-multimodal-encoder-768
+private: false
+pipeline_tag: feature-extraction
+library_name: sentence-transformers
+tags:
+- sentence-transformers
+- multimodal
+- embeddings
+- retrieval
+- document-retrieval
+- audio-retrieval
+- colpali
+- siglip2
+- clap
+- feature-extraction
+- ru
+- en
+- license:apache-2.0
+- endpoints_compatible
+- region:us
+downloads: 18
+likes: 0
+modelId: Adiutant/unified-multimodal-encoder-768
+author: Adiutant
+sha: 800f6343b6de10e0c54774743bbc77cea5f4a4ff
+lastModified: '2026-11-28T17:48:52.000Z'
+gated: false
+disabled: false
+model-index: null
+config: {}
+cardData:
+  license: apache-2.0
+  language:
+  - ru
+  - en
+  tags:
+  - multimodal
+  - embeddings
+  - retrieval
+  - document-retrieval
+  - audio-retrieval
+  - colpali
+  - siglip2
+  - clap
+  library_name: sentence-transformers
+  pipeline_tag: feature-extraction
+siblings:
+- rfilename: .gitattributes
+- rfilename: LICENSE
+- rfilename: README.md
+- rfilename: artifacts/audio_head.safetensors
+- rfilename: artifacts/image_head.safetensors
+- rfilename: artifacts/text_head.safetensors
+- rfilename: artifacts/vision_lora.safetensors
+- rfilename: config.json
+- rfilename: requirements.txt
+- rfilename: results/unified_eval.json
+- rfilename: usage.py
+spaces: []
+createdAt: '2026-11-28T17:48:35.000Z'
+usedStorage: 25182472
+downloadsAllTime: 18
+inferenceProviderMapping: {}
+configJson:
+  space:
+    name: gemma2-embedding-space
+    dim: 768
+    normalized: true
+  encoders:
+    text:
+      base: Alibaba-NLP/gte-multilingual-base
+      head: artifacts/text_head.safetensors
+      in_dim: 768
+    image:
+      base: google/siglip2-so400m-patch14-384
+      lora: artifacts/vision_lora.safetensors
+      lora_r: 8
+      head: artifacts/image_head.safetensors
+      in_dim: 1152
+    audio:
+      base: laion/clap-htsat-unfused
+      head: artifacts/audio_head.safetensors
+  measured:
+    vidore_recall@10: 0.295642
+    coco_recall@10: 0.715
+    domain_recall@10: 0.375
+    audio_esc50_recall@10: 0.58
+  bytes_per_object_fp16: 1536
+  note: one 768d vector per object; all modalities share the space
+onnxFiles: {}
+safetensorsSizeMb: 25.2
+approxSizeMb: 0.0
+fetchedAt: '2026-11-29T11:45:35.000Z'

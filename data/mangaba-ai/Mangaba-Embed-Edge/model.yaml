@@ -1,0 +1,108 @@
+_id: 6b0b5cdb5a43b05307d2d7d7
+id: mangaba-ai/Mangaba-Embed-Edge
+private: false
+pipeline_tag: sentence-similarity
+library_name: onnx
+tags:
+- onnx
+- bert
+- embeddings
+- edge
+- cpu
+- portuguese
+- sentence-similarity
+- pt
+- multilingual
+- base_model:intfloat/multilingual-e5-small
+- base_model:quantized:intfloat/multilingual-e5-small
+- license:mit
+- text-embeddings-inference
+- endpoints_compatible
+- region:us
+downloads: 18
+likes: 0
+modelId: mangaba-ai/Mangaba-Embed-Edge
+author: mangaba-ai
+sha: 8c2a417893f900539c5dd50773593b11b95f455e
+lastModified: '2026-11-28T22:59:50.000Z'
+gated: false
+disabled: false
+mask_token: <mask>
+model-index: null
+config:
+  architectures:
+  - BertModel
+  model_type: bert
+  tokenizer_config:
+    bos_token: <s>
+    eos_token: </s>
+    unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
+    mask_token:
+      __type: AddedToken
+      content: <mask>
+      lstrip: true
+      normalized: true
+      rstrip: false
+      single_word: false
+cardData:
+  license: mit
+  language:
+  - pt
+  - multilingual
+  pipeline_tag: sentence-similarity
+  library_name: onnx
+  base_model: intfloat/multilingual-e5-small
+  tags:
+  - embeddings
+  - onnx
+  - edge
+  - cpu
+  - portuguese
+siblings:
+- rfilename: .gitattributes
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: model.onnx
+- rfilename: model_int8.onnx
+- rfilename: sentencepiece.bpe.model
+- rfilename: special_tokens_map.json
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+spaces: []
+createdAt: '2026-11-28T22:59:39.000Z'
+usedStorage: 611173575
+downloadsAllTime: 18
+inferenceProviderMapping: {}
+configJson:
+  _name_or_path: tmp/
+  architectures:
+  - BertModel
+  attention_probs_dropout_prob: 0.1
+  classifier_dropout: null
+  hidden_act: gelu
+  hidden_dropout_prob: 0.1
+  hidden_size: 384
+  initializer_range: 0.02
+  intermediate_size: 1536
+  layer_norm_eps: 1.0e-12
+  max_position_embeddings: 512
+  model_type: bert
+  num_attention_heads: 12
+  num_hidden_layers: 12
+  pad_token_id: 0
+  position_embedding_type: absolute
+  tokenizer_class: XLMRobertaTokenizer
+  torch_dtype: float32
+  transformers_version: 4.29.0
+  type_vocab_size: 2
+  use_cache: true
+  vocab_size: 250037
+onnxFiles:
+  model.onnx: 470.8
+  model_int8.onnx: 118.2
+safetensorsSizeMb: 0.0
+approxSizeMb: 0.0
+fetchedAt: '2026-11-29T11:45:35.000Z'

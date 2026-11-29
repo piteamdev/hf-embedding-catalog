@@ -1,0 +1,70 @@
+_id: 6af6c59c31c5730ba76028f1
+id: kiolPL/eg2-polish-docs-lora
+private: false
+pipeline_tag: feature-extraction
+library_name: peft
+tags:
+- peft
+- safetensors
+- lora
+- visual-document-retrieval
+- embeddinggemma
+- polish
+- feature-extraction
+- pl
+- base_model:google/embeddinggemma-2
+- base_model:adapter:google/embeddinggemma-2
+- license:gemma
+- region:us
+downloads: 7
+likes: 0
+modelId: kiolPL/eg2-polish-docs-lora
+author: kiolPL
+sha: 4952a39d0ffa3177ea371a725e0e762d866396f2
+lastModified: '2026-11-28T17:12:23.000Z'
+gated: false
+disabled: false
+model-index: null
+config:
+  peft:
+    base_model_name_or_path: google/embeddinggemma-2
+cardData:
+  license: gemma
+  base_model: google/embeddinggemma-2
+  library_name: peft
+  language:
+  - pl
+  pipeline_tag: feature-extraction
+  tags:
+  - lora
+  - visual-document-retrieval
+  - embeddinggemma
+  - polish
+siblings:
+- rfilename: .gitattributes
+- rfilename: README.md
+- rfilename: adapter_config.json
+- rfilename: adapter_model.safetensors
+- rfilename: demo/CZYTAJ.txt
+- rfilename: demo/INSTALUJ.bat
+- rfilename: demo/START_DEMO.bat
+- rfilename: demo/data/adapter/adapter_config.json
+- rfilename: demo/data/adapter/adapter_model.safetensors
+- rfilename: demo/data/emb_base.pt
+- rfilename: demo/data/emb_lora.pt
+- rfilename: demo/data/page_meta.json
+- rfilename: demo/data/thumbs.zip
+- rfilename: demo/index.html
+- rfilename: demo/requirements.txt
+- rfilename: demo/server.py
+- rfilename: training_config.json
+spaces: []
+createdAt: '2026-11-13T08:09:00.000Z'
+usedStorage: 238851619
+downloadsAllTime: 7
+inferenceProviderMapping: {}
+configJson: null
+onnxFiles: {}
+safetensorsSizeMb: 40.5
+approxSizeMb: 0.0
+fetchedAt: '2026-11-29T11:45:35.000Z'

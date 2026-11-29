@@ -1,0 +1,143 @@
+_id: 6b0bc8873d049de16d135a0c
+id: UDream/UDream-1.0-Bi-Encode
+private: false
+pipeline_tag: feature-extraction
+library_name: transformers
+tags:
+- transformers
+- safetensors
+- udream_bi_encoder
+- feature-extraction
+- udream
+- text-encoder
+- bidirectional
+- moe
+- mixture-of-experts
+- ukrainian
+- text-to-image
+- diffusion
+- multilingual
+- custom_code
+- uk
+- en
+- ru
+- pl
+- cs
+- be
+- base_model:UDream/UDream-1.0-Base
+- base_model:finetune:UDream/UDream-1.0-Base
+- license:apache-2.0
+- region:us
+downloads: 0
+likes: 1
+modelId: UDream/UDream-1.0-Bi-Encode
+author: UDream
+sha: 7fdd78ac6f0b37184c8a8da479f4531d6c9755ad
+lastModified: '2026-11-29T08:55:59.000Z'
+gated: false
+disabled: false
+model-index: null
+config:
+  architectures:
+  - UDreamBiEncoderModel
+  auto_map:
+    AutoConfig: configuration_udream_bi.UDreamBiEncoderConfig
+    AutoModel: modeling_udream_bi.UDreamBiEncoderModel
+  model_type: udream_bi_encoder
+  tokenizer_config:
+    bos_token: <bos>
+    eos_token: <eos>
+    unk_token: <unk>
+    pad_token: <pad>
+cardData:
+  license: apache-2.0
+  language:
+  - uk
+  - en
+  - ru
+  - pl
+  - cs
+  - be
+  library_name: transformers
+  pipeline_tag: feature-extraction
+  base_model: UDream/UDream-1.0-Base
+  tags:
+  - udream
+  - text-encoder
+  - bidirectional
+  - moe
+  - mixture-of-experts
+  - ukrainian
+  - text-to-image
+  - diffusion
+  - multilingual
+  - custom_code
+transformersInfo:
+  auto_model: AutoModel
+  custom_class: modeling_udream_bi.UDreamBiEncoderModel
+  pipeline_tag: feature-extraction
+siblings:
+- rfilename: .gitattributes
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: configuration_udream_bi.py
+- rfilename: model.safetensors.index.json
+- rfilename: modeling_udream_bi.py
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+spaces: []
+createdAt: '2026-11-29T06:39:03.000Z'
+usedStorage: 0
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson:
+  architectures:
+  - UDreamBiEncoderModel
+  auto_map:
+    AutoConfig: configuration_udream_bi.UDreamBiEncoderConfig
+    AutoModel: modeling_udream_bi.UDreamBiEncoderModel
+  bidirectional: true
+  bos_token_id: 1
+  cond_dim: 256
+  d_model: 2048
+  default_t2i_layers:
+  - -4
+  - -3
+  - -2
+  dense_d_ff: 5632
+  doc_token_id: 4
+  dropout: 0.0
+  dtype: bfloat16
+  eos_token_id: 2
+  expert_d_ff: 768
+  global_every: 6
+  head_dim: 128
+  hidden_size: 2048
+  hormone_dropout: 0.1
+  init_std: 0.02
+  is_decoder: false
+  max_position_embeddings: 4096
+  model_type: udream_bi_encoder
+  moe_top_k: 6
+  n_dense_first: 2
+  n_dense_last: 2
+  n_experts: 32
+  n_heads: 16
+  n_hormones: 8
+  n_kv_heads: 4
+  n_layers: 26
+  num_attention_heads: 16
+  num_hidden_layers: 26
+  num_key_value_heads: 4
+  pad_token_id: 0
+  rms_eps: 1.0e-05
+  rope_theta: 10000.0
+  shared_d_ff: 2048
+  transformers_version: 5.24.1
+  unk_token_id: 3
+  vocab_size: 64128
+  window: 512
+onnxFiles: {}
+safetensorsSizeMb: 0.0
+approxSizeMb: 0.0
+fetchedAt: '2026-11-29T11:45:35.000Z'

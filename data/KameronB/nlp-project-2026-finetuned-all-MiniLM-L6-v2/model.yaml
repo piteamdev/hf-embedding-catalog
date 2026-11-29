@@ -1,0 +1,159 @@
+_id: 6b0b0d5b8ec8b911eb83bdda
+id: KameronB/nlp-project-2026-finetuned-all-MiniLM-L6-v2
+private: false
+pipeline_tag: sentence-similarity
+library_name: sentence-transformers
+tags:
+- sentence-transformers
+- safetensors
+- bert
+- sentence-similarity
+- feature-extraction
+- dense
+- generated_from_trainer
+- dataset_size:3311
+- loss:MultipleNegativesRankingLoss
+- arxiv:1908.10084
+- arxiv:1807.03748
+- base_model:sentence-transformers/all-MiniLM-L6-v2
+- base_model:finetune:sentence-transformers/all-MiniLM-L6-v2
+- text-embeddings-inference
+- endpoints_compatible
+- region:us
+downloads: 13
+likes: 0
+modelId: KameronB/nlp-project-2026-finetuned-all-MiniLM-L6-v2
+author: KameronB
+sha: 99dab67ccf4df722a35b6f8c750138a8127ccd68
+lastModified: '2026-11-28T17:25:27.000Z'
+gated: false
+disabled: false
+mask_token: '[MASK]'
+widgetData:
+- source_sentence: How much can I spend on dinner on an international trip?
+  sentences:
+  - The international dinner limit is $70.
+  - Yes. Expenses up to $100 require only direct manager approval.
+  - Using profane, abusive, or threatening language is prohibited behavior at Acme Corp.
+- source_sentence: HR extension number
+  sentences:
+  - Acme Corp matches 100% of the first 4% of salary you contribute to the 401(k).
+  - An investigation is initiated within 5 business days of the report.
+  - The Acme HR department can be reached at extension x4500 or hr@acmecorp.com.
+- source_sentence: Is Ms. Priya Deshmukh an internal or external member?
+  sentences:
+  - Yes. Christmas Day is an Acme Corp paid holiday and falls on Friday, December 25, 2026.
+  - The Acme Corp Code of Conduct has the policy ID ACME-HR-005.
+  - Ms. Priya Deshmukh serves as an external member.
+- source_sentence: Is military leave paid?
+  sentences:
+  - Employers must keep records of paid sick days earned and used for three years.
+  - Hybrid employees are in the office 2-3 days per week.
+  - No. Military leave of absence for service in the uniformed services is unpaid.
+- source_sentence: VP of HR email address
+  sentences:
+  - Acme Corp is guided by Integrity, Respect, Excellence, Collaboration, Innovation, and Accountability.
+  - Non-exempt employees who work more than 10 hours in a day may take a third rest break.
+  - The VP of Human Resources, Sarah Chen, can be reached at sarah.chen@acmecorp.com.
+model-index: null
+config:
+  architectures:
+  - BertModel
+  model_type: bert
+  tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
+    cls_token: '[CLS]'
+    mask_token: '[MASK]'
+cardData:
+  tags:
+  - sentence-transformers
+  - sentence-similarity
+  - feature-extraction
+  - dense
+  - generated_from_trainer
+  - dataset_size:3311
+  - loss:MultipleNegativesRankingLoss
+  base_model: sentence-transformers/all-MiniLM-L6-v2
+  widget:
+  - source_sentence: How much can I spend on dinner on an international trip?
+    sentences:
+    - The international dinner limit is $70.
+    - Yes. Expenses up to $100 require only direct manager approval.
+    - Using profane, abusive, or threatening language is prohibited behavior at Acme Corp.
+  - source_sentence: HR extension number
+    sentences:
+    - Acme Corp matches 100% of the first 4% of salary you contribute to the 401(k).
+    - An investigation is initiated within 5 business days of the report.
+    - The Acme HR department can be reached at extension x4500 or hr@acmecorp.com.
+  - source_sentence: Is Ms. Priya Deshmukh an internal or external member?
+    sentences:
+    - Yes. Christmas Day is an Acme Corp paid holiday and falls on Friday, December 25, 2026.
+    - The Acme Corp Code of Conduct has the policy ID ACME-HR-005.
+    - Ms. Priya Deshmukh serves as an external member.
+  - source_sentence: Is military leave paid?
+    sentences:
+    - Employers must keep records of paid sick days earned and used for three years.
+    - Hybrid employees are in the office 2-3 days per week.
+    - No. Military leave of absence for service in the uniformed services is unpaid.
+  - source_sentence: VP of HR email address
+    sentences:
+    - Acme Corp is guided by Integrity, Respect, Excellence, Collaboration, Innovation, and Accountability.
+    - Non-exempt employees who work more than 10 hours in a day may take a third rest break.
+    - The VP of Human Resources, Sarah Chen, can be reached at sarah.chen@acmecorp.com.
+  pipeline_tag: sentence-similarity
+  library_name: sentence-transformers
+siblings:
+- rfilename: .gitattributes
+- rfilename: 1_Pooling/config.json
+- rfilename: 2_Normalize/config.json
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: config_sentence_transformers.json
+- rfilename: model.safetensors
+- rfilename: modules.json
+- rfilename: sentence_bert_config.json
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+spaces: []
+createdAt: '2026-11-28T17:20:27.000Z'
+safetensors:
+  parameters:
+    F32: 22713216
+  total: 22713216
+usedStorage: 90864192
+downloadsAllTime: 13
+inferenceProviderMapping: {}
+configJson:
+  add_cross_attention: false
+  architectures:
+  - BertModel
+  attention_probs_dropout_prob: 0.1
+  bos_token_id: null
+  classifier_dropout: null
+  dtype: float32
+  eos_token_id: null
+  gradient_checkpointing: false
+  hidden_act: gelu
+  hidden_dropout_prob: 0.1
+  hidden_size: 384
+  initializer_range: 0.02
+  intermediate_size: 1536
+  is_decoder: false
+  layer_norm_eps: 1.0e-12
+  max_position_embeddings: 512
+  model_type: bert
+  num_attention_heads: 12
+  num_hidden_layers: 6
+  pad_token_id: 0
+  position_embedding_type: absolute
+  tie_word_embeddings: true
+  transformers_version: 5.22.1
+  type_vocab_size: 2
+  use_cache: false
+  vocab_size: 30522
+onnxFiles: {}
+safetensorsSizeMb: 90.9
+approxSizeMb: 90.9
+fetchedAt: '2026-11-29T11:45:35.000Z'

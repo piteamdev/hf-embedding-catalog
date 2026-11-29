@@ -1,0 +1,198 @@
+_id: 6b0b412bd1fa6a61309ec381
+id: ericlewis/herb-150m-fp8
+private: false
+pipeline_tag: feature-extraction
+library_name: transformers
+tags:
+- transformers
+- safetensors
+- ultrabert
+- feature-extraction
+- herb
+- typed-decisions
+- quantized
+- fp8
+- custom_code
+- en
+- base_model:ericlewis/herb-150m
+- base_model:finetune:ericlewis/herb-150m
+- license:apache-2.0
+- endpoints_compatible
+- region:us
+downloads: 27
+likes: 0
+modelId: ericlewis/herb-150m-fp8
+author: ericlewis
+sha: 3e96b53475ddada47a9b7e6cf468d58695df29c9
+lastModified: '2026-11-29T11:14:08.000Z'
+gated: false
+disabled: false
+mask_token: <|mask|>
+model-index: null
+config:
+  architectures:
+  - UltrabertModel
+  auto_map:
+    AutoConfig: configuration_ultrabert.UltrabertConfig
+    AutoModel: modeling_ultrabert.UltrabertModel
+    AutoModelForMaskedLM: modeling_ultrabert.UltrabertForMaskedLM
+    AutoModelForQuestionAnswering: modeling_ultrabert.UltrabertForQuestionAnswering
+    AutoModelForSequenceClassification: modeling_ultrabert.UltrabertForSequenceClassification
+    AutoModelForTokenClassification: modeling_ultrabert.UltrabertForTokenClassification
+    AutoModelForMultipleChoice: modeling_herb.HerbForDecisions
+    AutoModelForDecision: modeling_herb.HerbForDecision
+  model_type: ultrabert
+  tokenizer_config:
+    bos_token: <|endoftext|>
+    eos_token: <|endoftext|>
+    unk_token: <|endoftext|>
+    sep_token: <|sep|>
+    pad_token: <|endoftext|>
+    mask_token: <|mask|>
+cardData:
+  license: apache-2.0
+  language:
+  - en
+  library_name: transformers
+  base_model:
+  - ericlewis/herb-150m
+  tags:
+  - herb
+  - typed-decisions
+  - quantized
+  - fp8
+transformersInfo:
+  auto_model: AutoModel
+  pipeline_tag: feature-extraction
+  processor: AutoTokenizer
+siblings:
+- rfilename: .gitattributes
+- rfilename: LICENSE
+- rfilename: README.md
+- rfilename: SHA256SUMS
+- rfilename: config.json
+- rfilename: configuration_ultrabert.py
+- rfilename: cosine_head.py
+- rfilename: decision.json
+- rfilename: decision_config.json
+- rfilename: decision_template.jinja
+- rfilename: encoder_decision.py
+- rfilename: hybrid_sab_head.py
+- rfilename: joint_head.safetensors
+- rfilename: joint_head_config.json
+- rfilename: lean_sequence.py
+- rfilename: model.safetensors
+- rfilename: modeling_herb.py
+- rfilename: modeling_ultrabert.py
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+- rfilename: unsloth_decision_config.json
+spaces: []
+createdAt: '2026-11-28T21:01:31.000Z'
+safetensors:
+  parameters:
+    F32: 141312
+    BF16: 37786368
+    F8_E4M3: 113246208
+  total: 151173888
+usedStorage: 393707096
+downloadsAllTime: 27
+inferenceProviderMapping: {}
+configJson:
+  architectures:
+  - UltrabertModel
+  attention_bias: false
+  attention_dropout: 0.0
+  attention_windows:
+  - 128
+  - 128
+  - null
+  - 128
+  - 128
+  - null
+  - 128
+  - 128
+  - null
+  - 128
+  - 128
+  - null
+  - 128
+  - 128
+  - null
+  - 128
+  - 128
+  - null
+  - 128
+  - 128
+  - null
+  - 128
+  - 128
+  - null
+  auto_map:
+    AutoConfig: configuration_ultrabert.UltrabertConfig
+    AutoModel: modeling_ultrabert.UltrabertModel
+    AutoModelForMaskedLM: modeling_ultrabert.UltrabertForMaskedLM
+    AutoModelForQuestionAnswering: modeling_ultrabert.UltrabertForQuestionAnswering
+    AutoModelForSequenceClassification: modeling_ultrabert.UltrabertForSequenceClassification
+    AutoModelForTokenClassification: modeling_ultrabert.UltrabertForTokenClassification
+    AutoModelForMultipleChoice: modeling_herb.HerbForDecisions
+    AutoModelForDecision: modeling_herb.HerbForDecision
+  bos_token_id: 0
+  classifier_dropout: 0.0
+  dtype: float32
+  eos_token_id: 0
+  head_dim: 128
+  hidden_act: silu
+  hidden_size: 768
+  initializer_range: 0.02
+  intermediate_size: 1024
+  mlp_bias: false
+  model_type: ultrabert
+  num_attention_heads: 6
+  num_hidden_layers: 24
+  num_key_value_heads: 6
+  pad_token_id: 0
+  prediction_head_size: 768
+  rms_norm_eps: 1.0e-06
+  rope_theta:
+  - 10000.0
+  - 10000.0
+  - 2560000.0
+  - 10000.0
+  - 10000.0
+  - 2560000.0
+  - 10000.0
+  - 10000.0
+  - 2560000.0
+  - 10000.0
+  - 10000.0
+  - 2560000.0
+  - 10000.0
+  - 10000.0
+  - 2560000.0
+  - 10000.0
+  - 10000.0
+  - 2560000.0
+  - 10000.0
+  - 10000.0
+  - 2560000.0
+  - 10000.0
+  - 10000.0
+  - 2560000.0
+  tie_word_embeddings: false
+  transformers_version: 5.24.0
+  vocab_size: 49152
+  herb_quantization:
+    method: fp8_e4m3fn_channelwise
+    weight_dtype: float8_e4m3fn
+    scale_dtype: float32
+    scale_granularity: per_output_channel
+    default_compute: w8a16
+    embeddings_dtype: bfloat16
+    norms_dtype: bfloat16
+    head_dtype: float32
+    quantized_layers: 168
+onnxFiles: {}
+safetensorsSizeMb: 196.9
+approxSizeMb: 529.1
+fetchedAt: '2026-11-29T11:45:35.000Z'

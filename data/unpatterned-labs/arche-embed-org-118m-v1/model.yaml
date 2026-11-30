@@ -1,0 +1,116 @@
+_id: 6b0c21f062edc30a0f47f845
+id: unpatterned-labs/arche-embed-org-118m-v1
+private: false
+pipeline_tag: sentence-similarity
+library_name: transformers
+tags:
+- transformers
+- safetensors
+- bert
+- feature-extraction
+- entity-resolution
+- record-linkage
+- organisation-names
+- arche
+- sentence-similarity
+- multilingual
+- base_model:intfloat/multilingual-e5-small
+- base_model:finetune:intfloat/multilingual-e5-small
+- license:apache-2.0
+- text-embeddings-inference
+- endpoints_compatible
+- region:us
+downloads: 11
+likes: 1
+modelId: unpatterned-labs/arche-embed-org-118m-v1
+author: unpatterned-labs
+sha: bc760aedd61da4b8b150c1832951a45477e046c3
+lastModified: '2026-11-29T13:52:55.000Z'
+gated: false
+disabled: false
+mask_token: <mask>
+model-index: null
+config:
+  architectures:
+  - BertModel
+  model_type: bert
+  tokenizer_config:
+    bos_token: <s>
+    eos_token: </s>
+    unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
+    mask_token:
+      __type: AddedToken
+      content: <mask>
+      lstrip: true
+      normalized: true
+      rstrip: false
+      single_word: false
+cardData:
+  license: apache-2.0
+  base_model: intfloat/multilingual-e5-small
+  library_name: transformers
+  pipeline_tag: sentence-similarity
+  language: multilingual
+  tags:
+  - entity-resolution
+  - record-linkage
+  - organisation-names
+  - arche
+transformersInfo:
+  auto_model: AutoModel
+  pipeline_tag: feature-extraction
+  processor: AutoTokenizer
+siblings:
+- rfilename: .gitattributes
+- rfilename: 1_Pooling/config.json
+- rfilename: LICENSE
+- rfilename: README.md
+- rfilename: arche_training.json
+- rfilename: config.json
+- rfilename: model.safetensors
+- rfilename: modules.json
+- rfilename: release_manifest.json
+- rfilename: sentence_bert_config.json
+- rfilename: sentencepiece.bpe.model
+- rfilename: special_tokens_map.json
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+spaces: []
+createdAt: '2026-11-29T13:00:32.000Z'
+safetensors:
+  parameters:
+    F32: 117653760
+  total: 117653760
+usedStorage: 492789197
+downloadsAllTime: 11
+inferenceProviderMapping: {}
+configJson:
+  architectures:
+  - BertModel
+  attention_probs_dropout_prob: 0.1
+  classifier_dropout: null
+  dtype: float32
+  hidden_act: gelu
+  hidden_dropout_prob: 0.1
+  hidden_size: 384
+  initializer_range: 0.02
+  intermediate_size: 1536
+  layer_norm_eps: 1.0e-12
+  max_position_embeddings: 512
+  model_type: bert
+  num_attention_heads: 12
+  num_hidden_layers: 12
+  pad_token_id: 0
+  position_embedding_type: absolute
+  tokenizer_class: XLMRobertaTokenizer
+  transformers_version: 4.57.6
+  type_vocab_size: 2
+  use_cache: true
+  vocab_size: 250037
+onnxFiles: {}
+safetensorsSizeMb: 470.6
+approxSizeMb: 470.6
+fetchedAt: '2026-11-30T13:19:38.000Z'

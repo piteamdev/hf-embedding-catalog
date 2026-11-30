@@ -1,0 +1,95 @@
+_id: 6b0cff208ec8b911ebea36d5
+id: 1aurent/vit_tiny_patch16_224.tinyusfm
+private: false
+pipeline_tag: feature-extraction
+library_name: timm
+tags:
+- timm
+- safetensors
+- feature-extraction
+- ultrasound
+- medical-imaging
+- arxiv:2510.19239
+- license:apache-2.0
+- region:us
+downloads: 1
+likes: 0
+modelId: 1aurent/vit_tiny_patch16_224.tinyusfm
+author: 1aurent
+sha: 12c4ac06e139250cb9831e1742d7fd49cb852640
+lastModified: '2026-11-30T04:47:52.000Z'
+gated: false
+disabled: false
+model-index: null
+config: {}
+cardData:
+  tags:
+  - feature-extraction
+  - timm
+  - ultrasound
+  - medical-imaging
+  library_name: timm
+  license: apache-2.0
+  pipeline_tag: feature-extraction
+siblings:
+- rfilename: .gitattributes
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: model.safetensors
+spaces: []
+createdAt: '2026-11-30T04:44:16.000Z'
+safetensors:
+  parameters:
+    F32: 5524416
+  total: 5524416
+usedStorage: 22111216
+downloadsAllTime: 1
+inferenceProviderMapping: {}
+configJson:
+  architecture: vit_tiny_patch16_224
+  num_classes: 0
+  num_features: 192
+  global_pool: token
+  model_args:
+    img_size: 224
+    patch_size: 16
+    in_chans: 3
+    embed_dim: 192
+    depth: 12
+    num_heads: 12
+    mlp_ratio: 4.0
+    qkv_bias: true
+    global_pool: token
+    num_classes: 0
+  pretrained_cfg:
+    tag: tinyusfm
+    custom_load: false
+    input_size:
+    - 3
+    - 224
+    - 224
+    fixed_input_size: true
+    interpolation: bilinear
+    crop_pct: 1.0
+    crop_mode: center
+    mean:
+    - 0.485
+    - 0.456
+    - 0.406
+    std:
+    - 0.229
+    - 0.224
+    - 0.225
+    num_classes: 0
+    pool_size: null
+    first_conv: patch_embed.proj
+    classifier: head
+    license: apache-2.0
+    hf_hub_id: 1aurent/vit_tiny_patch16_224.tinyusfm
+    notes:
+    - Apache-2.0 is declared in the upstream README (badge + License section); the LICENSE file itself is MISSING from github.com/MacDunno/TinyUSFM
+      (404 on main; GitHub API license=null)
+onnxFiles: {}
+safetensorsSizeMb: 22.1
+approxSizeMb: 22.1
+fetchedAt: '2026-11-30T13:19:38.000Z'

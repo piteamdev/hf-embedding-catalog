@@ -1,0 +1,125 @@
+_id: 6b094383690e841fd52d5287
+id: xusinuo/PARSE
+private: false
+pipeline_tag: feature-extraction
+library_name: transformers
+tags:
+- transformers
+- safetensors
+- parse
+- feature-extraction
+- computational-pathology
+- spatial-transcriptomics
+- gene-expression
+- custom_code
+- en
+- license:mit
+- region:us
+downloads: 19
+likes: 1
+modelId: xusinuo/PARSE
+author: xusinuo
+sha: 9597738d37bda77c615034ce8873b4332be4aa3c
+lastModified: '2026-11-30T03:16:56.000Z'
+gated: false
+disabled: false
+model-index: null
+config:
+  architectures:
+  - PARSEModel
+  auto_map:
+    AutoConfig: configuration_parse.PARSEConfig
+    AutoModel: modeling_parse.PARSEModel
+  model_type: parse
+cardData:
+  license: mit
+  library_name: transformers
+  language:
+  - en
+  tags:
+  - computational-pathology
+  - spatial-transcriptomics
+  - gene-expression
+  - feature-extraction
+  - custom_code
+transformersInfo:
+  auto_model: AutoModel
+  custom_class: modeling_parse.PARSEModel
+  pipeline_tag: feature-extraction
+siblings:
+- rfilename: .gitattributes
+- rfilename: .gitignore
+- rfilename: LICENSE
+- rfilename: README.md
+- rfilename: THIRD_PARTY_NOTICES.md
+- rfilename: config.json
+- rfilename: configuration_parse.py
+- rfilename: demo_data/README.md
+- rfilename: demo_data/composition/config.json
+- rfilename: demo_data/composition/patch.h5
+- rfilename: demo_data/composition/prototypes.pt
+- rfilename: demo_data/composition/targets.npz
+- rfilename: demo_data/protein/config.json
+- rfilename: demo_data/protein/patch.h5
+- rfilename: demo_data/protein/targets.npz
+- rfilename: demo_data/st/config.json
+- rfilename: demo_data/st/patch.h5
+- rfilename: demo_data/st/targets.npz
+- rfilename: example.py
+- rfilename: example_data/README.md
+- rfilename: example_data/images/AACCAACAATCGGTAC-1.png
+- rfilename: example_data/images/AATATCATGGCTTCAT-1.png
+- rfilename: example_data/images/AATGGTATGGCTAGAC-1.png
+- rfilename: example_data/images/ACAGGTGGATGTTGCT-1.png
+- rfilename: example_data/images/ACATGCTGCGATGTTA-1.png
+- rfilename: example_data/images/ACCGTTATCAGAGGAT-1.png
+- rfilename: example_data/images/ACCTTCGTTAAGCTAC-1.png
+- rfilename: example_data/images/ACGAGGCTCGAAGTAG-1.png
+- rfilename: example_data/images/ACGCAAGCAGCTCATC-1.png
+- rfilename: example_data/images/ACGCGTTCTATGGCAT-1.png
+- rfilename: example_data/images/ACGCGTTGAGAATCCT-1.png
+- rfilename: example_data/images/ACGGTGATACAACCGC-1.png
+- rfilename: example_data/images/ACTTACAATTCCTCAT-1.png
+- rfilename: example_data/images/AGACTACACTTCGCTG-1.png
+- rfilename: example_data/images/AGATGACATATGCCTA-1.png
+- rfilename: example_data/images/AGCCGGCTGACTGATG-1.png
+- rfilename: example_data/targets.npz
+- rfilename: gene_embeddings.pt
+- rfilename: model.py
+- rfilename: model.safetensors
+- rfilename: modeling_parse.py
+- rfilename: parse.pt
+- rfilename: protein_head.pt
+- rfilename: requirements.txt
+spaces: []
+createdAt: '2026-11-27T08:46:59.000Z'
+safetensors:
+  parameters:
+    F32: 310830081
+  total: 310830081
+usedStorage: 3446510457
+downloadsAllTime: 19
+inferenceProviderMapping: {}
+configJson:
+  architectures:
+  - PARSEModel
+  auto_map:
+    AutoConfig: configuration_parse.PARSEConfig
+    AutoModel: modeling_parse.PARSEModel
+  dtype: float32
+  feature_dim: 768
+  image_mean:
+  - 0.485
+  - 0.456
+  - 0.406
+  image_size: 224
+  image_std:
+  - 0.229
+  - 0.224
+  - 0.225
+  model_type: parse
+  transformers_version: 4.57.6
+onnxFiles: {}
+safetensorsSizeMb: 1243.4
+approxSizeMb: 1243.3
+fetchedAt: '2026-11-30T13:19:38.000Z'

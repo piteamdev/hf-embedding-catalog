@@ -1,0 +1,195 @@
+_id: 6b0c17a8c9885406686f401e
+id: Rumiii/bge-small-en-v1.5-instruction-aware
+private: false
+pipeline_tag: sentence-similarity
+library_name: sentence-transformers
+tags:
+- sentence-transformers
+- safetensors
+- bert
+- feature-extraction
+- sentence-similarity
+- information-retrieval
+- semantic-search
+- dense-retrieval
+- instruction-following
+- bge
+- embeddings
+- rag
+- en
+- dataset:InF-IR/InF-IR
+- base_model:BAAI/bge-small-en-v1.5
+- base_model:finetune:BAAI/bge-small-en-v1.5
+- license:apache-2.0
+- model-index
+- text-embeddings-inference
+- endpoints_compatible
+- region:us
+downloads: 33
+likes: 0
+modelId: Rumiii/bge-small-en-v1.5-instruction-aware
+author: Rumiii
+sha: d39b1d02aa6ca64f3960c7175513277fdc82a9a2
+lastModified: '2026-11-29T14:05:05.000Z'
+gated: false
+disabled: false
+mask_token: '[MASK]'
+widgetData:
+- source_sentence: That is a happy person
+  sentences:
+  - That is a happy dog
+  - That is a very happy person
+  - Today is a sunny day
+model-index:
+- name: bge-small-en-v1.5-instruction-aware
+  results:
+  - task:
+      type: information-retrieval
+      name: Instruction-Aware Constraint Retrieval
+    dataset:
+      name: InF-IR (MS MARCO Held-Out Split)
+      type: InF-IR/InF-IR
+      split: msmarco
+    metrics:
+    - type: accuracy
+      value: 0.9335
+      name: Constraint Accuracy
+      verified: false
+    - type: accuracy
+      value: 0.889
+      name: Positive Constraint Accuracy
+      verified: false
+    - type: accuracy
+      value: 0.978
+      name: Polarity-Flipped Constraint Accuracy
+      verified: false
+  - task:
+      type: information-retrieval
+      name: General Zero-Shot Retrieval
+    dataset:
+      name: NanoBEIR (NFCorpus, SciFact, FiQA-2018, ArguAna, SCIDOCS)
+      type: mteb/nanobeir
+    metrics:
+    - type: ndcg_at_10
+      value: 0.5252
+      name: nDCG@10
+      verified: false
+config:
+  architectures:
+  - BertModel
+  model_type: bert
+  tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
+    cls_token: '[CLS]'
+    mask_token: '[MASK]'
+cardData:
+  license: apache-2.0
+  library_name: sentence-transformers
+  pipeline_tag: sentence-similarity
+  base_model: BAAI/bge-small-en-v1.5
+  language:
+  - en
+  datasets:
+  - InF-IR/InF-IR
+  tags:
+  - sentence-transformers
+  - feature-extraction
+  - sentence-similarity
+  - information-retrieval
+  - semantic-search
+  - dense-retrieval
+  - instruction-following
+  - bge
+  - embeddings
+  - rag
+  metrics:
+  - ndcg
+  model-index:
+  - name: bge-small-en-v1.5-instruction-aware
+    results:
+    - task:
+        type: information-retrieval
+        name: Instruction-Aware Constraint Retrieval
+      dataset:
+        name: InF-IR (MS MARCO Held-Out Split)
+        type: InF-IR/InF-IR
+        split: msmarco
+      metrics:
+      - type: accuracy
+        value: 0.9335
+        name: Constraint Accuracy
+        verified: false
+      - type: accuracy
+        value: 0.889
+        name: Positive Constraint Accuracy
+        verified: false
+      - type: accuracy
+        value: 0.978
+        name: Polarity-Flipped Constraint Accuracy
+        verified: false
+    - task:
+        type: information-retrieval
+        name: General Zero-Shot Retrieval
+      dataset:
+        name: NanoBEIR (NFCorpus, SciFact, FiQA-2018, ArguAna, SCIDOCS)
+        type: mteb/nanobeir
+      metrics:
+      - type: ndcg_at_10
+        value: 0.5252
+        name: nDCG@10
+        verified: false
+siblings:
+- rfilename: .gitattributes
+- rfilename: 1_Pooling/config.json
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: config_sentence_transformers.json
+- rfilename: eval_results.json
+- rfilename: model.safetensors
+- rfilename: modules.json
+- rfilename: sentence_bert_config.json
+- rfilename: special_tokens_map.json
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+- rfilename: vocab.txt
+spaces: []
+createdAt: '2026-11-29T12:16:40.000Z'
+safetensors:
+  parameters:
+    F32: 33360000
+  total: 33360000
+usedStorage: 133462128
+downloadsAllTime: 33
+inferenceProviderMapping: {}
+configJson:
+  architectures:
+  - BertModel
+  attention_probs_dropout_prob: 0.1
+  classifier_dropout: null
+  dtype: float32
+  hidden_act: gelu
+  hidden_dropout_prob: 0.1
+  hidden_size: 384
+  id2label:
+    '0': LABEL_0
+  initializer_range: 0.02
+  intermediate_size: 1536
+  label2id:
+    LABEL_0: 0
+  layer_norm_eps: 1.0e-12
+  max_position_embeddings: 512
+  model_type: bert
+  num_attention_heads: 12
+  num_hidden_layers: 12
+  pad_token_id: 0
+  position_embedding_type: absolute
+  transformers_version: 4.56.2
+  type_vocab_size: 2
+  use_cache: true
+  vocab_size: 30522
+onnxFiles: {}
+safetensorsSizeMb: 133.5
+approxSizeMb: 133.4
+fetchedAt: '2026-11-30T13:19:38.000Z'

@@ -1,0 +1,95 @@
+_id: 6b0d1da0464493e4046aa4fb
+id: nghiaump/GRACE-reference
+private: false
+pipeline_tag: sentence-similarity
+library_name: peft
+tags:
+- peft
+- safetensors
+- medical
+- diagnosis
+- history-taking
+- vietnamese
+- viosce
+- sentence-similarity
+- vi
+- en
+- dataset:nghiaump/ViOSCE
+- base_model:Qwen/Qwen3-Embedding-4B
+- base_model:adapter:Qwen/Qwen3-Embedding-4B
+- license:apache-2.0
+- region:us
+downloads: 0
+likes: 0
+modelId: nghiaump/GRACE-reference
+author: nghiaump
+sha: 3d0625c30caf230b186ce8eea0eb550b39a15851
+lastModified: '2026-11-30T06:55:05.000Z'
+gated: auto
+disabled: false
+model-index: null
+config: {}
+cardData:
+  license: apache-2.0
+  base_model: Qwen/Qwen3-Embedding-4B
+  base_model_relation: adapter
+  library_name: peft
+  language:
+  - vi
+  - en
+  pipeline_tag: sentence-similarity
+  tags:
+  - medical
+  - diagnosis
+  - history-taking
+  - vietnamese
+  - viosce
+  datasets:
+  - nghiaump/ViOSCE
+  extra_gated_heading: Access the GRACE reference
+  extra_gated_prompt: The GRACE reference contains the two learned encoders of GRACE (as LoRA adapters) and the recorded GRACE
+    runs on the ViOSCE dev split, so that anyone can rebuild the encoders and check the published ViOSCE numbers. It is a
+    research artefact, not a medical device. Access is granted automatically after you accept the conditions below.
+  extra_gated_fields:
+    Name: text
+    Affiliation: text
+    Country: country
+    Intended use:
+      type: select
+      options:
+      - Research
+      - Education
+      - label: Other
+        value: other
+    I will not use these models to make or support clinical decisions about real patients: checkbox
+    I will cite ViOSCE and GRACE in work that uses them: checkbox
+  extra_gated_button_content: Accept and access
+siblings:
+- rfilename: .gitattributes
+- rfilename: LICENSE
+- rfilename: README.md
+- rfilename: SHA256SUMS
+- rfilename: e3/adapter/adapter_config.json
+- rfilename: e3/adapter/adapter_model.safetensors
+- rfilename: e3/meta.json
+- rfilename: e3/probe.json
+- rfilename: expected.json
+- rfilename: experience_store/s400.jsonl
+- rfilename: r1/adapter/adapter_config.json
+- rfilename: r1/adapter/adapter_model.safetensors
+- rfilename: r1/cards.jsonl
+- rfilename: r1/meta.json
+- rfilename: r1/probe.json
+- rfilename: rebuild.py
+- rfilename: traces/dev_grace.jsonl
+- rfilename: verify.py
+spaces: []
+createdAt: '2026-11-30T06:54:24.000Z'
+usedStorage: 278318510
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson: null
+onnxFiles: {}
+safetensorsSizeMb: 264.4
+approxSizeMb: 0.0
+fetchedAt: '2026-11-30T13:19:38.000Z'

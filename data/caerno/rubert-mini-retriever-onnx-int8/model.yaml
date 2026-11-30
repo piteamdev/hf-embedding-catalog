@@ -1,0 +1,63 @@
+_id: 6b0bfddda0745a29e37092ef
+id: caerno/rubert-mini-retriever-onnx-int8
+private: false
+pipeline_tag: sentence-similarity
+library_name: onnx
+tags:
+- onnx
+- int8
+- retrieval
+- sentence-embeddings
+- sentence-similarity
+- ru
+- en
+- base_model:sergeyzh/rubert-mini-retriever
+- base_model:quantized:sergeyzh/rubert-mini-retriever
+- license:mit
+- region:us
+downloads: 0
+likes: 0
+modelId: caerno/rubert-mini-retriever-onnx-int8
+author: caerno
+sha: 310efac2adcb65e59521b6898fc8e83ee061c1cc
+lastModified: '2026-11-29T10:26:55.000Z'
+gated: false
+disabled: false
+widgetData:
+- source_sentence: Это счастливый человек
+  sentences:
+  - Это счастливая собака
+  - Это очень счастливый человек
+  - Сегодня солнечный день
+model-index: null
+config: {}
+cardData:
+  license: mit
+  base_model: sergeyzh/rubert-mini-retriever
+  language:
+  - ru
+  - en
+  library_name: onnx
+  pipeline_tag: sentence-similarity
+  tags:
+  - onnx
+  - int8
+  - retrieval
+  - sentence-embeddings
+siblings:
+- rfilename: .gitattributes
+- rfilename: README.md
+- rfilename: meta.json
+- rfilename: model_int8g.onnx
+- rfilename: tokenizer.json
+spaces: []
+createdAt: '2026-11-29T10:26:37.000Z'
+usedStorage: 26459962
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson: null
+onnxFiles:
+  model_int8g.onnx: 26.5
+safetensorsSizeMb: 0.0
+approxSizeMb: 0.0
+fetchedAt: '2026-11-30T13:19:38.000Z'

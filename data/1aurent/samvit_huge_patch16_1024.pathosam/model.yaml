@@ -1,0 +1,99 @@
+_id: 6b0d374303322d756efdeb49
+id: 1aurent/samvit_huge_patch16_1024.pathosam
+private: false
+pipeline_tag: feature-extraction
+library_name: timm
+tags:
+- timm
+- safetensors
+- feature-extraction
+- histology
+- pathology
+- segment-anything
+- sam
+- pathosam
+- arxiv:2502.00408
+- license:mit
+- region:us
+downloads: 0
+likes: 0
+modelId: 1aurent/samvit_huge_patch16_1024.pathosam
+author: 1aurent
+sha: 037e543ca28c076a7e7ab0ab12320b43eb4a0e56
+lastModified: '2026-11-30T11:22:57.000Z'
+gated: false
+disabled: false
+model-index: null
+config: {}
+cardData:
+  tags:
+  - feature-extraction
+  - timm
+  - histology
+  - pathology
+  - segment-anything
+  - sam
+  - pathosam
+  library_name: timm
+  license: mit
+  pipeline_tag: feature-extraction
+  inference: false
+siblings:
+- rfilename: .gitattributes
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: model.safetensors
+spaces: []
+createdAt: '2026-11-30T08:43:47.000Z'
+safetensors:
+  parameters:
+    F32: 637026048
+  total: 637026048
+usedStorage: 2548148216
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson:
+  architecture: samvit_huge_patch16
+  num_classes: 0
+  num_features: 256
+  global_pool: avg
+  model_args:
+    img_size: 1024
+    patch_size: 16
+    window_size: 14
+    global_attn_indexes:
+    - 7
+    - 15
+    - 23
+    - 31
+    use_rel_pos: true
+    num_classes: 0
+  pretrained_cfg:
+    tag: pathosam
+    custom_load: false
+    input_size:
+    - 3
+    - 1024
+    - 1024
+    fixed_input_size: true
+    interpolation: bilinear
+    crop_pct: 1.0
+    crop_mode: center
+    mean:
+    - 0.485
+    - 0.456
+    - 0.406
+    std:
+    - 0.229
+    - 0.224
+    - 0.225
+    num_classes: 0
+    pool_size: null
+    first_conv: patch_embed.proj
+    classifier: head
+    license: mit
+    hf_hub_id: 1aurent/samvit_huge_patch16_1024.pathosam
+onnxFiles: {}
+safetensorsSizeMb: 2548.1
+approxSizeMb: 2548.1
+fetchedAt: '2026-11-30T13:19:38.000Z'

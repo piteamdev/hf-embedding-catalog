@@ -1,0 +1,116 @@
+_id: 6b0964cab3550395421d3895
+id: melmass/flan-t5-base-encoder-mlx
+private: false
+pipeline_tag: feature-extraction
+library_name: mlx
+tags:
+- mlx
+- safetensors
+- t5
+- text-encoder
+- unimate
+- feature-extraction
+- base_model:google/flan-t5-base
+- base_model:finetune:google/flan-t5-base
+- license:apache-2.0
+- region:us
+downloads: 2
+likes: 0
+modelId: melmass/flan-t5-base-encoder-mlx
+author: melmass
+sha: a6229ec2905807c0e35e4e9e0f2889d2b91a2fef
+lastModified: '2026-11-27T11:09:07.000Z'
+gated: false
+disabled: false
+model-index: null
+config:
+  architectures:
+  - T5EncoderModel
+  model_type: t5
+  tokenizer_config:
+    eos_token: </s>
+    unk_token: <unk>
+    pad_token: <pad>
+cardData:
+  license: apache-2.0
+  library_name: mlx
+  tags:
+  - mlx
+  - t5
+  - text-encoder
+  - unimate
+  base_model: google/flan-t5-base
+  pipeline_tag: feature-extraction
+siblings:
+- rfilename: .gitattributes
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: conversion.json
+- rfilename: model.safetensors
+- rfilename: parity/text.safetensors
+- rfilename: special_tokens_map.json
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+spaces: []
+createdAt: '2026-11-27T11:08:58.000Z'
+safetensors:
+  parameters:
+    F32: 109628544
+  total: 109628544
+usedStorage: 438547808
+downloadsAllTime: 2
+inferenceProviderMapping: {}
+configJson:
+  architectures:
+  - T5EncoderModel
+  d_ff: 2048
+  d_kv: 64
+  d_model: 768
+  decoder_start_token_id: 0
+  dropout_rate: 0.1
+  eos_token_id: 1
+  feed_forward_proj: gated-gelu
+  initializer_factor: 1.0
+  is_encoder_decoder: true
+  layer_norm_epsilon: 1.0e-06
+  model_type: t5
+  n_positions: 512
+  num_decoder_layers: 12
+  num_heads: 12
+  num_layers: 12
+  output_past: true
+  pad_token_id: 0
+  relative_attention_max_distance: 128
+  relative_attention_num_buckets: 32
+  task_specific_params:
+    summarization:
+      early_stopping: true
+      length_penalty: 2.0
+      max_length: 200
+      min_length: 30
+      no_repeat_ngram_size: 3
+      num_beams: 4
+      prefix: 'summarize: '
+    translation_en_to_de:
+      early_stopping: true
+      max_length: 300
+      num_beams: 4
+      prefix: 'translate English to German: '
+    translation_en_to_fr:
+      early_stopping: true
+      max_length: 300
+      num_beams: 4
+      prefix: 'translate English to French: '
+    translation_en_to_ro:
+      early_stopping: true
+      max_length: 300
+      num_beams: 4
+      prefix: 'translate English to Romanian: '
+  tie_word_embeddings: false
+  transformers_version: 4.23.1
+  use_cache: true
+  vocab_size: 32128
+onnxFiles: {}
+safetensorsSizeMb: 438.5
+approxSizeMb: 438.5
+fetchedAt: '2026-11-30T13:19:38.000Z'

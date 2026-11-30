@@ -1,0 +1,186 @@
+_id: 6b0c598b03322d756ecf66ce
+id: Kreb1907/turkish-proverb-retriever
+private: false
+pipeline_tag: sentence-similarity
+library_name: sentence-transformers
+tags:
+- sentence-transformers
+- onnx
+- safetensors
+- bert
+- feature-extraction
+- sentence-similarity
+- turkish
+- proverbs
+- idioms
+- figurative-language
+- semantic-search
+- transformers.js
+- tr
+- dataset:Kreb1907/turkish-proverb-situations
+- dataset:Kreb1907/turkish-proverbs-idioms
+- base_model:emrecan/bert-base-turkish-cased-mean-nli-stsb-tr
+- base_model:quantized:emrecan/bert-base-turkish-cased-mean-nli-stsb-tr
+- license:apache-2.0
+- model-index
+- text-embeddings-inference
+- endpoints_compatible
+- region:us
+downloads: 27
+likes: 0
+modelId: Kreb1907/turkish-proverb-retriever
+author: Kreb1907
+sha: e4829799733de4b68ba21501ad5b4b6f215e1cfe
+lastModified: '2026-11-29T17:06:54.000Z'
+gated: false
+disabled: false
+mask_token: '[MASK]'
+widgetData:
+- source_sentence: Stajyer, yirmi yıllık doktora tansiyon ölçmeyi öğretmeye kalktı.
+  sentences:
+  - tereciye tere satmak — Bir işi, o işin uzmanına öğretmeye kalkmak.
+  - Damlaya damlaya göl olur. — Küçük birikimler zamanla büyük bir değere ulaşır.
+  - Dost kara günde belli olur. — Gerçek dost sıkıntılı günlerde belli olur.
+model-index:
+- name: turkish-proverb-retriever
+  results:
+  - task:
+      type: information-retrieval
+      name: Situation → proverb retrieval
+    dataset:
+      name: turkish-proverb-situations (test)
+      type: Kreb1907/turkish-proverb-situations
+      split: test
+    metrics:
+    - type: accuracy
+      name: Acc@1
+      value: 0.446
+      verified: false
+    - type: recall
+      name: Recall@5
+      value: 0.697
+      verified: false
+    - type: mrr
+      name: MRR@10
+      value: 0.56
+      verified: false
+config:
+  architectures:
+  - BertModel
+  model_type: bert
+  tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
+    cls_token: '[CLS]'
+    mask_token: '[MASK]'
+cardData:
+  language:
+  - tr
+  license: apache-2.0
+  library_name: sentence-transformers
+  pipeline_tag: sentence-similarity
+  base_model: emrecan/bert-base-turkish-cased-mean-nli-stsb-tr
+  datasets:
+  - Kreb1907/turkish-proverb-situations
+  - Kreb1907/turkish-proverbs-idioms
+  tags:
+  - sentence-transformers
+  - sentence-similarity
+  - feature-extraction
+  - turkish
+  - proverbs
+  - idioms
+  - figurative-language
+  - semantic-search
+  - transformers.js
+  - onnx
+  widget:
+  - source_sentence: Stajyer, yirmi yıllık doktora tansiyon ölçmeyi öğretmeye kalktı.
+    sentences:
+    - tereciye tere satmak — Bir işi, o işin uzmanına öğretmeye kalkmak.
+    - Damlaya damlaya göl olur. — Küçük birikimler zamanla büyük bir değere ulaşır.
+    - Dost kara günde belli olur. — Gerçek dost sıkıntılı günlerde belli olur.
+  model-index:
+  - name: turkish-proverb-retriever
+    results:
+    - task:
+        type: information-retrieval
+        name: Situation → proverb retrieval
+      dataset:
+        name: turkish-proverb-situations (test)
+        type: Kreb1907/turkish-proverb-situations
+        split: test
+      metrics:
+      - type: accuracy
+        name: Acc@1
+        value: 0.446
+        verified: false
+      - type: recall
+        name: Recall@5
+        value: 0.697
+        verified: false
+      - type: mrr
+        name: MRR@10
+        value: 0.56
+        verified: false
+transformersInfo:
+  auto_model: AutoModel
+  pipeline_tag: feature-extraction
+  processor: AutoTokenizer
+siblings:
+- rfilename: .gitattributes
+- rfilename: 1_Pooling/config.json
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: config_sentence_transformers.json
+- rfilename: model.safetensors
+- rfilename: modules.json
+- rfilename: onnx/model.onnx
+- rfilename: onnx/model_quantized.onnx
+- rfilename: sentence_bert_config.json
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+spaces:
+- Kreb1907/atasozu-bulucu
+createdAt: '2026-11-29T16:57:47.000Z'
+safetensors:
+  parameters:
+    F32: 110617344
+  total: 110617344
+usedStorage: 993633266
+downloadsAllTime: 27
+inferenceProviderMapping: {}
+configJson:
+  add_cross_attention: false
+  architectures:
+  - BertModel
+  attention_probs_dropout_prob: 0.1
+  bos_token_id: null
+  classifier_dropout: null
+  dtype: float32
+  eos_token_id: null
+  hidden_act: gelu
+  hidden_dropout_prob: 0.1
+  hidden_size: 768
+  initializer_range: 0.02
+  intermediate_size: 3072
+  is_decoder: false
+  layer_norm_eps: 1.0e-12
+  max_position_embeddings: 512
+  model_type: bert
+  num_attention_heads: 12
+  num_hidden_layers: 12
+  pad_token_id: 0
+  position_embedding_type: absolute
+  tie_word_embeddings: true
+  transformers_version: 5.12.1
+  type_vocab_size: 2
+  use_cache: false
+  vocab_size: 32000
+onnxFiles:
+  onnx/model.onnx: 440.3
+  onnx/model_quantized.onnx: 110.8
+safetensorsSizeMb: 442.5
+approxSizeMb: 442.5
+fetchedAt: '2026-11-30T13:19:38.000Z'

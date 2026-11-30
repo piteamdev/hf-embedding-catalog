@@ -1,0 +1,572 @@
+_id: 6b0d498c73427605f539c763
+id: Doffe/DawDun-4B-v1.1
+private: false
+pipeline_tag: feature-extraction
+library_name: transformers
+tags:
+- transformers
+- safetensors
+- qwen3_5
+- feature-extraction
+- decision-model
+- typed-decisions
+- multimodal
+- endpoints_compatible
+- region:us
+downloads: 0
+likes: 1
+modelId: Doffe/DawDun-4B-v1.1
+author: Doffe
+sha: 276fd74a684edda03bb282916bc6109844e209d0
+lastModified: '2026-11-30T12:39:28.000Z'
+gated: false
+disabled: false
+model-index: null
+config:
+  architectures:
+  - Qwen3_5Model
+  model_type: qwen3_5
+  tokenizer_config:
+    bos_token: null
+    eos_token: <|im_end|>
+    unk_token: null
+    pad_token: <|endoftext|>
+  chat_template_jinja: "{%- set image_count = namespace(value=0) %}\n{%- set video_count = namespace(value=0) %}\n{%- macro\
+    \ render_content(content, do_vision_count, is_system_content=false) %}\n    {%- if content is string %}\n        {{- content\
+    \ }}\n    {%- elif content is iterable and content is not mapping %}\n        {%- for item in content %}\n           \
+    \ {%- if 'image' in item or 'image_url' in item or item.type == 'image' %}\n                {%- if is_system_content %}\n\
+    \                    {{- raise_exception('System message cannot contain images.') }}\n                {%- endif %}\n \
+    \               {%- if do_vision_count %}\n                    {%- set image_count.value = image_count.value + 1 %}\n\
+    \                {%- endif %}\n                {%- if add_vision_id %}\n                    {{- 'Picture ' ~ image_count.value\
+    \ ~ ': ' }}\n                {%- endif %}\n                {{- '<|vision_start|><|image_pad|><|vision_end|>' }}\n    \
+    \        {%- elif 'video' in item or item.type == 'video' %}\n                {%- if is_system_content %}\n          \
+    \          {{- raise_exception('System message cannot contain videos.') }}\n                {%- endif %}\n           \
+    \     {%- if do_vision_count %}\n                    {%- set video_count.value = video_count.value + 1 %}\n          \
+    \      {%- endif %}\n                {%- if add_vision_id %}\n                    {{- 'Video ' ~ video_count.value ~ ':\
+    \ ' }}\n                {%- endif %}\n                {{- '<|vision_start|><|video_pad|><|vision_end|>' }}\n         \
+    \   {%- elif 'text' in item %}\n                {{- item.text }}\n            {%- else %}\n                {{- raise_exception('Unexpected\
+    \ item type in content.') }}\n            {%- endif %}\n        {%- endfor %}\n    {%- elif content is none or content\
+    \ is undefined %}\n        {{- '' }}\n    {%- else %}\n        {{- raise_exception('Unexpected content type.') }}\n  \
+    \  {%- endif %}\n{%- endmacro %}\n{%- if not messages %}\n    {{- raise_exception('No messages provided.') }}\n{%- endif\
+    \ %}\n{%- if tools and tools is iterable and tools is not mapping %}\n    {{- '<|im_start|>system\\n' }}\n    {{- \"#\
+    \ Tools\\n\\nYou have access to the following functions:\\n\\n<tools>\" }}\n    {%- for tool in tools %}\n        {{-\
+    \ \"\\n\" }}\n        {{- tool | tojson }}\n    {%- endfor %}\n    {{- \"\\n</tools>\" }}\n    {{- '\\n\\nIf you choose\
+    \ to call a function ONLY reply in the following format with NO suffix:\\n\\n<tool_call>\\n<function=example_function_name>\\\
+    n<parameter=example_parameter_1>\\nvalue_1\\n</parameter>\\n<parameter=example_parameter_2>\\nThis is the value for the\
+    \ second parameter\\nthat can span\\nmultiple lines\\n</parameter>\\n</function>\\n</tool_call>\\n\\n<IMPORTANT>\\nReminder:\\\
+    n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call>\
+    \ XML tags\\n- Required parameters MUST be specified\\n- You may provide optional reasoning for your function call in\
+    \ natural language BEFORE the function call, but NOT after\\n- If there is no function call available, answer the question\
+    \ like normal with your current knowledge and do not tell the user about function calls\\n</IMPORTANT>' }}\n    {%- if\
+    \ messages[0].role == 'system' %}\n        {%- set content = render_content(messages[0].content, false, true)|trim %}\n\
+    \        {%- if content %}\n            {{- '\\n\\n' + content }}\n        {%- endif %}\n    {%- endif %}\n    {{- '<|im_end|>\\\
+    n' }}\n{%- else %}\n    {%- if messages[0].role == 'system' %}\n        {%- set content = render_content(messages[0].content,\
+    \ false, true)|trim %}\n        {{- '<|im_start|>system\\n' + content + '<|im_end|>\\n' }}\n    {%- endif %}\n{%- endif\
+    \ %}\n{%- set ns = namespace(multi_step_tool=true, last_query_index=messages|length - 1) %}\n{%- for message in messages[::-1]\
+    \ %}\n    {%- set index = (messages|length - 1) - loop.index0 %}\n    {%- if ns.multi_step_tool and message.role == \"\
+    user\" %}\n        {%- set content = render_content(message.content, false)|trim %}\n        {%- if not(content.startswith('<tool_response>')\
+    \ and content.endswith('</tool_response>')) %}\n            {%- set ns.multi_step_tool = false %}\n            {%- set\
+    \ ns.last_query_index = index %}\n        {%- endif %}\n    {%- endif %}\n{%- endfor %}\n{%- if ns.multi_step_tool %}\n\
+    \    {{- raise_exception('No user query found in messages.') }}\n{%- endif %}\n{%- for message in messages %}\n    {%-\
+    \ set content = render_content(message.content, true)|trim %}\n    {%- if message.role == \"system\" %}\n        {%- if\
+    \ not loop.first %}\n            {{- raise_exception('System message must be at the beginning.') }}\n        {%- endif\
+    \ %}\n    {%- elif message.role == \"user\" %}\n        {{- '<|im_start|>' + message.role + '\\n' + content + '<|im_end|>'\
+    \ + '\\n' }}\n    {%- elif message.role == \"assistant\" %}\n        {%- set reasoning_content = '' %}\n        {%- if\
+    \ message.reasoning_content is string %}\n            {%- set reasoning_content = message.reasoning_content %}\n     \
+    \   {%- else %}\n            {%- if '</think>' in content %}\n                {%- set reasoning_content = content.split('</think>')[0].rstrip('\\\
+    n').split('<think>')[-1].lstrip('\\n') %}\n                {%- set content = content.split('</think>')[-1].lstrip('\\\
+    n') %}\n            {%- endif %}\n        {%- endif %}\n        {%- set reasoning_content = reasoning_content|trim %}\n\
+    \        {%- if loop.index0 > ns.last_query_index %}\n            {{- '<|im_start|>' + message.role + '\\n<think>\\n'\
+    \ + reasoning_content + '\\n</think>\\n\\n' + content }}\n        {%- else %}\n            {{- '<|im_start|>' + message.role\
+    \ + '\\n' + content }}\n        {%- endif %}\n        {%- if message.tool_calls and message.tool_calls is iterable and\
+    \ message.tool_calls is not mapping %}\n            {%- for tool_call in message.tool_calls %}\n                {%- if\
+    \ tool_call.function is defined %}\n                    {%- set tool_call = tool_call.function %}\n                {%-\
+    \ endif %}\n                {%- if loop.first %}\n                    {%- if content|trim %}\n                       \
+    \ {{- '\\n\\n<tool_call>\\n<function=' + tool_call.name + '>\\n' }}\n                    {%- else %}\n               \
+    \         {{- '<tool_call>\\n<function=' + tool_call.name + '>\\n' }}\n                    {%- endif %}\n            \
+    \    {%- else %}\n                    {{- '\\n<tool_call>\\n<function=' + tool_call.name + '>\\n' }}\n               \
+    \ {%- endif %}\n                {%- if tool_call.arguments is defined %}\n                    {%- for args_name, args_value\
+    \ in tool_call.arguments|items %}\n                        {{- '<parameter=' + args_name + '>\\n' }}\n               \
+    \         {%- set args_value = args_value | tojson | safe if args_value is mapping or (args_value is sequence and args_value\
+    \ is not string) else args_value | string %}\n                        {{- args_value }}\n                        {{- '\\\
+    n</parameter>\\n' }}\n                    {%- endfor %}\n                {%- endif %}\n                {{- '</function>\\\
+    n</tool_call>' }}\n            {%- endfor %}\n        {%- endif %}\n        {{- '<|im_end|>\\n' }}\n    {%- elif message.role\
+    \ == \"tool\" %}\n        {%- if loop.previtem and loop.previtem.role != \"tool\" %}\n            {{- '<|im_start|>user'\
+    \ }}\n        {%- endif %}\n        {{- '\\n<tool_response>\\n' }}\n        {{- content }}\n        {{- '\\n</tool_response>'\
+    \ }}\n        {%- if not loop.last and loop.nextitem.role != \"tool\" %}\n            {{- '<|im_end|>\\n' }}\n       \
+    \ {%- elif loop.last %}\n            {{- '<|im_end|>\\n' }}\n        {%- endif %}\n    {%- else %}\n        {{- raise_exception('Unexpected\
+    \ message role.') }}\n    {%- endif %}\n{%- endfor %}\n{%- if add_generation_prompt %}\n    {{- '<|im_start|>assistant\\\
+    n' }}\n    {%- if enable_thinking is defined and enable_thinking is false %}\n        {{- '<think>\\n\\n</think>\\n\\\
+    n' }}\n    {%- else %}\n        {{- '<think>\\n' }}\n    {%- endif %}\n{%- endif %}"
+cardData:
+  library_name: transformers
+  tags:
+  - decision-model
+  - typed-decisions
+  - multimodal
+  - safetensors
+  - qwen3_5
+transformersInfo:
+  auto_model: AutoModel
+  pipeline_tag: feature-extraction
+  processor: AutoProcessor
+siblings:
+- rfilename: .gitattributes
+- rfilename: .gitignore
+- rfilename: README.md
+- rfilename: chat_template.jinja
+- rfilename: classification_config.json
+- rfilename: config.json
+- rfilename: cpu_request.py
+- rfilename: decision_config.json
+- rfilename: decision_head/__init__.py
+- rfilename: decision_head/augmentation.py
+- rfilename: decision_head/bidirectional_gdn.py
+- rfilename: decision_head/decision_index.py
+- rfilename: decision_head/model.py
+- rfilename: decision_head/predict.py
+- rfilename: decision_head/protocol.py
+- rfilename: decision_head/shape_stable_norm.py
+- rfilename: decision_head/vision_memory.py
+- rfilename: engine.py
+- rfilename: evaluated-environment.json
+- rfilename: examples/text.json
+- rfilename: generation_config.json
+- rfilename: inference.py
+- rfilename: model.safetensors
+- rfilename: native-head.json
+- rfilename: native/chat_template.jinja
+- rfilename: native/config.json
+- rfilename: native/generation_config.json
+- rfilename: native/processor_config.json
+- rfilename: native/tokenizer.json
+- rfilename: native/tokenizer_config.json
+- rfilename: precision-export.json
+- rfilename: processor_config.json
+- rfilename: publication-audit.json
+- rfilename: readout.safetensors
+- rfilename: release-code-audit.json
+- rfilename: requirements.txt
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+- rfilename: upstream/config.json
+- rfilename: upstream/inference/model.py
+- rfilename: upstream/upstream-source.json
+spaces: []
+createdAt: '2026-11-30T10:01:48.000Z'
+safetensors:
+  parameters:
+    BF16: 4539265536
+  total: 4539265536
+usedStorage: 9101216885
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson:
+  architectures:
+  - Qwen3_5Model
+  bos_token_id: null
+  dtype: bfloat16
+  eos_token_id: 248046
+  hidden_size: 2560
+  image_token_id: 248056
+  jev_gdn_mode: causal
+  jev_mask_version: single-turn-prefix-v1
+  jev_packing:
+    attention: segment-bidirectional-sdpa
+    code_sha256:
+      packed_model.py: 35c00a2d8c8c03f2ab347a6e070ce80b8e40f59e57c1d1460a74bb6de00acb70
+      packed_plugin.py: c35794e4d4b1ca575d52d4c79230712f220f80d65061dc2e0394d315052a2b15
+    gdn: causal-varlen-reset
+    mode: prefix_bidir
+    version: packed-soft-v2
+  jev_prefix_attention_mode: prefix_bidir
+  jev_prefix_code_sha256:
+    engine.py: d81678d3f347590a4e8447a34c4c01b715634be483abc7d52048ba1fa3850f5b
+    masks.py: 749a9166733cfcf80c9ce14d5b1d81dd26e5be5bddc2079b0d63438093013492
+    modeling.py: 8d0340ac50ca859ee55efc5b6f72ef70edbd31fc67e4bd61cd1c2e33e904a9ed
+    swift_plugin.py: f7503838a9fb474e0763a4b637d8f2bad01e0629b2d98ad404f26efc7f932561
+  jev_prefix_contract: all-input-before-first-answer; single-turn; no-thinking
+  jev_prefix_media:
+    FPS: '1.0'
+    IMAGE_MAX_TOKEN_NUM: '2304'
+    IMAGE_MIN_TOKEN_NUM: '64'
+    MAX_PIXELS: '1806336'
+    MIN_PIXELS: '65536'
+    VIDEO_MAX_PIXELS: '50176'
+    VIDEO_MAX_TOKEN_NUM: '49'
+    VIDEO_MIN_TOKEN_NUM: '49'
+  jev_renderer_version: single-turn-prefix-v1
+  jev_soft_choice:
+    answer_input: false
+    code_sha256:
+      literal_media.py: 381a1197eadf69e0f903086619acd85cd73b72a623613f2dc498bd7db3c1de5c
+      soft_choice.py: 8de4594c710a3370cee4bb0e351007f16c543cac47009981c7f07cfd413515a8
+      soft_inference.py: 37a58a5046f4ed22fc93407ae2a2f7f260ffe32b483ffd3f18eebdb4bd8338b9
+      soft_plugin.py: fa4a0ab7c97a73c53be9c41fa7717a120bd0c0baa5847cbc2776c9cb9e3db245
+    eos_loss: false
+    index_sha256: 21b4e4eed8993df8c6b86ebd1c62d60360616e9a82082d199df48c75c5e653cf
+    normalization: full-vocabulary
+    readout: last-valid-input-position
+    token_ids:
+    - 5840
+    - 1803
+    - 1646
+    - 1745
+    - 13276
+    - 8018
+    - 1825
+    - 28946
+    - 15015
+    - 29595
+    - 11568
+    - 939
+    - 1354
+    - 1058
+    - 18183
+    - 2456
+    - 88898
+    - 905
+    - 1846
+    - 802
+    - 33869
+    - 7839
+    - 14006
+    - 2860
+    - 2926
+    - 22828
+    - 6844
+    - 9798
+    - 4738
+    - 9265
+    - 11261
+    - 19278
+    - 36513
+    - 93801
+    - 8335
+    - 14544
+    - 85266
+    - 9110
+    - 28000
+    - 15137
+    - 4525
+    - 25261
+    - 12717
+    - 7116
+    - 17078
+    - 14497
+    - 57339
+    - 74909
+    - 52072
+    - 19305
+    - 4887
+    - 12607
+    - 3580
+    - 6281
+    - 2036
+    - 9362
+    - 8533
+    - 2080
+    - 10911
+    - 2925
+    - 3040
+    - 9690
+    - 27731
+    - 8023
+    - 6901
+    - 8702
+    - 6211
+    - 1123
+    - 16307
+    - 18990
+    - 64045
+    - 63037
+    - 33380
+    - 6151
+    - 3392
+    - 5449
+    - 3967
+    - 1113
+    - 5095
+    - 51923
+    - 49600
+    - 17099
+    - 51483
+    - 17756
+    - 16037
+    - 8135
+    - 30237
+    - 5683
+    - 9992
+    - 7444
+    - 5751
+    - 10284
+    - 20887
+    - 59884
+    - 52396
+    - 16103
+    - 67547
+    - 18535
+    - 8006
+    - 7263
+    - 1425
+    - 6878
+    - 14453
+    - 9097
+    - 44072
+    - 76089
+    - 68720
+    - 2662
+    - 2629
+    - 923
+    - 6548
+    - 8924
+    - 52194
+    - 622
+    - 1515
+    - 1300
+    - 37523
+    - 44473
+    - 36530
+    - 3152
+    - 93924
+    - 3505
+    - 15731
+    - 6542
+    - 14176
+    - 11091
+    - 1686
+    - 11660
+    - 80440
+    - 18836
+    - 26132
+    - 5934
+    - 24794
+    - 40229
+    - 3660
+    - 11361
+    - 10191
+    - 8225
+    - 3860
+    - 78413
+    - 17680
+    - 15900
+    - 78138
+    - 15653
+    - 5213
+    - 22150
+    - 39500
+    - 10460
+    - 35131
+    - 21563
+    - 43194
+    - 27127
+    - 3697
+    - 20011
+    - 24368
+    - 15058
+    - 23658
+    - 8362
+    - 16035
+    - 24583
+    - 52857
+    - 38403
+    - 60456
+    - 81519
+    - 40097
+    - 16522
+    - 29722
+    - 21756
+    - 18567
+    - 1736
+    - 48043
+    - 87013
+    - 22456
+    - 23165
+    - 55523
+    - 13097
+    - 50397
+    - 41741
+    - 23073
+    - 6401
+    - 86538
+    - 16585
+    - 11622
+    - 2464
+    - 84982
+    - 75516
+    - 36984
+    - 58795
+    - 47217
+    - 59675
+    - 5681
+    - 3151
+    - 1271
+    - 887
+    - 5203
+    - 2685
+    - 1849
+    - 72470
+    - 5370
+    - 74063
+    - 27629
+    - 1655
+    - 1728
+    - 669
+    - 3682
+    - 3191
+    - 59865
+    - 2712
+    - 1580
+    - 922
+    - 77243
+    - 2990
+    - 78493
+    - 5228
+    - 2750
+    - 42711
+    - 44568
+    - 56402
+    - 48236
+    - 38993
+    - 43559
+    - 61250
+    - 32942
+    - 86302
+    - 25310
+    - 26313
+    - 81770
+    - 12185
+    - 78382
+    - 213977
+    - 75226
+    - 25599
+    - 28885
+    - 62454
+    - 86528
+    - 3281
+    - 62811
+    - 41497
+    - 73141
+    - 78179
+    - 48758
+    - 51204
+    - 63437
+    - 16651
+    - 53100
+    - 62839
+    - 59799
+    - 39111
+    - 32427
+    - 221265
+    - 79852
+    - 75920
+    - 73966
+    - 17311
+    - 32940
+    - 8294
+    version: soft-choice-full-vocab-v2
+  model_type: qwen3_5
+  pad_token_id: 248044
+  text_config:
+    attention_bias: false
+    attention_dropout: 0.0
+    attn_output_gate: true
+    bos_token_id: null
+    dtype: bfloat16
+    eos_token_id: 248044
+    full_attention_interval: 4
+    head_dim: 256
+    hidden_act: silu
+    hidden_size: 2560
+    initializer_range: 0.02
+    intermediate_size: 9216
+    jev_prefix_attention_mode: prefix_bidir
+    layer_types:
+    - linear_attention
+    - linear_attention
+    - linear_attention
+    - full_attention
+    - linear_attention
+    - linear_attention
+    - linear_attention
+    - full_attention
+    - linear_attention
+    - linear_attention
+    - linear_attention
+    - full_attention
+    - linear_attention
+    - linear_attention
+    - linear_attention
+    - full_attention
+    - linear_attention
+    - linear_attention
+    - linear_attention
+    - full_attention
+    - linear_attention
+    - linear_attention
+    - linear_attention
+    - full_attention
+    - linear_attention
+    - linear_attention
+    - linear_attention
+    - full_attention
+    - linear_attention
+    - linear_attention
+    - linear_attention
+    - full_attention
+    linear_conv_kernel_dim: 4
+    linear_key_head_dim: 128
+    linear_num_key_heads: 16
+    linear_num_value_heads: 32
+    linear_value_head_dim: 128
+    mamba_ssm_dtype: float32
+    max_position_embeddings: 262144
+    mlp_only_layers: []
+    model_type: qwen3_5_text
+    mtp_num_hidden_layers: 0
+    mtp_use_dedicated_embeddings: false
+    num_attention_heads: 16
+    num_hidden_layers: 32
+    num_key_value_heads: 4
+    pad_token_id: 248044
+    partial_rotary_factor: 0.25
+    rms_norm_eps: 1.0e-06
+    rope_parameters:
+      mrope_interleaved: true
+      mrope_section:
+      - 11
+      - 11
+      - 10
+      partial_rotary_factor: 0.25
+      rope_theta: 10000000
+      rope_type: default
+    tie_word_embeddings: true
+    use_cache: false
+    vocab_size: 248320
+  tie_word_embeddings: true
+  transformers_version: 5.2.0
+  use_cache: false
+  video_token_id: 248057
+  vision_config:
+    deepstack_visual_indexes: []
+    depth: 24
+    dtype: bfloat16
+    hidden_act: gelu_pytorch_tanh
+    hidden_size: 1024
+    in_channels: 3
+    initializer_range: 0.02
+    intermediate_size: 4096
+    model_type: qwen3_5
+    num_heads: 16
+    num_position_embeddings: 2304
+    out_hidden_size: 2560
+    patch_size: 16
+    spatial_merge_size: 2
+    temporal_patch_size: 2
+  vision_end_token_id: 248054
+  vision_start_token_id: 248053
+  jev_prompt_attention: bidirectional
+onnxFiles: {}
+safetensorsSizeMb: 9081.2
+approxSizeMb: 9078.5
+fetchedAt: '2026-11-30T13:19:38.000Z'

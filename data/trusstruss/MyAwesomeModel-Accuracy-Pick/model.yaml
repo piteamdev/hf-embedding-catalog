@@ -1,0 +1,55 @@
+_id: 6b0c6c89e4e39370dbde5984
+id: trusstruss/MyAwesomeModel-Accuracy-Pick
+private: false
+pipeline_tag: feature-extraction
+library_name: transformers
+tags:
+- transformers
+- pytorch
+- bert
+- feature-extraction
+- license:mit
+- endpoints_compatible
+- region:us
+downloads: 20
+likes: 0
+modelId: trusstruss/MyAwesomeModel-Accuracy-Pick
+author: trusstruss
+sha: f899e1193c27bcc0e098914945cb01effa99f0b1
+lastModified: '2026-11-29T18:18:54.000Z'
+gated: false
+disabled: false
+mask_token: '[MASK]'
+model-index: null
+config:
+  architectures:
+  - BertModel
+  model_type: bert
+cardData:
+  license: mit
+  library_name: transformers
+transformersInfo:
+  auto_model: AutoModel
+  pipeline_tag: feature-extraction
+  processor: AutoTokenizer
+siblings:
+- rfilename: .gitattributes
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: figures/fig1.png
+- rfilename: figures/fig2.png
+- rfilename: figures/fig3.png
+- rfilename: pytorch_model.bin
+spaces: []
+createdAt: '2026-11-29T18:18:49.000Z'
+usedStorage: 23
+downloadsAllTime: 20
+inferenceProviderMapping: {}
+configJson:
+  model_type: bert
+  architectures:
+  - BertModel
+onnxFiles: {}
+safetensorsSizeMb: 0.0
+approxSizeMb: 0.0
+fetchedAt: '2026-11-30T13:19:38.000Z'

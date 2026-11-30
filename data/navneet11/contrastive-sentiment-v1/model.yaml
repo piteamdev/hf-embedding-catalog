@@ -1,0 +1,177 @@
+_id: 6a9a796c5a098ccd99133df0
+id: navneet11/contrastive-sentiment-v1
+private: false
+pipeline_tag: sentence-similarity
+library_name: sentence-transformers
+tags:
+- sentence-transformers
+- safetensors
+- bert
+- sentence-similarity
+- feature-extraction
+- dense
+- generated_from_trainer
+- dataset_size:7752
+- loss:MultipleNegativesRankingLoss
+- arxiv:1908.10084
+- arxiv:1807.03748
+- base_model:sentence-transformers/all-MiniLM-L6-v2
+- base_model:finetune:sentence-transformers/all-MiniLM-L6-v2
+- text-embeddings-inference
+- endpoints_compatible
+- region:us
+downloads: 0
+likes: 0
+modelId: navneet11/contrastive-sentiment-v1
+author: navneet11
+sha: 667b9047dcc599e857ecd8fa4d13c62cca0dbb0d
+lastModified: '2026-09-04T07:56:01.000Z'
+gated: false
+disabled: false
+mask_token: '[MASK]'
+widgetData:
+- source_sentence: Nokia will deliver a WCDMA 3G-HSPA radio network , including the modular , high capacity Nokia Flexi WCDMA
+    base station to Indosat .
+  sentences:
+  - A merger between UPM and Finnish-Swedish Stora Enso is not likely either .
+  - Operating profit fell to EUR 15.1 mn from EUR 24.6 mn in 2006 .
+  - He said things will be different when new Finnish nuclear power stations go into operation and the large hydro powered
+    stations of northern Europe have a good year .
+- source_sentence: The borrower was happy to do the roadshow and this paid off as the hit ratio from it was high .
+  sentences:
+  - Sponda will record a profit from the sale of 8.5 mln euro ($ 12.4 mln).
+  - '- Net sales for the period are expected to fall well below that of last year and the result after non-recurring items
+    is expected to be in the red .'
+  - It inspects the companys strategic strengths and weaknesses .
+- source_sentence: The optimization of the steel components heating process will reduce the energy consumption .
+  sentences:
+  - Peer Peugeot fell 0.81 pct as its sales rose only 6.3 pct from the same period last year .
+  - Technopolis has set aside a plot of land measuring 4.6 hectares to build the park , Mikkonen said .
+  - Stora Enso R shares rose 1.20 pct to 11.84 eur , UPM-Kymmene was also dragged higher , rising 1.68 pct to 17.56 eur and
+    M-Real B added 2.38 pct to 4.30 eur .
+- source_sentence: Payment of shares shall be effected on subscription .
+  sentences:
+  - The one dark spot on the horizon , however , was the company 's performance in the Finnish bottled water market .
+  - 'Nastola , axe 14 jobs 16 February 2010 - Finnish wood products technology firm Raute Oyj HEL : RUTAV said today that
+    it will transfer to Nastola , southern Finland , the production of its Jyvaskyla plant , which will affect 14 people .'
+  - A total of 750,330 new Citycon shares with a nominal value of EUR 1.35 per share were subscribed in December exercising
+    the A-B-C options based on the company 's stock option plan 1999 .
+- source_sentence: Finnish business software group AffectoGenimap Oyj said it had signed an agreement to acquire all the shares
+    in Swedish sector company Intellibis Ab for 12 mln euro ( $ 15.8 mln ) on a debt-free basis .
+  sentences:
+  - Destia Oy is a Finnish infrastructure and construction service company building , maintaining and designing traffic routes
+    , industrial and traffic environments , but also complete living environments .
+  - The volume of investments in the two phases of the project is estimated at USD 300mn ( EUR 215.03 mn ) .
+  - The total area of the Gorelovo plant is about 22,000 sq m. Atria invested about EURO 70mn in the plant , which should
+    double Atria Russia 's production capacity in the St Petersburg area .
+model-index: null
+config:
+  architectures:
+  - BertModel
+  model_type: bert
+  tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
+    cls_token: '[CLS]'
+    mask_token: '[MASK]'
+cardData:
+  tags:
+  - sentence-transformers
+  - sentence-similarity
+  - feature-extraction
+  - dense
+  - generated_from_trainer
+  - dataset_size:7752
+  - loss:MultipleNegativesRankingLoss
+  base_model: sentence-transformers/all-MiniLM-L6-v2
+  widget:
+  - source_sentence: Nokia will deliver a WCDMA 3G-HSPA radio network , including the modular , high capacity Nokia Flexi
+      WCDMA base station to Indosat .
+    sentences:
+    - A merger between UPM and Finnish-Swedish Stora Enso is not likely either .
+    - Operating profit fell to EUR 15.1 mn from EUR 24.6 mn in 2006 .
+    - He said things will be different when new Finnish nuclear power stations go into operation and the large hydro powered
+      stations of northern Europe have a good year .
+  - source_sentence: The borrower was happy to do the roadshow and this paid off as the hit ratio from it was high .
+    sentences:
+    - Sponda will record a profit from the sale of 8.5 mln euro ($ 12.4 mln).
+    - '- Net sales for the period are expected to fall well below that of last year and the result after non-recurring items
+      is expected to be in the red .'
+    - It inspects the companys strategic strengths and weaknesses .
+  - source_sentence: The optimization of the steel components heating process will reduce the energy consumption .
+    sentences:
+    - Peer Peugeot fell 0.81 pct as its sales rose only 6.3 pct from the same period last year .
+    - Technopolis has set aside a plot of land measuring 4.6 hectares to build the park , Mikkonen said .
+    - Stora Enso R shares rose 1.20 pct to 11.84 eur , UPM-Kymmene was also dragged higher , rising 1.68 pct to 17.56 eur
+      and M-Real B added 2.38 pct to 4.30 eur .
+  - source_sentence: Payment of shares shall be effected on subscription .
+    sentences:
+    - The one dark spot on the horizon , however , was the company 's performance in the Finnish bottled water market .
+    - 'Nastola , axe 14 jobs 16 February 2010 - Finnish wood products technology firm Raute Oyj HEL : RUTAV said today that
+      it will transfer to Nastola , southern Finland , the production of its Jyvaskyla plant , which will affect 14 people
+      .'
+    - A total of 750,330 new Citycon shares with a nominal value of EUR 1.35 per share were subscribed in December exercising
+      the A-B-C options based on the company 's stock option plan 1999 .
+  - source_sentence: Finnish business software group AffectoGenimap Oyj said it had signed an agreement to acquire all the
+      shares in Swedish sector company Intellibis Ab for 12 mln euro ( $ 15.8 mln ) on a debt-free basis .
+    sentences:
+    - Destia Oy is a Finnish infrastructure and construction service company building , maintaining and designing traffic
+      routes , industrial and traffic environments , but also complete living environments .
+    - The volume of investments in the two phases of the project is estimated at USD 300mn ( EUR 215.03 mn ) .
+    - The total area of the Gorelovo plant is about 22,000 sq m. Atria invested about EURO 70mn in the plant , which should
+      double Atria Russia 's production capacity in the St Petersburg area .
+  pipeline_tag: sentence-similarity
+  library_name: sentence-transformers
+siblings:
+- rfilename: .gitattributes
+- rfilename: 1_Pooling/config.json
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: config_sentence_transformers.json
+- rfilename: model.safetensors
+- rfilename: modules.json
+- rfilename: sentence_bert_config.json
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+spaces: []
+createdAt: '2026-09-04T07:55:24.000Z'
+safetensors:
+  parameters:
+    F32: 22713216
+  total: 22713216
+usedStorage: 90864192
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson:
+  add_cross_attention: false
+  architectures:
+  - BertModel
+  attention_probs_dropout_prob: 0.1
+  bos_token_id: null
+  classifier_dropout: null
+  dtype: float32
+  eos_token_id: null
+  gradient_checkpointing: false
+  hidden_act: gelu
+  hidden_dropout_prob: 0.1
+  hidden_size: 384
+  initializer_range: 0.02
+  intermediate_size: 1536
+  is_decoder: false
+  layer_norm_eps: 1.0e-12
+  max_position_embeddings: 512
+  model_type: bert
+  num_attention_heads: 12
+  num_hidden_layers: 6
+  pad_token_id: 0
+  position_embedding_type: absolute
+  tie_word_embeddings: true
+  transformers_version: 5.14.1
+  type_vocab_size: 2
+  use_cache: false
+  vocab_size: 30522
+onnxFiles: {}
+safetensorsSizeMb: 90.9
+approxSizeMb: 90.9
+fetchedAt: '2026-11-30T13:19:38.000Z'

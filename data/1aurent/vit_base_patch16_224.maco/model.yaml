@@ -1,0 +1,102 @@
+_id: 6b0cff64d1fa6a6130fca2a6
+id: 1aurent/vit_base_patch16_224.maco
+private: false
+pipeline_tag: feature-extraction
+library_name: timm
+tags:
+- timm
+- safetensors
+- feature-extraction
+- image-classification
+- radiology
+- chest-x-ray
+- medical-imaging
+- license:mit
+- region:us
+downloads: 1
+likes: 0
+modelId: 1aurent/vit_base_patch16_224.maco
+author: 1aurent
+sha: c734504aec8b3a4d10ad50d2dbd90bd14943d01c
+lastModified: '2026-11-30T04:52:54.000Z'
+gated: false
+disabled: false
+widgetData:
+- src: https://raw.githubusercontent.com/SZUHvern/MaCo/main/figure/Figure.png
+  example_title: MaCo masked contrastive learning
+model-index: null
+config: {}
+cardData:
+  tags:
+  - feature-extraction
+  - image-classification
+  - timm
+  - radiology
+  - chest-x-ray
+  - medical-imaging
+  library_name: timm
+  license: mit
+  pipeline_tag: feature-extraction
+  inference: false
+  widget:
+  - src: https://raw.githubusercontent.com/SZUHvern/MaCo/main/figure/Figure.png
+    example_title: MaCo masked contrastive learning
+siblings:
+- rfilename: .gitattributes
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: model.safetensors
+spaces: []
+createdAt: '2026-11-30T04:45:24.000Z'
+safetensors:
+  parameters:
+    F32: 85798656
+  total: 85798656
+usedStorage: 343208584
+downloadsAllTime: 1
+inferenceProviderMapping: {}
+configJson:
+  architecture: vit_base_patch16_224
+  num_classes: 0
+  num_features: 768
+  global_pool: token
+  model_args:
+    img_size: 224
+    patch_size: 16
+    in_chans: 3
+    embed_dim: 768
+    depth: 12
+    num_heads: 12
+    mlp_ratio: 4.0
+    qkv_bias: true
+    num_classes: 0
+    global_pool: token
+  pretrained_cfg:
+    tag: maco
+    custom_load: false
+    input_size:
+    - 3
+    - 224
+    - 224
+    fixed_input_size: true
+    interpolation: bilinear
+    crop_pct: 1
+    crop_mode: center
+    mean:
+    - 0.4978
+    - 0.4978
+    - 0.4978
+    std:
+    - 0.2449
+    - 0.2449
+    - 0.2449
+    num_classes: 0
+    pool_size: null
+    first_conv: patch_embed.proj
+    classifier: head
+    license: mit
+    hf_hub_id: 1aurent/vit_base_patch16_224.maco
+onnxFiles: {}
+safetensorsSizeMb: 343.2
+approxSizeMb: 343.2
+fetchedAt: '2026-11-30T13:19:38.000Z'

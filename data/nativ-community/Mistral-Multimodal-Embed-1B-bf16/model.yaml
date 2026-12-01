@@ -1,0 +1,105 @@
+_id: 6b0db27ea185140fdae415a5
+id: nativ-community/Mistral-Multimodal-Embed-1B-bf16
+private: false
+pipeline_tag: feature-extraction
+library_name: mlx-vlm
+tags:
+- mlx-vlm
+- safetensors
+- mistral_contrastive
+- mlx
+- embeddings
+- image-text-retrieval
+- text-to-video-retrieval
+- multilingual
+- contrastive
+- feature-extraction
+- base_model:mistralai/Mistral-Multimodal-Embed-1B
+- base_model:finetune:mistralai/Mistral-Multimodal-Embed-1B
+- license:apache-2.0
+- region:us
+downloads: 56
+likes: 0
+modelId: nativ-community/Mistral-Multimodal-Embed-1B-bf16
+author: nativ-community
+sha: 625384b8f5ea38fa937235ec1c544a48dfec9566
+lastModified: '2026-11-30T23:26:03.000Z'
+gated: false
+disabled: false
+model-index: null
+config:
+  model_type: mistral_contrastive
+  tokenizer_config:
+    bos_token: <s>
+    eos_token: </s>
+    unk_token: <unk>
+    pad_token: <pad>
+cardData:
+  license: apache-2.0
+  library_name: mlx-vlm
+  pipeline_tag: feature-extraction
+  base_model: mistralai/Mistral-Multimodal-Embed-1B
+  tags:
+  - mlx
+  - mlx-vlm
+  - embeddings
+  - image-text-retrieval
+  - text-to-video-retrieval
+  - multilingual
+  - contrastive
+siblings:
+- rfilename: .gitattributes
+- rfilename: LICENSE
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: conversion.json
+- rfilename: model.safetensors
+- rfilename: model.safetensors.index.json
+- rfilename: preprocessor_config.json
+- rfilename: special_tokens_map.json
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+spaces: []
+createdAt: '2026-11-30T17:29:34.000Z'
+safetensors:
+  parameters:
+    F32: 1
+    BF16: 1241620224
+  total: 1241620225
+usedStorage: 2500368661
+downloadsAllTime: 56
+inferenceProviderMapping: {}
+configJson:
+  dtype: bfloat16
+  eos_token_id: 2
+  ln_pre: true
+  logit_scale_init: 2.659260036932778
+  model_type: mistral_contrastive
+  num_channels: 3
+  patch_size: 14
+  projection_dim: 1024
+  spatial_merge_size: 2
+  temporal_mlp_ratio: 4
+  temporal_num_attention_heads: 8
+  temporal_num_hidden_layers: 4
+  temporal_rope_theta: 10000.0
+  text_dim: 1792
+  text_head_dim: 128
+  text_intermediate_size: 4864
+  text_norm_eps: 1.0e-05
+  text_num_attention_heads: 14
+  text_num_hidden_layers: 14
+  text_rope_theta: 1000000.0
+  text_vocab_size: 131072
+  transformers_version: 5.8.0
+  vision_dim: 1024
+  vision_head_dim: 128
+  vision_intermediate_size: 4096
+  vision_norm_eps: 1.0e-05
+  vision_num_attention_heads: 8
+  vision_num_hidden_layers: 24
+  vision_rope_theta: 10000.0
+onnxFiles: {}
+safetensorsSizeMb: 2483.3
+approxSizeMb: 2483.2
+fetchedAt: '2026-12-01T20:47:09.000Z'

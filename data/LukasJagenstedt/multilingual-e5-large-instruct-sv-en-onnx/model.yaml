@@ -1,0 +1,101 @@
+_id: 6b0f2dcd3eec7dfdfc16ba9c
+id: LukasJagenstedt/multilingual-e5-large-instruct-sv-en-onnx
+private: false
+pipeline_tag: feature-extraction
+library_name: transformers.js
+tags:
+- transformers.js
+- onnx
+- xlm-roberta
+- feature-extraction
+- int8
+- int4
+- sv
+- en
+- base_model:intfloat/multilingual-e5-large-instruct
+- base_model:quantized:intfloat/multilingual-e5-large-instruct
+- license:mit
+- region:us
+downloads: 0
+likes: 0
+modelId: LukasJagenstedt/multilingual-e5-large-instruct-sv-en-onnx
+author: LukasJagenstedt
+sha: f153da08189562824ea84ef3f79552ec5f4f0efd
+lastModified: '2026-12-01T20:28:21.000Z'
+gated: false
+disabled: false
+mask_token: <mask>
+model-index: null
+config:
+  architectures:
+  - XLMRobertaModel
+  model_type: xlm-roberta
+  tokenizer_config:
+    bos_token: <s>
+    eos_token: </s>
+    unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
+    mask_token: <mask>
+cardData:
+  license: mit
+  base_model: intfloat/multilingual-e5-large-instruct
+  library_name: transformers.js
+  pipeline_tag: feature-extraction
+  language:
+  - sv
+  - en
+  tags:
+  - onnx
+  - int8
+  - int4
+transformersInfo:
+  auto_model: AutoModel
+  pipeline_tag: feature-extraction
+  processor: AutoTokenizer
+siblings:
+- rfilename: .gitattributes
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: onnx/model_q4.onnx
+- rfilename: onnx/model_quantized.onnx
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+spaces: []
+createdAt: '2026-12-01T20:27:57.000Z'
+usedStorage: 639650028
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson:
+  _name_or_path: tmp/
+  architectures:
+  - XLMRobertaModel
+  attention_probs_dropout_prob: 0.1
+  bos_token_id: 0
+  classifier_dropout: null
+  eos_token_id: 2
+  hidden_act: gelu
+  hidden_dropout_prob: 0.1
+  hidden_size: 1024
+  initializer_range: 0.02
+  intermediate_size: 4096
+  layer_norm_eps: 1.0e-05
+  max_position_embeddings: 514
+  model_type: xlm-roberta
+  num_attention_heads: 16
+  num_hidden_layers: 24
+  output_past: true
+  pad_token_id: 1
+  position_embedding_type: absolute
+  torch_dtype: float16
+  transformers_version: 4.36.0
+  type_vocab_size: 1
+  use_cache: true
+  vocab_size: 69963
+onnxFiles:
+  onnx/model_q4.onnx: 263.1
+  onnx/model_quantized.onnx: 376.6
+safetensorsSizeMb: 0.0
+approxSizeMb: 0.0
+fetchedAt: '2026-12-01T20:47:09.000Z'

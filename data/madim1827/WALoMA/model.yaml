@@ -1,0 +1,95 @@
+_id: 6b0f26d65200dfedb058b7ae
+id: madim1827/WALoMA
+private: false
+pipeline_tag: feature-extraction
+library_name: pytorch
+tags:
+- pytorch
+- safetensors
+- wireless
+- foundation-model
+- masked-autoencoder
+- lora
+- channel-estimation
+- beam-prediction
+- localization
+- deepmimo
+- feature-extraction
+- dataset:DeepMIMO
+- arxiv:2607.25763
+- license:apache-2.0
+- region:us
+downloads: 0
+likes: 0
+modelId: madim1827/WALoMA
+author: madim1827
+sha: c62a88fbf228f9ab5a802381be9c0eceeb8625e9
+lastModified: '2026-12-01T20:01:05.000Z'
+gated: false
+disabled: false
+model-index: null
+config: {}
+cardData:
+  license: apache-2.0
+  library_name: pytorch
+  pipeline_tag: feature-extraction
+  tags:
+  - wireless
+  - foundation-model
+  - masked-autoencoder
+  - lora
+  - channel-estimation
+  - beam-prediction
+  - localization
+  - deepmimo
+  datasets:
+  - DeepMIMO
+siblings:
+- rfilename: .gitattributes
+- rfilename: LICENSE
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: examples/extract_embeddings.py
+- rfilename: finetuned/task_1.safetensors
+- rfilename: finetuned/task_2.safetensors
+- rfilename: finetuned/task_3.safetensors
+- rfilename: finetuned/task_4.safetensors
+- rfilename: finetuned/task_5.safetensors
+- rfilename: model.safetensors
+- rfilename: model_checkpoint.pth
+- rfilename: results/submitted_scores.json
+- rfilename: waloma/__init__.py
+- rfilename: waloma/pretrained_model.py
+- rfilename: waloma/tokenizer.py
+spaces: []
+createdAt: '2026-12-01T19:58:14.000Z'
+safetensors:
+  parameters:
+    F32: 807328
+  total: 807328
+usedStorage: 28299201
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson:
+  N_ant: 32
+  N_sub: 16
+  element_length: 32
+  d_model: 64
+  encoder_layers: 12
+  decoder_layers: 4
+  n_heads_enc: 8
+  n_heads_dec: 4
+  dropout: 0.1
+  mask_ratio: 0.75
+  pos_encoding_type: 2d
+  pretrain_patch:
+  - 4
+  - 4
+  downstream_patch:
+  - 1
+  - 16
+  checkpoint_md5: 6e71954a6ee5d603b34e6234f1044694
+onnxFiles: {}
+safetensorsSizeMb: 25.0
+approxSizeMb: 3.2
+fetchedAt: '2026-12-01T20:47:09.000Z'

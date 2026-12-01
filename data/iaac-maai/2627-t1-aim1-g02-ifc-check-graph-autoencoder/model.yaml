@@ -1,0 +1,95 @@
+_id: 6afd1ed218cdd31d34eb5d1e
+id: iaac-maai/2627-t1-aim1-g02-ifc-check-graph-autoencoder
+private: false
+pipeline_tag: feature-extraction
+library_name: onnx
+tags:
+- onnx
+- graph-neural-network
+- autoencoder
+- anomaly-detection
+- similarity-search
+- ifc
+- bim
+- aec
+- feature-extraction
+- license:other
+- region:us
+downloads: 110
+likes: 0
+modelId: iaac-maai/2627-t1-aim1-g02-ifc-check-graph-autoencoder
+author: iaac-maai
+sha: 3f43d438e040d50c529b1e665d63c48b3edbdf10
+lastModified: '2026-11-28T18:10:26.000Z'
+gated: false
+disabled: false
+model-index: null
+config: {}
+cardData:
+  library_name: onnx
+  license: other
+  license_name: academic-coursework-only
+  tags:
+  - onnx
+  - graph-neural-network
+  - autoencoder
+  - anomaly-detection
+  - similarity-search
+  - ifc
+  - bim
+  - aec
+  pipeline_tag: feature-extraction
+siblings:
+- rfilename: .gitattributes
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: gcn_00_network.png
+- rfilename: gcn_01_training.png
+- rfilename: gcn_02_scores.png
+- rfilename: gcn_03_similarity.png
+- rfilename: house.ifc
+- rfilename: ifc_03_graphs.png
+- rfilename: ifc_06_reconstructions.png
+- rfilename: model.onnx
+- rfilename: summary_all_models.png
+spaces: []
+createdAt: '2026-11-18T03:43:14.000Z'
+usedStorage: 15711473
+downloadsAllTime: 110
+inferenceProviderMapping: {}
+configJson:
+  model_file: model.onnx
+  model_name: gcn_32
+  task: anomaly detection by Chamfer reconstruction error + similarity search on the latent vector
+  inputs:
+    x: '[1024, 3] float32, normalised xyz'
+    edge_index: '[2, 16384] int64, kNN k=16'
+  outputs:
+    reconstruction: '[1, 1024, 3]'
+    latent: '[1, 32]'
+  preprocessing:
+    n_points: 1024
+    k_neighbours: 16
+    seed: 42
+    coordinates: world (IfcOpenShell use-world-coords), metres
+    sampling: area-weighted uniform surface sampling (trimesh.sample.sample_surface)
+    normalisation: centre = mean of points, divide by max distance (unit sphere)
+    edges: directed kNN, row 0 = neighbour, row 1 = point, no self-loops
+    ifcopenshell: 0.9.0.post1
+  score: squared Chamfer distance between the first score_points input and reconstructed points
+  score_points: 256
+  threshold: 0.039336168020963604
+  threshold_rule: 95th percentile of the score on normal validation graphs
+  decision: score > threshold -> unusual
+  anomaly_classes_used_in_eval:
+  - IfcRailing
+  - IfcStair
+  built_with:
+    torch: 2.14.1
+    onnxruntime: 1.31.1
+    ifcopenshell: 0.9.0.post1
+onnxFiles:
+  model.onnx: 7.0
+safetensorsSizeMb: 0.0
+approxSizeMb: 0.0
+fetchedAt: '2026-12-01T20:47:09.000Z'

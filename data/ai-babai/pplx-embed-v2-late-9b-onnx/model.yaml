@@ -1,0 +1,205 @@
+_id: 6b0f1941adb277ffd765a62d
+id: ai-babai/pplx-embed-v2-late-9b-onnx
+private: false
+pipeline_tag: feature-extraction
+library_name: onnx
+tags:
+- onnx
+- qwen3_5
+- fastembed
+- late-interaction
+- colbert
+- multimodal
+- feature-extraction
+- arxiv:2610.29523
+- base_model:perplexity-ai/pplx-embed-v2-late-9b
+- base_model:quantized:perplexity-ai/pplx-embed-v2-late-9b
+- license:mit
+- region:us
+downloads: 0
+likes: 0
+modelId: ai-babai/pplx-embed-v2-late-9b-onnx
+author: ai-babai
+sha: e24725426c110b6d20dd69e09d16c7285b7d682c
+lastModified: '2026-12-01T19:59:06.000Z'
+gated: false
+disabled: false
+model-index: null
+config:
+  architectures:
+  - Qwen3_5Model
+  model_type: qwen3_5
+  tokenizer_config:
+    bos_token: null
+    eos_token: <|im_end|>
+    unk_token: null
+    pad_token: <|endoftext|>
+  chat_template_jinja: '{%- for message in messages if message[''role''] == ''system'' -%}
+
+    {%- for content in message[''content''] -%}{{ content[''text''] }}{%- endfor -%}
+
+    {%- endfor -%}
+
+    {%- for message in messages if message[''role''] != ''system'' -%}
+
+    {%- for content in message[''content''] if content[''type''] == ''image'' -%}
+
+    {{ ''<|vision_start|><|image_pad|><|vision_end|>'' }}
+
+    {%- endfor -%}
+
+    {%- for content in message[''content''] if content[''type''] == ''text'' -%}
+
+    {{ content[''text''] }}
+
+    {%- endfor -%}
+
+    {%- endfor -%}'
+cardData:
+  license: mit
+  base_model: perplexity-ai/pplx-embed-v2-late-9b
+  library_name: onnx
+  pipeline_tag: feature-extraction
+  tags:
+  - onnx
+  - fastembed
+  - late-interaction
+  - colbert
+  - multimodal
+siblings:
+- rfilename: .gitattributes
+- rfilename: LICENSE
+- rfilename: README.md
+- rfilename: SHA256SUMS
+- rfilename: chat_template.jinja
+- rfilename: config.json
+- rfilename: export_scripts/export_graphs.py
+- rfilename: export_scripts/workflow.py
+- rfilename: graph-signatures.json
+- rfilename: onnx/embed_tokens.onnx
+- rfilename: onnx/embed_tokens.onnx_data
+- rfilename: onnx/text_model.onnx
+- rfilename: onnx/text_model.onnx.data
+- rfilename: onnx/vision_encoder.onnx
+- rfilename: onnx/vision_encoder.onnx.data
+- rfilename: onnx_inference.py
+- rfilename: pplx_onnx_config.json
+- rfilename: processor_config.json
+- rfilename: sentence_bert_config.json
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+spaces: []
+createdAt: '2026-12-01T19:00:17.000Z'
+usedStorage: 61287079512
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson:
+  architectures:
+  - Qwen3_5Model
+  dtype: float32
+  image_token_id: 248056
+  model_type: qwen3_5
+  text_config:
+    attention_bias: false
+    attention_dropout: 0.0
+    attn_output_gate: true
+    bos_token_id: null
+    dtype: float32
+    eos_token_id: 248044
+    full_attention_interval: 4
+    head_dim: 256
+    hidden_act: silu
+    hidden_size: 4096
+    initializer_range: 0.02
+    intermediate_size: 12288
+    is_causal: false
+    layer_types:
+    - linear_attention
+    - linear_attention
+    - linear_attention
+    - full_attention
+    - linear_attention
+    - linear_attention
+    - linear_attention
+    - full_attention
+    - linear_attention
+    - linear_attention
+    - linear_attention
+    - full_attention
+    - linear_attention
+    - linear_attention
+    - linear_attention
+    - full_attention
+    - linear_attention
+    - linear_attention
+    - linear_attention
+    - full_attention
+    - linear_attention
+    - linear_attention
+    - linear_attention
+    - full_attention
+    - linear_attention
+    - linear_attention
+    - linear_attention
+    - full_attention
+    - linear_attention
+    - linear_attention
+    - linear_attention
+    - full_attention
+    linear_conv_kernel_dim: 4
+    linear_key_head_dim: 128
+    linear_num_key_heads: 16
+    linear_num_value_heads: 32
+    linear_value_head_dim: 128
+    mamba_ssm_dtype: float32
+    max_position_embeddings: 262144
+    mlp_only_layers: []
+    model_type: qwen3_5_text
+    mtp_num_hidden_layers: 1
+    mtp_use_dedicated_embeddings: false
+    num_attention_heads: 16
+    num_hidden_layers: 32
+    num_key_value_heads: 4
+    pad_token_id: null
+    partial_rotary_factor: 0.25
+    rms_norm_eps: 1.0e-06
+    rope_parameters:
+      mrope_interleaved: true
+      mrope_section:
+      - 11
+      - 11
+      - 10
+      partial_rotary_factor: 0.25
+      rope_theta: 10000000
+      rope_type: default
+    tie_word_embeddings: false
+    use_cache: true
+    vocab_size: 248320
+  tie_word_embeddings: false
+  transformers_version: 5.3.0
+  video_token_id: 248057
+  vision_config:
+    deepstack_visual_indexes: []
+    depth: 27
+    dtype: float32
+    hidden_act: gelu_pytorch_tanh
+    hidden_size: 1152
+    in_channels: 3
+    initializer_range: 0.02
+    intermediate_size: 4304
+    model_type: qwen3_5
+    num_heads: 16
+    num_position_embeddings: 2304
+    out_hidden_size: 4096
+    patch_size: 16
+    spatial_merge_size: 2
+    temporal_patch_size: 2
+  vision_end_token_id: 248054
+  vision_start_token_id: 248053
+onnxFiles:
+  onnx/embed_tokens.onnx: 0.0
+  onnx/text_model.onnx: 12.1
+  onnx/vision_encoder.onnx: 0.3
+safetensorsSizeMb: 0.0
+approxSizeMb: 0.0
+fetchedAt: '2026-12-01T20:47:09.000Z'

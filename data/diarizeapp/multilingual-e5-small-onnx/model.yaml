@@ -1,0 +1,98 @@
+_id: 6b0dc9c53b7aeb5d619a66fb
+id: diarizeapp/multilingual-e5-small-onnx
+private: false
+pipeline_tag: sentence-similarity
+tags:
+- onnx
+- bert
+- sentence-similarity
+- multilingual
+- embeddings
+- diarize
+- license:mit
+- region:us
+downloads: 15
+likes: 0
+modelId: diarizeapp/multilingual-e5-small-onnx
+author: diarizeapp
+sha: b814bbf24c48ebaac477f94c2a83db7b46d1316a
+lastModified: '2026-11-30T19:09:01.000Z'
+gated: false
+disabled: false
+mask_token: <mask>
+widgetData:
+- source_sentence: That is a happy person
+  sentences:
+  - That is a happy dog
+  - That is a very happy person
+  - Today is a sunny day
+model-index: null
+config:
+  architectures:
+  - BertModel
+  model_type: bert
+  tokenizer_config:
+    bos_token: <s>
+    eos_token: </s>
+    unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
+    mask_token: <mask>
+cardData:
+  license: mit
+  tags:
+  - onnx
+  - sentence-similarity
+  - multilingual
+  - embeddings
+  - diarize
+siblings:
+- rfilename: .gitattributes
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: embeddings_fp16.npy
+- rfilename: encoder.onnx
+- rfilename: model_meta.json
+- rfilename: position_embeddings_fp16.npy
+- rfilename: token_type_embeddings_fp16.npy
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+spaces: []
+createdAt: '2026-11-30T19:08:53.000Z'
+usedStorage: 294791775
+downloadsAllTime: 15
+inferenceProviderMapping: {}
+configJson:
+  add_cross_attention: false
+  architectures:
+  - BertModel
+  attention_probs_dropout_prob: 0.1
+  bos_token_id: null
+  classifier_dropout: null
+  dtype: float32
+  eos_token_id: null
+  hidden_act: gelu
+  hidden_dropout_prob: 0.1
+  hidden_size: 384
+  initializer_range: 0.02
+  intermediate_size: 1536
+  is_decoder: false
+  layer_norm_eps: 1.0e-12
+  max_position_embeddings: 512
+  model_type: bert
+  num_attention_heads: 12
+  num_hidden_layers: 12
+  pad_token_id: 0
+  position_embedding_type: absolute
+  tie_word_embeddings: true
+  tokenizer_class: XLMRobertaTokenizer
+  transformers_version: 5.24.1
+  type_vocab_size: 2
+  use_cache: true
+  vocab_size: 250037
+onnxFiles:
+  encoder.onnx: 85.3
+safetensorsSizeMb: 0.0
+approxSizeMb: 0.0
+fetchedAt: '2026-12-01T20:47:09.000Z'

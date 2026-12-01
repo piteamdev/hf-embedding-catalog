@@ -1,0 +1,145 @@
+_id: 6af0b7e619339ae58df53560
+id: denkry/mmBERT-small-baltic-electra
+private: false
+pipeline_tag: feature-extraction
+library_name: transformers
+tags:
+- transformers
+- safetensors
+- modernbert
+- feature-extraction
+- mmbert
+- baltic
+- lithuanian
+- latvian
+- estonian
+- electra
+- lt
+- lv
+- et
+- en
+- dataset:HuggingFaceFW/fineweb-edu
+- dataset:HuggingFaceFW/fineweb-2
+- arxiv:2611.31495
+- arxiv:2509.06888
+- base_model:jhu-clsp/mmBERT-small
+- base_model:finetune:jhu-clsp/mmBERT-small
+- license:mit
+- text-embeddings-inference
+- endpoints_compatible
+- region:us
+downloads: 2
+likes: 0
+modelId: denkry/mmBERT-small-baltic-electra
+author: denkry
+sha: 620930d43629efe44c4a5b87018fcf0a9a456ee5
+lastModified: '2026-12-01T13:16:19.000Z'
+gated: false
+disabled: false
+mask_token: <mask>
+model-index: null
+config:
+  architectures:
+  - ModernBertModel
+  model_type: modernbert
+  tokenizer_config:
+    bos_token: <bos>
+    eos_token: <eos>
+    unk_token: <unk>
+    sep_token: <eos>
+    pad_token: <pad>
+    cls_token: <bos>
+    mask_token: <mask>
+cardData:
+  license: mit
+  language:
+  - lt
+  - lv
+  - et
+  - en
+  library_name: transformers
+  pipeline_tag: feature-extraction
+  base_model:
+  - jhu-clsp/mmBERT-small
+  datasets:
+  - HuggingFaceFW/fineweb-edu
+  - HuggingFaceFW/fineweb-2
+  tags:
+  - modernbert
+  - mmbert
+  - baltic
+  - lithuanian
+  - latvian
+  - estonian
+  - electra
+transformersInfo:
+  auto_model: AutoModel
+  pipeline_tag: feature-extraction
+  processor: AutoTokenizer
+siblings:
+- rfilename: .gitattributes
+- rfilename: LICENSE
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: model.safetensors
+- rfilename: rtd_head.safetensors
+- rfilename: special_tokens_map.json
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+spaces: []
+createdAt: '2026-11-08T17:56:54.000Z'
+safetensors:
+  parameters:
+    BF16: 140493696
+  total: 140493696
+usedStorage: 878241554
+downloadsAllTime: 2
+inferenceProviderMapping: {}
+configJson:
+  architectures:
+  - ModernBertModel
+  attention_bias: false
+  attention_dropout: 0.0
+  bos_token_id: 2
+  classifier_activation: gelu
+  classifier_bias: false
+  classifier_dropout: 0.0
+  classifier_pooling: mean
+  cls_token_id: 1
+  decoder_bias: true
+  deterministic_flash_attn: false
+  embedding_dropout: 0.0
+  eos_token_id: 1
+  global_attn_every_n_layers: 3
+  global_rope_theta: 160000
+  gradient_checkpointing: false
+  hidden_activation: gelu
+  hidden_size: 384
+  initializer_cutoff_factor: 2.0
+  initializer_range: 0.02
+  intermediate_size: 1152
+  layer_norm_eps: 1.0e-05
+  local_attention: 128
+  local_rope_theta: 160000
+  mask_token_id: 4
+  max_position_embeddings: 8192
+  mlp_bias: false
+  mlp_dropout: 0.0
+  model_type: modernbert
+  norm_bias: false
+  norm_eps: 1.0e-05
+  num_attention_heads: 6
+  num_hidden_layers: 22
+  pad_token_id: 0
+  position_embedding_type: sans_pos
+  repad_logits_with_grad: false
+  sep_token_id: 1
+  sparse_pred_ignore_index: -100
+  sparse_prediction: false
+  torch_dtype: bfloat16
+  transformers_version: 4.52.4
+  vocab_size: 256000
+onnxFiles: {}
+safetensorsSizeMb: 281.3
+approxSizeMb: 281.0
+fetchedAt: '2026-12-01T20:47:09.000Z'

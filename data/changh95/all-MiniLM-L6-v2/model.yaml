@@ -1,0 +1,192 @@
+_id: 6b0dab926c66d407a0e5e5fb
+id: changh95/all-MiniLM-L6-v2
+private: false
+pipeline_tag: sentence-similarity
+tags:
+- blackhole
+- p150
+- tt-dit-server
+- tt-model-cache
+- tt-model-catalog
+- tt-model-container
+- sentence-similarity
+- base_model:sentence-transformers/all-MiniLM-L6-v2
+- base_model:finetune:sentence-transformers/all-MiniLM-L6-v2
+- license:apache-2.0
+- region:us
+downloads: 0
+likes: 0
+modelId: changh95/all-MiniLM-L6-v2
+author: changh95
+sha: 4a0162fa22b71051669cbb779770ba04e056b55c
+lastModified: '2026-11-30T17:00:15.000Z'
+gated: false
+disabled: false
+widgetData:
+- source_sentence: That is a happy person
+  sentences:
+  - That is a happy dog
+  - That is a very happy person
+  - Today is a sunny day
+model-index: null
+config: {}
+cardData:
+  tags:
+  - blackhole
+  - p150
+  - tt-dit-server
+  - tt-model-cache
+  - tt-model-catalog
+  - tt-model-container
+  license: apache-2.0
+  pipeline_tag: sentence-similarity
+  base_model:
+  - sentence-transformers/all-MiniLM-L6-v2
+siblings:
+- rfilename: .gitattributes
+- rfilename: PYTHON.md
+- rfilename: README.md
+- rfilename: SERVING.md
+- rfilename: build_info.json
+- rfilename: code/PYTHON.md
+- rfilename: code/conftest.py
+- rfilename: code/models/common/lightweightmodule.py
+- rfilename: code/scripts/bench.py
+- rfilename: code/scripts/container_smoke.sh
+- rfilename: code/scripts/device_server_smoke.sh
+- rfilename: code/scripts/eval_gates.py
+- rfilename: code/tt_minilm/__init__.py
+- rfilename: code/tt_minilm/api.py
+- rfilename: code/tt_minilm/config.py
+- rfilename: code/tt_minilm/device.py
+- rfilename: code/tt_minilm/host.py
+- rfilename: code/tt_minilm/licenses/LICENSE-APACHE-2.0.txt
+- rfilename: code/tt_minilm/licenses/NOTICE.md
+- rfilename: code/tt_minilm/reference/__init__.py
+- rfilename: code/tt_minilm/reference/model.py
+- rfilename: code/tt_minilm/samples/smoke_reference.json
+- rfilename: code/tt_minilm/server/__init__.py
+- rfilename: code/tt_minilm/server/app.py
+- rfilename: code/tt_minilm/server/batcher.py
+- rfilename: code/tt_minilm/server/client.py
+- rfilename: code/tt_minilm/server/fake_device.py
+- rfilename: code/tt_minilm/server/smoke_test.py
+- rfilename: code/tt_minilm/tests/__init__.py
+- rfilename: code/tt_minilm/tests/gates.py
+- rfilename: code/tt_minilm/tests/mk_protocol_sim.py
+- rfilename: code/tt_minilm/tests/test_device_engines.py
+- rfilename: code/tt_minilm/tests/test_host_api.py
+- rfilename: code/tt_minilm/tests/test_host_mk_protocol.py
+- rfilename: code/tt_minilm/tests/test_host_reference.py
+- rfilename: code/tt_minilm/tests/test_host_server.py
+- rfilename: code/tt_minilm/tokenizer.py
+- rfilename: code/tt_minilm/tt/__init__.py
+- rfilename: code/tt_minilm/tt/mk/__init__.py
+- rfilename: code/tt_minilm/tt/mk/engine.py
+- rfilename: code/tt_minilm/tt/mk/kernels/mm_brisc.cpp
+- rfilename: code/tt_minilm/tt/mk/kernels/mm_defs.hpp
+- rfilename: code/tt_minilm/tt/mk/kernels/mm_dm.hpp
+- rfilename: code/tt_minilm/tt/mk/kernels/mm_ncrisc.cpp
+- rfilename: code/tt_minilm/tt/mk/kernels/mm_plan.hpp
+- rfilename: code/tt_minilm/tt/mk/kernels/mm_sfpu.hpp
+- rfilename: code/tt_minilm/tt/mk/kernels/mm_trisc.cpp
+- rfilename: code/tt_minilm/tt/mk/program.py
+- rfilename: code/tt_minilm/tt/ttnn_engine.py
+- rfilename: code/tt_minilm/ttaw/API.md
+- rfilename: code/tt_minilm/ttaw/VENDORED.json
+- rfilename: code/tt_minilm/ttaw/__init__.py
+- rfilename: code/tt_minilm/ttaw/api_base.py
+- rfilename: code/tt_minilm/ttaw/decode.py
+- rfilename: code/tt_minilm/ttaw/device.py
+- rfilename: code/tt_minilm/ttaw/geometry.py
+- rfilename: code/tt_minilm/ttaw/golden.py
+- rfilename: code/tt_minilm/ttaw/image.py
+- rfilename: code/tt_minilm/ttaw/image_area.py
+- rfilename: code/tt_minilm/ttaw/image_linear.py
+- rfilename: code/tt_minilm/ttaw/image_triangle.py
+- rfilename: code/tt_minilm/ttaw/io.py
+- rfilename: code/tt_minilm/ttaw/knobs.py
+- rfilename: code/tt_minilm/ttaw/metrics.py
+- rfilename: code/tt_minilm/ttaw/models/__init__.py
+- rfilename: code/tt_minilm/ttaw/models/centerhead.py
+- rfilename: code/tt_minilm/ttaw/models/pillars.py
+- rfilename: code/tt_minilm/ttaw/models/resnet.py
+- rfilename: code/tt_minilm/ttaw/models/second.py
+- rfilename: code/tt_minilm/ttaw/models/sparse_encoder.py
+- rfilename: code/tt_minilm/ttaw/models/transfusion_head.py
+- rfilename: code/tt_minilm/ttaw/nms.py
+- rfilename: code/tt_minilm/ttaw/ops/__init__.py
+- rfilename: code/tt_minilm/ttaw/ops/attention.py
+- rfilename: code/tt_minilm/ttaw/ops/conv.py
+- rfilename: code/tt_minilm/ttaw/ops/deform.py
+- rfilename: code/tt_minilm/ttaw/ops/gather.py
+- rfilename: code/tt_minilm/ttaw/ops/heatmap.py
+- rfilename: code/tt_minilm/ttaw/ops/kernels/rerow_rm.cpp
+- rfilename: code/tt_minilm/ttaw/ops/kernels/segment_reduce_dm.cpp
+- rfilename: code/tt_minilm/ttaw/ops/rerow.py
+- rfilename: code/tt_minilm/ttaw/ops/segment.py
+- rfilename: code/tt_minilm/ttaw/ops/topk.py
+- rfilename: code/tt_minilm/ttaw/ops/upsample.py
+- rfilename: code/tt_minilm/ttaw/outputs.py
+- rfilename: code/tt_minilm/ttaw/pointcloud.py
+- rfilename: code/tt_minilm/ttaw/precision.py
+- rfilename: code/tt_minilm/ttaw/profiling.py
+- rfilename: code/tt_minilm/ttaw/server/__init__.py
+- rfilename: code/tt_minilm/ttaw/server/app.py
+- rfilename: code/tt_minilm/ttaw/server/client.py
+- rfilename: code/tt_minilm/ttaw/server/smoke.py
+- rfilename: code/tt_minilm/ttaw/sparse.py
+- rfilename: code/tt_minilm/ttaw/tensors.py
+- rfilename: code/tt_minilm/ttaw/trace.py
+- rfilename: code/tt_minilm/ttaw/voxelize.py
+- rfilename: code/tt_minilm/ttaw/weights.py
+- rfilename: code/tt_minilm/weights.py
+- rfilename: examples/quickstart.py
+- rfilename: image/blobs/sha256/00265d3bbe9eab577857e7211c06259423687c0a05a06c199d510ea8b4e5c8e8
+- rfilename: image/blobs/sha256/0d4320c6f3aaea07ee22953bff9f30f50a7ba28b37f4dab2d1f869af78e94120
+- rfilename: image/blobs/sha256/169ca79136fe05f3541751216ec3a6f3fa5e5960d6336065ad55be7c723746a8
+- rfilename: image/blobs/sha256/1a9a092920a4fed339e65d0b251286d505c5fd000d08b1970fdf64de7605c55f
+- rfilename: image/blobs/sha256/1e9367c8b36dcc0281e9bdc932dc1efa19455b788743daa890f574243d93da68
+- rfilename: image/blobs/sha256/1fd8cd0c4b00e7b37c971c8529ab2392f1607c2dd5d3a885d59a434d809a83bc
+- rfilename: image/blobs/sha256/2123bf0164d62f838cbde0597949dbd15da7dd7605109d39d7551102a80269df
+- rfilename: image/blobs/sha256/3a7b00d984488e2609a12de46b3e10bf64164e7b0788e21125c02381f92ac210
+- rfilename: image/blobs/sha256/44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a
+- rfilename: image/blobs/sha256/4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1
+- rfilename: image/blobs/sha256/6784ebc4d63c30104984bf36e9583dfe62567c783e849c3c76328efbe6c2968e
+- rfilename: image/blobs/sha256/79bf182c70fd29da0c9705c406f074a0e3ffb68245187ca75c1a31bd7050d841
+- rfilename: image/blobs/sha256/811901c46def29085e55300b83d6fa4426c91098e6d94073c28bbc997d539136
+- rfilename: image/blobs/sha256/85add8c64c266f9b56810761a3f2f2429a969001a9ab5c13ceabc41fab0d4630
+- rfilename: image/blobs/sha256/86dd48716d245bbc6fc331ae083b768496653653d60cff84677982222d582d9c
+- rfilename: image/blobs/sha256/87cc4e43b5661732ed154692e4e236c682e519f9c3052cdd28dabce41d819f1e
+- rfilename: image/blobs/sha256/8a3f4abc08feaa49623e7e728184f1ed03e889f262955e9ca8a7415663de5220
+- rfilename: image/blobs/sha256/97d71f9a68103198a413864743872e6c14bfa0a0314efd7ab26b7c2a03c65dfb
+- rfilename: image/blobs/sha256/9bb675e9155dd25d69b0ec7549d6b3d2797fdccdb29412069d7cf6f5426a1df5
+- rfilename: image/blobs/sha256/a53cbb4197da720061603a244b14d06668e7bae3ab8c3760aafb24b41f676c15
+- rfilename: image/blobs/sha256/a7086354c043ab2ef21a15c3de6e7ac8fe14f1ff4ee017eb4f0e76c7f3ea8220
+- rfilename: image/blobs/sha256/aafd9fa5f95d5681173d68b68271615cf0506f331ac876d665b9b106a71d67af
+- rfilename: image/blobs/sha256/ab7c5427ece0015f4372244d27756ae213943c5460d8f8cda71f9a08e543ec68
+- rfilename: image/blobs/sha256/b3b34af894826d910274d12871a68b7f2ba7343edbe991d77734ff7d62691e7b
+- rfilename: image/blobs/sha256/ba082564e6605eeb2e1abc91a762985d2e8afea393433de08e798c1eee36d028
+- rfilename: image/blobs/sha256/d0b1a0158eb2e2809d1f65af7ce138cc3be13e8eb89ff2c3335c7b28c8944700
+- rfilename: image/blobs/sha256/d667ba587a8c89d9894e9bf61d7584944a295016773de77da462dca3ed7c4bd2
+- rfilename: image/blobs/sha256/d8a1a6a76e63d1f01be234df796d95386d271e56bb5b33cbb87ce8ee2bb5a41f
+- rfilename: image/index.json
+- rfilename: image/manifest.json
+- rfilename: image/oci-layout
+- rfilename: patches/README.md
+- rfilename: patches/tt-metal-eth-dispatch.patch
+- rfilename: patches/tt-metal-reshape-rm-sys1419.patch
+- rfilename: pyproject.toml
+- rfilename: requirements.lock
+- rfilename: tt-model.yaml
+- rfilename: tt_kernel_manifest.json
+spaces: []
+createdAt: '2026-11-30T17:00:02.000Z'
+usedStorage: 935214032
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson: null
+onnxFiles: {}
+safetensorsSizeMb: 0.0
+approxSizeMb: 0.0
+fetchedAt: '2026-12-01T20:47:09.000Z'

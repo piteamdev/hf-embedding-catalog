@@ -1,0 +1,87 @@
+_id: 6b0e7975029eb61043913a2a
+id: argot-labs/artha-embed-indianfs-v1-gguf
+private: false
+pipeline_tag: feature-extraction
+library_name: llama.cpp
+tags:
+- llama.cpp
+- gguf
+- embeddings
+- retrieval
+- rag
+- cpu
+- banking
+- finance
+- indian-financial-services
+- feature-extraction
+- en
+- hi
+- base_model:argot-labs/artha-embed-indianfs-v1
+- base_model:quantized:argot-labs/artha-embed-indianfs-v1
+- license:apache-2.0
+- endpoints_compatible
+- region:us
+downloads: 0
+likes: 0
+modelId: argot-labs/artha-embed-indianfs-v1-gguf
+author: argot-labs
+sha: 61d2b4a87b72584c35ffff2ca053310af67122f2
+lastModified: '2026-12-01T20:39:17.000Z'
+gated: false
+disabled: false
+model-index: null
+config: {}
+cardData:
+  license: apache-2.0
+  language:
+  - en
+  - hi
+  library_name: llama.cpp
+  pipeline_tag: feature-extraction
+  tags:
+  - embeddings
+  - retrieval
+  - rag
+  - gguf
+  - llama.cpp
+  - cpu
+  - banking
+  - finance
+  - indian-financial-services
+  base_model: argot-labs/artha-embed-indianfs-v1
+  base_model_relation: quantized
+gguf:
+  total: 271002648
+  architecture: gemma-embedding2
+  context_length: 262144
+  causal: false
+  chat_template: '{%- for msg in messages if msg.get(''role'') == ''system'' -%}{%- if msg.get(''content'') is string -%}{{
+    msg[''content''] }}{%- else -%}{%- for item in msg[''content''] if item.get(''type'') == ''text'' -%}{{ item[''text'']
+    }}{%- endfor -%}{%- endif -%}{%- endfor -%}{%- for msg in messages if msg.get(''role'') != ''system'' -%}{%- if msg.get(''content'')
+    is string -%}{{ msg[''content''] }}{%- else -%}{%- set existing_text = msg[''content''] | selectattr(''type'', ''equalto'',
+    ''text'') | map(attribute=''text'') | join -%}{%- set has_manual_placeholders = (''<|image|>'' in existing_text) or (''<|video|>''
+    in existing_text) or (''<|audio|>'' in existing_text) -%}{%- for item in msg[''content''] -%}{%- if item.get(''type'')
+    == ''text'' -%}{{ item[''text''] }}{%- elif not has_manual_placeholders and item.get(''type'') == ''image'' -%}<|image|>{%-
+    elif not has_manual_placeholders and item.get(''type'') == ''video'' -%}<|video|>{%- elif not has_manual_placeholders
+    and item.get(''type'') == ''audio'' -%}<|audio|>{%- endif -%}{%- endfor -%}{%- endif -%}{%- endfor -%}'
+  bos_token: <bos>
+  eos_token: <eos>
+  pooling_type: 1
+  totalFileSize: 557950272
+siblings:
+- rfilename: .gitattributes
+- rfilename: LICENSE
+- rfilename: NOTICE
+- rfilename: README.md
+- rfilename: artha-indianfs-v1-Q8_0.gguf
+- rfilename: artha-indianfs-v1-f16.gguf
+spaces: []
+createdAt: '2026-12-01T07:38:29.000Z'
+usedStorage: 868006639
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson: null
+onnxFiles: {}
+safetensorsSizeMb: 0.0
+approxSizeMb: 0.0
+fetchedAt: '2026-12-01T20:47:09.000Z'

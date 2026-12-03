@@ -1,0 +1,109 @@
+_id: 6b1094712ab0a615650ad16f
+id: omkar334/beit3-base-patch16-224
+private: false
+pipeline_tag: feature-extraction
+library_name: transformers
+tags:
+- transformers
+- safetensors
+- beit3
+- feature-extraction
+- arxiv:2208.10442
+- license:mit
+- endpoints_compatible
+- region:us
+downloads: 0
+likes: 0
+modelId: omkar334/beit3-base-patch16-224
+author: omkar334
+sha: 87aae78fe5e0ccd78d5f500c85e9701819717f03
+lastModified: '2026-12-02T21:59:12.000Z'
+gated: false
+disabled: false
+mask_token: <mask>
+model-index: null
+config:
+  architectures:
+  - Beit3Model
+  model_type: beit3
+  tokenizer_config:
+    bos_token: <s>
+    eos_token: </s>
+    unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
+    mask_token: <mask>
+cardData:
+  library_name: transformers
+  license: mit
+  pipeline_tag: feature-extraction
+  tags:
+  - beit3
+transformersInfo:
+  auto_model: AutoModel
+siblings:
+- rfilename: .gitattributes
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: model.safetensors
+- rfilename: processor_config.json
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+spaces: []
+createdAt: '2026-12-02T21:58:09.000Z'
+safetensors:
+  parameters:
+    F32: 220984320
+  total: 220984320
+usedStorage: 883994408
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson:
+  architectures:
+  - Beit3Model
+  attention_dropout: 0.0
+  bos_token_id: 0
+  dtype: float32
+  eos_token_id: 2
+  hidden_act: gelu
+  hidden_dropout_prob: 0.0
+  hidden_size: 768
+  image_size: 224
+  initializer_range: 0.02
+  intermediate_size: 3072
+  layer_norm_eps: 1.0e-05
+  mask_token_id: 64001
+  max_position_embeddings: 1022
+  model_type: beit3
+  num_attention_heads: 12
+  num_channels: 3
+  num_hidden_layers: 12
+  out_features:
+  - stage12
+  out_indices:
+  - 12
+  pad_token_id: 1
+  patch_size: 16
+  reshape_hidden_states: true
+  stage_names:
+  - stem
+  - stage1
+  - stage2
+  - stage3
+  - stage4
+  - stage5
+  - stage6
+  - stage7
+  - stage8
+  - stage9
+  - stage10
+  - stage11
+  - stage12
+  transformers_version: 5.25.0.dev0
+  use_final_layernorm: true
+  vocab_size: 64010
+onnxFiles: {}
+safetensorsSizeMb: 884.0
+approxSizeMb: 883.9
+fetchedAt: '2026-12-03T01:57:18.000Z'

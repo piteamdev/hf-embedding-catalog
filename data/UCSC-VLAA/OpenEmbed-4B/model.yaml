@@ -1,0 +1,215 @@
+_id: 6afd4d7d863fb6836894d241
+id: UCSC-VLAA/OpenEmbed-4B
+private: false
+pipeline_tag: feature-extraction
+library_name: transformers
+tags:
+- transformers
+- safetensors
+- qwen3_5
+- image-text-to-text
+- multimodal-embedding
+- image-text-retrieval
+- visual-document-retrieval
+- sentence-transformers
+- feature-extraction
+- custom_code
+- en
+- dataset:UCSC-VLAA/OpenEmbed-Data
+- arxiv:2612.02432
+- base_model:Qwen/Qwen3.5-4B-Base
+- base_model:finetune:Qwen/Qwen3.5-4B-Base
+- license:cc-by-nc-4.0
+- endpoints_compatible
+- region:us
+downloads: 3
+likes: 1
+modelId: UCSC-VLAA/OpenEmbed-4B
+author: UCSC-VLAA
+sha: 9c903f62d1350091f8c9edc55fe838be9be61e25
+lastModified: '2026-12-02T05:55:28.000Z'
+gated: false
+disabled: false
+model-index: null
+config:
+  architectures:
+  - Qwen3_5ForConditionalGeneration
+  auto_map:
+    AutoModel: modeling_wemm_embedding.WeMMEmbedding
+    AutoModelForCausalLM: modeling_wemm_embedding.WeMMEmbedding
+  model_type: qwen3_5
+  tokenizer_config:
+    bos_token: null
+    eos_token: <|endoftext|>
+    unk_token: null
+    pad_token: <|endoftext|>
+  chat_template_jinja: "{#- OpenEmbed input format: one user turn with no system turn; images first, then one text item.\n\
+    \    The surface form is written out exactly as in training (no newline between the role and a leading image,\n    none\
+    \ after the final <|im_end|>), so the tokens do not depend on the tokenizer's normalizer, which\n    transformers stopped\
+    \ applying in later 5.x releases. The tokenizer's post-processor appends <embedding>. -#}\n{%- for message in messages\
+    \ %}\n{{- '<|im_start|>' + message.role }}\n{%- if message.content is string %}\n{{- '\\n' + message.content }}\n{%- else\
+    \ %}\n{%- for item in message.content %}\n{%- if item.type in ['image', 'image_url'] or 'image' in item or 'image_url'\
+    \ in item %}\n{{- '<|vision_start|><|image_pad|><|vision_end|>' }}\n{%- elif item.type in ['video', 'video_url'] or 'video'\
+    \ in item or 'video_url' in item %}\n{{- '\\n<|video_pad|>' }}\n{%- elif item.type == 'text' or 'text' in item %}\n{{-\
+    \ ('\\n' if loop.first else '') + item.text }}\n{%- else %}\n{{- raise_exception('Unsupported content type') }}\n{%- endif\
+    \ %}\n{%- endfor %}\n{%- endif %}\n{{- '<|im_end|>' }}\n{%- if not loop.last %}\n{{- '\\n' }}\n{%- endif %}\n{%- endfor\
+    \ %}\n"
+cardData:
+  license: cc-by-nc-4.0
+  library_name: transformers
+  pipeline_tag: feature-extraction
+  base_model:
+  - Qwen/Qwen3.5-4B-Base
+  datasets:
+  - UCSC-VLAA/OpenEmbed-Data
+  tags:
+  - multimodal-embedding
+  - image-text-retrieval
+  - visual-document-retrieval
+  - sentence-transformers
+  language:
+  - en
+transformersInfo:
+  auto_model: AutoModelForMultimodalLM
+  pipeline_tag: image-text-to-text
+  processor: AutoProcessor
+siblings:
+- rfilename: .gitattributes
+- rfilename: 1_Pooling/config.json
+- rfilename: LICENSE
+- rfilename: NOTICE
+- rfilename: README.md
+- rfilename: assets/teaser.png
+- rfilename: chat_template.jinja
+- rfilename: config.json
+- rfilename: config_sentence_transformers.json
+- rfilename: embedding_chat_template.jinja
+- rfilename: model.safetensors
+- rfilename: modeling_wemm_embedding.py
+- rfilename: modules.json
+- rfilename: processor_config.json
+- rfilename: sentence_bert_config.json
+- rfilename: third_party/LICENSE-Qwen3.5
+- rfilename: third_party/LICENSE-WeMM-Embedding
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+spaces: []
+createdAt: '2026-11-18T07:02:21.000Z'
+safetensors:
+  parameters:
+    BF16: 4539261696
+    F32: 3840
+  total: 4539265536
+usedStorage: 9098900416
+downloadsAllTime: 3
+inferenceProviderMapping: {}
+configJson:
+  architectures:
+  - Qwen3_5ForConditionalGeneration
+  image_token_id: 248056
+  model_type: qwen3_5
+  text_config:
+    attention_bias: false
+    attention_dropout: 0.0
+    attn_output_gate: true
+    dtype: bfloat16
+    eos_token_id: 248044
+    full_attention_interval: 4
+    head_dim: 256
+    hidden_act: silu
+    hidden_size: 2560
+    initializer_range: 0.02
+    intermediate_size: 9216
+    layer_types:
+    - linear_attention
+    - linear_attention
+    - linear_attention
+    - full_attention
+    - linear_attention
+    - linear_attention
+    - linear_attention
+    - full_attention
+    - linear_attention
+    - linear_attention
+    - linear_attention
+    - full_attention
+    - linear_attention
+    - linear_attention
+    - linear_attention
+    - full_attention
+    - linear_attention
+    - linear_attention
+    - linear_attention
+    - full_attention
+    - linear_attention
+    - linear_attention
+    - linear_attention
+    - full_attention
+    - linear_attention
+    - linear_attention
+    - linear_attention
+    - full_attention
+    - linear_attention
+    - linear_attention
+    - linear_attention
+    - full_attention
+    linear_conv_kernel_dim: 4
+    linear_key_head_dim: 128
+    linear_num_key_heads: 16
+    linear_num_value_heads: 32
+    linear_value_head_dim: 128
+    max_position_embeddings: 262144
+    mlp_only_layers: []
+    model_type: qwen3_5_text
+    mtp_num_hidden_layers: 1
+    mtp_use_dedicated_embeddings: false
+    num_attention_heads: 16
+    num_hidden_layers: 32
+    num_key_value_heads: 4
+    rms_norm_eps: 1.0e-06
+    tie_word_embeddings: true
+    use_cache: true
+    vocab_size: 248320
+    mamba_ssm_dtype: float32
+    rope_parameters:
+      mrope_interleaved: true
+      mrope_section:
+      - 11
+      - 11
+      - 10
+      rope_type: default
+      rope_theta: 10000000
+      partial_rotary_factor: 0.25
+  tie_word_embeddings: true
+  transformers_version: 5.2.0
+  video_token_id: 248057
+  vision_config:
+    deepstack_visual_indexes: []
+    depth: 24
+    hidden_act: gelu_pytorch_tanh
+    hidden_size: 1024
+    in_channels: 3
+    initializer_range: 0.02
+    intermediate_size: 4096
+    model_type: qwen3_5
+    num_heads: 16
+    num_position_embeddings: 2304
+    out_hidden_size: 2560
+    patch_size: 16
+    spatial_merge_size: 2
+    temporal_patch_size: 2
+  vision_end_token_id: 248054
+  vision_start_token_id: 248053
+  auto_map:
+    AutoModel: modeling_wemm_embedding.WeMMEmbedding
+    AutoModelForCausalLM: modeling_wemm_embedding.WeMMEmbedding
+  dtype: bfloat16
+  openembed:
+    name: OpenEmbed-4B
+    base_model: Qwen/Qwen3.5-4B-Base
+    base_revision: 1001bb4d826a52d1f399e183466143f4da7b741b
+    model_safetensors_sha256: def41d714e52fa507450e12096f0227d8722f017c52e38bc7391652e7856701e
+onnxFiles: {}
+safetensorsSizeMb: 9078.6
+approxSizeMb: 9078.5
+fetchedAt: '2026-12-03T01:57:18.000Z'

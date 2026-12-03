@@ -1,0 +1,114 @@
+_id: 6b0fd0517169eff301e1ffcd
+id: labhamlet/PinnaNet
+private: false
+pipeline_tag: feature-extraction
+library_name: transformers
+tags:
+- transformers
+- safetensors
+- pinnanet
+- feature-extraction
+- audio
+- spatial
+- binaural
+- speech
+- custom_code
+- dataset:agkphysics/AudioSet
+- arxiv:2506.00934
+- region:us
+downloads: 0
+likes: 0
+modelId: labhamlet/PinnaNet
+author: labhamlet
+sha: 16299028efbaf79eb08717de991a61b2c480173b
+lastModified: '2026-12-02T10:39:26.000Z'
+gated: false
+disabled: false
+model-index: null
+config:
+  architectures:
+  - PinnaNetModel
+  auto_map:
+    AutoConfig: configuration_pinnanet.PinnaNetConfig
+    AutoModel: modeling_pinnanet.PinnaNetModel
+  model_type: pinnanet
+cardData:
+  library_name: transformers
+  tags:
+  - audio
+  - spatial
+  - binaural
+  - speech
+  datasets:
+  - agkphysics/AudioSet
+  metrics:
+  - accuracy
+  pipeline_tag: feature-extraction
+transformersInfo:
+  auto_model: AutoModel
+  custom_class: modeling_pinnanet.PinnaNetModel
+  pipeline_tag: feature-extraction
+siblings:
+- rfilename: .gitattributes
+- rfilename: Patcher.py
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: configuration_pinnanet.py
+- rfilename: droppath.py
+- rfilename: feature_extraction_pinnanet.py
+- rfilename: itd.py
+- rfilename: model.py
+- rfilename: model.safetensors
+- rfilename: modeling_pinnanet.py
+- rfilename: mwmae.py
+- rfilename: patching_utils.py
+- rfilename: pos_embed.py
+- rfilename: preprocessor_config.json
+- rfilename: swin.py
+- rfilename: utils.py
+spaces: []
+createdAt: '2026-12-02T08:01:21.000Z'
+safetensors:
+  parameters:
+    I64: 106032
+    F32: 111423568
+  total: 111529600
+usedStorage: 7129227738
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson:
+  architectures:
+  - PinnaNetModel
+  auto_map:
+    AutoConfig: configuration_pinnanet.PinnaNetConfig
+    AutoModel: modeling_pinnanet.PinnaNetModel
+  decoder_depth: 8
+  decoder_embedding_dim: 512
+  decoder_mlp_ratio: 4.0
+  decoder_num_heads: 8
+  decoder_window_sizes:
+  - 2
+  - 5
+  - 10
+  - 25
+  - 50
+  - 100
+  - 0
+  - 0
+  encoder_attention_dropout: 0.0
+  encoder_dropout: 0.0
+  encoder_hidden_dim: 768
+  encoder_mlp_ratio: 4.0
+  encoder_norm_layer_eps: 1.0e-06
+  encoder_num_heads: 12
+  encoder_num_layers: 12
+  input_length: 200
+  model_type: pinnanet
+  num_mel_bins: 128
+  torch_dtype: float32
+  transformers_version: 4.46.3
+  use_itd: true
+onnxFiles: {}
+safetensorsSizeMb: 446.6
+approxSizeMb: 446.1
+fetchedAt: '2026-12-03T01:57:18.000Z'

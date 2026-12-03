@@ -1,0 +1,110 @@
+_id: 6b0fb10daeb6a128cc02e63f
+id: junmo-k/mistral-multimodal-embed-ane
+private: false
+pipeline_tag: feature-extraction
+tags:
+- coreml
+- mistral_contrastive
+- apple-silicon
+- embeddings
+- multimodal
+- feature-extraction
+- custom_code
+- base_model:mistralai/Mistral-Multimodal-Embed-1B
+- base_model:quantized:mistralai/Mistral-Multimodal-Embed-1B
+- license:apache-2.0
+- region:us
+downloads: 2
+likes: 0
+modelId: junmo-k/mistral-multimodal-embed-ane
+author: junmo-k
+sha: f6b658c168e14b3ae6630c3887b4f38aebdff402
+lastModified: '2026-12-02T05:54:21.000Z'
+gated: false
+disabled: false
+model-index: null
+config:
+  auto_map:
+    AutoConfig: configuration_mistral_contrastive.MistralContrastiveConfig
+    AutoImageProcessor: image_processing_mistral_contrastive.MistralContrastiveImageProcessor
+    AutoModel: modeling_mistral_contrastive.MistralContrastiveModel
+  model_type: mistral_contrastive
+  tokenizer_config:
+    bos_token: <s>
+    eos_token: </s>
+    unk_token: <unk>
+    pad_token: <pad>
+cardData:
+  license: apache-2.0
+  base_model: mistralai/Mistral-Multimodal-Embed-1B
+  pipeline_tag: feature-extraction
+  tags:
+  - coreml
+  - apple-silicon
+  - embeddings
+  - multimodal
+siblings:
+- rfilename: .gitattributes
+- rfilename: ClipstralVision.mlpackage/Data/com.apple.CoreML/model.mlmodel
+- rfilename: ClipstralVision.mlpackage/Data/com.apple.CoreML/weights/weight.bin
+- rfilename: ClipstralVision.mlpackage/Manifest.json
+- rfilename: LICENSE
+- rfilename: MistralText.mlpackage/Data/com.apple.CoreML/model.mlmodel
+- rfilename: MistralText.mlpackage/Data/com.apple.CoreML/weights/weight.bin
+- rfilename: MistralText.mlpackage/Manifest.json
+- rfilename: NOTICE
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: embeddings.bf16
+- rfilename: final_norm.f32
+- rfilename: input_norms.f32
+- rfilename: manifest.json
+- rfilename: projection.f32
+- rfilename: selftest.bin
+- rfilename: selftest.json
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+- rfilename: vision-selftest.bin
+- rfilename: vision-selftest.json
+spaces: []
+createdAt: '2026-12-02T05:47:57.000Z'
+usedStorage: 2510181014
+downloadsAllTime: 2
+inferenceProviderMapping: {}
+configJson:
+  auto_map:
+    AutoConfig: configuration_mistral_contrastive.MistralContrastiveConfig
+    AutoImageProcessor: image_processing_mistral_contrastive.MistralContrastiveImageProcessor
+    AutoModel: modeling_mistral_contrastive.MistralContrastiveModel
+  eos_token_id: 2
+  ln_pre: true
+  logit_scale_init: 2.659260036932778
+  model_type: mistral_contrastive
+  num_channels: 3
+  patch_size: 14
+  projection_dim: 1024
+  spatial_merge_size: 2
+  temporal_mlp_ratio: 4
+  temporal_num_attention_heads: 8
+  temporal_num_hidden_layers: 4
+  temporal_rope_theta: 10000.0
+  text_dim: 1792
+  text_head_dim: 128
+  text_intermediate_size: 4864
+  text_norm_eps: 1.0e-05
+  text_num_attention_heads: 14
+  text_num_hidden_layers: 14
+  text_rope_theta: 1000000.0
+  text_vocab_size: 131072
+  transformers_version: 5.8.0
+  vision_dim: 1024
+  vision_head_dim: 128
+  vision_intermediate_size: 4096
+  vision_norm_eps: 1.0e-05
+  vision_num_attention_heads: 8
+  vision_num_hidden_layers: 24
+  vision_rope_theta: 10000.0
+onnxFiles: {}
+safetensorsSizeMb: 0.0
+approxSizeMb: 0.0
+fetchedAt: '2026-12-03T01:57:18.000Z'

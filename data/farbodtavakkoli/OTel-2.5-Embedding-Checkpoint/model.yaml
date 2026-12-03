@@ -1,0 +1,114 @@
+_id: 6b0cf7f5b977ef76780e099f
+id: farbodtavakkoli/OTel-2.5-Embedding-Checkpoint
+private: false
+pipeline_tag: feature-extraction
+library_name: sentence-transformers
+tags:
+- sentence-transformers
+- safetensors
+- embedding_gemma2
+- telecom
+- telecommunications
+- gsma
+- 3gpp
+- o-ran
+- tm-forum
+- open-telco-ai
+- rag
+- retrieval
+- sentence-similarity
+- full-parameter-fine-tuning
+- scalarlm
+- feature-extraction
+- en
+- dataset:farbodtavakkoli/OTel-2.5-Embedding
+- arxiv:2610.07766
+- base_model:google/embeddinggemma-2
+- base_model:finetune:google/embeddinggemma-2
+- license:apache-2.0
+- endpoints_compatible
+- region:us
+downloads: 0
+likes: 0
+modelId: farbodtavakkoli/OTel-2.5-Embedding-Checkpoint
+author: farbodtavakkoli
+sha: 0e806d0127595b84640ed91e7eff5a952731a3ed
+lastModified: '2026-12-02T21:41:03.000Z'
+gated: manual
+disabled: false
+mask_token: <mask>
+model-index: null
+config:
+  architectures:
+  - EmbeddingGemma2Model
+  model_type: embedding_gemma2
+  tokenizer_config:
+    bos_token: <bos>
+    eos_token: <eos>
+    unk_token: <unk>
+    pad_token: <pad>
+    mask_token: <mask>
+  chat_template_jinja: '{%- for msg in messages if msg.get(''role'') == ''system'' -%}{%- if msg.get(''content'') is string
+    -%}{{ msg[''content''] }}{%- else -%}{%- for item in msg[''content''] if item.get(''type'') == ''text'' -%}{{ item[''text'']
+    }}{%- endfor -%}{%- endif -%}{%- endfor -%}{%- for msg in messages if msg.get(''role'') != ''system'' -%}{%- if msg.get(''content'')
+    is string -%}{{ msg[''content''] }}{%- else -%}{%- set existing_text = msg[''content''] | selectattr(''type'', ''equalto'',
+    ''text'') | map(attribute=''text'') | join -%}{%- set has_manual_placeholders = (''<|image|>'' in existing_text) or (''<|video|>''
+    in existing_text) or (''<|audio|>'' in existing_text) -%}{%- for item in msg[''content''] -%}{%- if item.get(''type'')
+    == ''text'' -%}{{ item[''text''] }}{%- elif not has_manual_placeholders and item.get(''type'') == ''image'' -%}<|image|>{%-
+    elif not has_manual_placeholders and item.get(''type'') == ''video'' -%}<|video|>{%- elif not has_manual_placeholders
+    and item.get(''type'') == ''audio'' -%}<|audio|>{%- endif -%}{%- endfor -%}{%- endif -%}{%- endfor -%}'
+cardData:
+  license: apache-2.0
+  language:
+  - en
+  base_model:
+  - google/embeddinggemma-2
+  base_model_relation: finetune
+  datasets:
+  - farbodtavakkoli/OTel-2.5-Embedding
+  library_name: sentence-transformers
+  pipeline_tag: feature-extraction
+  tags:
+  - telecom
+  - telecommunications
+  - gsma
+  - 3gpp
+  - o-ran
+  - tm-forum
+  - open-telco-ai
+  - rag
+  - retrieval
+  - sentence-similarity
+  - sentence-transformers
+  - full-parameter-fine-tuning
+  - scalarlm
+siblings:
+- rfilename: .gitattributes
+- rfilename: 1_Pooling/config.json
+- rfilename: 2_Normalize/config.json
+- rfilename: README.md
+- rfilename: chat_template.jinja
+- rfilename: config.json
+- rfilename: config_sentence_transformers.json
+- rfilename: model.safetensors
+- rfilename: modules.json
+- rfilename: preprocessor_config.json
+- rfilename: processor_config.json
+- rfilename: sentence_bert_config.json
+- rfilename: tokenizer.json
+- rfilename: tokenizer.model
+- rfilename: tokenizer_config.json
+spaces: []
+createdAt: '2026-11-30T04:13:41.000Z'
+safetensors:
+  parameters:
+    BF16: 744371512
+  total: 744371512
+usedStorage: 1525774811
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson: null
+onnxFiles: {}
+safetensorsSizeMb: 1488.9
+approxSizeMb: 1488.7
+fetchedAt: '2026-12-03T01:57:18.000Z'

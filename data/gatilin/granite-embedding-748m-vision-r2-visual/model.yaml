@@ -1,0 +1,64 @@
+_id: 6b0fba245a162ae012f9f45d
+id: gatilin/granite-embedding-748m-vision-r2-visual
+private: false
+pipeline_tag: feature-extraction
+tags:
+- safetensors
+- vision
+- feature-extraction
+- en
+- base_model:ibm-granite/granite-embedding-748m-vision-r2
+- base_model:finetune:ibm-granite/granite-embedding-748m-vision-r2
+- license:apache-2.0
+- region:us
+downloads: 0
+likes: 0
+modelId: gatilin/granite-embedding-748m-vision-r2-visual
+author: gatilin
+sha: 36d1f4c03c086e7f3a1cfefed214e58fcd66caf3
+lastModified: '2026-12-02T07:14:19.000Z'
+gated: false
+disabled: false
+model-index: null
+config: {}
+cardData:
+  language: en
+  license: apache-2.0
+  tags:
+  - vision
+  - feature-extraction
+  - safetensors
+  base_model: ibm-granite/granite-embedding-748m-vision-r2
+siblings:
+- rfilename: .gitattributes
+- rfilename: LICENSE
+- rfilename: README.md
+- rfilename: component.py
+- rfilename: extraction.json
+- rfilename: model.safetensors
+- rfilename: native/__init__.py
+- rfilename: native/configuration_modernvbert_granite_naflex_qformer.py
+- rfilename: native/joint_encoder.py
+- rfilename: native/modeling_modernvbert_granite_naflex_qformer.py
+- rfilename: native/processing_modernvbert_granite_naflex_qformer.py
+- rfilename: native/query_preprocessing.py
+- rfilename: native/siglip2_local.py
+- rfilename: processor_config.json
+- rfilename: requirements.txt
+- rfilename: source_config.json
+- rfilename: tensor_mapping.json
+- rfilename: validation.json
+spaces: []
+createdAt: '2026-12-02T06:26:44.000Z'
+safetensors:
+  parameters:
+    BF16: 436488816
+  total: 436488816
+usedStorage: 873036032
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson: null
+onnxFiles: {}
+safetensorsSizeMb: 873.0
+approxSizeMb: 873.0
+fetchedAt: '2026-12-03T01:57:18.000Z'

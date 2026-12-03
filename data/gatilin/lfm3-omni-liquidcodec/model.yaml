@@ -1,0 +1,97 @@
+_id: 6aec2b6da117ec5c8d3387dd
+id: gatilin/lfm3-omni-liquidcodec
+private: false
+pipeline_tag: feature-extraction
+library_name: transformers
+tags:
+- transformers
+- safetensors
+- liquid_codec
+- feature-extraction
+- audio
+- audio-codec
+- audio-tokenizer
+- base_model:LiquidAI/LFM3-Omni-2B
+- base_model:finetune:LiquidAI/LFM3-Omni-2B
+- license:other
+- endpoints_compatible
+- region:us
+downloads: 38
+likes: 1
+modelId: gatilin/lfm3-omni-liquidcodec
+author: gatilin
+sha: 9afb69dd892265763daa1ee43d5fcfcbe33f813b
+lastModified: '2026-11-05T07:12:10.000Z'
+gated: false
+disabled: false
+model-index: null
+config:
+  architectures:
+  - LiquidCodecModel
+  model_type: liquid_codec
+cardData:
+  license: other
+  license_name: lfm-open-license-1.0
+  license_link: LICENSE
+  library_name: transformers
+  tags:
+  - audio
+  - audio-codec
+  - audio-tokenizer
+  base_model: LiquidAI/LFM3-Omni-2B
+transformersInfo:
+  auto_model: AutoModel
+  pipeline_tag: feature-extraction
+  processor: AutoFeatureExtractor
+siblings:
+- rfilename: .gitattributes
+- rfilename: LICENSE
+- rfilename: README.md
+- rfilename: component.py
+- rfilename: config.json
+- rfilename: configuration_lfm3.py
+- rfilename: configuration_liquid_codec.py
+- rfilename: extraction.json
+- rfilename: lfm3_conv.py
+- rfilename: model.safetensors
+- rfilename: modeling_lfm3.py
+- rfilename: modeling_liquid_codec.py
+- rfilename: validation.json
+spaces: []
+createdAt: '2026-11-05T07:08:29.000Z'
+safetensors:
+  parameters:
+    F32: 1280
+    BF16: 73557810
+  total: 73559090
+usedStorage: 147143540
+downloadsAllTime: 38
+inferenceProviderMapping: {}
+configJson:
+  architectures:
+  - LiquidCodecModel
+  decoder_window: 30
+  dtype: bfloat16
+  encoder_conv_dim: 256
+  encoder_dim: 512
+  frame_samples: 1920
+  fsq_levels:
+  - 8
+  - 7
+  - 6
+  - 6
+  initializer_range: 0.02
+  model_type: liquid_codec
+  n_q: 12
+  quantizer_dim: 256
+  sample_rate: 24000
+  sampling_rate: 24000
+  stft_frame_stack: 6
+  stft_hop_length: 320
+  stft_n_fft: 1280
+  stft_win_length: 1280
+  transformers_version: 5.19.0.dev0
+onnxFiles: {}
+safetensorsSizeMb: 147.1
+approxSizeMb: 147.1
+fetchedAt: '2026-12-03T01:57:18.000Z'

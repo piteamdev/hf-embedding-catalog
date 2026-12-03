@@ -1,0 +1,59 @@
+_id: 6b0fb9ddf8b3e8618bdcb532
+id: gatilin/granite-docling-v2-500m-visual
+private: false
+pipeline_tag: feature-extraction
+tags:
+- safetensors
+- vision
+- document-understanding
+- feature-extraction
+- en
+- base_model:ibm-granite/granite-docling-v2-500m
+- base_model:finetune:ibm-granite/granite-docling-v2-500m
+- license:apache-2.0
+- region:us
+downloads: 0
+likes: 0
+modelId: gatilin/granite-docling-v2-500m-visual
+author: gatilin
+sha: 6aad13e5865aa4cbda26e150d54d7ea082c891d4
+lastModified: '2026-12-02T06:38:32.000Z'
+gated: false
+disabled: false
+model-index: null
+config: {}
+cardData:
+  language: en
+  license: apache-2.0
+  tags:
+  - vision
+  - document-understanding
+  - feature-extraction
+  - safetensors
+  base_model: ibm-granite/granite-docling-v2-500m
+siblings:
+- rfilename: .gitattributes
+- rfilename: LICENSE
+- rfilename: README.md
+- rfilename: component.py
+- rfilename: extraction.json
+- rfilename: model.safetensors
+- rfilename: processor_config.json
+- rfilename: requirements.txt
+- rfilename: source_config.json
+- rfilename: tensor_mapping.json
+- rfilename: validation.json
+spaces: []
+createdAt: '2026-12-02T06:25:33.000Z'
+safetensors:
+  parameters:
+    BF16: 156898562
+  total: 156898562
+usedStorage: 313829300
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson: null
+onnxFiles: {}
+safetensorsSizeMb: 313.8
+approxSizeMb: 313.8
+fetchedAt: '2026-12-03T01:57:18.000Z'

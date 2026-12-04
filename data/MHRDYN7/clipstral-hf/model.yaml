@@ -1,0 +1,155 @@
+_id: 6b119bba7a1f302f05a65d5b
+id: MHRDYN7/clipstral-hf
+private: false
+pipeline_tag: feature-extraction
+library_name: transformers
+tags:
+- transformers
+- safetensors
+- clipstral
+- video-text-retrieval
+- text-to-video-retrieval
+- image-text-retrieval
+- zero-shot-classification
+- contrastive
+- embeddings
+- multilingual
+- custom_code
+- sentence-transformers
+- feature-extraction
+- arxiv:2611.40240
+- license:apache-2.0
+- endpoints_compatible
+- region:us
+downloads: 0
+likes: 0
+modelId: MHRDYN7/clipstral-hf
+author: MHRDYN7
+sha: 2b159eba90a1d9b706b5014f6d3474e4b4f76ace
+lastModified: '2026-12-03T16:45:00.000Z'
+gated: false
+disabled: false
+model-index: null
+config:
+  architectures:
+  - ClipstralModel
+  model_type: clipstral
+  tokenizer_config:
+    bos_token: <s>
+    eos_token: </s>
+    unk_token: <unk>
+    pad_token: <pad>
+cardData:
+  license: apache-2.0
+  library_name: transformers
+  pipeline_tag: feature-extraction
+  tags:
+  - video-text-retrieval
+  - text-to-video-retrieval
+  - image-text-retrieval
+  - zero-shot-classification
+  - contrastive
+  - embeddings
+  - multilingual
+  - custom_code
+  - sentence-transformers
+transformersInfo:
+  auto_model: AutoModel
+siblings:
+- rfilename: .gitattributes
+- rfilename: CONVERSION.md
+- rfilename: LICENSE
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: config_sentence_transformers.json
+- rfilename: model.safetensors
+- rfilename: modules.json
+- rfilename: parity_max_abs_diff.json
+- rfilename: preprocessor_config.json
+- rfilename: processor_config.json
+- rfilename: sentence_bert_config.json
+- rfilename: special_tokens_map.json
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+spaces: []
+createdAt: '2026-12-03T16:41:30.000Z'
+safetensors:
+  parameters:
+    F32: 1
+    BF16: 1241620224
+  total: 1241620225
+usedStorage: 2500368887
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson:
+  model_type: clipstral
+  architectures:
+  - ClipstralModel
+  text_config:
+    model_type: clipstral_text
+    vocab_size: 131072
+    hidden_size: 1792
+    num_hidden_layers: 14
+    num_attention_heads: 14
+    num_key_value_heads: 14
+    head_dim: 128
+    intermediate_size: 4864
+    hidden_act: silu
+    rms_norm_eps: 1.0e-05
+    rope_parameters:
+      rope_type: default
+      rope_theta: 1000000.0
+    eos_token_id: 2
+    bos_token_id: 1
+    pad_token_id: 11
+    sliding_window: null
+    use_cache: false
+    tie_word_embeddings: false
+    max_position_embeddings: 131072
+    initializer_range: 0.02
+    projection_dim: 1024
+    attention_dropout: 0.0
+  vision_config:
+    model_type: clipstral_vision
+    hidden_size: 1024
+    num_hidden_layers: 24
+    num_attention_heads: 8
+    num_key_value_heads: 8
+    head_dim: 128
+    intermediate_size: 4096
+    hidden_act: silu
+    rms_norm_eps: 1.0e-05
+    rope_parameters:
+      rope_type: default
+      rope_theta: 10000.0
+    num_channels: 3
+    patch_size: 14
+    spatial_merge_size: 2
+    ln_pre: true
+    projection_dim: 1024
+    image_size: 448
+    sliding_window: null
+    use_cache: false
+    tie_word_embeddings: false
+    max_position_embeddings: 4096
+    initializer_range: 0.02
+    attention_dropout: 0.0
+    vocab_size: 1
+  projection_dim: 1024
+  logit_scale_init: 2.659260036932778
+  temporal_num_hidden_layers: 4
+  temporal_num_attention_heads: 8
+  temporal_mlp_ratio: 4.0
+  temporal_rope_theta: 10000.0
+  initializer_range: 0.02
+  eos_token_id: 2
+  bos_token_id: 1
+  pad_token_id: 11
+  vocab_size: 131072
+  sliding_window: null
+  use_cache: false
+  tie_word_embeddings: false
+onnxFiles: {}
+safetensorsSizeMb: 2483.3
+approxSizeMb: 2483.2
+fetchedAt: '2026-12-04T04:05:13.000Z'

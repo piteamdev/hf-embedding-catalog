@@ -1,0 +1,116 @@
+_id: 6b113a9094314bd58396b385
+id: mlx-community/Youtu-Embedding-fp16
+private: false
+pipeline_tag: sentence-similarity
+library_name: mlx
+tags:
+- mlx
+- safetensors
+- utu
+- mlx-embeddings
+- sentence-similarity
+- feature-extraction
+- zh
+- en
+- base_model:tencent/Youtu-Embedding
+- base_model:finetune:tencent/Youtu-Embedding
+- license:other
+- region:us
+downloads: 0
+likes: 0
+modelId: mlx-community/Youtu-Embedding-fp16
+author: mlx-community
+sha: 428ce2166113d449373a898844f023daddb9c8b9
+lastModified: '2026-12-03T12:57:00.000Z'
+gated: false
+disabled: false
+widgetData:
+- source_sentence: 那是 個快樂的人
+  sentences:
+  - 那是 條快樂的狗
+  - 那是 個非常幸福的人
+  - 今天是晴天
+model-index: null
+config:
+  architectures:
+  - UTUModel
+  model_type: utu
+  tokenizer_config:
+    bos_token: <|begin_of_text|>
+    eos_token: <|end_of_text|>
+    pad_token: <|end_of_text|>
+cardData:
+  license: other
+  license_name: youtu-embedding
+  license_link: https://huggingface.co/tencent/Youtu-Embedding/blob/main/LICENSE
+  base_model: tencent/Youtu-Embedding
+  library_name: mlx
+  pipeline_tag: sentence-similarity
+  language:
+  - zh
+  - en
+  tags:
+  - mlx
+  - mlx-embeddings
+  - sentence-similarity
+  - feature-extraction
+siblings:
+- rfilename: .gitattributes
+- rfilename: 1_Pooling/config.json
+- rfilename: LICENSE
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: config_sentence_transformers.json
+- rfilename: model-00001-of-00005.safetensors
+- rfilename: model-00002-of-00005.safetensors
+- rfilename: model-00003-of-00005.safetensors
+- rfilename: model-00004-of-00005.safetensors
+- rfilename: model-00005-of-00005.safetensors
+- rfilename: model.safetensors.index.json
+- rfilename: modules.json
+- rfilename: sentence_bert_config.json
+- rfilename: special_tokens_map.json
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+spaces: []
+createdAt: '2026-12-03T09:46:56.000Z'
+safetensors:
+  parameters:
+    F16: 2410289152
+  total: 2410289152
+usedStorage: 4837827960
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson:
+  architectures:
+  - UTUModel
+  attention_bias: false
+  attention_dropout: 0.0
+  bos_token_id: 128000
+  embedding_initializer_range: 0.02795084971874737
+  eos_token_id: 128001
+  head_dim: 64
+  hidden_act: silu
+  hidden_size: 2048
+  initializer_range: 0.013975424859373685
+  intermediate_size: 8192
+  max_position_embeddings: 131072
+  mlp_bias: false
+  model_type: utu
+  num_attention_heads: 32
+  num_hidden_layers: 32
+  num_key_value_heads: 32
+  pretraining_tp: 1
+  rms_norm_eps: 1.0e-08
+  rope_scaling: null
+  rope_theta: 1600000.0
+  tie_word_embeddings: true
+  tokenizer_class: PreTrainedTokenizerFast
+  torch_dtype: float32
+  transformers_version: 4.51.3
+  use_cache: false
+  vocab_size: 128256
+onnxFiles: {}
+safetensorsSizeMb: 4820.6
+approxSizeMb: 4820.6
+fetchedAt: '2026-12-04T04:05:13.000Z'

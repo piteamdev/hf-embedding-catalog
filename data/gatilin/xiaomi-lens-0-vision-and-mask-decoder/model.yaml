@@ -1,0 +1,59 @@
+_id: 6b10d2cd545d43a16db9abd6
+id: gatilin/xiaomi-lens-0-vision-and-mask-decoder
+private: false
+pipeline_tag: feature-extraction
+tags:
+- safetensors
+- vision
+- segmentation
+- feature-extraction
+- base_model:xiaomi-research/xiaomi-lens-0
+- base_model:finetune:xiaomi-research/xiaomi-lens-0
+- license:apache-2.0
+- region:us
+downloads: 0
+likes: 0
+modelId: gatilin/xiaomi-lens-0-vision-and-mask-decoder
+author: gatilin
+sha: 5c6b413f9305f1b515d4387035fac65b8dc9046b
+lastModified: '2026-12-03T02:38:17.000Z'
+gated: false
+disabled: false
+model-index: null
+config: {}
+cardData:
+  license: apache-2.0
+  tags:
+  - vision
+  - segmentation
+  - feature-extraction
+  - safetensors
+  base_model: xiaomi-research/xiaomi-lens-0
+siblings:
+- rfilename: .gitattributes
+- rfilename: LICENSE
+- rfilename: README.md
+- rfilename: component.py
+- rfilename: extraction.json
+- rfilename: model.safetensors
+- rfilename: native/__init__.py
+- rfilename: native/pixel_mask_decoder.py
+- rfilename: processor_config.json
+- rfilename: requirements.txt
+- rfilename: source_config.json
+- rfilename: tensor_mapping.json
+- rfilename: validation.json
+spaces: []
+createdAt: '2026-12-03T02:24:13.000Z'
+safetensors:
+  parameters:
+    BF16: 417012416
+  total: 417012416
+usedStorage: 834060880
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson: null
+onnxFiles: {}
+safetensorsSizeMb: 834.1
+approxSizeMb: 834.0
+fetchedAt: '2026-12-04T04:05:13.000Z'

@@ -1,0 +1,210 @@
+_id: 6b08333dac5d37ed10270995
+id: psar/openjev-gemma4-e2b-prism
+private: false
+pipeline_tag: feature-extraction
+library_name: transformers
+tags:
+- transformers
+- safetensors
+- openjev
+- feature-extraction
+- custom_code
+- gemma4
+- decision-making
+- calibration
+- arxiv:2409.00920
+- arxiv:2003.04807
+- arxiv:2505.11475
+- arxiv:2209.00840
+- arxiv:2607.02770
+- arxiv:2305.20050
+- arxiv:2501.08328
+- base_model:google/gemma-4-E2B-it
+- base_model:finetune:google/gemma-4-E2B-it
+- license:other
+- region:us
+downloads: 0
+likes: 1
+modelId: psar/openjev-gemma4-e2b-prism
+author: psar
+sha: 90d9c1d05a8595a79cf695d22d3b80805d4c46df
+lastModified: '2026-12-03T17:12:53.000Z'
+gated: false
+disabled: false
+mask_token: <mask>
+model-index: null
+config:
+  architectures:
+  - OpenJevForDecision
+  auto_map:
+    AutoConfig: configuration_openjev.OpenJevConfig
+    AutoModel: modeling_openjev.OpenJevForDecision
+  model_type: openjev
+  tokenizer_config:
+    bos_token: <bos>
+    eos_token: <eos>
+    unk_token: <unk>
+    pad_token: <pad>
+    mask_token: <mask>
+cardData:
+  library_name: transformers
+  license: other
+  base_model: google/gemma-4-E2B-it
+  tags:
+  - openjev
+  - custom_code
+  - gemma4
+  - decision-making
+  - calibration
+transformersInfo:
+  auto_model: AutoModel
+  custom_class: modeling_openjev.OpenJevForDecision
+  pipeline_tag: feature-extraction
+siblings:
+- rfilename: .gitattributes
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: configuration_openjev.py
+- rfilename: model-00001-of-00003.safetensors
+- rfilename: model-00002-of-00003.safetensors
+- rfilename: model-00003-of-00003.safetensors
+- rfilename: model.safetensors.index.json
+- rfilename: modeling_openjev.py
+- rfilename: notebook.ipynb
+- rfilename: openjev_release.json
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+spaces: []
+createdAt: '2026-11-26T13:25:17.000Z'
+safetensors:
+  parameters:
+    F32: 85761
+    BF16: 4628569379
+  total: 4628655140
+usedStorage: 12584015820
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson:
+  architectures:
+  - OpenJevForDecision
+  attention: prism
+  attention_bias: false
+  attention_dropout: 0.0
+  attention_k_eq_v: false
+  auto_map:
+    AutoConfig: configuration_openjev.OpenJevConfig
+    AutoModel: modeling_openjev.OpenJevForDecision
+  base_model: google/gemma-4-E2B-it
+  bos_token_id: 2
+  dtype: bfloat16
+  embed_scale_dtype: bfloat16
+  enable_moe_block: false
+  eos_token_id: 1
+  expert_intermediate_size: null
+  final_logit_softcapping: 30.0
+  head_dim: 256
+  hidden_activation: gelu_pytorch_tanh
+  hidden_size: 1536
+  hidden_size_per_layer_input: 256
+  initializer_range: 0.02
+  intermediate_size: 6144
+  layer_types:
+  - sliding_attention
+  - sliding_attention
+  - sliding_attention
+  - sliding_attention
+  - full_attention
+  - sliding_attention
+  - sliding_attention
+  - sliding_attention
+  - sliding_attention
+  - full_attention
+  - sliding_attention
+  - sliding_attention
+  - sliding_attention
+  - sliding_attention
+  - full_attention
+  - sliding_attention
+  - sliding_attention
+  - sliding_attention
+  - sliding_attention
+  - full_attention
+  - sliding_attention
+  - sliding_attention
+  - sliding_attention
+  - sliding_attention
+  - full_attention
+  - sliding_attention
+  - sliding_attention
+  - sliding_attention
+  - sliding_attention
+  - full_attention
+  - sliding_attention
+  - sliding_attention
+  - sliding_attention
+  - sliding_attention
+  - full_attention
+  max_position_embeddings: 131072
+  max_state_tokens: 2048
+  model_type: openjev
+  moe_intermediate_size: null
+  num_attention_heads: 8
+  num_experts: null
+  num_hidden_layers: 35
+  num_key_value_heads: 1
+  num_kv_shared_layers: 20
+  openjev_run: sft-d2-01
+  pad_token_id: 0
+  per_layer_config:
+    '04':
+      head_dim: 512
+    09:
+      head_dim: 512
+    '14':
+      head_dim: 512
+    '19':
+      head_dim: 512
+    '24':
+      head_dim: 512
+    '29':
+      head_dim: 512
+    '34':
+      head_dim: 512
+  rms_norm_eps: 1.0e-06
+  rope_parameters:
+    full_attention:
+      partial_rotary_factor: 0.25
+      rope_theta: 1000000.0
+      rope_type: proportional
+    sliding_attention:
+      rope_theta: 10000.0
+      rope_type: default
+  sliding_window: 512
+  special_tokens:
+  - <|ctx|>
+  - <|/ctx|>
+  - <|q|>
+  - <|/q|>
+  - <|instr|>
+  - <|opt|>
+  - <|flag|>
+  template_token_ids:
+  - 262144
+  - 262145
+  - 262146
+  - 262147
+  - 262148
+  - 262149
+  - 262150
+  tie_word_embeddings: false
+  top_k_experts: null
+  transformers_version: 5.17.0
+  use_bidirectional_attention: null
+  use_cache: false
+  use_double_wide_mlp: true
+  vocab_size: 262144
+  vocab_size_per_layer_input: 262144
+onnxFiles: {}
+safetensorsSizeMb: 9257.5
+approxSizeMb: 9257.5
+fetchedAt: '2026-12-04T04:05:13.000Z'

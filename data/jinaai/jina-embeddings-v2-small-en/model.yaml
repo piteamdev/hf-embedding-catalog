@@ -23,8 +23,8 @@ tags:
 - text-embeddings-inference
 - deploy:azure
 - region:us
-downloads: 1007750
-likes: 141
+downloads: 937186
+likes: 144
 modelId: jinaai/jina-embeddings-v2-small-en
 author: jinaai
 sha: 44e7d1d6caec8c883c2d4b207588504d519788d0
@@ -3627,11 +3627,11 @@ config:
     AutoModelForSequenceClassification: jinaai/jina-bert-implementation--modeling_bert.JinaBertForSequenceClassification
   model_type: bert
   tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
     cls_token: '[CLS]'
     mask_token: '[MASK]'
-    pad_token: '[PAD]'
-    sep_token: '[SEP]'
-    unk_token: '[UNK]'
 cardData:
   tags:
   - sentence-transformers
@@ -7249,48 +7249,28 @@ siblings:
 - rfilename: tokenizer_config.json
 - rfilename: vocab.txt
 spaces:
-- mteb/leaderboard
-- mteb/leaderboard_legacy
 - govtech/off-topic-demo
-- SmileXing/leaderboard
 - amryassin/embedding-bench
-- fahmiaziz/ai-agent-prototype
-- maxpar1/leaderboard
 - AmrGharieb/HydraulicFractureLLM
 - JarvisChan630/SuperExpert
 - beeguy/website-RAG
 - retopara/ragflow
-- sq66/leaderboard_legacy
 - Starowo/ragflow
-- q275343119/leaderboard
 - sergiu811/jina-embed-api
-- Chengyanci/11
-- yanciyuyu/1
-- n8n-1/8
-- reader-1/1
 - TYJ1030/qna-rag-database
-- lake-synctv/leaderboard
-- shiwan7788/leaderboard-uni
 - Junaidb/logic_the_quality_layer_for_human_thought
 - emxeluxe/carryofy_bot
 - Qar-Raz/NLP-RAG
-- chmielvu/Fast_Text-BM25-Rerank
-- hhyz/Leaderboard
-- kiedistv/leaderboard
 - Nicholas-Nevan-Kurniawan/Arxiv-rag
-- malyvena/leaderboard
-- HuggingLLM/leaderboard
-- wangsh0111/leaderboard
-- kaotd/leaderboard
-- qiaosong88/leaderboard
-- ArtemBolgov/leaderboard
+- Nishant1784/HirePulse-Sandbox
+- shaheer28/hostel-allotment-chatbot
 createdAt: '2023-09-27T20:17:27.000Z'
 safetensors:
   parameters:
     F16: 32690688
   total: 32690688
 usedStorage: 913378003
-downloadsAllTime: 15890760
+downloadsAllTime: 22588685
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: jinaai/jina-bert-implementation
@@ -7329,4 +7309,4 @@ onnxFiles:
   model.onnx: 129.8
 safetensorsSizeMb: 65.4
 approxSizeMb: 65.4
-fetchedAt: '2026-06-08T03:51:12.000Z'
+fetchedAt: '2026-12-05T11:43:48.000Z'

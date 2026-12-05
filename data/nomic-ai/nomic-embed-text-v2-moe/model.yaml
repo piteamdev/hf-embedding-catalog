@@ -119,14 +119,15 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 980846
-likes: 481
+downloads: 507695
+likes: 505
 modelId: nomic-ai/nomic-embed-text-v2-moe
 author: nomic-ai
 sha: 1066b6599d099fbb93dfcb64f9c37a7c9e503e85
 lastModified: '2025-04-01T13:38:53.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 widgetData:
 - source_sentence: That is a happy person
   sentences:
@@ -146,14 +147,15 @@ config:
     AutoModelForSequenceClassification: nomic-ai/nomic-bert-2048--modeling_hf_nomic_bert.NomicBertForSequenceClassification
     AutoModelForTokenClassification: nomic-ai/nomic-bert-2048--modeling_hf_nomic_bert.NomicBertForTokenClassification
   model_type: nomic_bert
+  num_experts: 8
   tokenizer_config:
     bos_token: <s>
-    cls_token: <s>
     eos_token: </s>
-    mask_token: <mask>
-    pad_token: <pad>
-    sep_token: </s>
     unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
+    mask_token: <mask>
 cardData:
   base_model:
   - nomic-ai/nomic-embed-text-v2-moe-unsupervised
@@ -280,37 +282,28 @@ siblings:
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
 spaces:
-- mteb/leaderboard
-- denniscraandijk/mtem-pruner
+- MTEB-BR/leaderboard
 - hakari-bench/leaderboard
+- denniscraandijk/mtem-pruner
 - muhammadsalmanalfaridzi/RAG-GutHib
 - gweakliem/embed_experiments
 - GabeA/chatbench-leaderboard
-- maxpar1/leaderboard
 - melk2025/Chatbot
 - Nielo47/RAG-Test
 - melk2025/New_MoodleChatbot
 - BookingCare/mtem-pruner
-- alexis07/pruebas
-- alexis07/sala_consumidor
-- alexis07/oefa
+- pimcore/local-inference-service
+- akadhim/OncoScout
 - vanifala/kiko-embedding
-- alexis07/similitud_hechos
-- alexis07/competencia_qa
-- kiedistv/leaderboard
-- malyvena/leaderboard
-- HuggingLLM/leaderboard
-- wangsh0111/leaderboard
-- kaotd/leaderboard
-- qiaosong88/leaderboard
-- ArtemBolgov/leaderboard
+- alexis07/ulysses
+- V1cky1611/research-agent
 createdAt: '2025-02-07T22:50:07.000Z'
 safetensors:
   parameters:
     F32: 475292928
   total: 475292928
 usedStorage: 5725713481
-downloadsAllTime: 10876236
+downloadsAllTime: 18351897
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: nomic-ai/nomic-xlm-2048
@@ -386,4 +379,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1901.2
 approxSizeMb: 1901.2
-fetchedAt: '2026-06-08T00:55:47.000Z'
+fetchedAt: '2026-12-05T11:43:48.000Z'

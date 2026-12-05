@@ -19,12 +19,12 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 145747
-likes: 86
+downloads: 520464
+likes: 104
 modelId: nlpai-lab/KURE-v1
 author: nlpai-lab
-sha: d14c8a9423946e268a0c9952fecf3a7aabd73bd9
-lastModified: '2024-12-23T05:49:05.000Z'
+sha: 713cb98d202144a8b153da9fe023a4304a7fd097
+lastModified: '2026-12-02T10:23:04.000Z'
 gated: false
 disabled: false
 mask_token: <mask>
@@ -35,12 +35,12 @@ config:
   model_type: xlm-roberta
   tokenizer_config:
     bos_token: <s>
-    cls_token: <s>
     eos_token: </s>
-    mask_token: <mask>
-    pad_token: <pad>
-    sep_token: </s>
     unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
+    mask_token: <mask>
 cardData:
   tags:
   - sentence-transformers
@@ -63,6 +63,7 @@ siblings:
 - rfilename: README.md
 - rfilename: config.json
 - rfilename: config_sentence_transformers.json
+- rfilename: kure_logo.png
 - rfilename: model.safetensors
 - rfilename: modules.json
 - rfilename: sentence_bert_config.json
@@ -78,20 +79,26 @@ spaces:
 - kwak513/hufschatbotdocker
 - ruffy1601/carbon-ai-chatbot
 - HORANG556/daitdanyang-backend
-- dny1010/daitdanyang-backend
 - leedami/daitdanyang-backend
+- dny1010/daitdanyang-backend
 - th740205/daitdanyang-backend
 - melonceo/trinity-embedding
+- cnp-ai/kpi_search_2026
 - hskim-solv/bidmate-docagent
-- cnp-consulting-group/kpi_search_2026
+- hoin1218/bge-m3-merchant-region-pair-demo
+- junyoung6215/financial-sandbox-similar-case-poc
+- yongjaeleee/financial-sandbox-similar-case-poc
+- junyoung6215/financial-sandbox-similar-case-poc-private-test
+- yejineeee/ready-q-backend
+- kimrahui/ggukgguki-labs-demo
 createdAt: '2024-12-18T15:03:47.000Z'
 safetensors:
   parameters:
     F32: 567754752
   total: 567754752
 inference: warm
-usedStorage: 2857937174
-downloadsAllTime: 1468932
+usedStorage: 2858530741
+downloadsAllTime: 3654849
 inferenceProviderMapping:
   hf-inference:
     status: live
@@ -127,4 +134,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 2271.1
 approxSizeMb: 2271.0
-fetchedAt: '2026-06-08T03:51:12.000Z'
+fetchedAt: '2026-12-05T11:43:48.000Z'

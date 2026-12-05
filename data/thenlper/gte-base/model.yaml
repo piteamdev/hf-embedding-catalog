@@ -21,7 +21,7 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 406305
+downloads: 159453
 likes: 131
 modelId: thenlper/gte-base
 author: thenlper
@@ -7251,85 +7251,67 @@ siblings:
 - rfilename: tokenizer_config.json
 - rfilename: vocab.txt
 spaces:
-- mteb/leaderboard
-- NCTCMumbai/Expenditure_observer_bot
-- mteb/leaderboard_legacy
+- cfahlgren1/pixel-search
 - AI-ANK/RAGArch
-- SmileXing/leaderboard
 - RAMYASRI-39/CHEERFUL_CBSE-10-sci
 - Samarth991/LLM-Chatbot
+- NCTCMumbai/Expenditure_observer_bot
 - amryassin/embedding-bench
-- SiraH/mistral-DQA
 - SiraH/DQA-Llama2-4bit
+- SiraH/mistral-DQA
 - RAMYASRI-39/CHEERFUL_CBSE-9-sci
-- maxpar1/leaderboard
+- Pablo276/penlosa
+- rasmus1610/carotis_chatbot
+- sergeipetrov/rag-gradio-transformers
 - AlexKagan/RAG_sample_2
 - AlexKagan/RAG_sample_llama2
 - AlexKagan/RAG_cross_encoder
 - AlexKagan/RAG_sample_more_documents
-- OrganizedProgrammers/DocGPT_Table-v2
 - mskrishna/thenlper-gte-base
 - Samarth991/LLM-On_prem
-- kennethli319/RAGArch
 - MatteoNewTec/RAGArch
-- Pablo276/penlosa
-- rasmus1610/carotis_chatbot
-- danielpappa/Newsbot
-- sergeipetrov/rag-gradio-transformers
+- OrganizedProgrammers/DocGPT_Table-v2
 - Yakova/Embedding
 - AZILS/thenlper-gte-base
 - Almaatla/Standard_Intelligence_Dev
-- RAMYASRI-39/CHEERFUL_CBSE_10_SOCIAL
-- NCTCMumbai/Adwitiya_chat_and_quizbot
 - NCTCMumbai/Adwitiya_quizbot_2.0
 - RAMYASRI-39/STUDENTS_QUIZBOT
+- RAMYASRI-39/CHEERFUL_CBSE_10_SOCIAL
+- NCTCMumbai/Adwitiya_chat_and_quizbot
 - prabaerode/CBSE-10-science
 - RAMYASRI-39/SocLinguaBot22-10std
 - RAMYASRI-39/Suthukeny_Science_Quizzer_10
 - bipinsaha/chatPDF-RAG
 - RAMYASRI-39/SciLinguaBot_9
-- Kurian07/RAG_LLM
 - Kurian07/duplicate_llm
+- Kurian07/RAG_LLM
 - Snehaa06/RAG-LLM
 - RAMYASRI-39/to_workout
 - jagadeshwaran/Mutlilinguabot_science_10
 - Anupam251272/STUDENTS_QUIZBOT-AJ
-- sq66/leaderboard_legacy
 - anthonybroderick/screeningresumes
 - Jimmy77777/rag-medical-chatbot
-- q275343119/leaderboard
 - NotSoundRated/thenlper-gte-base
-- RAMYASRI-39/10_New_science
 - rameshmoorthy/10_science_bot
+- RAMYASRI-39/10_New_science
 - rameshmoorthy/chatbot_cbse_22_lang
 - rameshmoorthy/test_bot
-- Chengyanci/11
-- yanciyuyu/1
 - SaranRaj-12/PDF_CHATBOT_WITH_BHASHINI
-- n8n-1/8
-- reader-1/1
 - sohamc05/NSynth-5K-pretrained-sed
 - sohamc05/FSD50K-Pretrained-SED
 - Abhiram2552/resume-suite
-- lake-synctv/leaderboard
-- shiwan7788/leaderboard-uni
 - wahaj-ali20/backend-service
 - Hassanraza477/deploy-chatbot
 - Hassanraza477/new-chat
 - omravalccc/rag_sop_final
 - ryandt/Inverting-Embeddings
-- Madhesh4124/RAG_Backend
 - YogPandya/personal-rag-backend
-- hhyz/Leaderboard
 - jomanagh/forsati-rag
-- kiedistv/leaderboard
-- malyvena/leaderboard
-- HuggingLLM/leaderboard
-- wangsh0111/leaderboard
-- kaotd/leaderboard
 - WhoIsLuwah/agroadvisor-backend
-- qiaosong88/leaderboard
-- ArtemBolgov/leaderboard
+- tostido/meshscale-worker-template
+- raikouken/elden-ring-qa
+- Shambhu-28/Ranker
+- Shambhu-28/Redrob-AI-Ranker
 createdAt: '2023-07-27T03:21:20.000Z'
 safetensors:
   parameters:
@@ -7338,12 +7320,17 @@ safetensors:
   total: 109482752
 inference: warm
 usedStorage: 1747289494
-downloadsAllTime: 21196020
+downloadsAllTime: 22996577
 inferenceProviderMapping:
   hf-inference:
     status: live
     providerId: thenlper/gte-base
     task: sentence-similarity
+    isModelAuthor: false
+  deepinfra:
+    status: live
+    providerId: thenlper/gte-base
+    task: feature-extraction
     isModelAuthor: false
 configJson:
   architectures:
@@ -7374,4 +7361,4 @@ onnxFiles:
   onnx/model_qint8_avx512_vnni.onnx: 110.1
 safetensorsSizeMb: 219.0
 approxSizeMb: 219.0
-fetchedAt: '2026-06-08T00:55:47.000Z'
+fetchedAt: '2026-12-05T11:43:48.000Z'

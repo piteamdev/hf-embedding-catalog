@@ -21,8 +21,8 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 5059416
-likes: 809
+downloads: 1859595
+likes: 834
 modelId: mixedbread-ai/mxbai-embed-large-v1
 author: mixedbread-ai
 sha: b33106f585b9ce46904ad7443a3b52b7a63e231c
@@ -3620,11 +3620,11 @@ config:
   - BertModel
   model_type: bert
   tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
     cls_token: '[CLS]'
     mask_token: '[MASK]'
-    pad_token: '[PAD]'
-    sep_token: '[SEP]'
-    unk_token: '[UNK]'
 cardData:
   tags:
   - mteb
@@ -7231,6 +7231,7 @@ gguf:
   causal: false
   bos_token: '[CLS]'
   eos_token: '[SEP]'
+  pooling_type: 2
   totalFileSize: 669603712
 siblings:
 - rfilename: .gitattributes
@@ -7255,19 +7256,18 @@ siblings:
 - rfilename: tokenizer_config.json
 - rfilename: vocab.txt
 spaces:
-- mteb/leaderboard
-- mteb-pt/leaderboard
+- MTEB-BR/leaderboard
+- embedl/hfviewer
+- cfahlgren1/pixel-search
 - sentence-transformers/quantized-retrieval
 - mteb/arena
 - not-lain/RAG-Chatbot
-- mteb/leaderboard_legacy
 - seanpedrickcase/topic_modelling
+- emanforhelp/model-pulse
 - Rabbit-Innotech/GBVR_Chatbot
 - rrg92/sqlserver-lib-assistant
 - kingabzpro/Llama-4-RAG
 - kingabzpro/Real-Time-RAG
-- eduagarcia/multilingual-tokenizer-leaderboard
-- SmileXing/leaderboard
 - LordFarquaad42/Groove-GPT
 - sultan-hassan/medical_expert_chatbot
 - UKURIKIYEYEZU/Regal_assistance_Chatbot
@@ -7279,14 +7279,14 @@ spaces:
 - sadaisystems/sdmrec-docker
 - ipepe/nomic-embeddings
 - amryassin/embedding-bench
-- ExpandAIOrg/search_demo
-- dzyla/bmss
 - aleo1/LuojiaHOG
 - aleo1/LuojiaHOG-demo
+- dzyla/bmss
+- ExpandAIOrg/search_demo
 - rishisim/aiotsmartlabs-assistant
-- dejanseo/zip-embed
+- dejanai/zip-embed
 - momondi/Moroccan-Tourism-Expert
-- bezaime/Car
+- UKURIKIYEYEZU/Chat-with-AIMS
 - jonasniyitegeka/AgrisomaAI
 - dntwaritag/Animepedia
 - Detagnon/Bot_numeriq_2
@@ -7295,74 +7295,75 @@ spaces:
 - nasiriliya1003/ChatObesity
 - WebashalarForML/RAG_AI_V2
 - UKURIKIYEYEZU/RRA_Chatbot
-- UKURIKIYEYEZU/Chat-with-AIMS
 - UKURIKIYEYEZU/Help_chatbot
 - KarthikaRajagopal/RAG_Chatbot
 - Email-addon/GmailAddOn
-- dejanseo/goose-egg-omlet
+- dejanai/goose-egg-omlet
 - gnosticdev/asesoria-autogeekz
+- danishmustafa86/healthtech
 - nardocolin/Colin-AI
 - GabeA/chatbench-leaderboard
 - anasJM/document_QnA_docker
 - Shaurya-Noodle/Supplymind
 - Viske/Spjimr
-- maxpar1/leaderboard
 - arjun10g/bankmind
+- sandy898/resonate-api
+- bhumilshah/aegis-backend
 - whoisterencelee/cubebasis.xyz
-- Regev89/shoppinglist
+- Ramendra/QanA_RAG
+- KANZOO/IBA_Employee_policy_chatbot
 - AhmedMagdy7/mixedbread-ai-mxbai-embed-large-v1
-- SnakeAaron/mixedbread-ai-mxbai-embed-large-v1
-- Esrath/Brocxi
 - pixelpandacreative/mixedbread-ai-mxbai-embed-large-v1
+- mgua/mixedbread-ai-mxbai-embed-large-v1
 - Tonic/quantized-retrieval
 - eagle0504/quantized-retrieval
-- mgua/mixedbread-ai-mxbai-embed-large-v1
-- seawolf2357/rag
-- KANZOO/IBA_Employee_policy_chatbot
+- arjunanand13/TI_E2E
 - UNIQ-DEV/chat-faq
-- Ramendra/QanA_RAG
-- soupermen/mixedbread-ai-mxbai-embed-large-v1
 - Mikeplockhart/all_the_food_public
+- nourkchaou/RAG
 - not-lain/chatinterface-test-ui
 - dawood/chatinterface-test-ui
-- arjunanand13/TI_E2E
-- nourkchaou/RAG
+- Regev89/shoppinglist
+- SnakeAaron/mixedbread-ai-mxbai-embed-large-v1
 - jamal66/mixedbread-ai-mxbai-embed-large-v1
+- Esrath/Brocxi
 - etownsupport/splade
-- gagan3012/ArchiveRAG
+- seawolf2357/rag
 - keppy/attribution
+- soupermen/mixedbread-ai-mxbai-embed-large-v1
 - leonharv/CareerBot
 - mintaeng/fut_rag
+- gagan3012/ArchiveRAG
 - kaushikpan/testingspace
 - rishisim/aiotsmartlabs-assistant-quantized
 - anurag2op/hello-rag
-- lintasmediadanawa/embeddings
-- Roy310/ChatBOT
-- Claimant/POMS-QA-PaperQA
-- aka7774/vector_search
 - lintasmediadanawa/hf-llm-api
+- lintasmediadanawa/embeddings
 - hadirashwan/wear-what
-- duythduong/fpt-chat
-- Nymbo/MTEB-Arena
-- gagan3012/FinMax
-- Almaatla/fastAPI
-- EnverLee/RAG-Chatbot-laweye
-- EnverLee/RAG-Chatbot-laweye11
+- node-loki/quantized-retrieval
 - jdwh08s/Autodoc-Lifter
 - Roja13/Llama3_RAG
 - MoiSylla/TestFastAPI
 - Roja13/Rag_Llama3
-- node-loki/quantized-retrieval
 - Roja13/Llama3
+- Roy310/ChatBOT
+- Claimant/POMS-QA-PaperQA
+- duythduong/fpt-chat
+- aka7774/vector_search
+- gagan3012/FinMax
+- Almaatla/fastAPI
+- Nymbo/MTEB-Arena
 - aisha-partha/RAG-PDF-Chatbot
+- kevalkamani/RAG-Based-Chatbot
+- aisha-partha/RAG-PDFBot
 createdAt: '2024-03-07T15:45:34.000Z'
 safetensors:
   parameters:
     F16: 335141888
   total: 335141888
 inference: warm
-usedStorage: 5355731041
-downloadsAllTime: 79247067
+usedStorage: 6692163678
+downloadsAllTime: 99423203
 inferenceProviderMapping:
   hf-inference:
     status: live
@@ -7399,4 +7400,4 @@ onnxFiles:
   onnx/model_quantized.onnx: 337.0
 safetensorsSizeMb: 670.3
 approxSizeMb: 670.3
-fetchedAt: '2026-06-08T03:51:12.000Z'
+fetchedAt: '2026-12-05T11:43:48.000Z'

@@ -23,15 +23,15 @@ tags:
 - license:apache-2.0
 - text-embeddings-inference
 - region:eu
-downloads: 751666
-likes: 139
+downloads: 102307
+likes: 150
 modelId: jinaai/jina-embeddings-v2-base-code
 author: jinaai
 sha: 516f4baf13dec4ddddda8631e019b5737c8bc250
 lastModified: '2025-01-06T16:28:09.000Z'
 gated: false
 disabled: false
-mask_token: '[MASK]'
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -44,8 +44,11 @@ config:
   model_type: bert
   tokenizer_config:
     bos_token: <s>
-    cls_token: <s>
     eos_token: </s>
+    unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
     mask_token:
       __type: AddedToken
       content: <mask>
@@ -53,9 +56,6 @@ config:
       normalized: false
       rstrip: false
       single_word: false
-    pad_token: <pad>
-    sep_token: </s>
-    unk_token: <unk>
 cardData:
   tags:
   - sentence-transformers
@@ -94,42 +94,30 @@ siblings:
 - rfilename: trainer_state.json
 - rfilename: vocab.json
 spaces:
-- mteb/leaderboard_legacy
-- eduagarcia/multilingual-tokenizer-leaderboard
-- SmileXing/leaderboard
 - Steven10429/apply_lora_and_quantize
+- AishaSurve/codebase-agent
+- kazutab/mindmap-studio
 - Hammad112/PDFSummarizer
-- DanofficeIT/privatellm
 - Arrcttacsrks/Chat_X
+- DanofficeIT/privatellm
 - Mat17892/iris
 - YZ-TAN/flask-llama
 - KBaba7/llama.cpp
-- sq66/leaderboard_legacy
-- q275343119/leaderboard
 - Patrickabainza/jina-code-embedder
-- Chengyanci/11
-- yanciyuyu/1
 - anasbinrashid/repocodeassistant
-- n8n-1/8
-- reader-1/1
-- lake-synctv/leaderboard
-- shiwan7788/leaderboard-uni
 - MCP-1st-Birthday/rag-mcp-agent
-- chmielvu/jina-code-embed-bm25-rerank
 - kokbaisheng/ToyMLPossibilities
-- chmielvu/jina-code-embed-bm25-rerank2
-- chmielvu/jina-code-embed-bm25-rerank3
-- chmielvu/jina-code-embed-bm25-rerank4
+- CamQuest/codesearch
 - YogPandya/personal-rag-backend
-- hhyz/Leaderboard
-- Jodaro/hermes3-llama-cpp
+- AAYUSH1003/repograg
+- Dioscuri222/local-multimodal-rag
 createdAt: '2023-11-17T20:24:31.000Z'
 safetensors:
   parameters:
     F16: 160869120
   total: 160869120
 usedStorage: 6338684852
-downloadsAllTime: 3241229
+downloadsAllTime: 4702527
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: jinaai/jina-bert-v2-qk-post-norm
@@ -170,4 +158,4 @@ onnxFiles:
   onnx/model_quantized.onnx: 161.9
 safetensorsSizeMb: 321.8
 approxSizeMb: 321.7
-fetchedAt: '2026-06-08T03:51:12.000Z'
+fetchedAt: '2026-12-05T11:43:48.000Z'

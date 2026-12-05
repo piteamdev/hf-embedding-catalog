@@ -70,8 +70,8 @@ tags:
 - eval-results
 - endpoints_compatible
 - region:us
-downloads: 7210489
-likes: 463
+downloads: 9096120
+likes: 490
 modelId: sentence-transformers/paraphrase-multilingual-mpnet-base-v2
 author: sentence-transformers
 sha: 4328cf26390c98c5e3c738b4460a05b95f4911f5
@@ -87,17 +87,17 @@ config:
   tokenizer_config:
     bos_token: <s>
     eos_token: </s>
-    sep_token: </s>
-    cls_token: <s>
     unk_token: <unk>
+    sep_token: </s>
     pad_token: <pad>
+    cls_token: <s>
     mask_token:
-      content: <mask>
-      single_word: false
-      lstrip: true
-      rstrip: false
-      normalized: true
       __type: AddedToken
+      content: <mask>
+      lstrip: true
+      normalized: true
+      rstrip: false
+      single_word: false
 cardData:
   language:
   - multilingual
@@ -197,21 +197,20 @@ siblings:
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
 spaces:
-- mteb/leaderboard
-- mteb-pt/leaderboard
+- MTEB-BR/leaderboard
+- embedl/hfviewer
 - cvachet/pdf-chatbot
 - IlyaGusev/saiga_13b_llamacpp_retrieval_qa
-- mteb/leaderboard_legacy
+- hakari-bench/leaderboard
 - myscale/ChatData
 - panuthept/thai_sentence_embedding_benchmark
 - Gradio-Blocks/pubmed-abstract-retriever
+- emanforhelp/model-pulse
 - pritamdeka/health-article-keyphrase-generator
 - firefighter/TransDis-CreativityAutoAssessment
 - pritamdeka/pubmed-abstract-retriever
 - ml6team/semantic-search-demo
 - zohaib2834/quranic-insight-ai
-- eduagarcia/multilingual-tokenizer-leaderboard
-- SmileXing/leaderboard
 - wraty/tanikoy-ai
 - mrchtr/semantic-demo
 - jonathanjordan21/chat_with_me
@@ -219,10 +218,10 @@ spaces:
 - ahmedsaeed2515/AgriRAG-API
 - amryassin/embedding-bench
 - pierreguillou/extracao_das_palavras_frases_chave_em_portugues
-- AlbertoFH98/PodCastena
-- lintasmediadanawa/chatbot_v2
 - abidlabs/mteb-leaderboard
 - myscale/GPTs_myscale_backend
+- AlbertoFH98/PodCastena
+- lintasmediadanawa/chatbot_v2
 - trashchenkov/video_rag
 - cdxxi/find_my_book_pr
 - Jsevisal/semantrix_cond1
@@ -237,10 +236,15 @@ spaces:
 - SelimOzn/law-chatbot
 - abbasNoway/Urdu_Emoji_predictor
 - AbbasLahori/lisan-ud-dawat-essay-bot
-- Hygroskopisch/ifc-kbob-ai-matcher
 - JuanJuarez14/Semantic-Anime-Search
+- Hygroskopisch/ifc-kbob-ai-matcher
 - Hygros-LCA/ifc-kbob-ai-matcher
-- maxpar1/leaderboard
+- astro-keerthana/wualt-audio
+- NajdNagati/truthnovel-search
+- hbauzan/llm-semantic-visualizer
+- Sathvik0101/Avyaya-voice-intelligence
+- Ozzycan/Lale-3B-Asistan-Space
+- dmytrotm/law-assistant
 - bdfsaraiva/QiBERT_Classification_Racism
 - Joabutt/racism_detector
 - FEIMENG/sentence-transformers-paraphrase-multilingual-mpnet-base-v2
@@ -248,41 +252,40 @@ spaces:
 - rgenius/docbot
 - brantner/qa_docs_ru
 - timpan/summary-simi-check4qee
-- dtt2401/sentence-transformers-paraphrase-multilingual-mpnet-base-v2
-- tcyang/TransDis-CreativityAutoAssessment
-- TimurZav/Makar
+- HamidBekam/inno_clinical
+- stash888/rag_demo
 - HamidBekam/inno_clinical_v1
 - WindDriver/askToPDF
 - ThuyNT03/CS336_RAG_demo
+- TimurZav/Makar
+- dtt2401/sentence-transformers-paraphrase-multilingual-mpnet-base-v2
 - lintasmediadanawa/chatbot_tiket_ebesha
-- brestok/JaveaAI
 - lintasmediadanawa/chatbot_combined
-- pngwn/df_scroll_bug_fix-two
 - Judamov/vicuna13b
 - Jsevisal/semantrix
 - pngwn/df_scroll_bug_repo
 - pngwn/df_scroll_bug_fix
+- islasher/pract9
 - Sjleeiv/sentence-transformers-paraphrase-multilingual-mpnet-base-v2
 - jonathanjordan21/medical_chatbot
-- islasher/pract9
-- HamidBekam/inno_clinical
-- stash888/rag_demo
 - demo-boe/BOE
-- valerian-borisovich/rag
-- Mohamed9/CNSS_Chatbot
-- xmingpsy/TransDis-CreativityAutoAssessment
-- Kdnv/rec_project
+- brestok/JaveaAI
+- pngwn/df_scroll_bug_fix-two
 - Kdnv/kobz
 - mudaza/semantic-ir-diagnose-disease
 - joodm/RAG_demo
 - MohammedNasser/Arabic-PDF-Chat
+- valerian-borisovich/rag
+- Mohamed9/CNSS_Chatbot
 - yashsarnaik23/upsert_to_pinecone_sentencetransformers
-- Paul27/RagBot
-- Zubik/saiga_13b_llamacpp_retrieval_qa
+- xmingpsy/TransDis-CreativityAutoAssessment
+- Kdnv/rec_project
 - lintasmediadanawa/dummy-license-plate
 - adowu/prawnikai
+- Paul27/RagBot
 - pentarosarium/clusters
 - pentarosarium/gprocess
+- Zubik/saiga_13b_llamacpp_retrieval_qa
 - EbeshaAI/dummy-license-plate
 - Corame/Book_Recommendation_System
 - EbeshaAI/dummy-license-plate-2
@@ -291,12 +294,9 @@ spaces:
 - EbeshaAI/dummy-license-plate-api
 - EbeshaAI/dummy-license-plate-api-2
 - Gopikanth123/voicechatGTTS
-- JirasakJo/Questions_Graduate_Studies_Calendar_2024
 - jaothan/pinecone_sentenceTransformer
 - JNJSolutions/JNJChatBot
 - las-estrellas/submission-template
-- abidlabs/df_scroll_bug_fix
-- georgeek/HF-LLM-Intent-Detection
 createdAt: '2022-03-02T23:29:05.000Z'
 safetensors:
   parameters:
@@ -305,7 +305,7 @@ safetensors:
   total: 278044162
 inference: warm
 usedStorage: 11395656338
-downloadsAllTime: 96879902
+downloadsAllTime: 157595143
 inferenceProviderMapping:
   hf-inference:
     status: live
@@ -349,4 +349,4 @@ onnxFiles:
   onnx/model_quint8_avx2.onnx: 278.8
 safetensorsSizeMb: 1112.2
 approxSizeMb: 1112.2
-fetchedAt: '2026-06-08T00:55:47.000Z'
+fetchedAt: '2026-12-05T11:43:48.000Z'

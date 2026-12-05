@@ -114,8 +114,8 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 1679067
-likes: 623
+downloads: 1941000
+likes: 647
 modelId: intfloat/multilingual-e5-large-instruct
 author: intfloat
 sha: 274baa43b0e13e37fafa6428dbc7938e62e5c439
@@ -6741,12 +6741,12 @@ config:
   model_type: xlm-roberta
   tokenizer_config:
     bos_token: <s>
-    cls_token: <s>
     eos_token: </s>
-    mask_token: <mask>
-    pad_token: <pad>
-    sep_token: </s>
     unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
+    mask_token: <mask>
 cardData:
   tags:
   - mteb
@@ -13485,46 +13485,43 @@ siblings:
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
 spaces:
-- mteb/leaderboard
-- Navid-AI/The-Arabic-IR-Leaderboard
-- mteb-pt/leaderboard
+- MTEB-BR/leaderboard
 - mteb/arena
 - yourbench/advanced
-- mteb/leaderboard_legacy
+- Navid-AI/The-Arabic-IR-Leaderboard
 - lfoppiano/document-qa
 - perctrix/AI-Lawyer
 - atlasia/moul_lmemes
-- SmileXing/leaderboard
 - denniscraandijk/mtem-pruner
 - sciencialab/document-qa-dev
 - ipepe/nomic-embeddings
 - Bofandra/quran-finders
-- AdrienB134/rag_with_inline_citations
 - ryota39/iclr2025-sonar-v1
 - Rulga/New-LS-chatbot-app
+- AdrienB134/rag_with_inline_citations
 - Rulga/LS-chatbot-log
 - Rulga/Doc-chat
 - LeoNguyen101120/ai-assistance
-- maxpar1/leaderboard
+- OmarFadlallah/Scientific-Operating-System
 - leandrocarneiro/BotNews
-- pngwn/df_scroll_bug_fix-two
-- pngwn/df_scroll_bug_fix
 - pngwn/df_scroll_bug_repo
-- Jiddah/intfloat-multilingual-e5-large-instruct
+- pngwn/df_scroll_bug_fix
 - anubhav-singh/AskAboutMe
+- Jiddah/intfloat-multilingual-e5-large-instruct
+- pngwn/df_scroll_bug_fix-two
 - wt3639/Course_rec
-- wt3639/Course_recommendation
-- Bofandra/moslem-bot
-- Bofandra/quran-finder
-- Bofandra/hadiths-finder
-- lintasmediadanawa/hf-llm-api
-- Nymbo/MTEB-Arena
-- Bofandra/moslem-bot-be
-- Bofandra/quran-finder-be
-- Bofandra/hadiths-finder-be
 - DerLocher/intfloat-multilingual-e5-large-instruct
 - FelixLehnerFHNW/intfloat-multilingual-e5-large-instruct
 - jonathanjordan21/test_api
+- wt3639/Course_recommendation
+- lintasmediadanawa/hf-llm-api
+- Bofandra/moslem-bot
+- Bofandra/quran-finder
+- Bofandra/hadiths-finder
+- Nymbo/MTEB-Arena
+- Bofandra/moslem-bot-be
+- Bofandra/hadiths-finder-be
+- Bofandra/quran-finder-be
 - Liviusss/intfloat-multilingual-e5-large-instruct
 - perctrix/VoiceAssistance
 - ahmed-7124/Lawyer
@@ -13539,52 +13536,55 @@ spaces:
 - abidlabs/df_scroll_bug_fix
 - abhinand2/paul_graham_essays_rag
 - korjsh/intfloat-multilingual-e5-large-instruct
-- sq66/leaderboard_legacy
 - darsoarafa/quran8
 - varun1011/gaidorag
-- krasirit1234/search_manga
-- ori-frenkel/intfloat-multilingual-e5-large-instruct
 - jeffery8910/intfloat-multilingual-e5-large-instruct
 - heboya8/demo
-- marianojm/intfloat-multilingual-e5-large-instruct
-- q275343119/leaderboard
-- sohiebwedyan/Quran_AI_Wedyan
+- krasirit1234/search_manga
+- ori-frenkel/intfloat-multilingual-e5-large-instruct
 - dasomaru/docker-api
 - juanmackie/YourBench
+- marianojm/intfloat-multilingual-e5-large-instruct
+- sohiebwedyan/Quran_AI_Wedyan
+- Amitgm/Gym-app
 - sasha/youbench_sasha
 - m17id/RazmYar
-- ChakradharS/pdf-chatbot-rag
-- Amitgm/Gym-app
 - BookingCare/mtem-pruner
 - J266501/LabAid_v1
-- Mockah/ia-protocolo-alpha
 - hugging2021/open-webui-rag-system
-- Chengyanci/11
-- yanciyuyu/1
+- Mockah/ia-protocolo-alpha
 - Utsav246/intfloat-multilingual-e5-large-instruct
-- n8n-1/8
-- reader-1/1
+- cyaro/tes
 - Hovhannes/E5QWEN_movie_rec
+- alekgomez/YOURBENCHUMONS2008
 - alekgomez/advanced
 - alekgomez/advancedcloud
 - alekgomez/yourbench10aug
-- cyaro/tes
-- alekgomez/YOURBENCHUMONS2008
 - lss9566/immunochat2
 - kategosari/Kulture_Interpreter_App
 - Rageshhf/multi_agent_rag
-- sergey21000/chatbot-rag
-- lake-synctv/leaderboard
 - ana-solo/test_carbon
-- shiwan7788/leaderboard-uni
-- awellis/bfh-studadmin-assist
+- sergey21000/chatbot-rag
 - ana-solo/showcase
 - adapt-measures/showcase
-- ksiz/RAG
 - ilhamibnu/chatbot-fakultas
+- ksiz/RAG
 - ana-solo/apicarbon
 - zhoulb/token_counter
 - jonghhhh/press_ethics
+- joorialqahtani/Legal-AI-Crew-Analyzer
+- Raghadsaad/test
+- Astelmakh/DRV2
+- hienlong/tourism-embedding-api
+- michaelarutyunov/semantic_similarity
+- astralfinance/buddybot
+- jadenhochh/multilingual-e5-large-instruct
+- govind23nampoothiri/agentic-rag-analyst
+- Hissen/RAG
+- Msk7000/text_analytics_dashboard_bert
+- VedantShirgaonkar/datathon-agents
+- MihaAsleep/ozarenie-book-rag
+- Mesely/advisu-backend
 createdAt: '2024-02-08T12:59:32.000Z'
 safetensors:
   parameters:
@@ -13592,9 +13592,9 @@ safetensors:
   total: 559890432
 inference: warm
 usedStorage: 8903475259
-downloadsAllTime: 26043794
+downloadsAllTime: 37563816
 inferenceProviderMapping:
-  together:
+  deepinfra:
     status: live
     providerId: intfloat/multilingual-e5-large-instruct
     task: feature-extraction
@@ -13634,4 +13634,4 @@ onnxFiles:
   onnx/model.onnx: 0.7
 safetensorsSizeMb: 1119.8
 approxSizeMb: 1119.8
-fetchedAt: '2026-06-08T03:51:12.000Z'
+fetchedAt: '2026-12-05T11:43:48.000Z'

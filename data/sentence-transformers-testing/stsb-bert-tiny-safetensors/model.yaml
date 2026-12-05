@@ -15,7 +15,7 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 1101665
+downloads: 752901
 likes: 4
 modelId: sentence-transformers-testing/stsb-bert-tiny-safetensors
 author: sentence-transformers-testing
@@ -36,11 +36,11 @@ config:
   - BertModel
   model_type: bert
   tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
     cls_token: '[CLS]'
     mask_token: '[MASK]'
-    pad_token: '[PAD]'
-    sep_token: '[SEP]'
-    unk_token: '[UNK]'
 cardData:
   library_name: sentence-transformers
   pipeline_tag: sentence-similarity
@@ -67,21 +67,16 @@ siblings:
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
 - rfilename: vocab.txt
-spaces: []
+spaces:
+- Blueberryaman/stsb-tiny-embedding-api
 createdAt: '2023-11-06T13:20:57.000Z'
 safetensors:
   parameters:
     F32: 4385920
   total: 4385920
-inference: warm
 usedStorage: 70209366
-downloadsAllTime: 7836288
-inferenceProviderMapping:
-  hf-inference:
-    status: live
-    providerId: sentence-transformers-testing/stsb-bert-tiny-safetensors
-    task: sentence-similarity
-    isModelAuthor: false
+downloadsAllTime: 16388306
+inferenceProviderMapping: {}
 configJson:
   _name_or_path: prajjwal1/bert-tiny
   architectures:
@@ -108,4 +103,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 17.5
 approxSizeMb: 17.5
-fetchedAt: '2026-06-08T00:55:47.000Z'
+fetchedAt: '2026-12-05T11:43:48.000Z'

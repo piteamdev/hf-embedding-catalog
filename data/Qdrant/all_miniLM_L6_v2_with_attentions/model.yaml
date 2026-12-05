@@ -15,12 +15,12 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 256435
-likes: 14
+downloads: 267783
+likes: 16
 modelId: Qdrant/all_miniLM_L6_v2_with_attentions
 author: Qdrant
-sha: 9695632d760ba609397b32f56fb5b1b870cf92a5
-lastModified: '2025-06-09T14:12:57.000Z'
+sha: cee1bd3e7ceba1d5e64624a9d062a7e4ea60b24c
+lastModified: '2026-10-27T12:36:33.000Z'
 gated: false
 disabled: false
 mask_token: '[MASK]'
@@ -55,6 +55,7 @@ siblings:
 - rfilename: README.md
 - rfilename: config.json
 - rfilename: model.onnx
+- rfilename: model_attention_mask.onnx
 - rfilename: special_tokens_map.json
 - rfilename: stopwords.txt
 - rfilename: tokenizer.json
@@ -62,8 +63,8 @@ siblings:
 - rfilename: vocab.txt
 spaces: []
 createdAt: '2024-05-09T09:03:18.000Z'
-usedStorage: 90985592
-downloadsAllTime: 5547706
+usedStorage: 181970872
+downloadsAllTime: 7531362
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: sentence-transformers/all-MiniLM-L6-v2
@@ -92,6 +93,7 @@ configJson:
   vocab_size: 30522
 onnxFiles:
   model.onnx: 91.0
+  model_attention_mask.onnx: 91.0
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T00:55:47.000Z'
+fetchedAt: '2026-12-05T11:43:48.000Z'

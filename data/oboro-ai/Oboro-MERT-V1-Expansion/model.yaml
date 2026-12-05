@@ -1,0 +1,109 @@
+_id: 6b12433603c40ababb3f2203
+id: oboro-ai/Oboro-MERT-V1-Expansion
+private: false
+pipeline_tag: feature-extraction
+tags:
+- gguf
+- oboro
+- oboro-ai
+- oboro-mert-expansion
+- mert
+- mert-v1-95m
+- fp32
+- pytorch
+- audio
+- music
+- music-information-retrieval
+- music-similarity
+- music-search
+- query-by-example
+- audio-to-audio-retrieval
+- audio-embeddings
+- metric-learning
+- triplet-ranking
+- melody
+- rhythm
+- drum-patterns
+- timbre
+- tempo
+- vocals
+- feature-extraction
+- dataset:oboro-ai/SBS-Music-Training
+- arxiv:2306.00107
+- base_model:m-a-p/MERT-v1-95M
+- base_model:adapter:m-a-p/MERT-v1-95M
+- license:other
+- region:us
+downloads: 145
+likes: 0
+modelId: oboro-ai/Oboro-MERT-V1-Expansion
+author: oboro-ai
+sha: c9bf1f7028287c049ba6e443c2f1f3b6d1c3751b
+lastModified: '2026-12-04T04:47:49.000Z'
+gated: false
+disabled: false
+model-index: null
+config: {}
+cardData:
+  license: other
+  license_name: oboro-mert-component-licenses
+  license_link: LICENSE
+  model_name: Oboro Mert Expansion v1.0.0
+  base_model: m-a-p/MERT-v1-95M
+  base_model_relation: adapter
+  pipeline_tag: feature-extraction
+  inference: false
+  datasets:
+  - oboro-ai/SBS-Music-Training
+  tags:
+  - oboro
+  - oboro-ai
+  - oboro-mert-expansion
+  - mert
+  - mert-v1-95m
+  - gguf
+  - fp32
+  - pytorch
+  - audio
+  - music
+  - music-information-retrieval
+  - music-similarity
+  - music-search
+  - query-by-example
+  - audio-to-audio-retrieval
+  - audio-embeddings
+  - metric-learning
+  - triplet-ranking
+  - melody
+  - rhythm
+  - drum-patterns
+  - timbre
+  - tempo
+  - vocals
+gguf:
+  total: 59956
+  architecture: oboro_mert_expansion
+  totalFileSize: 247232
+siblings:
+- rfilename: .gitattributes
+- rfilename: LICENSE
+- rfilename: LICENSE-MERT
+- rfilename: LICENSE-MIT
+- rfilename: Oboro-Mert-Expansion-v1.0.0-F32.gguf
+- rfilename: Oboro-Mert-Expansion-v1.0.0-Full-F32.gguf
+- rfilename: README.md
+- rfilename: SHA256SUMS
+- rfilename: assets/oboro-mert-expansion.png
+- rfilename: oboro_mert.py
+- rfilename: requirements.txt
+- rfilename: validation.json
+spaces: []
+createdAt: '2026-12-04T04:36:06.000Z'
+usedStorage: 379491727
+downloadsAllTime: 145
+inferenceProviderMapping: {}
+configJson: null
+onnxFiles: {}
+safetensorsSizeMb: 0.0
+approxSizeMb: 0.0
+fetchedAt: '2026-12-05T11:43:48.000Z'

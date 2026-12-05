@@ -11,15 +11,15 @@ tags:
 - base_model:sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2
 - base_model:quantized:sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2
 - region:us
-downloads: 224724
-likes: 16
+downloads: 385566
+likes: 21
 modelId: Xenova/paraphrase-multilingual-MiniLM-L12-v2
 author: Xenova
 sha: 2c4055b12046f11709e9df2c122e59ffbdc2f900
 lastModified: '2025-07-22T00:07:45.000Z'
 gated: false
 disabled: false
-mask_token: '[MASK]'
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -64,13 +64,31 @@ siblings:
 - rfilename: unigram.json
 spaces:
 - lamhieu/lightweight-embeddings
+- masahiroid/ruri-atlas
+- tfrere/flavor-pairings
 - ZenDzenNN/deepsite-project-coa1u
 - ArceLearns/buscador-tesis-unam
 - kairavaclfe/lightweight-embeddings
 - kairavaclfe/myownembedding
+- SL-lab/kb-demo
+- Divadl/Werkzeugkiste
+- MakPr016/Voice-Enabled-RAG
+- neurocheckout-ai/ecommerce-support-intent-classifier
+- neurocheckout-ai/product-similarity-demo
+- AdamKovar/prihoriva-hra
+- luongtrungchien-249/Analyze_Instruction
+- sosa123454321/cekicin-ai-lab
+- DI-A26/staywise
+- sebastianrgg/annas-voices
+- farukdanis/conference-compass
+- vicbec/asistente-monitorias
+- fernandofa42/architecture-search
+- zabrinaa/AksaraSearch
+- b09701030/docai-mvp
+- hanhaj/minilm-semantic-lab
 createdAt: '2023-05-15T14:05:07.000Z'
 usedStorage: 2680987180
-downloadsAllTime: 13735607
+downloadsAllTime: 15689702
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2
@@ -106,4 +124,4 @@ onnxFiles:
   onnx/model_uint8.onnx: 118.1
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T03:51:12.000Z'
+fetchedAt: '2026-12-05T11:43:48.000Z'

@@ -21,8 +21,8 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 1208584
-likes: 630
+downloads: 384671
+likes: 651
 modelId: BAAI/bge-large-zh-v1.5
 author: BAAI
 sha: 79e7739b6ab944e86d6171e44d24c997fc1e0116
@@ -36,11 +36,11 @@ config:
   - BertModel
   model_type: bert
   tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
     cls_token: '[CLS]'
     mask_token: '[MASK]'
-    pad_token: '[PAD]'
-    sep_token: '[SEP]'
-    unk_token: '[UNK]'
 cardData:
   license: mit
   language:
@@ -70,76 +70,76 @@ siblings:
 spaces:
 - mteb/leaderboard
 - mteb/leaderboard_legacy
+- eduagarcia/multilingual-tokenizer-leaderboard
 - IndexTeam/Index-1.9B-Character
 - lightmate/llm-chatbot
-- eduagarcia/multilingual-tokenizer-leaderboard
 - SmileXing/leaderboard
 - nyust-eb210/telligent_nlp_semantic
 - AdamyaG/Talk_with_Sites
 - Zulelee/langchain-chatchat
 - Steven10429/apply_lora_and_quantize
-- TheresaQWQ/BAAI-bge-large-zh-v1.5
 - abidlabs/mteb-leaderboard
+- TheresaQWQ/BAAI-bge-large-zh-v1.5
 - Melon0302/SaleAgent
 - Ahmed-El-Zainy/rag_korean_manufacturing_docs
 - ss900371tw/H
 - TANjacky/anti-fraud-rag
 - Askaarr/Yangtez-beta
 - maxpar1/leaderboard
-- yulone/bge
-- Lisang11/BAAI-bge-large-zh-v1.5
-- sejamenath2023/BAAI-bge-large-zh-v1.5
+- dzha0118/termprep
+- kazutab/mindmap-studio
+- TtKkk/BAAI-bge-large-zh-v1.5
 - isiriai/BAAI-bge-large-zh-v1.5
 - TtKkkk/BAAI-bge-large-zh-v1.5
-- TtKkk/BAAI-bge-large-zh-v1.5
-- allinaigc/llm_knowledge_base
-- mengk/BAAI-bge-large-zh-v1.5-new
+- Lisang11/BAAI-bge-large-zh-v1.5
+- yulone/bge
+- sejamenath2023/BAAI-bge-large-zh-v1.5
 - littlezebra/hello-embed
+- mengk/BAAI-bge-large-zh-v1.5-new
+- allinaigc/llm_knowledge_base
 - suanan/ST_search_BP_POC
-- adevpura/QuoteProject
-- hakutaku/Index-1.9B-Character
-- thefish1/space02
-- zxsipola123456/ragflow
 - shroogawh2/SH
+- adevpura/QuoteProject
 - jianglinzhang/BAAI-bge-large-zh-v1.5
+- hakutaku/Index-1.9B-Character
 - lhnjames/demo
 - JiakaiDu/RAG_Test
-- DanofficeIT/privatellm
+- zxsipola123456/ragflow
 - Arrcttacsrks/Chat_X
+- DanofficeIT/privatellm
 - Mat17892/iris
 - 99i/si
-- retopara/ragflow
 - YZ-TAN/flask-llama
 - KBaba7/llama.cpp
+- retopara/ragflow
 - sq66/leaderboard_legacy
 - yjhuang/LLM_Assistant
 - tanbushi/embedding
-- yjhuang/llm-project-api
 - Starowo/ragflow
+- yjhuang/llm-project-api
 - hooxing/BAAI-bge-large-zh-v1.5
-- q275343119/leaderboard
 - armanxer/detect_the_fake
 - audioer/LLM_demo_docker
 - isa40123/g10_gradio_demo
-- davies-dong/homeWork
-- KIRA111B/ZYS-GuideBot
 - MattKuo/Smart_Job_Recommendation_System_for_test
 - GeneLiu123/Micron-RAG-Demo
 - GeneLiu123/FOMC-RAG-Demo
 - GeneLiu123/CrudeOil-RAG-Demo
-- GeneLiu123/TGT-RAG-Demo
 - mailtoniru-eee/rag-application-demo
-- Chengyanci/11
+- GeneLiu123/TGT-RAG-Demo
 - yanciyuyu/1
+- davies-dong/homeWork
+- Chengyanci/11
 - GeneLiu123/Related-Blog-Demo
+- KIRA111B/ZYS-GuideBot
 - wangbuliuxing/BAAI-bge-large-zh-v1.5
 - n8n-1/8
 - reader-1/1
 - GeneLiu123/Blog-RAG-Demo
 - GeneLiu123/Earnings-Call-RAG
-- lake-synctv/leaderboard
 - RYANONA/CourseGuideAI
 - RYANONA/CourseGuideAI-v2
+- lake-synctv/leaderboard
 - shiwan7788/leaderboard-uni
 - boicedoris/TRAChatbot
 - kin525/Embedding
@@ -152,26 +152,26 @@ spaces:
 - flora-l/Legal-RAG
 - trendradar/wx-push-news
 - yminghao/JudicialYuanAPI
-- ghh1125/deep-searcher
 - chwlinux/BAAI-bge-large-zh-v1.5
 - TANjacky/MCPserver
 - Ebovir/YangtzeDeltaApplication
+- ghh1125/deep-searcher
 - icg-bob/llm-homework
+- Ken19820808/graphrag-studio
 - Askaarr/YangtzeDeltaApplication2
 - jackielee1993/huazhu-ai
 - hhyz/Leaderboard
 - Jendope/FraudDetectorHK
 - kiedistv/leaderboard
+- wanghengyi/qa-matcher
+- qiaosong88/leaderboard
+- Edwin2013/boredbear
+- ArtemBolgov/leaderboard
 - lk080424/swarm-backend
-- malyvena/leaderboard
-- HuggingLLM/leaderboard
-- wangsh0111/leaderboard
-- kaotd/leaderboard
-- SlveO/gaokao_api
 createdAt: '2023-09-12T05:22:11.000Z'
 inference: warm
 usedStorage: 4879617945
-downloadsAllTime: 22752836
+downloadsAllTime: 28659226
 inferenceProviderMapping:
   hf-inference:
     status: live
@@ -217,4 +217,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T03:51:12.000Z'
+fetchedAt: '2026-12-05T11:43:48.000Z'

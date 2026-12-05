@@ -21,10 +21,11 @@ tags:
 - model-index
 - text-embeddings-inference
 - endpoints_compatible
+- deploy:sagemaker
 - deploy:azure
 - region:us
-downloads: 443650
-likes: 188
+downloads: 4226385
+likes: 195
 modelId: thenlper/gte-small
 author: thenlper
 sha: 17e1f347d17fe144873b1201da91788898c639cd
@@ -3628,11 +3629,11 @@ config:
   - BertModel
   model_type: bert
   tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
     cls_token: '[CLS]'
     mask_token: '[MASK]'
-    pad_token: '[PAD]'
-    sep_token: '[SEP]'
-    unk_token: '[UNK]'
 cardData:
   tags:
   - mteb
@@ -7252,47 +7253,45 @@ siblings:
 - rfilename: tokenizer_config.json
 - rfilename: vocab.txt
 spaces:
-- mteb/leaderboard
-- mteb/leaderboard_legacy
-- SmileXing/leaderboard
+- MTEB-BR/leaderboard
 - Akashmj22122002/Akash_ai_talks
 - mhtkmr/professional-clone
 - debasishdas1985/career_conversation
 - YogeshRana/career_conversations
 - amryassin/embedding-bench
+- Muras125/carrer_conversation
 - shresthasingh/rachel.ai
 - rohakbora/tds-virtual-ta
 - charlemagne6502/carlos_arocha_reports_qna
 - cdhunt96/career_conversation
-- Altiuss/aigars-first-agent
 - sandhya932/karanam_sandhya_rani
-- abhismanc/career_conversation
-- chitresh14/my_profile
 - jhale0493/career_conversationv2
-- Deeksha11-alt/1_foundations
-- dhpjames71/career_conversations
-- sotcsa/career_conversation
-- hugoortizz/career_conversations
+- abhismanc/career_conversation
 - OlenaOKushnir/career_conversation
+- Deeksha11-alt/1_foundations
+- chitresh14/my_profile
+- sotcsa/career_conversation
+- dhpjames71/career_conversations
 - Roshanchoudhury/career_conversation
+- hugoortizz/career_conversations
 - Ayush239/Ayush_Alter_Ego
 - nehit07/career_conversation
-- darryl-ogp/career_convo
 - skruglewicz/career_conversation_
 - kiarashlojer/Lojer
+- darryl-ogp/career_convo
 - Rishroc/career_conversation
 - urvap/uv_run_gradio_deploy
 - oldawg13/career_conversation
+- jghiringhelli/Jose_Ghiringhelli_Career_Navigator
 - AquibKhan21/Aquibs-SideKick
+- Chai707/Interview_Avatar
 - learnopolis/grahish-bot
 - priybrat1980/career_conversation
 - ahmedewaidar22/career_conversation
-- jghiringhelli/Jose_Ghiringhelli_Career_Navigator
-- nabh24/Agentic_Portfolio
-- newdward/ed_career_chat
-- get2rayan/career-profiler
-- Chai707/Interview_Avatar
 - SumitGA/portfolio
+- newdward/ed_career_chat
+- nabh24/Agentic_Portfolio
+- get2rayan/career-profiler
 - dhiru710/career_conversations
 - JiahongQ/career_conversation
 - jolugbo/edurald_website
@@ -7301,57 +7300,59 @@ spaces:
 - Poorv01/career_conversations2
 - cben765/Career_Conversations
 - poosarla/raviteja_ai
+- Enriquedlrm/career_conversation
 - VedantaSharan/career_conversation
 - mistysamia/career_conversation
-- Enriquedlrm/career_conversation
 - Adebayo1/Adebayo_Chat
 - linkinmallik/1_foundations
 - vinny6060/career_conversation
 - aznelite89/career_conversation
 - Nikhil-25/career_conversation
-- WilsonT89/Wilson_AI_Career_Asistant
 - SukantaS/career_convo3
-- AhmedYusri/career_conversation
 - vishnu-vj/career_conversation_
 - chakrawarthimannava/career_conversations
 - DashaMaiorova/career_conversation
 - Locrianzhu/Locrian_conversation
 - dpkdhull3/deepak-avatar
-- NamithaC/Career-Conversation
 - Saiadhi143/career_conversation
+- NamithaC/Career-Conversation
 - shivaprasad2452/career_buddy
 - Raj6390/Career_Conversations_Agent
 - huzaifauddin/sap-pm-assistant
 - Invincible14/online_resume
-- AryPotter/CareerAgent
 - anukaranm/career_conversations
 - Newsparta/my_career_summary
+- AryPotter/CareerAgent
 - sameerkatkar13/career_conversation
 - sachdevaditya/career_chat_aditya
 - owlgebra-ai/EcomRLVE-Gym
 - mpatil12/MeetMukesh
-- DiegoDevArg/career_conversation
 - raizenxd/career_conversation
 - williamwuphd/career_conversation2
-- maxpar1/leaderboard
 - Mayankks25/career_conversations
 - neuroticscomputing/chatwithme
 - Gianluca88/Chatbot_Bez_Wettingen
+- hcs0/career_conversation
 - Niksar33/career_conversation
-- williamwuphd/career_conversation_05152026
-- sushantkshirsagar/career_conversations
+- Sushil2k4/career_conversation
+- Shuklac/Carrer_Conversation
 - sqswpaez/convo_sqswpaez
-- paloma99/GreenGreta
+- williamwuphd/career_conversation_05152026
+- Remiarmand/Proxys_career_conversation
+- optimalako/voyage-assistant
+- vishalvarkhede/career_conversation
+- sushantkshirsagar/career_conversations
 - gsvc/krish-sri-bot
-- pgurazada1/document-qna-chroma-azure
 - adriancowham/f150
-- Koios-API/KoiosAPI-codegemma-7b-it
+- paloma99/GreenGreta
+- rocioadlc/test_4
+- rocioadlc/test_3
 - pgurazada1/document-qna-chroma
 - rocioadlc/Green_Greta
-- rocioadlc/test_3
-- rocioadlc/test_4
-- rianders/mpi_data_store
-- danielpappa/Newsbot
+- vishwask/rag
+- paloma99/Green-Greta
+- ALVHB95/test_alv_1
+- ThinkAI-Morocco/KYA_idefics2_yalla
 createdAt: '2023-07-27T10:14:55.000Z'
 safetensors:
   parameters:
@@ -7360,7 +7361,7 @@ safetensors:
   total: 33360512
 inference: warm
 usedStorage: 933984797
-downloadsAllTime: 28134493
+downloadsAllTime: 37816593
 inferenceProviderMapping:
   hf-inference:
     status: live
@@ -7395,4 +7396,4 @@ onnxFiles:
   onnx/model_qint8_avx512_vnni.onnx: 34.1
 safetensorsSizeMb: 66.7
 approxSizeMb: 66.7
-fetchedAt: '2026-06-08T00:55:47.000Z'
+fetchedAt: '2026-12-05T11:43:48.000Z'

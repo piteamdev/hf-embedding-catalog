@@ -20,25 +20,26 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 1908921
-likes: 70
+downloads: 8080493
+likes: 92
 modelId: ibm-granite/granite-embedding-small-english-r2
 author: ibm-granite
 sha: 2ab6fa8ea2d674564defd37171ae19079b864b33
 lastModified: '2026-01-21T18:38:43.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
   - ModernBertModel
   model_type: modernbert
   tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
     cls_token: '[CLS]'
     mask_token: '[MASK]'
-    pad_token: '[PAD]'
-    sep_token: '[SEP]'
-    unk_token: '[UNK]'
 cardData:
   language:
   - en
@@ -68,26 +69,20 @@ siblings:
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
 spaces:
-- mteb/leaderboard
-- maxpar1/leaderboard
+- MTEB-BR/leaderboard
+- embedl/hfviewer
+- emanforhelp/model-pulse
 - jadenhoch/granite-embedding-small-english-r2
 - jadenhochh/granite-embedding-small-english-r2
 - KrispyChris62/flask-app
-- ibm-granite/granite-embedding
-- kiedistv/leaderboard
-- malyvena/leaderboard
-- HuggingLLM/leaderboard
-- wangsh0111/leaderboard
-- kaotd/leaderboard
-- qiaosong88/leaderboard
-- ArtemBolgov/leaderboard
+- espressocheese/flipper-one-assistant-docs
 createdAt: '2025-07-17T20:41:53.000Z'
 safetensors:
   parameters:
     BF16: 47662464
   total: 47662464
 usedStorage: 285998266
-downloadsAllTime: 8722264
+downloadsAllTime: 42244238
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -138,4 +133,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 95.3
 approxSizeMb: 95.3
-fetchedAt: '2026-06-08T03:51:12.000Z'
+fetchedAt: '2026-12-05T11:43:48.000Z'

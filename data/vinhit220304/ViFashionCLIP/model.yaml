@@ -1,0 +1,160 @@
+_id: 6b12e9de20bcc86327a6efda
+id: vinhit220304/ViFashionCLIP
+private: false
+pipeline_tag: feature-extraction
+library_name: transformers
+tags:
+- transformers
+- safetensors
+- xlm-roberta
+- feature-extraction
+- fashion
+- vietnamese
+- clip
+- fashion-clip
+- knowledge-distillation
+- cross-lingual
+- text-to-image-retrieval
+- vi
+- dataset:vinhit220304/ViFashion-Bilingual-509K
+- dataset:vinhit220304/ViFashion-Retrieval-Benchmarks
+- base_model:AITeamVN/Vietnamese_Embedding_v2
+- base_model:finetune:AITeamVN/Vietnamese_Embedding_v2
+- license:cc-by-nc-4.0
+- text-embeddings-inference
+- endpoints_compatible
+- region:us
+downloads: 3
+likes: 0
+modelId: vinhit220304/ViFashionCLIP
+author: vinhit220304
+sha: 64312d6373a18e71428c52090787712d6045c1f1
+lastModified: '2026-12-05T05:32:49.000Z'
+gated: false
+disabled: false
+mask_token: <mask>
+model-index: null
+config:
+  architectures:
+  - XLMRobertaModel
+  model_type: xlm-roberta
+  tokenizer_config:
+    bos_token: <s>
+    eos_token: </s>
+    unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
+    mask_token: <mask>
+cardData:
+  license: cc-by-nc-4.0
+  language:
+  - vi
+  library_name: transformers
+  pipeline_tag: feature-extraction
+  base_model: AITeamVN/Vietnamese_Embedding_v2
+  tags:
+  - fashion
+  - vietnamese
+  - clip
+  - fashion-clip
+  - knowledge-distillation
+  - cross-lingual
+  - text-to-image-retrieval
+  datasets:
+  - vinhit220304/ViFashion-Bilingual-509K
+  - vinhit220304/ViFashion-Retrieval-Benchmarks
+transformersInfo:
+  auto_model: AutoModel
+  pipeline_tag: feature-extraction
+  processor: AutoTokenizer
+siblings:
+- rfilename: .gitattributes
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: demo_index/image_embeds.npy
+- rfilename: demo_index/meta.parquet
+- rfilename: model.safetensors
+- rfilename: projection_config.json
+- rfilename: projection_head.safetensors
+- rfilename: students/bge-m3/seed_2026/metadata.json
+- rfilename: students/bge-m3/seed_2026/trained_delta.pt
+- rfilename: students/bge-m3/seed_223/metadata.json
+- rfilename: students/bge-m3/seed_223/trained_delta.pt
+- rfilename: students/bge-m3/seed_42/metadata.json
+- rfilename: students/bge-m3/seed_42/trained_delta.pt
+- rfilename: students/bkai-bi-encoder/seed_2026/metadata.json
+- rfilename: students/bkai-bi-encoder/seed_2026/trained_delta.pt
+- rfilename: students/bkai-bi-encoder/seed_223/metadata.json
+- rfilename: students/bkai-bi-encoder/seed_223/trained_delta.pt
+- rfilename: students/bkai-bi-encoder/seed_42/metadata.json
+- rfilename: students/bkai-bi-encoder/seed_42/trained_delta.pt
+- rfilename: students/multilingual-e5-large/seed_2026/metadata.json
+- rfilename: students/multilingual-e5-large/seed_2026/trained_delta.pt
+- rfilename: students/multilingual-e5-large/seed_223/metadata.json
+- rfilename: students/multilingual-e5-large/seed_223/trained_delta.pt
+- rfilename: students/multilingual-e5-large/seed_42/metadata.json
+- rfilename: students/multilingual-e5-large/seed_42/trained_delta.pt
+- rfilename: students/sup-simcse-phobert/seed_2026/metadata.json
+- rfilename: students/sup-simcse-phobert/seed_2026/trained_delta.pt
+- rfilename: students/sup-simcse-phobert/seed_223/metadata.json
+- rfilename: students/sup-simcse-phobert/seed_223/trained_delta.pt
+- rfilename: students/sup-simcse-phobert/seed_42/metadata.json
+- rfilename: students/sup-simcse-phobert/seed_42/trained_delta.pt
+- rfilename: students/vietnamese-embedding-v2/seed_2026/metadata.json
+- rfilename: students/vietnamese-embedding-v2/seed_2026/trained_delta.pt
+- rfilename: students/vietnamese-embedding-v2/seed_223/metadata.json
+- rfilename: students/vietnamese-embedding-v2/seed_223/trained_delta.pt
+- rfilename: students/vietnamese-embedding-v2/seed_42/metadata.json
+- rfilename: students/vietnamese-embedding-v2/seed_42/trained_delta.pt
+- rfilename: students/vietnamese-sbert/seed_2026/metadata.json
+- rfilename: students/vietnamese-sbert/seed_2026/trained_delta.pt
+- rfilename: students/vietnamese-sbert/seed_223/metadata.json
+- rfilename: students/vietnamese-sbert/seed_223/trained_delta.pt
+- rfilename: students/vietnamese-sbert/seed_42/metadata.json
+- rfilename: students/vietnamese-sbert/seed_42/trained_delta.pt
+- rfilename: students/vifashionclip_students.py
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+spaces:
+- vinhit220304/ViFashionCLIP-Demo
+createdAt: '2026-12-04T16:27:10.000Z'
+safetensors:
+  parameters:
+    F32: 567754752
+  total: 567754752
+usedStorage: 4152326381
+downloadsAllTime: 3
+inferenceProviderMapping: {}
+configJson:
+  add_cross_attention: false
+  architectures:
+  - XLMRobertaModel
+  attention_probs_dropout_prob: 0.1
+  bos_token_id: 0
+  classifier_dropout: null
+  dtype: float32
+  eos_token_id: 2
+  hidden_act: gelu
+  hidden_dropout_prob: 0.1
+  hidden_size: 1024
+  initializer_range: 0.02
+  intermediate_size: 4096
+  is_decoder: false
+  layer_norm_eps: 1.0e-05
+  max_position_embeddings: 8194
+  model_type: xlm-roberta
+  num_attention_heads: 16
+  num_hidden_layers: 24
+  output_past: true
+  pad_token_id: 1
+  position_embedding_type: absolute
+  tie_word_embeddings: true
+  transformers_version: 5.20.2
+  type_vocab_size: 1
+  use_cache: true
+  vocab_size: 250002
+onnxFiles: {}
+safetensorsSizeMb: 2294.2
+approxSizeMb: 2271.0
+fetchedAt: '2026-12-05T11:43:48.000Z'

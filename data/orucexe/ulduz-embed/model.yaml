@@ -1,0 +1,129 @@
+_id: 6b133070125d7ee72bd13247
+id: orucexe/ulduz-embed
+private: false
+pipeline_tag: feature-extraction
+library_name: sentence-transformers
+tags:
+- sentence-transformers
+- onnx
+- safetensors
+- gte
+- embeddings
+- feature-extraction
+- retrieval
+- azerbaijani
+- multilingual
+- long-context
+- matryoshka
+- mteb
+- az
+- en
+- tr
+- ru
+- base_model:Alibaba-NLP/gte-multilingual-base
+- base_model:quantized:Alibaba-NLP/gte-multilingual-base
+- license:apache-2.0
+- endpoints_compatible
+- region:us
+downloads: 12
+likes: 0
+modelId: orucexe/ulduz-embed
+author: orucexe
+sha: d6daeb70b81e9eb076468e873a2e90ee1143f363
+lastModified: '2026-12-04T21:29:33.000Z'
+gated: false
+disabled: false
+mask_token: <mask>
+model-index: null
+config:
+  architectures:
+  - GteModel
+  model_type: gte
+  tokenizer_config:
+    bos_token: <s>
+    eos_token: </s>
+    unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
+    mask_token: <mask>
+  chat_template_jinja: '{% for message in messages %}{{ ''<|im_start|>'' + message[''role''] + ''\n'' + message[''content'']
+    + ''<|im_end|>\n'' }}{% endfor %}{% if add_generation_prompt %}{{ ''<|im_start|>assistant\n'' }}{% endif %}'
+cardData:
+  license: apache-2.0
+  language:
+  - az
+  - en
+  - tr
+  - ru
+  pipeline_tag: feature-extraction
+  library_name: sentence-transformers
+  base_model: Alibaba-NLP/gte-multilingual-base
+  tags:
+  - embeddings
+  - sentence-transformers
+  - feature-extraction
+  - retrieval
+  - azerbaijani
+  - multilingual
+  - long-context
+  - matryoshka
+  - onnx
+  - mteb
+siblings:
+- rfilename: .gitattributes
+- rfilename: 1_Pooling/config.json
+- rfilename: README.md
+- rfilename: chat_template.jinja
+- rfilename: config.json
+- rfilename: model.safetensors
+- rfilename: modules.json
+- rfilename: onnx/model.onnx
+- rfilename: sentence_bert_config.json
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+spaces: []
+createdAt: '2026-12-04T21:28:16.000Z'
+safetensors:
+  parameters:
+    BF16: 213994752
+  total: 213994752
+usedStorage: 856462410
+downloadsAllTime: 12
+inferenceProviderMapping: {}
+configJson:
+  architectures:
+  - GteModel
+  attention_probs_dropout_prob: 0.0
+  bos_token_id: 2
+  classifier_dropout: 0.0
+  dtype: bfloat16
+  eos_token_id: 3
+  hidden_act: gelu
+  hidden_dropout_prob: 0.1
+  hidden_size: 768
+  id2label:
+    '0': LABEL_0
+  initializer_range: 0.02
+  intermediate_size: 3072
+  label2id:
+    LABEL_0: 0
+  layer_norm_eps: 1.0e-12
+  max_position_embeddings: 8192
+  model_type: gte
+  num_attention_heads: 12
+  num_hidden_layers: 12
+  pad_token_id: 0
+  rope_parameters:
+    factor: 1.0671404006768237
+    rope_theta: 160000.0
+    rope_type: linear
+  tie_word_embeddings: true
+  transformers_version: 5.25.0
+  type_vocab_size: 1
+  vocab_size: 131072
+onnxFiles:
+  onnx/model.onnx: 428.5
+safetensorsSizeMb: 428.0
+approxSizeMb: 428.0
+fetchedAt: '2026-12-05T11:43:48.000Z'

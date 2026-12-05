@@ -25,8 +25,8 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 1664603
-likes: 464
+downloads: 1712631
+likes: 472
 modelId: BAAI/bge-reranker-large
 author: BAAI
 sha: 55611d7bca2a7133960a6d3b71e083071bbfc312
@@ -103,8 +103,11 @@ config:
   model_type: xlm-roberta
   tokenizer_config:
     bos_token: <s>
-    cls_token: <s>
     eos_token: </s>
+    unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
     mask_token:
       __type: AddedToken
       content: <mask>
@@ -112,9 +115,6 @@ config:
       normalized: true
       rstrip: false
       single_word: false
-    pad_token: <pad>
-    sep_token: </s>
-    unk_token: <unk>
 cardData:
   license: mit
   language:
@@ -203,7 +203,10 @@ siblings:
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
 spaces:
+- embedl/hfviewer
+- hammad986/video-qa-rag
 - mteb/leaderboard_legacy
+- emanforhelp/model-pulse
 - lightmate/llm-chatbot
 - sambanovasystems/enterprise_knowledge_retriever
 - SmileXing/leaderboard
@@ -215,21 +218,25 @@ spaces:
 - CjangCjengh/Prompt-Compression-Toolbox
 - Ahmed-El-Zainy/rag_korean_manufacturing_docs
 - Hargurjeet/hybrid_rag_hf
+- therealankit/Indian-Law-AI
 - Hargurjeet/hybrid-rag-nextjs
-- gauravprasadgp/genai
-- JerryLiJinyi/Prompt-Compression-Toolbox
+- anish0634/ARIA-Agentic-chatbot
+- BaishnabBehera/ForgeRank
+- sai-Rohan/Legora
+- siranishkd9x/rag_experimentation
 - z00mP/Simple-RAG-solution
 - LevGervich/rag_time
-- acrobatlm/ai_bootcamp_midterm
-- lillybak/NVIDIA-RAG
 - waleko/rag-transformers
-- egoz/myrag
 - berliozmeister/study
-- JoseAntonioBarrancoBernabe/TFMUOC
+- egoz/myrag
+- JerryLiJinyi/Prompt-Compression-Toolbox
+- lillybak/NVIDIA-RAG
+- gauravprasadgp/genai
+- acrobatlm/ai_bootcamp_midterm
 - ApInvent/hw-gradio-ui
+- ZoniaChatbot/ZoniaQwen
 - kartavya23/GitChat
 - anthopit/octovision-rag
-- ZoniaChatbot/ZoniaQwen
 - JiakaiDu/RAG_Test
 - anikettty/blackbox
 - holistic-ai/HyPA-RAG
@@ -238,27 +245,26 @@ spaces:
 - sq66/leaderboard_legacy
 - tanbushi/reranker
 - zhuhai111/Toursim-Test
-- q275343119/leaderboard
 - tomlrogers/esa-multimodal-rag
 - ChaitanyaSubhakar/RAG_Search_Engine_for_Wikipedia
 - mariiosrg/chatbot_hukum_pidana_indonesia
 - quang4869/ragchatbot
-- Chengyanci/11
 - yanciyuyu/1
+- Chengyanci/11
 - Aviralansh/AccessLaw-DOC
 - n8n-1/8
 - reader-1/1
+- cloudranger/demo-a-rag
 - mallankg/hackrx
 - Kartikgarg00/insurance-chatbot
 - I-DEEPANSHU/hahaha
 - Hesamnasiri/testRAG
 - zkhotanlou/RAG_Dice
-- cloudranger/demo-a-rag
 - lilovezeng/ke-rag-rerank
 - tc1024/ivla-final
+- raviiN/my-multimodal-rag-app
 - hiteshwar21/MANIT-RAG-Chatbot
 - lake-synctv/leaderboard
-- raviiN/my-multimodal-rag-app
 - shiwan7788/leaderboard-uni
 - laxmanp090404/vuln-rag-assistant
 - DeTa24/BAAI-bge-reranker-large
@@ -266,29 +272,37 @@ spaces:
 - adityapeopleplus/embedding_generator
 - MohamedBouhamed/RAG
 - ahaahaaha/adaptive_rag
-- AhmedHassan72/Graduation-RAG-Chatbot
 - lengyanbb/Intelligent_circuit_diagram_data_retriever
 - varunvaddi/google-rag
 - kartikj24/chabot
 - jira877832/ai
-- Akshayreddy2003/ai-pdf-tutor
 - jacob03/medical_chatbot
+- Akshayreddy2003/ai-pdf-tutor
 - vankap-grover/rag_debug_env
 - alperkalamanoglu/olfactura-ai
 - anupkr913563/ndli-embedding-service
-- therealankit/Indian-Law-AI
 - hhyz/Leaderboard
 - bharatverse11/RagVerse
-- Peter7310/CLDFlow
-- Gyan-max/LegalSahyak
-- B4ra/uj-stu-rag
-- Blue-kima/university-rag-assistant
-- pavandoddavarapu/aegis-backened
-- cnp-consulting-group/edu_mapping_2026
+- cnp-ai/edu_mapping_2026
 - Khatwanigaurav/Doc_QA_Agent
-- cnp-consulting-group/kpi_search_2026
+- cnp-ai/kpi_search_2026
 - kevinkim728/RAG-study-assistant
 - Sarthak004/FIN-AGENT
+- huggingemz/enterprise-rag-zandrei
+- archivartaunik/NotebookLM
+- Dhanush9145/india-runs-ranking
+- hashassemble/CLDFlow
+- JashKevadiya/reranker
+- pavandoddavarapu/aegis-backened
+- Gyan-max/LegalSahyak
+- shak3008/pilotmaster-backend
+- B4ra/uj-stu-rag
+- Blue-kima/university-rag-assistant
+- sanjoy19/RAGBench_General_knowledge
+- tejaskadam001/redrob-ranker
+- yjoonjang/ReviewSearch
+- motmar16/doctorat
+- Tearsofroses/legalnotebook
 createdAt: '2023-09-12T07:39:18.000Z'
 safetensors:
   parameters:
@@ -297,7 +311,7 @@ safetensors:
   total: 559891971
 inference: warm
 usedStorage: 7321697580
-downloadsAllTime: 26040912
+downloadsAllTime: 39773829
 inferenceProviderMapping:
   hf-inference:
     status: live
@@ -338,4 +352,4 @@ onnxFiles:
   onnx/model.onnx: 0.6
 safetensorsSizeMb: 2239.6
 approxSizeMb: 2239.6
-fetchedAt: '2026-06-08T03:51:12.000Z'
+fetchedAt: '2026-12-05T11:43:48.000Z'

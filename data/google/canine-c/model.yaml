@@ -119,14 +119,15 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 163302
-likes: 35
+downloads: 70934
+likes: 38
 modelId: google/canine-c
 author: google
 sha: dc0eaffdff3fa9161613311c7096eeb3e133ee19
 lastModified: '2024-04-29T10:16:15.000Z'
 gated: false
 disabled: false
+mask_token: 
 model-index: null
 config:
   architectures:
@@ -134,47 +135,47 @@ config:
   model_type: canine
   tokenizer_config:
     bos_token:
-      content: 
-      single_word: false
-      lstrip: false
-      rstrip: false
-      normalized: true
       __type: AddedToken
+      content: 
+      lstrip: false
+      normalized: true
+      rstrip: false
+      single_word: false
     eos_token:
-      content: 
-      single_word: false
-      lstrip: false
-      rstrip: false
-      normalized: true
       __type: AddedToken
+      content: 
+      lstrip: false
+      normalized: true
+      rstrip: false
+      single_word: false
     sep_token:
+      __type: AddedToken
       content: 
-      single_word: false
       lstrip: false
-      rstrip: false
       normalized: true
-      __type: AddedToken
-    cls_token:
-      content: 
+      rstrip: false
       single_word: false
-      lstrip: false
-      rstrip: false
-      normalized: true
-      __type: AddedToken
     pad_token:
+      __type: AddedToken
       content: "\0"
-      single_word: false
       lstrip: false
-      rstrip: false
       normalized: true
-      __type: AddedToken
-    mask_token:
-      content: 
+      rstrip: false
       single_word: false
-      lstrip: true
-      rstrip: false
-      normalized: true
+    cls_token:
       __type: AddedToken
+      content: 
+      lstrip: false
+      normalized: true
+      rstrip: false
+      single_word: false
+    mask_token:
+      __type: AddedToken
+      content: 
+      lstrip: true
+      normalized: true
+      rstrip: false
+      single_word: false
 cardData:
   language:
   - multilingual
@@ -310,7 +311,7 @@ safetensors:
   total: 132099328
 inference: warm
 usedStorage: 1057052813
-downloadsAllTime: 15230635
+downloadsAllTime: 17141725
 inferenceProviderMapping:
   hf-inference:
     status: live
@@ -346,4 +347,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 528.5
 approxSizeMb: 528.4
-fetchedAt: '2026-06-08T03:51:12.000Z'
+fetchedAt: '2026-12-05T11:43:48.000Z'

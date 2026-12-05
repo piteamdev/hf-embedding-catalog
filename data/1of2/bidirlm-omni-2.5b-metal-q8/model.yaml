@@ -1,0 +1,164 @@
+_id: 6b13a272eaa135aa42a13ed1
+id: 1of2/bidirlm-omni-2.5b-metal-q8
+private: false
+pipeline_tag: feature-extraction
+tags:
+- bidirlm_omni
+- apple-silicon
+- metal
+- metal-4
+- macos
+- text-embeddings
+- image-embeddings
+- video-embeddings
+- audio-embeddings
+- multimodal
+- bidirlm
+- q8
+- feature-extraction
+- custom_code
+- base_model:BidirLM/BidirLM-Omni-2.5B-Embedding
+- base_model:quantized:BidirLM/BidirLM-Omni-2.5B-Embedding
+- license:apache-2.0
+- region:us
+downloads: 0
+likes: 0
+modelId: 1of2/bidirlm-omni-2.5b-metal-q8
+author: 1of2
+sha: 889291ad181a83dc55e643acaffcd2b9690e6ac8
+lastModified: '2026-12-05T05:35:35.000Z'
+gated: false
+disabled: false
+model-index: null
+config:
+  auto_map:
+    AutoConfig: configuration_bidirlm_omni.BidirLMOmniConfig
+    AutoModel: modeling_bidirlm_omni.BidirLMOmniModel
+    AutoModelForMaskedLM: modeling_bidirlm_omni.BidirLMOmniForMaskedLM
+    AutoModelForSequenceClassification: modeling_bidirlm_omni.BidirLMOmniForSequenceClassification
+    AutoModelForTokenClassification: modeling_bidirlm_omni.BidirLMOmniForTokenClassification
+  model_type: bidirlm_omni
+cardData:
+  license: apache-2.0
+  base_model: BidirLM/BidirLM-Omni-2.5B-Embedding
+  base_model_relation: quantized
+  pipeline_tag: feature-extraction
+  tags:
+  - apple-silicon
+  - metal
+  - metal-4
+  - macos
+  - text-embeddings
+  - image-embeddings
+  - video-embeddings
+  - audio-embeddings
+  - multimodal
+  - bidirlm
+  - q8
+siblings:
+- rfilename: .gitattributes
+- rfilename: 1_Pooling/config.json
+- rfilename: LICENSE
+- rfilename: NOTICE
+- rfilename: README.md
+- rfilename: SHA256SUMS
+- rfilename: bidirlm_omni_2.5b_q8.bidirmetal
+- rfilename: bundle_manifest.json
+- rfilename: config.json
+- rfilename: config_sentence_transformers.json
+- rfilename: modules.json
+- rfilename: preprocessor_config.json
+- rfilename: processor_config.json
+- rfilename: receipts/bench_metal.json
+- rfilename: receipts/gate_m0_q8.json
+- rfilename: receipts/gate_metal_all.json
+- rfilename: receipts/gate_metal_audio_g2.json
+- rfilename: receipts/gate_metal_video.json
+- rfilename: receipts/gate_metal_vision_g1.json
+- rfilename: sentence_bert_config.json
+- rfilename: tokenizer/added_tokens.json
+- rfilename: tokenizer/chat_template.jinja
+- rfilename: tokenizer/merges.txt
+- rfilename: tokenizer/special_tokens_map.json
+- rfilename: tokenizer/tokenizer.json
+- rfilename: tokenizer/tokenizer_config.json
+- rfilename: tokenizer/vocab.json
+- rfilename: video_preprocessor_config.json
+spaces: []
+createdAt: '2026-12-05T05:34:42.000Z'
+usedStorage: 2578130555
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson:
+  model_type: bidirlm_omni
+  transformers_version: 5.5.0
+  auto_map:
+    AutoConfig: configuration_bidirlm_omni.BidirLMOmniConfig
+    AutoModel: modeling_bidirlm_omni.BidirLMOmniModel
+    AutoModelForMaskedLM: modeling_bidirlm_omni.BidirLMOmniForMaskedLM
+    AutoModelForSequenceClassification: modeling_bidirlm_omni.BidirLMOmniForSequenceClassification
+    AutoModelForTokenClassification: modeling_bidirlm_omni.BidirLMOmniForTokenClassification
+  trust_remote_code: true
+  freeze_audio: true
+  freeze_visual: true
+  max_image_size: null
+  max_sequence_length: 1024
+  rope_scaling:
+    rope_type: default
+    rope_theta: 5000000.0
+    mrope_section:
+    - 24
+    - 20
+    - 20
+  audio_config:
+    model_type: bidirlm_omni_audio
+    num_mel_bins: 128
+    encoder_layers: 24
+    encoder_attention_heads: 16
+    encoder_ffn_dim: 4096
+    d_model: 1024
+    downsample_hidden_size: 480
+    output_dim: 2048
+    max_source_positions: 1500
+    n_window: 100
+    n_window_infer: 400
+    conv_chunksize: 500
+  vision_config:
+    model_type: bidirlm_omni_vision
+    depth: 24
+    hidden_size: 1024
+    intermediate_size: 4096
+    num_heads: 16
+    in_channels: 3
+    patch_size: 16
+    spatial_merge_size: 2
+    temporal_patch_size: 2
+    out_hidden_size: 2048
+    num_position_embeddings: 2304
+    deepstack_visual_indexes:
+    - 8
+    - 16
+    - 24
+  text_config:
+    model_type: bidirlm_omni_text
+    vocab_size: 151936
+    hidden_size: 2048
+    intermediate_size: 6144
+    num_hidden_layers: 28
+    num_attention_heads: 16
+    num_key_value_heads: 8
+    head_dim: 128
+    rms_norm_eps: 1.0e-06
+    rope_theta: 5000000.0
+    rope_scaling:
+      rope_type: default
+      rope_theta: 5000000.0
+      mrope_section:
+      - 24
+      - 20
+      - 20
+    tie_word_embeddings: false
+onnxFiles: {}
+safetensorsSizeMb: 0.0
+approxSizeMb: 0.0
+fetchedAt: '2026-12-05T11:43:48.000Z'

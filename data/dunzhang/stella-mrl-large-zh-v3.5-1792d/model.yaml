@@ -17,8 +17,8 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 201369
-likes: 50
+downloads: 473
+likes: 51
 modelId: dunzhang/stella-mrl-large-zh-v3.5-1792d
 author: dunzhang
 sha: 17bb1c32a93a8fc5f6fc9e91d5ea86da99983cfe
@@ -2901,31 +2901,28 @@ spaces:
 - SmileXing/leaderboard
 - maxpar1/leaderboard
 - sq66/leaderboard_legacy
-- q275343119/leaderboard
-- Chengyanci/11
 - yanciyuyu/1
+- Chengyanci/11
 - n8n-1/8
 - reader-1/1
 - lake-synctv/leaderboard
 - shiwan7788/leaderboard-uni
 - hhyz/Leaderboard
 - kiedistv/leaderboard
+- qiaosong88/leaderboard
+- ArtemBolgov/leaderboard
 - malyvena/leaderboard
 - HuggingLLM/leaderboard
 - wangsh0111/leaderboard
 - kaotd/leaderboard
-- qiaosong88/leaderboard
-- ArtemBolgov/leaderboard
 createdAt: '2024-02-27T09:48:21.000Z'
-inference: warm
+safetensors:
+  parameters:
+    F32: 325522432
+  total: 325522432
 usedStorage: 4244824368
-downloadsAllTime: 3502597
-inferenceProviderMapping:
-  hf-inference:
-    status: live
-    providerId: dunzhang/stella-mrl-large-zh-v3.5-1792d
-    task: sentence-similarity
-    isModelAuthor: false
+downloadsAllTime: 3778944
+inferenceProviderMapping: {}
 configJson:
   architectures:
   - BertModel
@@ -2957,5 +2954,5 @@ configJson:
   vocab_size: 21128
 onnxFiles: {}
 safetensorsSizeMb: 1309.5
-approxSizeMb: 0.0
-fetchedAt: '2026-06-08T00:55:47.000Z'
+approxSizeMb: 1302.1
+fetchedAt: '2026-12-05T11:43:48.000Z'

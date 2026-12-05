@@ -12,8 +12,8 @@ tags:
 - base_model:quantized:sentence-transformers/all-MiniLM-L6-v2
 - license:apache-2.0
 - region:us
-downloads: 3609317
-likes: 121
+downloads: 5364856
+likes: 168
 modelId: Xenova/all-MiniLM-L6-v2
 author: Xenova
 sha: 751bff37182d3f1213fa05d7196b954e230abad9
@@ -27,11 +27,11 @@ config:
   - BertModel
   model_type: bert
   tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
     cls_token: '[CLS]'
     mask_token: '[MASK]'
-    pad_token: '[PAD]'
-    sep_token: '[SEP]'
-    unk_token: '[UNK]'
 cardData:
   base_model: sentence-transformers/all-MiniLM-L6-v2
   library_name: transformers.js
@@ -57,29 +57,109 @@ siblings:
 - rfilename: tokenizer_config.json
 - rfilename: vocab.txt
 spaces:
+- embedl/hfviewer
 - Xenova/webgpu-embedding-benchmark
+- emanforhelp/model-pulse
 - nmarafo/local-gemma4-rag
+- masahiroid/ruri-atlas
+- hugging2021/local-gemma4-rag
+- Redhanuman/sabnock-docker-arena
+- sage-green/skincare-budget-bot
 - fantos/webgpu-embedding-benchmark
+- syntaxhacker/developer-portfolio-rag
 - allexp/webgpu-embedding-benchmark
 - oyinbo/localm
-- mihailik/localm
 - Rehyor/cvranker-pro
+- mihailik/localm
 - dilrose/medical-rag-assistant
+- pavanbadempet/movie-rec-api
 - NurseCitizenDeveloper/NurseLex-Match
-- arosselet/emotional-dna
 - acarloshenrique/alocador-eleitoral-sp2026
-- hugging2021/local-gemma4-rag
+- arosselet/emotional-dna
 - danilodevhub/turboquant-js-demo
 - emezac/spectral-pedagogical-radar
 - philipp-zettl/vecdb-wasm
 - philipp-zettl/academic-copilot
 - saibalajiomg/researchiq
 - vROMjs/vrom-hub
-- ghostofpk20/pdf-chatbot-browser
 - Bfjandak/Appy
+- burtenshaw/finepdfs-english-search
+- ghostofpk20/pdf-chatbot-browser
+- bennylam/AI-FengShui
+- arunSeervi/offline-ai-docs
+- elogmusg/periperi-ranker
+- bennylam/aiFS
+- 1234QQ/qq
+- shikaiyi/aifsds
+- iamrajveer/smart-mcq-solver
+- shreexc/KU-LLM
+- batyrxn/yc-collision
+- amin-amiri/vehicle-quality-intelligence
+- viakkala/stock-fundamental-analysis-chatbot
+- Kind07/semantic-retrieval-api
+- anmol-unitmole/03-cross-encoder-bi-encoder-ranking-system
+- TheBinOfYeah/TheCoolBins
+- amiri-amin/vehicle-quality-intelligence
+- diegoevans2-arch/AstroForge
+- harmehak0173/rag-citation-app
+- zed79/measure-before-you-migrate
+- rvigneault/Psych-association-test
+- rvigneault/jung-wat
+- rosspr/ai-policy-gap-scanner
+- Unt1l1f1nd/talk-to-a-brick-wall
+- gayathri-narayanan/jobfit-rag-static
+- Unt1l1f1nd/fouriers-fire
+- Osama-Ansar/retrieval-playground
+- creatercrew-dec/eee-interview-coach
+- yennik16/poster-mood-palette
+- aikhanjum/inference-latency-lab
+- yeeeeezus/inference
+- ishaanamahajan/paper-triage
+- edudiasg/embedding
+- DJabberwock/GMP_test1
+- senwl/sentence-comparison
+- senwl/explore-embeddings
+- sammyjoseph/vibration-monitoring-assistant
+- yuyun377/all-MiniLM-L6-v2-demo
+- tanehobb/kara-hobby-published-collection
+- karthikreddyv/changeradar
+- Malavnaik/ask-the-dsa
+- Malavnaik/skillbot-skills-explorer
+- shivampandit/sloth-inbox
+- mimixpanda/chat-with-your-pdf
+- Rashi225/dptutormit
+- iamdgarcia/silent-failure-radio
+- shivampandit/ghostlight-archive
+- Aksa1253/health-information-assistant
+- Swasthika26/health-faq-generator
+- Nelczz/ecom-support-assistant
+- ashmalsalam12/marine-conservation-assisstant
+- Madhurai15/crop-advisory
+- shivanihebbar/space
+- sumankrsh/insurance-rag-evals
+- Shoalinwu/ai-commander-brain-memory
+- smartworldglobal/smart-world-ai-engine-hub
+- eshatoor/feedback-radar
+- melbreverse/surplus-funds-chatbot
+- A7reus/grounded-rag
+- azer989/azher-digital-clone
+- mpampinos1987/rag-teaching-demo
+- Archi91/hybrid-search-rag
+- hanhaj/minilm-semantic-lab
+- poshitha007/resume-job-matcher
+- timourxyz/human-corpus
+- salman-chowdhury/evidence-lab
+- DataDrivenAlex/rag-document-qa
+- DataDrivenAlex/cv-job-matcher
+- amirzaredev/ask-about-amir
+- sumandas/ostra
+- OOJ2/tathmini-ai-activity-lab
+- ku-marvel/Rag_KU
+- asif322/RAG1
+- bob82843/adaptive-llm-routing
 createdAt: '2023-05-02T22:46:15.000Z'
 usedStorage: 366467909
-downloadsAllTime: 17621562
+downloadsAllTime: 40679125
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: sentence-transformers/all-MiniLM-L6-v2
@@ -115,4 +195,4 @@ onnxFiles:
   onnx/model_uint8.onnx: 22.8
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T03:51:12.000Z'
+fetchedAt: '2026-12-05T11:43:48.000Z'

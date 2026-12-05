@@ -20,28 +20,28 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 811679
-likes: 147
+downloads: 1762254
+likes: 152
 modelId: jhgan/ko-sroberta-multitask
 author: jhgan
-sha: 1050bd4e2ca90c0b9b62f0c1fbd83edc85ba8483
-lastModified: '2026-05-19T09:52:40.000Z'
+sha: 8fca7c9c98c26599be0e14b9916b11a756a26f19
+lastModified: '2026-06-16T00:32:36.000Z'
 gated: false
 disabled: false
-mask_token: <mask>
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
   - RobertaModel
   model_type: roberta
   tokenizer_config:
+    bos_token: '[CLS]'
+    eos_token: '[SEP]'
     unk_token: '[UNK]'
     sep_token: '[SEP]'
     pad_token: '[PAD]'
     cls_token: '[CLS]'
     mask_token: '[MASK]'
-    bos_token: '[CLS]'
-    eos_token: '[SEP]'
 cardData:
   pipeline_tag: sentence-similarity
   tags:
@@ -77,36 +77,36 @@ siblings:
 - rfilename: tokenizer_config.json
 - rfilename: vocab.txt
 spaces:
-- eduagarcia/multilingual-tokenizer-leaderboard
 - dohyune/PLOBIN
 - cocoS2/seoul-park-finder
 - minjune121/boolook_model
+- MIINGI/ieum
 - timep12345/langchain_with_websites
-- KorWoody/SentenceQA
-- danny042/kdh044
 - S2gamzaS2/chatbot
 - S2gamzaS2/chatbot_test
+- KorWoody/SentenceQA
+- danny042/kdh044
 - Kimbummoo/ChaBotRAG
 - mintaeng/fut_rag
-- EnverLee/laweyedev
 - soojeongcrystal/analysis
+- EnverLee/laweyedev
 - hewoo/hehetest
 - brignt/Chatbot
-- morethanair/khanpm
 - musesis/oasis-chatbot
+- morethanair/khanpm
 - Sodagraph/YouTube_Transcript_Extraction
 - heesuuuuuu/dream_interpreter
 - lss9566/immunochat
 - gbrabbit/lily_fast_api
 - chatbotMOAI/MOAI
 - bissal/clovax-tax-chatbot
-- lss9566/immunochat2
+- code-slicer/chatbot-MoAi
 - Yamang02/ai-portfolio-rag-demo
+- lss9566/immunochat2
 - code-slicer/chatbotMOAI
 - goseongil/momo
 - dddooo08/counseling_ai_chatbot
 - gagagagagaga93/chatbot_moai
-- code-slicer/chatbot-MoAi
 - sesacna/FUstartingbychansolwebchatbot
 - ZedwrKc/news_stance_detection
 - joyflux/YOUTUBE-influencer-match
@@ -115,15 +115,14 @@ spaces:
 - gaaahee/news-stance-detection
 - dohyune/RFx_FirstTry
 - OhChY/ccomantle
-- muyeong/119_ChatBot_v2
-- qewrufda/rule
 - duawowns/futuresystem-chatbot
-- CatoG/CG_AskPDF
+- qewrufda/rule
+- muyeong/119_ChatBot_v2
 - developerDH/fashion_rec_sys
+- CatoG/CG_AskPDF
 - kyoyejin/Marketing_Recommender
-- wiizm/soyailabs
-- Jiyounni/2025bigdata
 - JunHyeongdd/socialchatbot2
+- Jiyounni/2025bigdata
 - JunHyeongdd/AIFA-JUN
 - Heartsync/cobiz
 - embeddedgrammer/heartpin
@@ -132,30 +131,50 @@ spaces:
 - chanyoung12/scy_ReadPortfolio_agent
 - smnoh/smn-gen4
 - sungho7373/FakeAD-Detector
-- sngdmtdkw-02/llm-assistant
-- sosoeun/my-physics-bot
 - sosoeun/physics-bot
+- sosoeun/my-physics-bot
 - Rossap/physics-bot
+- sngdmtdkw-02/llm-assistant
 - Eichi2514/AscentLime-ChatBot
 - YongZa/aibot-demo
-- suwksf/emotion-analysis
 - jobaak/hoseo-voc-chatbot
+- suwksf/emotion-analysis
 - aralbad/Quiz_Frog
-- S00HYUK/ai-budget-ontology-demo
 - S00HYUK/budget-qa-demo
+- S00HYUK/ai-budget-ontology-demo
+- minjin1/mbti
 - Munsusu/modu-lightway
+- nicefree19/kcsc-mcp
+- yangzier/rag.chatbot.text
 - SMILE1205/edumap-api
 - 100Tdmals/haira-api
 - 100Tdmals/hiar-haera
-- dongle0516/mbtibooktalk
-- iamgoodkorean/vcpharma
-- nicefree19/kcsc-mcp-rest
-- minjin1/mbti
-- nicefree19/kcsc-mcp
-- midi3008/senior-reminiscence
-- yangzier/rag.chatbot.text
-- matalee/roadshow-server-v3
 - juhaha1230/AI_Menu_Search
+- juhaha1230/ai-search-menu-mcp
+- dongle0516/mbtibooktalk
+- dongyuns/reviewlens
+- iamgoodkorean/vcpharma
+- hoonywilly/baby_care
+- YOUNGSEOKKIM/review
+- hoin1218/bge-m3-merchant-region-pair-demo
+- nicefree19/kcsc-mcp-rest
+- Jeje-Jayce/thready-embedding
+- appleholics/inspection-copilot
+- ITwn/legalmate
+- cksleigen/sangsangfinder
+- youngryong/intentfinder-api
+- zhdzhd1/article-similarity
+- ajia81/supplyshield-demo
+- Polalise/ML_economics_answers
+- jinnyoh/kea-tech-gpt-rag
+- c0als/inter
+- dduchiddatchi/finance-agent-api
+- deoksuYoo/rag-chatbot
+- yejineeee/ready-q-backend
+- yangchangwoo/alphageni-chatbot
+- bogeumjari/app
+- bogeumjari/beta
+- Bbangji/bbangji-chatbot
 createdAt: '2022-03-02T23:29:05.000Z'
 safetensors:
   parameters:
@@ -164,7 +183,7 @@ safetensors:
   total: 110618626
 inference: warm
 usedStorage: 2539836168
-downloadsAllTime: 19530464
+downloadsAllTime: 27163355
 inferenceProviderMapping:
   hf-inference:
     status: live
@@ -204,4 +223,4 @@ onnxFiles:
   onnx/model_qint8_avx512_vnni.onnx: 111.3
 safetensorsSizeMb: 442.5
 approxSizeMb: 442.5
-fetchedAt: '2026-06-08T00:55:47.000Z'
+fetchedAt: '2026-12-05T11:43:48.000Z'

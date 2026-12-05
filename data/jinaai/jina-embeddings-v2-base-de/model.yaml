@@ -24,15 +24,15 @@ tags:
 - model-index
 - text-embeddings-inference
 - region:eu
-downloads: 320051
-likes: 83
+downloads: 122261
+likes: 85
 modelId: jinaai/jina-embeddings-v2-base-de
 author: jinaai
 sha: 3f9eede875721714945b6a99a3198299243cf2be
 lastModified: '2025-01-06T16:26:47.000Z'
 gated: false
 disabled: false
-mask_token: '[MASK]'
+mask_token: <mask>
 model-index:
 - name: jina-embeddings-v2-base-de
   results:
@@ -8578,43 +8578,31 @@ siblings:
 - rfilename: tokenizer_config.json
 - rfilename: vocab.json
 spaces:
-- mteb/leaderboard_legacy
-- eduagarcia/multilingual-tokenizer-leaderboard
-- SmileXing/leaderboard
 - Steven10429/apply_lora_and_quantize
 - AFischer1985/Frag-dein-PDF
 - MetAInoia/metainoia
-- pngwn/df_scroll_bug_fix-two
+- kazutab/mindmap-studio
 - AFischer1985/BERUFENET.AI
-- pngwn/df_scroll_bug_fix
 - pngwn/df_scroll_bug_repo
+- pngwn/df_scroll_bug_fix
+- pngwn/df_scroll_bug_fix-two
 - Kadi-IAM/KadiChat
-- DanofficeIT/privatellm
 - Arrcttacsrks/Chat_X
+- DanofficeIT/privatellm
 - Mat17892/iris
-- abidlabs/df_scroll_bug_fix
 - YZ-TAN/flask-llama
 - KBaba7/llama.cpp
+- abidlabs/df_scroll_bug_fix
 - Libidrave/LLM-RAG
-- sq66/leaderboard_legacy
-- q275343119/leaderboard
-- Chengyanci/11
-- yanciyuyu/1
-- n8n-1/8
-- reader-1/1
-- lake-synctv/leaderboard
-- shiwan7788/leaderboard-uni
 - Aaron-test/doTERRA_essential_oil_recos_backend
 - YogPandya/personal-rag-backend
-- hhyz/Leaderboard
-- Jodaro/hermes3-llama-cpp
 createdAt: '2024-01-12T14:04:50.000Z'
 safetensors:
   parameters:
     F16: 160813824
   total: 160813824
 usedStorage: 1766943327
-downloadsAllTime: 5113030
+downloadsAllTime: 6105681
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: jinaai/jina-bert-implementation
@@ -8654,4 +8642,4 @@ onnxFiles:
   onnx/model_quantized.onnx: 161.6
 safetensorsSizeMb: 321.6
 approxSizeMb: 321.6
-fetchedAt: '2026-06-08T03:51:12.000Z'
+fetchedAt: '2026-12-05T11:43:48.000Z'

@@ -7,32 +7,30 @@ tags:
 - transformers
 - onnx
 - safetensors
-- new
+- gte
 - feature-extraction
 - sentence-transformers
-- gte
 - mteb
 - transformers.js
 - sentence-similarity
-- custom_code
 - en
 - dataset:allenai/c4
 - arxiv:2407.19669
 - arxiv:2308.03281
 - license:apache-2.0
 - model-index
-- text-embeddings-inference
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 1636588
-likes: 236
+downloads: 2254387
+likes: 239
 modelId: Alibaba-NLP/gte-large-en-v1.5
 author: Alibaba-NLP
-sha: 104333d6af6f97649377c2afbde10a7704870c7b
-lastModified: '2024-08-09T03:32:05.000Z'
+sha: 64398e609b86432f369a09219c102a3eaa1d3c9e
+lastModified: '2026-11-21T09:29:26.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: That is a happy person
   sentences:
@@ -3626,22 +3624,14 @@ model-index:
       verified: false
 config:
   architectures:
-  - NewModel
-  auto_map:
-    AutoConfig: Alibaba-NLP/new-impl--configuration.NewConfig
-    AutoModel: Alibaba-NLP/new-impl--modeling.NewModel
-    AutoModelForMaskedLM: Alibaba-NLP/new-impl--modeling.NewForMaskedLM
-    AutoModelForMultipleChoice: Alibaba-NLP/new-impl--modeling.NewForMultipleChoice
-    AutoModelForQuestionAnswering: Alibaba-NLP/new-impl--modeling.NewForQuestionAnswering
-    AutoModelForSequenceClassification: Alibaba-NLP/new-impl--modeling.NewForSequenceClassification
-    AutoModelForTokenClassification: Alibaba-NLP/new-impl--modeling.NewForTokenClassification
-  model_type: new
+  - GteModel
+  model_type: gte
   tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
     cls_token: '[CLS]'
     mask_token: '[MASK]'
-    pad_token: '[PAD]'
-    sep_token: '[SEP]'
-    unk_token: '[UNK]'
 cardData:
   datasets:
   - allenai/c4
@@ -7242,8 +7232,8 @@ cardData:
         verified: false
 transformersInfo:
   auto_model: AutoModel
-  custom_class: Alibaba-NLP/new-impl--modeling.NewModel
   pipeline_tag: feature-extraction
+  processor: AutoTokenizer
 siblings:
 - rfilename: .gitattributes
 - rfilename: 1_Pooling/config.json
@@ -7265,12 +7255,13 @@ siblings:
 - rfilename: vocab.txt
 spaces:
 - mteb/leaderboard_legacy
+- YuXingyao/HoLa-BRep
 - oceansweep/tldw
-- davanstrien/huggingface-datasets-search-v2
 - SmileXing/leaderboard
 - rishisim/aiotsmartlabs-assistant
 - fffffgggg54/Danbooru_0-shot_demo_vit_base_patch16_448_old
 - fffffgggg54/Danbooru_0-shot_demo_davit_tiny_old
+- latimal/foodeval-leaderboard
 - ahmedelbeshry/financial_chatbot
 - robinroy03/fury-embeddings-endpoint
 - harish3304/gemini-cook
@@ -7280,17 +7271,16 @@ spaces:
 - heymenn/bjhk
 - aipatseer/g-l-ep
 - jlau0228/flowers
+- ypesk/frugal-ai-EURECOM-Submission-2
 - tejastake/g-l-ep-2
 - ruslanmv/Milvus-Server
 - iamboolean/set50-rag
-- ypesk/frugal-ai-EURECOM-Submission-1
-- ypesk/frugal-ai-EURECOM-Submission-2
 - frugal-ai-challenge/text-ypesk2
 - divyanshujainlivein/fashionsearch
+- ypesk/frugal-ai-EURECOM-Submission-1
 - sq66/leaderboard_legacy
-- q275343119/leaderboard
-- Chengyanci/11
 - yanciyuyu/1
+- Chengyanci/11
 - n8n-1/8
 - reader-1/1
 - lake-synctv/leaderboard
@@ -7300,49 +7290,43 @@ spaces:
 - halsabbah/depscreen
 - Chiku1799/PolicyAI
 - hhyz/Leaderboard
+- nallagopu/swebok-chatbot
 createdAt: '2024-04-20T02:54:30.000Z'
 safetensors:
   parameters:
     F32: 434139136
   total: 434139136
 usedStorage: 5995218936
-downloadsAllTime: 53033804
-inferenceProviderMapping: {}
+downloadsAllTime: 62674280
+inferenceProviderMapping:
+  hf-inference:
+    status: error
+    providerId: Alibaba-NLP/gte-large-en-v1.5
+    task: sentence-similarity
+    isModelAuthor: false
 configJson:
   architectures:
-  - NewModel
+  - GteModel
   attention_probs_dropout_prob: 0.0
-  auto_map:
-    AutoConfig: Alibaba-NLP/new-impl--configuration.NewConfig
-    AutoModel: Alibaba-NLP/new-impl--modeling.NewModel
-    AutoModelForMaskedLM: Alibaba-NLP/new-impl--modeling.NewForMaskedLM
-    AutoModelForMultipleChoice: Alibaba-NLP/new-impl--modeling.NewForMultipleChoice
-    AutoModelForQuestionAnswering: Alibaba-NLP/new-impl--modeling.NewForQuestionAnswering
-    AutoModelForSequenceClassification: Alibaba-NLP/new-impl--modeling.NewForSequenceClassification
-    AutoModelForTokenClassification: Alibaba-NLP/new-impl--modeling.NewForTokenClassification
+  dtype: float32
   hidden_act: gelu
   hidden_dropout_prob: 0.1
   hidden_size: 1024
   initializer_range: 0.02
   intermediate_size: 4096
   layer_norm_eps: 1.0e-12
-  layer_norm_type: layer_norm
   max_position_embeddings: 8192
-  model_type: new
+  model_type: gte
   num_attention_heads: 16
   num_hidden_layers: 24
-  pack_qkv: true
   pad_token_id: 0
-  position_embedding_type: rope
-  rope_scaling:
-    factor: 2.0
-    type: ntk
-  rope_theta: 160000
-  torch_dtype: float32
-  transformers_version: 4.39.1
+  rope_parameters:
+    factor: 1.0218971486541166
+    rope_theta: 320000.0
+    rope_type: linear
+  tie_word_embeddings: true
+  transformers_version: 5.23.0
   type_vocab_size: 2
-  unpad_inputs: false
-  use_memory_efficient_attention: false
   vocab_size: 30528
 onnxFiles:
   onnx/model.onnx: 1745.6
@@ -7354,4 +7338,4 @@ onnxFiles:
   onnx/model_uint8.onnx: 445.8
 safetensorsSizeMb: 1736.6
 approxSizeMb: 1736.6
-fetchedAt: '2026-06-08T00:55:47.000Z'
+fetchedAt: '2026-12-05T11:43:48.000Z'

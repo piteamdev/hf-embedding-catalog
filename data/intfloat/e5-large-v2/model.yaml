@@ -21,9 +21,11 @@ tags:
 - model-index
 - text-embeddings-inference
 - endpoints_compatible
+- deploy:sagemaker
+- deploy:azure
 - region:us
-downloads: 3458184
-likes: 279
+downloads: 773889
+likes: 284
 modelId: intfloat/e5-large-v2
 author: intfloat
 sha: f169b11e22de13617baa190a028a32f3493550b6
@@ -3627,11 +3629,11 @@ config:
   - BertModel
   model_type: bert
   tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
     cls_token: '[CLS]'
     mask_token: '[MASK]'
-    pad_token: '[PAD]'
-    sep_token: '[SEP]'
-    unk_token: '[UNK]'
 cardData:
   tags:
   - mteb
@@ -7248,29 +7250,25 @@ siblings:
 - rfilename: tokenizer_config.json
 - rfilename: vocab.txt
 spaces:
-- mteb/leaderboard
-- mteb/leaderboard_legacy
+- multabench/leaderboard
 - camel-ai/Paper2Poster
+- hakari-bench/leaderboard
 - agora-protocol/agora-demo
 - Mqleet/AutoPage
 - Pixeltable/Call-Analysis-AI-Tool
-- eduagarcia/multilingual-tokenizer-leaderboard
+- Pixeltable/AI-Chatbot-With-Retrieval-Augmented-Generation
 - sambanovasystems/enterprise_knowledge_retriever
-- SmileXing/leaderboard
 - itachi-ai/Chat-Bot
 - li-qing/FIRE
-- Pixeltable/AI-Chatbot-With-Retrieval-Augmented-Generation
 - SeatechProjet/Les_Chats_De_SeaTech
-- Zeitstaub/AI-Patents_searched_by_AI
 - sciencialab/document-qa-dev
 - Pixeltable/Multi-LLM-RAG-with-Groundtruth-Comparison
-- Pixeltable/Multimodal-Powerhouse
 - amryassin/embedding-bench
+- zliang/ClimateChat
 - ClearLove443/Robby-chatbot
 - tianleliphoebe/visual-arena
-- zliang/ClimateChat
 - Ashmal/MobiLlama
-- limcheekin/e5-large-v2
+- Zeitstaub/AI-Patents_searched_by_AI
 - martinakaduc/melt
 - ai-law-society-lab/Federal_Caselaw_index
 - vidbha214/shl-assessment-recommender-shf5a7yyhkahaxdcartkya
@@ -7280,74 +7278,78 @@ spaces:
 - wangrongsheng/Paper2Poster
 - Antoni341/Asistente_SUMA
 - DJ-Goanna-Coding/citadel-agentic-swarm
-- maxpar1/leaderboard
+- kshamaasuresh/NeuroLens
+- baozit/Paper2Poster
 - darkbladecr/quesbook_search
-- HF-test-lab/bulk_embeddings
 - chansung/e5-demo
-- Lisang11/intfloat-e5-large-v2
-- Jafta/e5-large-v2
-- Slycat/Neural-Chat-Southampton
+- HF-test-lab/bulk_embeddings
 - csalabs/AI-EMBD
 - csalabs/Replicate-7b-chat-Llama-streamlit
 - Slycat/PEFT-QA-Chatbot
-- Warlord-K/AVA
 - dkdaniz/katara
+- Warlord-K/AVA
 - Manoj21k/Chatbot
-- DarForm/ProHelper
 - MindForeverVoyaging/trythis
 - Sharathhebbar24/Sentence-Similarity
 - zliang/PaperManager
+- Lisang11/intfloat-e5-large-v2
+- Slycat/Neural-Chat-Southampton
+- DarForm/ProHelper
+- zjasper666/bf16_vs_fp8
 - Bofeee5675/FIRE
 - evelyn-lo/evelyn
 - yuantao-infini-ai/demo_test
-- zjasper666/bf16_vs_fp8
 - MaksymOrlianskyi/NLP6
 - AI-trainer1/PDF_QA_Assistant1
 - iamironman4279/ai
 - iamironman4279/Chat-Bot
-- sq66/leaderboard_legacy
 - TheMihirNaik/generate-embeddings-api
 - Duradharsh09/Quantum-Nexus
 - kevin050/locali
 - White74195/AI_Agent_OWL_tester
-- scott12355/SophiaAi
-- scott12355/TestGradio
-- Gergerr/vidavox-techtest
 - ai-law-society-lab/NJ-Caselaw-Index
+- scott12355/SophiaAi
+- Gergerr/vidavox-techtest
+- scott12355/TestGradio
 - Kaushik066/Document_ChatBot
 - Jinzhi94/Joey
 - rressler/au_advisor
-- dummyUsrere/CA_EXAM_ASSISTANT
-- q275343119/leaderboard
-- dummyUsrere/ca_exam_assistant__
+- AI-trainer1/PDF_QA_Assistant
+- kimseonghyeonyeah/my-midjourney-api
 - Grilocas77/velvet-api
+- dummyUsrere/CA_EXAM_ASSISTANT
+- thiagocmach/bible-embeddings-api
+- vidbha214/shl_fastapi
+- dummyUsrere/ca_exam_assistant__
 - chaaim123/demo05-2
 - chaaim123/demo10
 - khaerulilman/flask-bot
 - khaerulilman/chatbot-model
-- AI-trainer1/PDF_QA_Assistant
-- thiagocmach/bible-embeddings-api
-- kimseonghyeonyeah/my-midjourney-api
-- vidbha214/shl_fastapi
 - muasif/PEC-AnswerHub
-- goutham2005/VaishnavAI
 - saivivek6/customer-support-hub
+- goutham2005/VaishnavAI
 - Trojan9/mlp-jailbreak-detector-text
-- iamfaham/dev-docs-rag-hf
 - bfrogs/RAG26Demo
 - GuardedExam/QGA_large
 - hugging2021/open-webui-rag-system
 - maddiaks/RAG26Demo
-- Chengyanci/11
-- yanciyuyu/1
 - AdityaSindhu/AstroMatch
 - Merlintxu/Chunkings
+- iamfaham/dev-docs-rag-hf
 - SelvaKrish/RAG
 - KrishnaVeniVankineni/Vankinenis
 - ATTENTION-01/Insurance_rag_sys
 - letshost/embedder
-- n8n-1/8
-- reader-1/1
+- kowsar89/wpotest1
+- dhindman/ltc25-vision-statement-categorizer
+- Sultan00/aerorag-f16
+- roybishal943/hackrx-api
+- Bocklitz-Lab/lit2vec-subfield-classifier-space
+- shara/XT
+- stevafernandes/personal_statement
+- ChrisSaws/mes-chatbot-rag-backend
+- pepperumo/peppegpt
+- navaneethakrishnan1234/BERT-Semantic-search-engine
 createdAt: '2023-05-19T07:23:33.000Z'
 safetensors:
   parameters:
@@ -7356,12 +7358,17 @@ safetensors:
   total: 335142400
 inference: warm
 usedStorage: 9710446875
-downloadsAllTime: 35595660
+downloadsAllTime: 46441929
 inferenceProviderMapping:
   hf-inference:
     status: live
     providerId: intfloat/e5-large-v2
     task: sentence-similarity
+    isModelAuthor: false
+  deepinfra:
+    status: live
+    providerId: intfloat/e5-large-v2
+    task: feature-extraction
     isModelAuthor: false
 configJson:
   _name_or_path: tmp/
@@ -7392,4 +7399,4 @@ onnxFiles:
   onnx/model_qint8_avx512_vnni.onnx: 337.2
 safetensorsSizeMb: 1340.6
 approxSizeMb: 1340.6
-fetchedAt: '2026-06-08T00:55:47.000Z'
+fetchedAt: '2026-12-05T11:43:48.000Z'

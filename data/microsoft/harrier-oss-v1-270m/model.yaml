@@ -108,8 +108,8 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 155929
-likes: 172
+downloads: 105133
+likes: 208
 modelId: microsoft/harrier-oss-v1-270m
 author: microsoft
 sha: 31de22b673913c7d658c0f03f792d77c2dcf8ebd
@@ -122,11 +122,11 @@ config:
   - Gemma3TextModel
   model_type: gemma3_text
   tokenizer_config:
+    use_default_system_prompt: false
     bos_token: <bos>
     eos_token: <eos>
-    pad_token: <pad>
     unk_token: <unk>
-    use_default_system_prompt: false
+    pad_token: <pad>
 cardData:
   tags:
   - mteb
@@ -245,20 +245,15 @@ siblings:
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
 spaces:
-- mteb/leaderboard
-- mteb-pt/leaderboard
+- MTEB-BR/leaderboard
+- quocbao747/embedding-model-benchmark
+- hakari-bench/leaderboard
 - amryassin/embedding-bench
 - UFOSINT/UAP-Data-Analysis-Tool
+- Nihal2000/AI-Digital-Library-Assistant-Agent
 - NotHotTryHard/rag-wiki-fact-checker
-- maxpar1/leaderboard
-- barealek/microsoft-harrier-oss-v1-270m
-- kiedistv/leaderboard
-- malyvena/leaderboard
-- HuggingLLM/leaderboard
-- wangsh0111/leaderboard
-- kaotd/leaderboard
-- qiaosong88/leaderboard
-- ArtemBolgov/leaderboard
+- shalukagimhan/syntioxcore-embed
+- hiasgnpsadgd/ENCODE
 createdAt: '2026-03-30T07:20:02.000Z'
 safetensors:
   parameters:
@@ -266,7 +261,7 @@ safetensors:
   total: 268098176
 inference: warm
 usedStorage: 569606648
-downloadsAllTime: 326183
+downloadsAllTime: 1970451
 inferenceProviderMapping:
   hf-inference:
     status: live
@@ -328,4 +323,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 536.2
 approxSizeMb: 536.2
-fetchedAt: '2026-06-08T03:51:12.000Z'
+fetchedAt: '2026-12-05T11:43:48.000Z'

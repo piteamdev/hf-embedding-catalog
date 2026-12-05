@@ -116,9 +116,10 @@ tags:
 - eval-results
 - text-embeddings-inference
 - endpoints_compatible
+- deploy:sagemaker
 - region:us
-downloads: 6191763
-likes: 361
+downloads: 4912314
+likes: 401
 modelId: intfloat/multilingual-e5-base
 author: intfloat
 sha: d128750597153bb5987e10b1c3493a34e5a4502a
@@ -8661,8 +8662,11 @@ config:
   model_type: xlm-roberta
   tokenizer_config:
     bos_token: <s>
-    cls_token: <s>
     eos_token: </s>
+    unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
     mask_token:
       __type: AddedToken
       content: <mask>
@@ -8670,9 +8674,6 @@ config:
       normalized: true
       rstrip: false
       single_word: false
-    pad_token: <pad>
-    sep_token: </s>
-    unk_token: <unk>
 cardData:
   tags:
   - mteb
@@ -17329,16 +17330,20 @@ siblings:
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
 spaces:
-- mteb/leaderboard
-- diogommrato/ia-cpi-cemc
-- mteb-pt/leaderboard
-- mteb/leaderboard_legacy
+- MTEB-BR/leaderboard
+- Dhshshd/Ninqggoai
+- embedl/hfviewer
+- VAGOsolutions/german-legal-embedding-leaderboard
+- VAGOsolutions/german-english-finance-embedding-benchmark
+- hakari-bench/leaderboard
 - antoinelouis/mtem-pruner
+- emanforhelp/model-pulse
 - hotchpotch/wikipedia-japanese-rag-qa
-- SmileXing/leaderboard
-- tomalex04/Credible
+- kaengreg/rusBEIR
 - Daksh0505/Youtube-Chatbot
+- tomalex04/Credible
 - denniscraandijk/mtem-pruner
+- sergeyzh/rusBEIR-lite
 - tecuhtli/Mori_Bot
 - amryassin/embedding-bench
 - watagassy/Duema-QA-Search
@@ -17352,83 +17357,79 @@ spaces:
 - salmajlm/battutaBot
 - LibrAI/uae-kb
 - thasvithu/uov-assistant-backend
-- Hygroskopisch/ifc-kbob-ai-matcher
 - Shreyasbob/prajna
-- H-Salah/online-efteely
+- Hygroskopisch/ifc-kbob-ai-matcher
 - AREEB-08/youtube_video_analyzer
 - Hygros-LCA/ifc-kbob-ai-matcher
-- maxpar1/leaderboard
-- mokhlisyacine/neuralx
+- OpenWeightsLab/neuralx
 - mastershlfu/embeddingvector
 - MobilisAI/mobilis-assistant
+- Lencho32/regulatordigest
 - Neshaki/ARQ-RAG-Turboquant
+- diogommrato/ia-cpi-cemc
 - Mokhiya/siyrat-rag
+- jpo89/TEJASWI.AI
+- Satyamkushwaha3232/multilingual-rag
+- abdulhakim46/smartcityconnect
+- Vanelleayonta/svia-diif-beac
+- hbauzan/llm-semantic-visualizer
+- NeoMatrixCoder/hindifinragdemo
+- ShaktiKourav/multilingual-rag-chat
+- Sathvik0101/Avyaya-voice-intelligence
+- Violet2305/Skells
+- sylviachangdou-prayer/stylematch
+- tugtekinalper/embedpick
+- CoderInfinity/Lexora
+- Denis6969/qwen-1.5b-chat
 - vasilee/intfloat-multilingual-e5-base
-- chenwl/intfloat-multilingual-e5-base
 - clarin-knext/IR-Demo
+- chenwl/intfloat-multilingual-e5-base
 - HF-test-lab/bulk_embeddings
-- faldeus0092/rg-intent-classification-demo
-- stash888/llm_test
 - csalabs/AI-EMBD
-- Ransaka/youtube-recommender
-- powerpuf-bot/dataxet-chatbot
+- stash888/llm_test
 - csalabs/Replicate-7b-chat-Llama-streamlit
+- dkdaniz/katara
+- Sharathhebbar24/Sentence-Similarity
+- faldeus0092/rg-intent-classification-demo
+- powerpuf-bot/dataxet-chatbot
+- Ransaka/youtube-recommender
 - StreamLight/cstb
-- pngwn/df_scroll_bug_fix-two
-- Pclanglais/SDN
+- powerpuf-bot/web-qa
 - pngwn/df_scroll_bug_repo
 - powerpuf-bot/wangchanberta-th-qa
 - pngwn/df_scroll_bug_fix
-- dkdaniz/katara
-- powerpuf-bot/web-qa
-- Sharathhebbar24/Sentence-Similarity
+- Pclanglais/SDN
 - segoedu/trebep
+- pngwn/df_scroll_bug_fix-two
 - qdequele/intfloat-multilingual-e5-base
 - npatashkevich/golden_retriever
 - stan-playground/golden_retriever
 - mohamedashraf11/RAG-Model
-- to-be/RAG_met_codex_over_het_welzijn_op_het_werk
 - muryshev/nn-search-transmap
 - muryshev/nn-search-full
 - abidlabs/df_scroll_bug_fix
-- sq66/leaderboard_legacy
 - YO-LOLO/ManualTest
-- CarlosRCDev/mtem-pruner-spanish
 - thesnak/arabic_rag
+- CarlosRCDev/mtem-pruner-spanish
 - javiervz/RAG-SA
 - phuc0201/gopfood-embedding
+- melk2025/Chatbot
+- Zeggai/ai_test_hf
 - Shodnotantelope2/PDF-rag-chat-bot
-- q275343119/leaderboard
 - yheye43/test-qwq
 - OmniaSh/my-streamlit-app
 - Abdallah-22/recommendation_service
-- Eng-Bassant/MummyGuide
-- melk2025/Chatbot
-- Zeggai/ai_test_hf
 - ckwin-my-007/personal-assistant-chatbot
+- Eng-Bassant/MummyGuide
 - istiak101/probahoni
 - istiak101/probahoni_plus
 - AhmedTarek1/ai
 - ZacBl/Note_Retriever
-- VaxGuide/Simple_RAG
-- melk2025/New_MoodleChatbot
 - Zeggai/AgenticRAG
+- VaxGuide/Simple_RAG
 - doropiza/rag_evaluator
+- melk2025/New_MoodleChatbot
 - Zeggai/AgenticRAG_test
-- BookingCare/mtem-pruner
-- dana5314777/embedding-server
-- Minhminh2507/japanese-e5-embedding
-- vislove/documents-qa-api
-- Vinsmock/pdf_qna
-- jaivilas/chabot
-- ColdSlim/DermalCare
-- Mohamed-84/rag-admin
-- Shinichiro-Yamamoto/yamashin-riss-blog-rag
-- Chengyanci/11
-- yanciyuyu/1
-- Gambron/smart-rag-assistant
-- kukata86/diagnoza-ai
-- n8n-1/8
 createdAt: '2023-05-19T10:26:40.000Z'
 safetensors:
   parameters:
@@ -17437,7 +17438,7 @@ safetensors:
   total: 278044162
 inference: warm
 usedStorage: 7554488969
-downloadsAllTime: 39917111
+downloadsAllTime: 79466798
 inferenceProviderMapping:
   hf-inference:
     status: live
@@ -17476,4 +17477,4 @@ onnxFiles:
   onnx/model_qint8_avx512_vnni.onnx: 278.7
 safetensorsSizeMb: 1112.2
 approxSizeMb: 1112.2
-fetchedAt: '2026-06-08T00:55:47.000Z'
+fetchedAt: '2026-12-05T11:43:48.000Z'

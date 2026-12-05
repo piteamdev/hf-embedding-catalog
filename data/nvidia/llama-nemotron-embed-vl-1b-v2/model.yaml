@@ -24,12 +24,12 @@ tags:
 - license:other
 - endpoints_compatible
 - region:us
-downloads: 145034
-likes: 83
+downloads: 11112
+likes: 107
 modelId: nvidia/llama-nemotron-embed-vl-1b-v2
 author: nvidia
-sha: 0c6f636ed4c022e427277c4c336054d6cdffaa87
-lastModified: '2026-06-02T23:53:38.000Z'
+sha: 582e3bf72aee355e3c59ed89de53543c5b0657ee
+lastModified: '2026-07-07T11:13:28.000Z'
 gated: false
 disabled: false
 model-index: null
@@ -42,6 +42,8 @@ config:
   model_type: llama_nemotron_vl
   tokenizer_config:
     bos_token: <|begin_of_text|>
+    eos_token: <|eot_id|>
+    pad_token: <|finetune_right_pad_id|>
     chat_template: "{{- bos_token }}\n{%- if custom_tools is defined %}\n    {%- set tools = custom_tools %}\n{%- endif %}\n\
       {%- if not tools_in_user_message is defined %}\n    {%- set tools_in_user_message = true %}\n{%- endif %}\n{%- if not\
       \ date_string is defined %}\n    {%- if strftime_now is defined %}\n        {%- set date_string = strftime_now(\"%d\
@@ -77,8 +79,19 @@ config:
       \ }}\n        {%- else %}\n            {{- message.content }}\n        {%- endif %}\n        {{- \"<|eot_id|>\" }}\n\
       \    {%- endif %}\n{%- endfor %}\n{%- if add_generation_prompt %}\n    {{- '<|start_header_id|>assistant<|end_header_id|>\\\
       n\\n' }}\n{%- endif %}\n"
-    eos_token: <|eot_id|>
-    pad_token: <|finetune_right_pad_id|>
+  chat_template_jinja: "{% set vars = namespace(prefix='', images=[], texts=[], payload_count=0) %}\n{%- for message in messages\
+    \ -%}\n    {%- if message['role'] == 'system' -%}\n        {%- if message['content'] is string -%}\n            {%- set\
+    \ vars.prefix = message['content'] %}\n        {%- else -%}\n            {%- for content in message['content'] -%}\n \
+    \               {%- if content['type'] == 'text' -%}\n                    {%- set vars.prefix = content['text'] %}\n \
+    \               {%- endif -%}\n            {%- endfor -%}\n        {%- endif -%}\n    {%- else -%}\n        {%- set vars.payload_count\
+    \ = vars.payload_count + 1 %}\n        {%- if message['role'] == 'query' -%}\n        {%- set vars.prefix = 'query: '\
+    \ %}\n        {%- elif message['role'] == 'document' -%}\n            {%- set vars.prefix = 'passage: ' %}\n        {%-\
+    \ endif -%}\n        {%- for content in message['content'] -%}\n            {%- if content['type'] == 'text' -%}\n   \
+    \             {%- set vars.texts = vars.texts + [content['text']] %}\n            {%- elif content['type'] == 'image'\
+    \ -%}\n                {%- set vars.images = vars.images + ['<image> '] %}\n            {%- endif -%}\n        {%- endfor\
+    \ -%}\n    {%- endif -%}\n{%- endfor -%}\n{%- if vars.payload_count != 1 -%}\n    {{ raise_exception('Llama Nemotron VL\
+    \ embedding template expects exactly one non-system message per embedding input; system messages are reserved for task\
+    \ prefixes') }}\n{%- endif -%}\n{{- bos_token }}{{ vars.prefix }}{{ (vars.images + vars.texts) | join('') }}\n"
 cardData:
   license: other
   license_name: nvidia-open-model-license
@@ -109,6 +122,7 @@ siblings:
 - rfilename: README.md
 - rfilename: THIRD_PARTY_NOTICES.md
 - rfilename: __init__.py
+- rfilename: chat_template.jinja
 - rfilename: config.json
 - rfilename: config_sentence_transformers.json
 - rfilename: configuration_llama_nemotron_vl.py
@@ -123,12 +137,15 @@ siblings:
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
 spaces:
-- mteb/leaderboard
-- Astarok/Yukina
+- build-small-hackathon/vivamais
+- build-small-hackathon/repair-guy
+- build-small-hackathon/lost-found-desk
+- nebius-build-week/britannica-across-time
 - mrdbourke/multimodal-rag-with-nemotron
-- mhndayesh/icm-memory-layer
-- maxpar1/leaderboard
+- alexbell1/hipocampo-mcp
+- felix1308/vedabase-oracle
 - TurkishCodeMan/multimodal-recipe-rag
+- Awais68/Humainoid-robotics
 - ninjals/multimodal-rag-with-nemotron
 - nothex/morpheus-rag
 - Furqan-2004/physical-ai-book-api
@@ -139,26 +156,33 @@ spaces:
 - Hassan5100/nexauralegalassistant
 - tiptoghosh/omni-chef-nexus
 - rahul7star/embedding-creator
-- kiedistv/leaderboard
-- felix1308/vedabase-oracle
+- getalvi/rubra-v3
+- Diptab11/insightdocs
 - k2p/neuro-gym-rag
+- Awais68/physical-ai-robotics
+- ong365/multimodal-rag-with-nemotron
+- airayven7/repair-guy
 - hugh007/openwolf-hermes
 - genti120604/Privacy_Policy_Compliance_Assistant
-- malyvena/leaderboard
-- mraheelanjundev/crm-intelligence
-- HuggingLLM/leaderboard
-- wangsh0111/leaderboard
-- kaotd/leaderboard
-- qiaosong88/leaderboard
-- ArtemBolgov/leaderboard
-- Diptab11/insightdocs
+- Oppabank/roglag
+- SaitejaMothukuri/hybrid-search-rag
+- SaitejaMothukuri/semantic-cache
+- Aditya83490/documind-api
+- TundeTheEngineer/ESG
+- Prakharsri648/AI-Interviewer
+- oumaimabck/multimodal-rag-with-nemotron
+- Aj230202/Lumina-Backend
+- nvdp4/structured-pdf-data
+- cian-ps/nemotron-vl-rag-pipeline-pokemon
+- devsu/multimodal-rag-nemotron
+- Wenluo/Humainoid-robotics
 createdAt: '2025-12-03T17:07:48.000Z'
 safetensors:
   parameters:
     BF16: 1678252480
   total: 1678252480
 usedStorage: 3373797485
-downloadsAllTime: 499061
+downloadsAllTime: 836366
 inferenceProviderMapping: {}
 configJson:
   _commit_hash: null
@@ -274,12 +298,10 @@ configJson:
   model_type: llama_nemotron_vl
   p_max_length: 4096
   pad2square: false
-  passage_prefix: 'passage:'
   pooling: avg
   pre_feature_reduction: false
   ps_version: v2
   q_max_length: 512
-  query_prefix: 'query:'
   select_layer: -1
   template: bidirectional-llama-retriever
   torch_dtype: bfloat16
@@ -364,4 +386,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 3356.6
 approxSizeMb: 3356.5
-fetchedAt: '2026-06-08T00:55:47.000Z'
+fetchedAt: '2026-12-05T11:43:48.000Z'

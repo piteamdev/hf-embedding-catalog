@@ -24,10 +24,11 @@ tags:
 - eval-results
 - text-embeddings-inference
 - endpoints_compatible
+- deploy:sagemaker
 - deploy:azure
 - region:us
-downloads: 15358506
-likes: 682
+downloads: 15257360
+likes: 698
 modelId: BAAI/bge-large-en-v1.5
 author: BAAI
 sha: d4aa6901d3a41ba39fb536a557fa166f842b0e09
@@ -3625,11 +3626,11 @@ config:
   - BertModel
   model_type: bert
   tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
     cls_token: '[CLS]'
     mask_token: '[MASK]'
-    pad_token: '[PAD]'
-    sep_token: '[SEP]'
-    unk_token: '[UNK]'
 cardData:
   tags:
   - sentence-transformers
@@ -7246,15 +7247,19 @@ siblings:
 - rfilename: vocab.txt
 spaces:
 - mteb/leaderboard
-- ImtiyazLentra1/VicoXOddyseus
+- Dhshshd/Ninqggoai
+- embedl/hfviewer
+- cfahlgren1/pixel-search
+- hammad986/video-qa-rag
 - mteb/arena
 - mteb/leaderboard_legacy
 - AI-ANK/RAGArch
+- eduagarcia/multilingual-tokenizer-leaderboard
+- emanforhelp/model-pulse
+- Nocigar/sillytavern
 - lightmate/llm-chatbot
 - meraGPT/meraKB
-- Nocigar/sillytavern
 - santanavagner/responsible-prompting-demo
-- eduagarcia/multilingual-tokenizer-leaderboard
 - PrabakaranC/kadhalTensor
 - codelion/safety-copilot
 - SmileXing/leaderboard
@@ -7262,11 +7267,10 @@ spaces:
 - li-qing/FIRE
 - giulio98/beyondrag
 - HiteshPranav/research-match
+- osolmaz/leaderboard
 - sairaproject/SAIRA
 - jxtan/fastapi_ai_endpoints
-- kushagrasharma-13/patent
 - mediscenario/mediscenario-streamlit-FINAL
-- Zeitstaub/AI-Patents_searched_by_AI
 - olamideba/rag-chatbot
 - jaaabir/BAAI-bge-large-en-v1.5
 - MohamedFahim/URL-To-Answer
@@ -7274,22 +7278,27 @@ spaces:
 - anaantraj/DocuFlow_V3
 - jnalv/embedding-fingerprints
 - contextpilot/paperbot
-- faris-abuali/kbdebugger-demo
 - amryassin/embedding-bench
+- ImtiyazLentra1/VicoXOddyseus
+- AgentSearch/AgentBase-Platform
+- Harshavard21/FinRAG
+- sshobhit1106/LCA-ChatBot-Streamlit
 - joshuasundance/govgis_nov2023-slim-faiss
-- tianleliphoebe/visual-arena
-- nikhilkomakula/nk-openpages-intellibot
 - JPLTedCas/chat-PDF-demo
-- ankush-003/ASMR_Query_Bot
+- tianleliphoebe/visual-arena
 - sampathlonka/veda_bot
 - Ashmal/MobiLlama
+- ankush-003/ASMR_Query_Bot
+- Zeitstaub/AI-Patents_searched_by_AI
+- nikhilkomakula/nk-openpages-intellibot
+- kushagrasharma-13/patent
 - rishisim/aiotsmartlabs-assistant
 - rk68/HyPA-RAG
 - Entz/council_1
 - malvika2003/openvino_notebooks
+- martinakaduc/melt
 - kartavya23/Documents-Summarizer
 - zeusmadeit/chat-with-your-data
-- martinakaduc/melt
 - LISA-Kadi/LISA-demo
 - CjangCjengh/Prompt-Compression-Toolbox
 - SuperDan/Feelings_to_Emoji
@@ -7298,53 +7307,45 @@ spaces:
 - shafiqul1357/ragent-chatbot
 - Kalpokoch/ChatbotDemo
 - Barghav777/KrishiSakha
-- danishmustafa86/healthtech
 - sainathsurya/LawPal
 - hetzerdj/preternatural-text-ui
 - AdityaSahrawat/resume-matcher
+- MCP-1st-Birthday/Meeting-Orbit
 - negi2725/LegalRagBackend
 - Moshark84/equator-user-guide
 - amoyakd/RAG-Based-Product-Inquiry-ChatBot
 - jnalv/semantic-explorer
 - Zachurban/Housingmind
+- Samaksh25/GST_RAG_BACKEND
 - GabeA/chatbench-leaderboard
 - BC-254/SheriaLens2
 - riteshraj31/medical-rag-chatbot
-- caisdev/esfiles
 - KoopaK/Odin
+- caisdev/esfiles
 - sapphiresmith/sec-filing-rag
+- DJ-Goanna-Coding/citadel-agentic-swarm
 - mehulbansal1207/BookGPT
 - Viske/Spjimr
-- DJ-Goanna-Coding/citadel-agentic-swarm
 - maxpar1/leaderboard
 - iam4tt4/agentic-crm-support
+- krushna101211/traffic-lawyer
+- Asmitha-28/LLM-Sentinel-Pro
+- chintu4/med-bot
+- SouravNath/vidyarag
+- zaheer140/RagAgent
+- bhumilshah/aegis-backend
 - rsrocks/healthndrug
 - vrrajaram/aegisdemofuturense
-- Diana1234/final_deploy
-- Diana1234/deploy_streamlit_app
-- chenglu/hf-blog-tags
-- AhmedMagdy7/BAAI-bge-large-en-v1.5
-- whoami02/mmt_retrieval
-- shailendrajain28/BAAI-bge-large-en-v1.5
-- spacemon/BAAI-bge-large-en-v1.5
-- sampathlonka/veda_bot_2.0
-- warnacc/SearchDemo
-- Boogie9/BAAI-bge-large-en-v1.5
-- sampathlonka/veda_bot_3.0
-- kennethli319/RAGArch
-- MatteoNewTec/RAGArch
-- JerryLiJinyi/Prompt-Compression-Toolbox
-- idea123/RAG_llama3
-- veda1997/Film_Production
-- anubhav77/maya-persistence
-- z00mP/Simple-RAG-solution
-- mayurasandakalum/palm2_doc_genie_web
-- LevGervich/rag_time
-- whoami02/MMT-logs
-- yiyii/RAG-2
-- demoPOC/SearchDemo
-- jhonparra18/ReformaPensional-LLama3-RAG
-- Manel/Stoic
+- WizardCoder2007/MANIT_Chat
+- Aaravkumar/documind
+- BaishnabBehera/ForgeRank
+- caio007/tati-ai-backend
+- Vishalpr013/hybrid-rag-backend
+- KB0012/uRAG
+- otakulula/anifinder
+- ritammondal2004/ET_hackathon_backend
+- sai-Rohan/Legora
+- lateesha-bhatia/TechDocs_Knowledge_Engine
 createdAt: '2023-09-12T05:20:08.000Z'
 safetensors:
   parameters:
@@ -7353,8 +7354,13 @@ safetensors:
   total: 335142400
 inference: warm
 usedStorage: 7033733981
-downloadsAllTime: 116652244
+downloadsAllTime: 194338059
 inferenceProviderMapping:
+  deepinfra:
+    status: live
+    providerId: BAAI/bge-large-en-v1.5
+    task: feature-extraction
+    isModelAuthor: false
   hf-inference:
     status: live
     providerId: BAAI/bge-large-en-v1.5
@@ -7392,4 +7398,4 @@ onnxFiles:
   onnx/model.onnx: 1336.9
 safetensorsSizeMb: 1340.6
 approxSizeMb: 1340.6
-fetchedAt: '2026-06-08T03:51:12.000Z'
+fetchedAt: '2026-12-05T11:43:48.000Z'

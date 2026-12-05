@@ -1,0 +1,66 @@
+_id: 6b0ff7195eac011e8eaa25e8
+id: MICC-UniFi/Horus-1024-16
+private: false
+pipeline_tag: feature-extraction
+library_name: horus
+tags:
+- horus
+- safetensors
+- mri
+- medical-imaging
+- 3d
+- foundation-model
+- feature-extraction
+- arxiv:2612.04594
+- license:cc-by-nc-sa-4.0
+- region:us
+downloads: 15
+likes: 0
+modelId: MICC-UniFi/Horus-1024-16
+author: MICC-UniFi
+sha: 87d2b88417aa3d4e0728a84ea12d9c1b791158f7
+lastModified: '2026-12-04T09:16:56.000Z'
+gated: false
+disabled: false
+model-index: null
+config: {}
+cardData:
+  license: cc-by-nc-sa-4.0
+  library_name: horus
+  pipeline_tag: feature-extraction
+  tags:
+  - mri
+  - medical-imaging
+  - 3d
+  - foundation-model
+siblings:
+- rfilename: .gitattributes
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: model.safetensors
+spaces: []
+createdAt: '2026-12-02T10:46:49.000Z'
+safetensors:
+  parameters:
+    F32: 238470080
+  total: 238470080
+usedStorage: 953915160
+downloadsAllTime: 15
+inferenceProviderMapping: {}
+configJson:
+  attn_every: 4
+  bidir: alternate
+  curves:
+  - raster
+  - morton
+  - hilbert
+  d_model: 1024
+  depth: 16
+  fg_threshold: 0.05
+  head_dim: 64
+  num_heads: 16
+  rank: 16
+onnxFiles: {}
+safetensorsSizeMb: 953.9
+approxSizeMb: 953.9
+fetchedAt: '2026-12-05T11:43:48.000Z'

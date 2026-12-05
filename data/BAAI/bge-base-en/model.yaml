@@ -18,9 +18,10 @@ tags:
 - model-index
 - text-embeddings-inference
 - endpoints_compatible
+- deploy:sagemaker
 - region:us
-downloads: 233093
-likes: 61
+downloads: 484306
+likes: 62
 modelId: BAAI/bge-base-en
 author: BAAI
 sha: b737bf5dcc6ee8bdc530531266b4804a5d77b5d8
@@ -3618,11 +3619,11 @@ config:
   - BertModel
   model_type: bert
   tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
     cls_token: '[CLS]'
     mask_token: '[MASK]'
-    pad_token: '[PAD]'
-    sep_token: '[SEP]'
-    unk_token: '[UNK]'
 cardData:
   tags:
   - mteb
@@ -7240,70 +7241,71 @@ siblings:
 - rfilename: vocab.txt
 spaces:
 - mteb/leaderboard
+- embedl/hfviewer
 - mteb/leaderboard_legacy
 - nickmuchi/Earnings-Call-Analysis-Whisperer
 - SmileXing/leaderboard
+- kizabgd123/ai-workflow-orchestrator
 - abidlabs/mteb-leaderboard
 - Aryan2704/Leet-Search
 - DevNumb/chatbot
 - AyushAnand413/corporate-rag-bot-backend
 - zakaria-ch49/Medical-Question-Answering-with-Retrieval-Augmented-Generation_RAG
 - maxpar1/leaderboard
-- aaahmet/ChatWithYoutube
-- aaahmet/Chat-With-Youtube
-- Sanchovegapunk/LegalChatbot
 - Tejasw1/votum-demo
-- EstherGupta/llama_whycantwe_interactive_full
-- delphiclinic/cdssagent
-- EstherGupta/llama_whycantwe_interactive
-- kk53/rag-lt-docs
+- mlsc-tiet/MLSCChatbot
 - momegas/pmi
-- delphiclinic/wolomankye
-- delphiclinic/cdss-app
 - Sathyapriyaa/Demo-Long
 - ubermenchh/YouTube-ChatBot
-- merasabkuch/thapargpt
-- mlsc-tiet/MLSCChatbot
+- Sanchovegapunk/LegalChatbot
+- aaahmet/Chat-With-Youtube
+- aaahmet/ChatWithYoutube
+- EstherGupta/llama_whycantwe_interactive_full
+- EstherGupta/llama_whycantwe_interactive
+- kk53/rag-lt-docs
+- delphiclinic/wolomankye
+- delphiclinic/cdss-app
+- delphiclinic/cdssagent
 - boldhasnain/RAG
+- merasabkuch/thapargpt
 - boldhasnain/my_multi_modal_app
 - Sadiaa/comsats-bot
 - 0504ankitsharma/thapargpt_openai
-- Hopsakee/fabric_to_espanso
 - LakshayTheGupta/trainModel
+- Hopsakee/fabric_to_espanso
 - sq66/leaderboard_legacy
 - roshnn24/creaTech
 - Kalyani8/Wikipedia_RAG
 - gupta-anshul/group_114_assignment_2
 - Sri-Vathumalli/pdf-qa-phi2
-- q275343119/leaderboard
-- CapProj/ats-optimizer
 - marchji2415/Resume-test
 - marchji2415/resumematcher
 - marchji2415/Resume
-- krayush9249/ScalerAssist
-- Chengyanci/11
+- CapProj/ats-optimizer
 - yanciyuyu/1
+- Chengyanci/11
+- krayush9249/ScalerAssist
 - n8n-1/8
 - reader-1/1
 - Sumukhdev/weathernow-rag-model
 - suryanshu100/Research-Paper-Reviewer
 - lake-synctv/leaderboard
-- taradutt007/HEA_Query
 - shiwan7788/leaderboard-uni
+- taradutt007/HEA_Query
 - Hafsa401/resume_enbed
 - IndraneelKumar/Search_Engine
 - saumyakanthariya/ask-my-docs-rag
 - YogPandya/personal-rag-backend
 - hhyz/Leaderboard
 - kiedistv/leaderboard
+- qiaosong88/leaderboard
 - Thisara13/setuproject
+- ArtemBolgov/leaderboard
 - malyvena/leaderboard
 - HuggingLLM/leaderboard
 - wangsh0111/leaderboard
 - kaotd/leaderboard
 - dbhatia7/AI_Powered_Semantic_Search_Engine
-- qiaosong88/leaderboard
-- ArtemBolgov/leaderboard
 createdAt: '2023-08-05T08:03:50.000Z'
 safetensors:
   parameters:
@@ -7312,7 +7314,7 @@ safetensors:
   total: 109482752
 inference: warm
 usedStorage: 1311764409
-downloadsAllTime: 5701299
+downloadsAllTime: 14513705
 inferenceProviderMapping:
   hf-inference:
     status: live
@@ -7351,4 +7353,4 @@ onnxFiles:
   onnx/model.onnx: 435.8
 safetensorsSizeMb: 438.0
 approxSizeMb: 437.9
-fetchedAt: '2026-06-08T03:51:12.000Z'
+fetchedAt: '2026-12-05T11:43:48.000Z'

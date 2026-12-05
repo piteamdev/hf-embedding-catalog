@@ -21,8 +21,8 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 266269
-likes: 40
+downloads: 411032
+likes: 44
 modelId: Snowflake/snowflake-arctic-embed-xs
 author: Snowflake
 sha: d8c86521100d3556476a063fc2342036d45c106f
@@ -3887,11 +3887,11 @@ config:
   - BertModel
   model_type: bert
   tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
     cls_token: '[CLS]'
     mask_token: '[MASK]'
-    pad_token: '[PAD]'
-    sep_token: '[SEP]'
-    unk_token: '[UNK]'
 cardData:
   pipeline_tag: sentence-similarity
   tags:
@@ -7773,33 +7773,16 @@ siblings:
 - rfilename: tokenizer_config.json
 - rfilename: vocab.txt
 spaces:
-- mteb/leaderboard
-- mteb/leaderboard_legacy
-- SmileXing/leaderboard
+- MTEB-BR/leaderboard
+- cfahlgren1/pixel-search
 - amryassin/embedding-bench
-- maxpar1/leaderboard
 - Mikeplockhart/all_the_food_public
 - Ticio/CorteConstitucional
 - Ticio/RedactorTutelas
 - pvanand/documind-api
 - pvanand/documind-api-v2
-- sq66/leaderboard_legacy
-- q275343119/leaderboard
-- Chengyanci/11
-- yanciyuyu/1
-- n8n-1/8
-- reader-1/1
 - Ticio/TicioProd
-- lake-synctv/leaderboard
-- shiwan7788/leaderboard-uni
-- hhyz/Leaderboard
-- kiedistv/leaderboard
-- malyvena/leaderboard
-- HuggingLLM/leaderboard
-- wangsh0111/leaderboard
-- kaotd/leaderboard
-- qiaosong88/leaderboard
-- ArtemBolgov/leaderboard
+- sumandas/ostra
 createdAt: '2024-04-12T13:54:17.000Z'
 safetensors:
   parameters:
@@ -7807,7 +7790,7 @@ safetensors:
   total: 22565376
 inference: warm
 usedStorage: 380363076
-downloadsAllTime: 5384502
+downloadsAllTime: 10701473
 inferenceProviderMapping:
   hf-inference:
     status: live
@@ -7848,4 +7831,4 @@ onnxFiles:
   onnx/model_uint8.onnx: 23.0
 safetensorsSizeMb: 90.3
 approxSizeMb: 90.3
-fetchedAt: '2026-06-08T00:55:47.000Z'
+fetchedAt: '2026-12-05T11:43:48.000Z'

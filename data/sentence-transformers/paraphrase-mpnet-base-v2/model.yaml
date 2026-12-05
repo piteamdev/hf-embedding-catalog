@@ -20,14 +20,15 @@ tags:
 - license:apache-2.0
 - endpoints_compatible
 - region:us
-downloads: 1549702
-likes: 49
+downloads: 2062460
+likes: 51
 modelId: sentence-transformers/paraphrase-mpnet-base-v2
 author: sentence-transformers
 sha: 6cc9279c672dc57f94445ef259b28a1b736fec8f
 lastModified: '2025-08-19T10:24:29.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 widgetData:
 - source_sentence: That is a happy person
   sentences:
@@ -41,54 +42,54 @@ config:
   model_type: mpnet
   tokenizer_config:
     bos_token:
-      content: <s>
-      single_word: false
-      lstrip: false
-      rstrip: false
-      normalized: true
       __type: AddedToken
+      content: <s>
+      lstrip: false
+      normalized: true
+      rstrip: false
+      single_word: false
     eos_token:
+      __type: AddedToken
       content: </s>
-      single_word: false
       lstrip: false
-      rstrip: false
       normalized: true
-      __type: AddedToken
-    sep_token:
-      content: </s>
+      rstrip: false
       single_word: false
-      lstrip: false
-      rstrip: false
-      normalized: true
-      __type: AddedToken
-    cls_token:
-      content: <s>
-      single_word: false
-      lstrip: false
-      rstrip: false
-      normalized: true
-      __type: AddedToken
     unk_token:
+      __type: AddedToken
       content: '[UNK]'
-      single_word: false
       lstrip: false
-      rstrip: false
       normalized: true
+      rstrip: false
+      single_word: false
+    sep_token:
       __type: AddedToken
+      content: </s>
+      lstrip: false
+      normalized: true
+      rstrip: false
+      single_word: false
     pad_token:
+      __type: AddedToken
       content: <pad>
-      single_word: false
       lstrip: false
-      rstrip: false
       normalized: true
-      __type: AddedToken
-    mask_token:
-      content: <mask>
+      rstrip: false
       single_word: false
-      lstrip: true
-      rstrip: false
-      normalized: true
+    cls_token:
       __type: AddedToken
+      content: <s>
+      lstrip: false
+      normalized: true
+      rstrip: false
+      single_word: false
+    mask_token:
+      __type: AddedToken
+      content: <mask>
+      lstrip: true
+      normalized: true
+      rstrip: false
+      single_word: false
 cardData:
   license: apache-2.0
   library_name: sentence-transformers
@@ -132,26 +133,26 @@ siblings:
 - rfilename: tokenizer_config.json
 - rfilename: vocab.txt
 spaces:
+- X-iZhang/RadEval
 - Gradio-Blocks/pubmed-abstract-retriever
 - pritamdeka/health-article-keyphrase-generator
 - pritamdeka/pubmed-abstract-retriever
-- X-iZhang/RadEval
 - Tarka-AIR/Tarka-Embedding
 - amryassin/embedding-bench
 - AKKI-AFK/DeepShelf
-- CabraVC/holiday_testing
 - lrtherond/franc-v0.9
+- CabraVC/holiday_testing
 - codeblacks/embedding
 - Nawal20/Essay
 - Ayesha931/PM-LLMAssistant
 - mehmetkeskinoglu/paraphrase-mpnet-base-v2
-- omar12033/paraphrase
 - llullmariasol/Final_Assignment_Template
+- omar12033/paraphrase
 - YaminiVJ/AI_Resume-Reviewer
 - SCBconsulting/synclm-demo
 - l00603072/text-similarity-demo
-- Amii2410/Duplicate_API
 - DelaliScratchwerk/TextPeriod_Summarization
+- Amii2410/Duplicate_API
 - MathieuGAL/NOVA_API
 - Optitransfer/crdt-merge-federation
 - Optitransfer/convergence-lab
@@ -164,7 +165,7 @@ safetensors:
   total: 109486978
 inference: warm
 usedStorage: 4478901325
-downloadsAllTime: 42805885
+downloadsAllTime: 53884874
 inferenceProviderMapping:
   hf-inference:
     status: live
@@ -204,4 +205,4 @@ onnxFiles:
   onnx/model_quint8_avx2.onnx: 110.2
 safetensorsSizeMb: 438.0
 approxSizeMb: 437.9
-fetchedAt: '2026-06-08T00:55:47.000Z'
+fetchedAt: '2026-12-05T11:43:48.000Z'

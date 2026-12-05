@@ -117,10 +117,11 @@ tags:
 - eval-results
 - text-embeddings-inference
 - endpoints_compatible
+- deploy:sagemaker
 - deploy:azure
 - region:us
-downloads: 7550571
-likes: 1200
+downloads: 7865958
+likes: 1266
 modelId: intfloat/multilingual-e5-large
 author: intfloat
 sha: 3d7cfbdacd47fdda877c5cd8a79fbcc4f2a574f3
@@ -7475,8 +7476,11 @@ config:
   model_type: xlm-roberta
   tokenizer_config:
     bos_token: <s>
-    cls_token: <s>
     eos_token: </s>
+    unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
     mask_token:
       __type: AddedToken
       content: <mask>
@@ -7484,9 +7488,6 @@ config:
       normalized: true
       rstrip: false
       single_word: false
-    pad_token: <pad>
-    sep_token: </s>
-    unk_token: <unk>
 cardData:
   tags:
   - mteb
@@ -14977,43 +14978,49 @@ siblings:
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
 spaces:
-- mteb/leaderboard
-- mami-ytu1/ytu-mevzuat-asistani
-- Prometheus-org/prometheus-demo
-- mteb-pt/leaderboard
-- mteb/leaderboard_legacy
+- MTEB-BR/leaderboard
+- Dhshshd/Ninqggoai
+- embedl/hfviewer
+- uv-scripts/run-on-jobs
+- moaaddaoudi/judiciaire-model
+- quocbao747/embedding-model-benchmark
 - nt3awnou/Nt3awnou-rescue-map
+- hakari-bench/leaderboard
 - antoinelouis/mtem-pruner
+- emanforhelp/model-pulse
 - HFforLegal/laws-retrieval
 - furusu/tag_search
 - hotchpotch/wikipedia-japanese-rag-qa
+- kaengreg/rusBEIR
 - santanavagner/responsible-prompting-demo
 - YousifCreates/study-sathi
 - jingwora/language-sentence-similarity
-- valeriylo/sample_rag
-- SmileXing/leaderboard
 - hesha/text-embeddings-transformers
+- valeriylo/sample_rag
 - sivan22/Halacha-semantic-search
 - denniscraandijk/mtem-pruner
 - iamseyhmus7/turkish-news-rag-chat
+- sergeyzh/rusBEIR-lite
 - terapyon/gh-issue-search
 - conradmarquesperes/research_agents
 - roberthsu2003/Tasla_modle3_manual
 - iamseyhmus7/Turkish-LLM-RAG-Chatbot
 - ipepe/nomic-embeddings
-- Luigi/tiny-scribe
+- Sahilalaknur/smartdocs-ui
 - amryassin/embedding-bench
 - YousifCreates/paktax-ai
+- Prometheus-org/prometheus-demo
 - kaxap/wiki-multilingual-e5-large
-- tgi/text-embeddings-transformers
-- kaisugi/NLP2024_title_search
 - mies8888/intfloat-multilingual-e5-large
+- tgi/text-embeddings-transformers
 - abidlabs/mteb-leaderboard
 - shimizukawa/python-no-senpai
+- kaisugi/NLP2024_title_search
 - sivan22/Mishna-brura-semantic-search
 - LISA-Kadi/LISA-demo
 - cdxxi/find_my_book_pr
 - Rulga/status-law-gbot
+- inria-chile/llaca-datathon
 - Maria15/tourist_rag
 - hadheedo/apif
 - koziymaxim/portfolio-qna-bot
@@ -15021,62 +15028,56 @@ spaces:
 - Jameslxz11/HEX
 - LibrAI/uae-kb
 - sarpbilgic/emu-rag
+- MikolajPietron/lexsearch-api
 - Panuwich/AI-Powered-Newspaper-Demo
 - Mohan1494/tirumantiram-backend
 - AKASH-S/bit-rag-chatbot
-- Vipooshanb/Mozhii-RAG
-- botconming/hcmut-rag-chatbot
-- Hygroskopisch/ifc-kbob-ai-matcher
+- Eddie911/BM25
 - Shuo22/JurisLens
 - Shreyasbob/prajna
 - Noureen-Elshenawi/egypt-news-graphrag
+- Vipooshanb/Mozhii-RAG
 - ssj122/MAX
+- botconming/hcmut-rag-chatbot
+- Hygroskopisch/ifc-kbob-ai-matcher
 - Mozhii/mozhii-rag
-- Sahilalaknur/smartdocs-ui
+- douaaelagrari/hr-chatbot-api
 - Hygros-LCA/ifc-kbob-ai-matcher
-- maxpar1/leaderboard
-- abdallah110/htf
-- guto-farias/chatbot-ifc-videira
-- osaa9/mujassad
+- mami-ytu1/ytu-mevzuat-asistani
+- yusufads/Yusuf-AI-Assistant-Final
 - noormrc123/fiqah-qa
+- abdallah110/htf
 - chetangiri1997/NyayaRAG
+- umarmanggar/qa-rs-sehat-selalu
+- bhumilshah/aegis-backend
+- latimal/foodeval-leaderboard
+- osaa9/mujassad
+- guto-farias/chatbot-ifc-videira
+- OmarFadlallah/Scientific-Operating-System
+- HemanM/EvoTransformerV11
+- NajdNagati/truthnovel-search
+- hbauzan/llm-semantic-visualizer
+- HateezAbullah/dawn-news-rag-chatbot
+- AtechGPT/Atech_GPT
+- cawacci/chatwithdocuments2
 - HF-test-lab/bulk_embeddings
 - terapyon/nvdajp-book-qa
+- csalabs/AI-EMBD
 - kaxap/r-jokes-multilingual-e5-large
-- AtechGPT/Atech_GPT
-- prlabs2023/text-embeding-2-a
-- rishi1985/text-embeding-3-a
-- rishi1985/text-embeding-4-a
-- rishi1985/text-embeding-5-a
-- rishi1985/text-embeding-6-a
+- Chakradhar/intfloat-multilingual-e5-large
+- csalabs/Replicate-7b-chat-Llama-streamlit
+- muryshev/e5-sentence-similarity
+- dkdaniz/katara
 - rishi1985/text-embeding-7-a
-- rishi1985/text-embeding-8-a
 - rishi1985/text-embeding-9-a
+- rishi1985/text-embeding-6-a
 - rishi1985/text-embeding-10-a
 - rishi1985/text-embeding-11-a
+- rishi1985/text-embeding-8-a
+- rishi1985/text-embeding-3-a
 - rishi1985/text-embeding-12-a
-- rishi1985/text-embeding-13-a
-- rishi1985/text-embeding-14-a
-- rishi1985/text-embeding-15-a
-- rishi1985/text-embeding-16-a
-- rishi1985/text-embeding-17-a
-- prlabs2023/text-embeding-18-a
-- prlabs2023/text-embeding-19-a
-- jakubz86/intfloat-multilingual-e5-large
-- cawacci/chatwithdocuments
-- salgadev/docverifyrag
-- shalevs1/ekklesia_model
-- cawacci/chatwithdocuments2
-- Chakradhar/intfloat-multilingual-e5-large
-- abdulqadeer55/DocVerifyRAG
-- nakamura196/jp-cos
-- csalabs/AI-EMBD
-- nguyen1207/irrelevant-reviews-detection
-- csalabs/Replicate-7b-chat-Llama-streamlit
-- pngwn/df_scroll_bug_fix-two
-- joaopaulopresa/workshop_llm_ufg_chatbot
-- muryshev/e5-sentence-similarity
-- Darka001/law_bot
+- prlabs2023/text-embeding-2-a
+- rishi1985/text-embeding-4-a
 createdAt: '2023-06-30T07:38:19.000Z'
 safetensors:
   parameters:
@@ -15085,8 +15086,13 @@ safetensors:
   total: 559890946
 inference: warm
 usedStorage: 10114130126
-downloadsAllTime: 77249342
+downloadsAllTime: 128289350
 inferenceProviderMapping:
+  deepinfra:
+    status: live
+    providerId: intfloat/multilingual-e5-large
+    task: feature-extraction
+    isModelAuthor: false
   hf-inference:
     status: live
     providerId: intfloat/multilingual-e5-large
@@ -15124,4 +15130,4 @@ onnxFiles:
   onnx/model_qint8_avx512_vnni.onnx: 561.8
 safetensorsSizeMb: 2239.6
 approxSizeMb: 2239.6
-fetchedAt: '2026-06-08T03:51:12.000Z'
+fetchedAt: '2026-12-05T11:43:48.000Z'

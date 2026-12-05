@@ -1,0 +1,134 @@
+_id: 6b12dc9a0b5ec7ddbda2b7fb
+id: kjarni-ai/multilingual-e5-small
+private: false
+pipeline_tag: sentence-similarity
+library_name: kjarni
+tags:
+- kjarni
+- safetensors
+- bert
+- embeddings
+- sentence-similarity
+- semantic-search
+- offline
+- base_model:intfloat/multilingual-e5-small
+- base_model:finetune:intfloat/multilingual-e5-small
+- license:mit
+- eval-results
+- region:us
+downloads: 17
+likes: 0
+modelId: kjarni-ai/multilingual-e5-small
+author: kjarni-ai
+sha: 688c657f211ca9e6142c22699d9fb6ec4b952645
+lastModified: '2026-12-04T15:31:34.000Z'
+gated: false
+disabled: false
+mask_token: <mask>
+widgetData:
+- source_sentence: That is a happy person
+  sentences:
+  - That is a happy dog
+  - That is a very happy person
+  - Today is a sunny day
+model-index: null
+config:
+  architectures:
+  - BertModel
+  model_type: bert
+  tokenizer_config:
+    bos_token: <s>
+    eos_token: </s>
+    unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
+    mask_token:
+      __type: AddedToken
+      content: <mask>
+      lstrip: true
+      normalized: true
+      rstrip: false
+      single_word: false
+cardData:
+  license: mit
+  library_name: kjarni
+  pipeline_tag: sentence-similarity
+  base_model: intfloat/multilingual-e5-small
+  tags:
+  - embeddings
+  - sentence-similarity
+  - semantic-search
+  - offline
+  - safetensors
+siblings:
+- rfilename: .eval_results/ArguAna.yaml
+- rfilename: .eval_results/BrightAopsRetrieval.yaml
+- rfilename: .eval_results/BrightBiologyLongRetrieval.yaml
+- rfilename: .eval_results/BrightBiologyRetrieval.yaml
+- rfilename: .eval_results/BrightEarthScienceLongRetrieval.yaml
+- rfilename: .eval_results/BrightEarthScienceRetrieval.yaml
+- rfilename: .eval_results/BrightEconomicsLongRetrieval.yaml
+- rfilename: .eval_results/BrightEconomicsRetrieval.yaml
+- rfilename: .eval_results/BrightLeetcodeRetrieval.yaml
+- rfilename: .eval_results/BrightPonyLongRetrieval.yaml
+- rfilename: .eval_results/BrightPonyRetrieval.yaml
+- rfilename: .eval_results/BrightPsychologyLongRetrieval.yaml
+- rfilename: .eval_results/BrightPsychologyRetrieval.yaml
+- rfilename: .eval_results/BrightRoboticsLongRetrieval.yaml
+- rfilename: .eval_results/BrightRoboticsRetrieval.yaml
+- rfilename: .eval_results/BrightStackoverflowLongRetrieval.yaml
+- rfilename: .eval_results/BrightStackoverflowRetrieval.yaml
+- rfilename: .eval_results/BrightSustainableLivingLongRetrieval.yaml
+- rfilename: .eval_results/BrightSustainableLivingRetrieval.yaml
+- rfilename: .eval_results/BrightTheoremQAQuestionsRetrieval.yaml
+- rfilename: .eval_results/BrightTheoremQATheoremsRetrieval.yaml
+- rfilename: .gitattributes
+- rfilename: 1_Pooling/config.json
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: model.safetensors
+- rfilename: modules.json
+- rfilename: sentence_bert_config.json
+- rfilename: sentencepiece.bpe.model
+- rfilename: special_tokens_map.json
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+spaces: []
+createdAt: '2026-12-04T15:30:34.000Z'
+safetensors:
+  parameters:
+    I64: 512
+    F32: 117653760
+  total: 117654272
+usedStorage: 492793381
+downloadsAllTime: 17
+inferenceProviderMapping: {}
+configJson:
+  _name_or_path: tmp/
+  architectures:
+  - BertModel
+  attention_probs_dropout_prob: 0.1
+  classifier_dropout: null
+  hidden_act: gelu
+  hidden_dropout_prob: 0.1
+  hidden_size: 384
+  initializer_range: 0.02
+  intermediate_size: 1536
+  layer_norm_eps: 1.0e-12
+  max_position_embeddings: 512
+  model_type: bert
+  num_attention_heads: 12
+  num_hidden_layers: 12
+  pad_token_id: 0
+  position_embedding_type: absolute
+  tokenizer_class: XLMRobertaTokenizer
+  torch_dtype: float32
+  transformers_version: 4.29.0
+  type_vocab_size: 2
+  use_cache: true
+  vocab_size: 250037
+onnxFiles: {}
+safetensorsSizeMb: 470.6
+approxSizeMb: 470.6
+fetchedAt: '2026-12-05T11:43:48.000Z'

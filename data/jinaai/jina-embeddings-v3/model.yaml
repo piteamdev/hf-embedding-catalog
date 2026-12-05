@@ -112,14 +112,15 @@ tags:
 - model-index
 - eval-results
 - region:eu
-downloads: 3829762
-likes: 1144
+downloads: 996245
+likes: 1168
 modelId: jinaai/jina-embeddings-v3
 author: jinaai
 sha: ab036b023d30b4d1138c4c3bfa9f0c445ab455d6
 lastModified: '2026-04-08T14:04:08.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index:
 - name: jina-embeddings-v3
   results:
@@ -36202,12 +36203,12 @@ config:
     AutoModelForPreTraining: jinaai/xlm-roberta-flash-implementation--modeling_xlm_roberta.XLMRobertaForPreTraining
   tokenizer_config:
     bos_token: <s>
-    cls_token: <s>
     eos_token: </s>
-    mask_token: <mask>
-    pad_token: <pad>
-    sep_token: </s>
     unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
+    mask_token: <mask>
 cardData:
   license: cc-by-nc-4.0
   tags:
@@ -72404,80 +72405,80 @@ siblings:
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
 spaces:
-- mteb/leaderboard
+- MTEB-BR/leaderboard
+- embedl/hfviewer
+- quocbao747/embedding-model-benchmark
 - oceansweep/tldw
+- hakari-bench/leaderboard
 - antoinelouis/mtem-pruner
+- emanforhelp/model-pulse
 - lihuigu/SciPIP
-- eduagarcia/multilingual-tokenizer-leaderboard
 - DexterSptizu/jina-embeddings-v3
 - LINYINGHAO/jina-embeddings-v3
 - denniscraandijk/mtem-pruner
 - Tonic/YiJina
-- Alibrown/jina-embeddings-v3
 - Nekoko/NekoAI-Lab
 - dashakoryakovskaya/Bilingual_Text-based_Emotion_Recognition
-- hakari-bench/leaderboard
 - MefhigosetH/Nuevo-Regimen-Academico
 - NEXAS/docling_rag
-- maxpar1/leaderboard
 - arjun10g/zeroshotGPU
 - jimstechai/jimsai-embedding-service
-- prestiva/vibbabackend
+- NajdNagati/truthnovel-search
+- hbauzan/llm-semantic-visualizer
+- Sathvik0101/Avyaya-voice-intelligence
 - Ethanmaht/jina-embeddings-v3
 - sanbo1200/jina-embeddings-v3
 - Soham50403/file-reader-rag-assistant
-- sksameermujahid/testingllmmodel
-- sksameermujahid/newllmmodel
 - sksameermujahid/testingnewcode
 - CarlosRCDev/mtem-pruner-spanish
+- sksameermujahid/testingllmmodel
+- sksameermujahid/newllmmodel
 - reinashi/JobMatch360
 - NekoFengFeng/NekoStickers
-- mariiosrg/chat-bot-final
-- sksameermujahid/propertyai
 - sksameermujahid/testpropertyai
 - jorcagra/spanish-embeddings-api
 - BookingCare/mtem-pruner
+- sksameermujahid/propertyai
+- mariiosrg/chat-bot-final
 - mariiosrg/chatbot_hukum_pidana_indonesia
 - ymali/bipolar
 - NLPGenius/LawChatbot
 - malexandersalazar/citadel_of_adun
-- Rauhan/vibbabackendsample
 - mudaza/dyagnosa-chatbot
 - cwinkler/bgh_jina
 - Vadymyseo/passage-relevance
-- jsss12322/jinav3
 - mycompanyajt/inference
 - fthoma/bgh_jina
 - wenlianghuang/deep_agentic_ai_tool
-- Baktabek/jina-embeddings-v3-api
 - wenlianghuang/Deep-Agent-Tool
 - Abrar-Ahmad/InfoJury
+- Baktabek/jina-embeddings-v3-api
 - lainlives/mtem
 - sameer-mujahid/ai-interviewer
 - blazingbunny/jina-embeddings-mcp
 - Gr33nT3a/thema-rag-assistant
 - arpitasp05/AI-DOC-SYSTEM
-- Mazenbs/emmdtageedx1
-- kiedistv/leaderboard
-- malyvena/leaderboard
-- HuggingLLM/leaderboard
-- wangsh0111/leaderboard
-- kaotd/leaderboard
-- qiaosong88/leaderboard
+- MissawB/animetix-brain
 - Mazenbs/tageedemmd
 - dashakoryakovskaya/SSCD
-- ArtemBolgov/leaderboard
-- pritamdeka/belfastbuild-backend
-- heisenbergblue/dbwhisper
 - Sreevarshinii/semiconductor-sec-insights
+- pritamdeka/belfastbuild-backend
 - mikhailj/Semiconductor_Trends_Intelligence_Dashboard
+- heisenbergblue/dbwhisper
+- wram1708/ml-unified
+- tools-ltlc/casemantic
+- Behrang987/gradio-project-deployment
+- Behrang987/Report-Genius
+- Sreevarshinii/Recipe_RAG
+- Behrang987/myreport-space
+- SupantBT/Beltbot
 createdAt: '2024-09-05T11:56:46.000Z'
 safetensors:
   parameters:
     BF16: 572310396
   total: 572310396
 usedStorage: 9214444714
-downloadsAllTime: 71093914
+downloadsAllTime: 84608169
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: jinaai/jina-embeddings-v3
@@ -72543,4 +72544,4 @@ onnxFiles:
   onnx/model_fp16.onnx: 1147.2
 safetensorsSizeMb: 1144.7
 approxSizeMb: 1144.6
-fetchedAt: '2026-06-08T03:51:12.000Z'
+fetchedAt: '2026-12-05T11:43:48.000Z'

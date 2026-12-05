@@ -18,8 +18,8 @@ tags:
 - license:apache-2.0
 - endpoints_compatible
 - region:us
-downloads: 2681515
-likes: 275
+downloads: 1409717
+likes: 348
 modelId: Qwen/Qwen3-Embedding-4B
 author: Qwen
 sha: 5cf2132abc99cad020ac570b19d031efec650f2b
@@ -33,6 +33,9 @@ config:
   model_type: qwen3
   tokenizer_config:
     bos_token: null
+    eos_token: <|im_end|>
+    unk_token: null
+    pad_token: <|endoftext|>
     chat_template: "{%- if tools %}\n    {{- '<|im_start|>system\\n' }}\n    {%- if messages[0]['role'] == 'system' %}\n \
       \       {{- messages[0]['content'] }}\n    {%- else %}\n        {{- 'You are a helpful assistant.' }}\n    {%- endif\
       \ %}\n    {{- \"\\n\\n# Tools\\n\\nYou may call one or more functions to assist with the user query.\\n\\nYou are provided\
@@ -55,9 +58,6 @@ config:
       n' }}\n        {{- message.content }}\n        {{- '\\n</tool_response>' }}\n        {%- if loop.last or (messages[loop.index0\
       \ + 1].role != \"tool\") %}\n            {{- '<|im_end|>\\n' }}\n        {%- endif %}\n    {%- endif %}\n{%- endfor\
       \ %}\n{%- if add_generation_prompt %}\n    {{- '<|im_start|>assistant\\n' }}\n{%- endif %}\n"
-    eos_token: <|im_end|>
-    pad_token: <|endoftext|>
-    unk_token: null
 cardData:
   license: apache-2.0
   base_model:
@@ -88,40 +88,55 @@ siblings:
 - rfilename: tokenizer_config.json
 - rfilename: vocab.json
 spaces:
-- mteb/leaderboard
-- mteb-pt/leaderboard
+- MTEB-BR/leaderboard
+- embedl/hfviewer
+- quocbao747/embedding-model-benchmark
+- hakari-bench/leaderboard
 - ipepe/nomic-embeddings
 - fx-tourist/qwen3-embedding-4b
 - Abdulatif-ai/1-openai-help-docs-ai-agent
-- maxpar1/leaderboard
 - VincentGOURBIN/swift-mlx-qwen3-chatbot
-- lake-synctv/leaderboard
 - l00603072/Qwen-Qwen3-Embedding-8B
 - samsaara/hyde_rag
-- raghss123123/qwen3-embeddings
+- cimejia/SoilsEcAssistant
 - mahendraVarmaGokaraju/qwen3-embeddings
+- raghss123123/qwen3-embeddings
 - Lumokinesis/embeddings-as-cognition-umap
-- TiniThingsInc/ffembeds
-- qingxuanlin/qwen3-embeddings
+- romybeaute/MOSAICapp
 - jadenhochh/Qwen3-Embedding-4B
 - leezhuuu/comsol-rag-expert-agent
 - 1bincooo/embed
 - larped/Qwen3-Embedding-0.6B-Demo
-- kiedistv/leaderboard
-- malyvena/leaderboard
-- HuggingLLM/leaderboard
-- wangsh0111/leaderboard
-- kaotd/leaderboard
-- qiaosong88/leaderboard
-- ArtemBolgov/leaderboard
+- archivartaunik/NotebookLM
+- pranaysuyash/shopstack
+- miwytt/ctfalign
+- akhsaul/qwen3-embed-api
+- Mawube/paper-scout
+- babamov/ragnarok
+- zed79/measure-before-you-migrate-xl
+- yashvasudeva/Adaptive_Rag
+- xtimv/dpp-lm-sampler
+- tawratnibir/gemsp-story-point-estimator
+- binzhango/neurips-2026-bayesrag-reproduction
 createdAt: '2025-06-03T14:31:33.000Z'
 safetensors:
   parameters:
     BF16: 4021774336
   total: 4021774336
+inference: warm
 usedStorage: 36248505432
-downloadsAllTime: 10499420
-inferenceProviderMapping: {}
+downloadsAllTime: 25728381
+inferenceProviderMapping:
+  deepinfra:
+    status: live
+    providerId: Qwen/Qwen3-Embedding-4B
+    task: feature-extraction
+    isModelAuthor: false
+  primeintellect:
+    status: live
+    providerId: qwen/qwen3-embedding-4b
+    task: feature-extraction
+    isModelAuthor: false
 configJson:
   architectures:
   - Qwen3ForCausalLM
@@ -153,4 +168,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 8043.6
 approxSizeMb: 8043.5
-fetchedAt: '2026-06-08T03:51:12.000Z'
+fetchedAt: '2026-12-05T11:43:48.000Z'

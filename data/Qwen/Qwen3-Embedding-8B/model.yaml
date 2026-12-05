@@ -6,6 +6,8 @@ library_name: sentence-transformers
 tags:
 - sentence-transformers
 - safetensors
+- qwen3
+- text-generation
 - transformers
 - sentence-similarity
 - feature-extraction
@@ -17,8 +19,8 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 1989543
-likes: 696
+downloads: 1990046
+likes: 863
 modelId: Qwen/Qwen3-Embedding-8B
 author: Qwen
 sha: 1d8ad4ca9b3dd8059ad90a75d4983776a23d44af
@@ -26,7 +28,37 @@ lastModified: '2025-07-07T09:02:21.000Z'
 gated: false
 disabled: false
 model-index: null
-config: {}
+config:
+  architectures:
+  - Qwen3ForCausalLM
+  model_type: qwen3
+  tokenizer_config:
+    bos_token: null
+    eos_token: <|im_end|>
+    unk_token: null
+    pad_token: <|endoftext|>
+    chat_template: "{%- if tools %}\n    {{- '<|im_start|>system\\n' }}\n    {%- if messages[0]['role'] == 'system' %}\n \
+      \       {{- messages[0]['content'] }}\n    {%- else %}\n        {{- 'You are a helpful assistant.' }}\n    {%- endif\
+      \ %}\n    {{- \"\\n\\n# Tools\\n\\nYou may call one or more functions to assist with the user query.\\n\\nYou are provided\
+      \ with function signatures within <tools></tools> XML tags:\\n<tools>\" }}\n    {%- for tool in tools %}\n        {{-\
+      \ \"\\n\" }}\n        {{- tool | tojson }}\n    {%- endfor %}\n    {{- \"\\n</tools>\\n\\nFor each function call, return\
+      \ a json object with function name and arguments within <tool_call></tool_call> XML tags:\\n<tool_call>\\n{\\\"name\\\
+      \": <function-name>, \\\"arguments\\\": <args-json-object>}\\n</tool_call><|im_end|>\\n\" }}\n{%- else %}\n    {%- if\
+      \ messages[0]['role'] == 'system' %}\n        {{- '<|im_start|>system\\n' + messages[0]['content'] + '<|im_end|>\\n'\
+      \ }}\n    {%- else %}\n        {{- '<|im_start|>system\\nYou are a helpful assistant.<|im_end|>\\n' }}\n    {%- endif\
+      \ %}\n{%- endif %}\n{%- for message in messages %}\n    {%- if (message.role == \"user\") or (message.role == \"system\"\
+      \ and not loop.first) or (message.role == \"assistant\" and not message.tool_calls) %}\n        {{- '<|im_start|>' +\
+      \ message.role + '\\n' + message.content + '<|im_end|>' + '\\n' }}\n    {%- elif message.role == \"assistant\" %}\n\
+      \        {{- '<|im_start|>' + message.role }}\n        {%- if message.content %}\n            {{- '\\n' + message.content\
+      \ }}\n        {%- endif %}\n        {%- for tool_call in message.tool_calls %}\n            {%- if tool_call.function\
+      \ is defined %}\n                {%- set tool_call = tool_call.function %}\n            {%- endif %}\n            {{-\
+      \ '\\n<tool_call>\\n{\"name\": \"' }}\n            {{- tool_call.name }}\n            {{- '\", \"arguments\": ' }}\n\
+      \            {{- tool_call.arguments | tojson }}\n            {{- '}\\n</tool_call>' }}\n        {%- endfor %}\n   \
+      \     {{- '<|im_end|>\\n' }}\n    {%- elif message.role == \"tool\" %}\n        {%- if (loop.index0 == 0) or (messages[loop.index0\
+      \ - 1].role != \"tool\") %}\n            {{- '<|im_start|>user' }}\n        {%- endif %}\n        {{- '\\n<tool_response>\\\
+      n' }}\n        {{- message.content }}\n        {{- '\\n</tool_response>' }}\n        {%- if loop.last or (messages[loop.index0\
+      \ + 1].role != \"tool\") %}\n            {{- '<|im_end|>\\n' }}\n        {%- endif %}\n    {%- endif %}\n{%- endfor\
+      \ %}\n{%- if add_generation_prompt %}\n    {{- '<|im_start|>assistant\\n' }}\n{%- endif %}\n"
 cardData:
   license: apache-2.0
   base_model:
@@ -38,7 +70,9 @@ cardData:
   - feature-extraction
   - text-embeddings-inference
 transformersInfo:
-  auto_model: AutoModel
+  auto_model: AutoModelForCausalLM
+  pipeline_tag: text-generation
+  processor: AutoTokenizer
 siblings:
 - rfilename: .gitattributes
 - rfilename: 1_Pooling/config.json
@@ -58,26 +92,28 @@ siblings:
 - rfilename: tokenizer_config.json
 - rfilename: vocab.json
 spaces:
-- mteb/leaderboard
-- Astarok/Yukina
-- mteb-pt/leaderboard
+- MTEB-BR/leaderboard
+- Dhshshd/Ninqggoai
+- embedl/hfviewer
+- quocbao747/embedding-model-benchmark
+- hakari-bench/leaderboard
+- emanforhelp/model-pulse
+- raidium/jolia
 - alx-d/PhiRAG
 - ipepe/nomic-embeddings
+- MCP-1st-Birthday/central-memory-agent
+- build-small-hackathon/unstuck
 - miiann/miian-Q3
 - Ahmed-El-Zainy/rag_korean_manufacturing_docs
 - cortex359/germeval2025
 - AldawsariNLP/Saudi-Law-AI-Assistant
-- destinyebuka/AIDA
 - MCP-1st-Birthday/legacy_code_modernizer
-- MCP-1st-Birthday/central-memory-agent
-- maxpar1/leaderboard
 - VitaliyPolovyyEN/rag-embedding-tester
 - afouda/Wisal_QA
 - Compumacy/wisalQA_P1
 - lupinlapin/Qwen-Qwen3-Embedding-8B
 - afouda/EduNativesChatbot
 - gamemode/Qwen-Qwen3-Embedding-8B
-- lake-synctv/leaderboard
 - afouda/Audio_test
 - userx2000/cloudzy_ai_challenge
 - InventorAutomation/Qwen-Qwen3-Embedding-8B
@@ -86,37 +122,40 @@ spaces:
 - CatoG/CG_AskPDF
 - MCP-1st-Birthday/python_project_explainer
 - manok54/kelompok_3
-- Luthfillah/Chatbot
+- bengambly/Qwen-Qwen3-Embedding-8B
 - romaisakhurram/deploy-project
 - sk3078/Rag_chatbot
-- bengambly/Qwen-Qwen3-Embedding-8B
 - daniel-was-taken/CompifAI
-- gyrmo/CitizenClimate
 - agsagds/demo-langraph-rag-template-generator
 - Vorpax/Qwen-Qwen3-Embedding-8B
+- SDSC/ai-agent
 - bechir09/ESG_Intelligence_Platform
 - lukasnet/conversor-ideas
 - xavier-fuentes/text-embeddings-8b
 - Hush04/sakhi-api
-- dosimeter/Data-Flow
+- leemoe/Qwen-Qwen3-Embedding-8B
 - ghh1125/deep-searcher
 - ghh1125/Foam-Agent
-- leemoe/Qwen-Qwen3-Embedding-8B
-- Rodan009/pokemon-chatbot
-- khan125/Study_bot_physics
 - andriotis/Qwen-Qwen3-Embedding-8B
+- khan125/Study_bot_physics
 - tangors/Qwen-Qwen3-Embedding-8B
 - Ndg07/medical-platform
-- manelmoura/donkey
 - HrRodan/pokemon-chatbot
-- kiedistv/leaderboard
 - aishgrt/ai-tutor
-- malyvena/leaderboard
-- HuggingLLM/leaderboard
-- wangsh0111/leaderboard
-- kaotd/leaderboard
-- qiaosong88/leaderboard
-- ArtemBolgov/leaderboard
+- Manjunath84/genacademy-rag
+- pranaysuyash/shopstack
+- SuperMayo/econrag-demo
+- SDSC/imaging-plaza-agent
+- azeeimaa/kinza-studio
+- Ast4rok/Yukina
+- yjoonjang/ReviewSearch
+- hf1024/text-embeddings
+- TiGa-RCE/embedding-quantization-cuda-control
+- wli13/HistAgent-chat
+- uhope/qwen3-embedding-8b-semantic-search
+- MuseOS-Labs/payguard-ai
+- yashvasudeva/Adaptive_Rag
+- saylidighade/prpc
 createdAt: '2025-06-03T14:39:10.000Z'
 safetensors:
   parameters:
@@ -124,11 +163,21 @@ safetensors:
   total: 7567295488
 inference: warm
 usedStorage: 60585337250
-downloadsAllTime: 13646138
+downloadsAllTime: 29139301
 inferenceProviderMapping:
-  scaleway:
+  deepinfra:
     status: live
-    providerId: qwen3-embedding-8b
+    providerId: Qwen/Qwen3-Embedding-8B
+    task: feature-extraction
+    isModelAuthor: false
+  nebius:
+    status: live
+    providerId: qwen/qwen3-embedding-8b
+    task: feature-extraction
+    isModelAuthor: false
+  primeintellect:
+    status: live
+    providerId: qwen/qwen3-embedding-8b
     task: feature-extraction
     isModelAuthor: false
 configJson:
@@ -162,4 +211,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 15134.6
 approxSizeMb: 15134.6
-fetchedAt: '2026-06-08T03:51:12.000Z'
+fetchedAt: '2026-12-05T11:43:48.000Z'

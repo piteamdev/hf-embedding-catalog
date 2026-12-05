@@ -23,10 +23,11 @@ tags:
 - model-index
 - text-embeddings-inference
 - endpoints_compatible
+- deploy:sagemaker
 - deploy:azure
 - region:us
-downloads: 9312977
-likes: 435
+downloads: 8617180
+likes: 463
 modelId: BAAI/bge-base-en-v1.5
 author: BAAI
 sha: a5beb1e3e68b9ab74eb54cfd186867f64f240e1a
@@ -3624,11 +3625,11 @@ config:
   - BertModel
   model_type: bert
   tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
     cls_token: '[CLS]'
     mask_token: '[MASK]'
-    pad_token: '[PAD]'
-    sep_token: '[SEP]'
-    unk_token: '[UNK]'
 cardData:
   tags:
   - sentence-transformers
@@ -7245,10 +7246,13 @@ siblings:
 - rfilename: vocab.txt
 spaces:
 - mteb/leaderboard
-- HuggingFaceFW/finephrase
-- ImtiyazLentra1/VicoXOddyseus
-- nadinekhaled500/internship-recommender
 - hysts/daily-papers
+- embedl/hfviewer
+- cfahlgren1/pixel-search
+- uv-scripts/run-on-jobs
+- GSMS-B/indian-legal-rag
+- hammad986/video-qa-rag
+- HuggingFaceFW/finephrase
 - cin-model/kotaemon-demo
 - Ekimetrics/climate-question-answering
 - nickmuchi/semantic-search-with-retrieve-and-rerank
@@ -7257,47 +7261,56 @@ spaces:
 - Skier8402/mistral-PDF-chat
 - librarian-bots/new-datasets-in-machine-learning
 - AI-ANK/RAGArch
+- emanforhelp/model-pulse
+- Nocigar/sillytavern
 - huggingchat/hf-docs
 - derek-thomas/RAGDemo
-- Illia56/kotaemon-pro-Llama-3.2-3B
-- ai-conferences/CVPR2025
 - adi-123/Docosphere
-- Nocigar/sillytavern
-- CyranoB/search_agent
+- Illia56/kotaemon-pro-Llama-3.2-3B
+- build-small-hackathon/Aiko-AI-Waifu
+- ai-conferences/conference-paper-search
 - ABBNikit/Nikit_PDF_Chatbot
-- ai-conferences/ICLR2025
+- CyranoB/search_agent
 - SmileXing/leaderboard
 - davanstrien/bpl-card-catalog
 - Darshan-BugendaiTech/Marketing-Email-Generator
 - lone17/kotaemon-app
-- Skier8402/openai-pdf-chat
-- KanjikaSingh/Datastax_rag
-- jxtan/fastapi_ai_endpoints
-- kushagrasharma-13/patent
+- mohamednagy11/Mental-Health-Support-Chatbot
 - SAAZIZI/SummarizeAV
+- Skier8402/openai-pdf-chat
+- jxtan/fastapi_ai_endpoints
+- KanjikaSingh/Datastax_rag
 - olamideba/rag-chatbot
 - Someshfengde/Visualized_BGE_demo
 - alx-d/PhiRAG
 - mangopy/ToolRet-demo
+- shafiqul1357/rag-fashion-recommendation
 - makhtar7186/telecom_api
-- srabanmondal/movie-recommendations
 - ipepe/nomic-embeddings
-- ai-conferences/ICCV2025
-- ai-conferences/NeurIPS2025
+- srabanmondal/movie-recommendations
 - contextpilot/paperbot
 - amryassin/embedding-bench
+- build-small-hackathon/mycelium
+- ImtiyazLentra1/VicoXOddyseus
+- build-small-hackathon/Omniscient-Novel-Reader
+- bchoudha/C7HackathonGroup4
+- kizabgd123/ai-workflow-orchestrator
+- build-small-hackathon/ShutterSearch
+- varuneshv/agentic-corrective-rag
+- wiwaaw/chatpdf
+- saifmaxx/pdf_m
 - Darshan-BugendaiTech/Marketing_Email_Generator_Trial
 - Aiden4801/Konect-U-GPT
 - AlbertoFH98/PodCastena
-- LiamDowd/Redact
 - junaidiqbalsyed/qa_hr_chatbot
-- Vasanth/Dummy_Researcher
+- LiamDowd/Redact
 - Chris4K/reg-BitsAndBytes
-- Pushkar7779/AI-Lawyer-Bot
 - Warlord-K/AVA-Ollama
+- Vasanth/Dummy_Researcher
+- wb-droid/RetrievalAugmentedGeneration
 - jaiganesan/Quik_Querium_AI_Genie
-- wiwaaw/chatpdf
-- saifmaxx/pdf_m
+- kushagrasharma-13/patent
+- Pushkar7779/AI-Lawyer-Bot
 - Anzaksen/IISDAS
 - noumanjavaid/kotaemon-demo
 - Danielrahmai1991/findemov3
@@ -7313,37 +7326,25 @@ spaces:
 - Muzammil6376/MultiDocs
 - pradeepsengarr/Bot_RAG
 - zye784581395/silly
-- shafiqul1357/rag-fashion-recommendation
 - sridhal/BAAI-bge-base-en-v1.5
 - TarJam/Sogeti_Bot
-- AdiSomani123/NyaysSetu_MITS
-- AdiSomani123/NyayaSetu_MITS
 - shafiqul1357/ragent-chatbot
-- ai-conferences/ICML2025
 - jeevirajan34/HackRX-API
+- u-r-a-bot/RAGassignment
 - tushar888/FlowFI.ai
 - VINODKUMARBN/medical-chatbot
-- u-r-a-bot/RAGassignment
 - bhavikhpatelhf/legal-assistant
 - jagadishwar/Codebase
 - Adoption/7th_handle
 - MCP-1st-Birthday/legacy_code_modernizer
 - adi-123/Fact_Checker
+- rid-saw/rag-research-assistant
 - davanstrien/arxiv-new-datasets
 - SurajTechAI/Multi-Agent-RAG-system-using-LangChain
+- Firaas1/personal-rag-backend
 - GabeA/chatbench-leaderboard
-- Swapnopam/Samayuktam_System
 - vijayyh/VedyamChatBot1.0.0
 - riteshraj31/medical-rag-chatbot
-- anjanatiha2024/Rag-Agent
-- Rasheed91/field-compliance-ai
-- azhab/heart-attack-assessment
-- Zuhyer999/AI_Lawyer_Asistance
-- AREEBAFATIMA12/anne-frank-rag
-- sumitsingh159/RAG_CHATBOT
-- Subhadip007/researchpilot-api
-- Iyman-ahmed/legal-contract-analyzer-with-clause-risk
-- iamayur/hr-copilot
 createdAt: '2023-09-11T15:04:22.000Z'
 safetensors:
   parameters:
@@ -7352,8 +7353,13 @@ safetensors:
   total: 109482752
 inference: warm
 usedStorage: 3578964022
-downloadsAllTime: 535107746
+downloadsAllTime: 594173550
 inferenceProviderMapping:
+  deepinfra:
+    status: live
+    providerId: BAAI/bge-base-en-v1.5
+    task: feature-extraction
+    isModelAuthor: false
   hf-inference:
     status: live
     providerId: BAAI/bge-base-en-v1.5
@@ -7391,4 +7397,4 @@ onnxFiles:
   onnx/model.onnx: 435.8
 safetensorsSizeMb: 438.0
 approxSizeMb: 437.9
-fetchedAt: '2026-06-08T03:51:12.000Z'
+fetchedAt: '2026-12-05T11:43:48.000Z'

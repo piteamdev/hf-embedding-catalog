@@ -15,7 +15,7 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 219179
+downloads: 10614
 likes: 11
 modelId: sonoisa/sentence-bert-base-ja-mean-tokens
 author: sonoisa
@@ -23,6 +23,7 @@ sha: 332c1193c5a913916c0702f2769ca7f55c8addaf
 lastModified: '2024-04-17T11:40:03.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -55,7 +56,6 @@ siblings:
 - rfilename: vocab.txt
 spaces:
 - sonoisa/irasuto_search
-- eduagarcia/multilingual-tokenizer-leaderboard
 - bkholyday/pdf_rag_chatbot
 createdAt: '2022-03-02T23:29:05.000Z'
 safetensors:
@@ -63,7 +63,7 @@ safetensors:
     F32: 110617344
   total: 110617344
 usedStorage: 885008919
-downloadsAllTime: 2840172
+downloadsAllTime: 2938166
 inferenceProviderMapping:
   hf-inference:
     status: error
@@ -103,4 +103,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 442.5
 approxSizeMb: 442.5
-fetchedAt: '2026-06-08T03:51:12.000Z'
+fetchedAt: '2026-12-05T11:43:48.000Z'

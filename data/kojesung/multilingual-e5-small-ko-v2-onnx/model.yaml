@@ -1,0 +1,90 @@
+_id: 6b12aaf194b74fcf4c8603c4
+id: kojesung/multilingual-e5-small-ko-v2-onnx
+private: false
+pipeline_tag: feature-extraction
+library_name: transformers.js
+tags:
+- transformers.js
+- onnx
+- bert
+- feature-extraction
+- ko
+- base_model:dragonkue/multilingual-e5-small-ko-v2
+- base_model:quantized:dragonkue/multilingual-e5-small-ko-v2
+- license:apache-2.0
+- region:us
+downloads: 27
+likes: 0
+modelId: kojesung/multilingual-e5-small-ko-v2-onnx
+author: kojesung
+sha: 5994de816e3a97b19520524e3a2a8c014106611b
+lastModified: '2026-12-04T11:59:12.000Z'
+gated: false
+disabled: false
+mask_token: <mask>
+model-index: null
+config:
+  architectures:
+  - BertModel
+  model_type: bert
+  tokenizer_config:
+    bos_token: <s>
+    eos_token: </s>
+    unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
+    mask_token: <mask>
+cardData:
+  license: apache-2.0
+  base_model: dragonkue/multilingual-e5-small-ko-v2
+  library_name: transformers.js
+  pipeline_tag: feature-extraction
+  language:
+  - ko
+transformersInfo:
+  auto_model: AutoModel
+  pipeline_tag: feature-extraction
+  processor: AutoTokenizer
+siblings:
+- rfilename: .gitattributes
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: onnx/model_quantized.onnx
+- rfilename: special_tokens_map.json
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+spaces: []
+createdAt: '2026-12-04T11:58:41.000Z'
+usedStorage: 135361735
+downloadsAllTime: 27
+inferenceProviderMapping: {}
+configJson:
+  architectures:
+  - BertModel
+  attention_probs_dropout_prob: 0.1
+  classifier_dropout: null
+  dtype: float32
+  export_model_type: transformer
+  hidden_act: gelu
+  hidden_dropout_prob: 0.1
+  hidden_size: 384
+  initializer_range: 0.02
+  intermediate_size: 1536
+  layer_norm_eps: 1.0e-12
+  max_position_embeddings: 512
+  model_type: bert
+  num_attention_heads: 12
+  num_hidden_layers: 12
+  pad_token_id: 0
+  position_embedding_type: absolute
+  tokenizer_class: XLMRobertaTokenizer
+  transformers_version: 4.57.6
+  type_vocab_size: 2
+  use_cache: false
+  vocab_size: 250037
+onnxFiles:
+  onnx/model_quantized.onnx: 118.3
+safetensorsSizeMb: 0.0
+approxSizeMb: 0.0
+fetchedAt: '2026-12-05T11:43:48.000Z'

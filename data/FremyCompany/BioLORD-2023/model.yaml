@@ -21,14 +21,15 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 440098
-likes: 53
+downloads: 412899
+likes: 58
 modelId: FremyCompany/BioLORD-2023
 author: FremyCompany
 sha: 167aab527b238a50ca65224e6319215d2ff4fc9f
 lastModified: '2025-01-09T19:25:36.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 widgetData:
 - source_sentence: bartonellosis
   sentences:
@@ -128,10 +129,11 @@ siblings:
 - rfilename: tokenizer_config.json
 - rfilename: vocab.txt
 spaces:
-- eduagarcia/multilingual-tokenizer-leaderboard
 - Aswin92/raredx
 - lvwerra/bio-retrieval-resources
 - nivakaran/MedVerse
+- yueyvettehao/Semblance
+- gabrielepecchi/biomedical-evidence-retrieval
 createdAt: '2023-11-27T18:43:03.000Z'
 safetensors:
   parameters:
@@ -140,7 +142,7 @@ safetensors:
   total: 109486978
 inference: warm
 usedStorage: 875988365
-downloadsAllTime: 1472376
+downloadsAllTime: 4152743
 inferenceProviderMapping:
   hf-inference:
     status: live
@@ -173,4 +175,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 438.0
 approxSizeMb: 437.9
-fetchedAt: '2026-06-08T00:55:47.000Z'
+fetchedAt: '2026-12-05T11:43:48.000Z'

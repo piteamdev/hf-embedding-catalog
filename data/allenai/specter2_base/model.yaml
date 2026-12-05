@@ -15,8 +15,8 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 455990
-likes: 45
+downloads: 965477
+likes: 47
 modelId: allenai/specter2_base
 author: allenai
 sha: 3447645e1def9117997203454fa4495937bfbd83
@@ -30,11 +30,11 @@ config:
   - BertModel
   model_type: bert
   tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
     cls_token: '[CLS]'
     mask_token: '[MASK]'
-    pad_token: '[PAD]'
-    sep_token: '[SEP]'
-    unk_token: '[UNK]'
 cardData:
   license: apache-2.0
   datasets:
@@ -55,18 +55,18 @@ siblings:
 - rfilename: tokenizer_config.json
 - rfilename: vocab.txt
 spaces:
-- RuchirKadam1729/bertopic-agentic-ai
-- gtech13/Topic-Modeling-BERTopic-Math-Visualization
-- eduagarcia/multilingual-tokenizer-leaderboard
 - gwf-uwaterloo/acl-spectrum
 - ArneBinder/ScientificArgumentRecommender
 - yangg40/specter2-embeddings
 - juanbascur/text-similarity-maker
+- RuchirKadam1729/bertopic-agentic-ai
 - Viske/Spjimr
+- milindkamat0507/TOPICMODELLING
+- spjimr-bertopic/bertopic-agent-final
+- gtech13/Topic-Modeling-BERTopic-Math-Visualization
 - Bekkali037/arxiv-intelligence-search-demo
 - BHAVIKBANKER/BERTopic_AG_final
 - gwf-uwaterloo/gwf-spectrum
-- Mofe/HESS_Visualization
 - chahah/ChangBot
 - Ippo987/Paperlens
 - chrible/citation-integrity
@@ -77,8 +77,8 @@ spaces:
 - zrsong/academic-paper-analyzer
 - mahesh237/Research_paper_Search
 - PetraV77/TRUST_score
-- astrospacer23/astra_ai
 - Mobien/neuro-reproducibility
+- astrospacer23/astra_ai
 - Roman79/citation-predictor2
 - vvinayakkkkk/topic-modelling
 - prasad-gade05/CHB-BERTopic-Analysis
@@ -86,33 +86,35 @@ spaces:
 - hackwidmaddy/bertopic-agentic-ai
 - aadisawant2912/topic_modelling
 - anushka3306/topic_modelling
+- rayanjain/spj
 - Aastik99/Prof-Devreotes-Chatbot
 - aleptonic/topic_modelling
 - Enayut/topic_modelling_agent
-- rayanjain/spj
+- advaitidalvi/bert_model_agentic_advaiti
 - Shivani-Bhat/Topic-Modelling
 - aarush2109/bertopic-modelling
 - hetshah16/Bertmodel
 - anujjuna/BERTopic_AGENTIC_AI_GROUP_14
-- milindkamat0507/TOPICMODELLING
 - juanbascur/tsm-webgpu-test
 - CoolDataScientist/bertopic-agent-v2
 - reyansh2005/agent-specter
 - reyansh2005/agent-2-specter
 - BHAVIKBANKER/BERTopic_AGENTIC_AI_GROUP_1
 - shahidshaikh/SPJIMR_Scopus
+- ze19n/scientific-claim-linking-backend
 - pranavs67/astra_ai
 - BHAVIKBANKER/BERTopic_AGENTIC_AI__GROUP_1
 - sankezzzz/Phd-recommend
-- shahidshaikh/SPJIMR_Corpus
 - Dash10107/eis-topic-intelligence
-- spjimr-bertopic/bertopic-agent-final
-- ze19n/scientific-claim-linking-backend
-- barissozudogru/research-papers-mcp
+- advaitidalvi/project
+- NizamiRzayev/efn-backend
+- adamrpah/research-atlas-specter2
+- StevenLee206/specter2-encoder
+- YuvrajChulpar/research-paper-rag
 createdAt: '2023-02-16T21:25:53.000Z'
 inference: warm
 usedStorage: 1319141277
-downloadsAllTime: 8078225
+downloadsAllTime: 13388408
 inferenceProviderMapping:
   hf-inference:
     status: live
@@ -150,4 +152,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T03:51:12.000Z'
+fetchedAt: '2026-12-05T11:43:48.000Z'

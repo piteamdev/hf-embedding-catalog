@@ -17,10 +17,11 @@ tags:
 - base_model:finetune:Qwen/Qwen3-0.6B-Base
 - license:apache-2.0
 - endpoints_compatible
+- deploy:sagemaker
 - deploy:azure
 - region:us
-downloads: 9181520
-likes: 1056
+downloads: 5213304
+likes: 1307
 modelId: Qwen/Qwen3-Embedding-0.6B
 author: Qwen
 sha: 97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3
@@ -34,6 +35,9 @@ config:
   model_type: qwen3
   tokenizer_config:
     bos_token: null
+    eos_token: <|im_end|>
+    unk_token: null
+    pad_token: <|endoftext|>
     chat_template: "{%- if tools %}\n    {{- '<|im_start|>system\\n' }}\n    {%- if messages[0].role == 'system' %}\n    \
       \    {{- messages[0].content + '\\n\\n' }}\n    {%- endif %}\n    {{- \"# Tools\\n\\nYou may call one or more functions\
       \ to assist with the user query.\\n\\nYou are provided with function signatures within <tools></tools> XML tags:\\n<tools>\"\
@@ -70,9 +74,6 @@ config:
       \ + 1].role != \"tool\") %}\n            {{- '<|im_end|>\\n' }}\n        {%- endif %}\n    {%- endif %}\n{%- endfor\
       \ %}\n{%- if add_generation_prompt %}\n    {{- '<|im_start|>assistant\\n' }}\n    {%- if enable_thinking is defined\
       \ and enable_thinking is false %}\n        {{- '<think>\\n\\n</think>\\n\\n' }}\n    {%- endif %}\n{%- endif %}"
-    eos_token: <|im_end|>
-    pad_token: <|endoftext|>
-    unk_token: null
 cardData:
   license: apache-2.0
   base_model:
@@ -101,71 +102,93 @@ siblings:
 - rfilename: tokenizer_config.json
 - rfilename: vocab.json
 spaces:
-- mteb/leaderboard
-- mteb-pt/leaderboard
-- davanstrien/huggingface-datasets-search-v2
+- MTEB-BR/leaderboard
+- Dhshshd/Ninqggoai
+- embedl/hfviewer
+- uv-scripts/run-on-jobs
+- VAGOsolutions/german-legal-embedding-leaderboard
+- VAGOsolutions/german-english-finance-embedding-benchmark
+- quocbao747/embedding-model-benchmark
+- hugging-apps/mulacover-demo
+- hakari-bench/leaderboard
+- emanforhelp/model-pulse
 - hfmlsoc/smollm3-eu-data-transparency
 - firefighter/TransDis-CreativityAutoAssessment
-- eduagarcia/multilingual-tokenizer-leaderboard
-- Omartificial-Intelligence-Space/Arabic-Semantic-Embedding-Suite
-- rwitz/Qwen3-Embedding-0.6B-Demo
+- kaengreg/rusBEIR
 - fahmiaziz/api-embedding
-- harpreetsahota/fiftyone-helper
+- Omartificial-Intelligence-Space/Arabic-Semantic-Embedding-Suite
 - AmirMohseni/legal-conversation-explorer
+- build-small-hackathon/pensieve
+- GiacomoDeLuca/orrery-demo
+- sergeyzh/rusBEIR-lite
+- HTBris/zerogpu-sdxlTrainer
 - ipepe/nomic-embeddings
 - xishaoji/Qwen3-embedding
+- Molbap/modular-detector-v2
 - ChenyuEcho/Epiq-RAG-demo
 - zeynepbkn01/recipe-rag-and-fine-tuned
+- rolmaxx/AI-Lawyer
+- adeelahmad/Acoustic-Intelligence
 - pierre-tassel/rapido-ner-space
 - galihboy/skripsi
+- destinyebuka/AIDA
 - EF54321/Qwen-Qwen3-Embedding-0.6B
 - jasonwastaken/resumer-api
 - Now-Join-Us/Generalist-Value-Model-V0
-- maxpar1/leaderboard
 - kaiogu/phil-mind-rag
 - sreeramajay/visual_reasoning-env
-- tcyang/TransDis-CreativityAutoAssessment
+- LINUSpython/Vdb-demo
+- kttltzz/LumiSpace
+- blankchen/merchantfaq-demo
+- BrocoAI/trikal-darshi-api
+- Shubham71205/RA2
+- Mvali77/Aurelius
+- kazutab/mindmap-studio
+- FatimahEmadEldin/clinical-cds-assistant
+- maufadel/wattgpu
+- SYNAPSEai1/Synapse-Music-Cover-Demo
+- launch-calcium/zerogpu-sdxlTrainer2-py311
 - wublewobble/genre-classifier
 - Shamik/ml_research_assistant_and_tutor
 - Agents-MCP-Hackathon/ml_research_agent
 - mouryachinta/gwen-cohere
 - rishiraj/embedding
+- leoendless/Qwen-Qwen3-Embedding-0.6B
 - novamysticX/embiddings_qwen
+- gauravprasadgp/fine-tuned
+- philtoms/minilm-alice-base-rsft-v1
 - wolfofbackstreet/qwen3-embedding-server
 - bbob94381/Qwen-Qwen3-Embedding-0.6B
 - cgreszes/AI-Founder-Coach
 - cgreszes/HockeyScout-AI
 - Shago/pronunciation_assessment
-- leoendless/Qwen-Qwen3-Embedding-0.6B
-- philtoms/minilm-alice-base-rsft-v1
-- gauravprasadgp/fine-tuned
-- yigitcanozdemir/CineSearch-Demo-Backend
-- majsasda/sv_sdh
-- majsasda/newsv
+- vietkemmai/sv_sdh
+- vietkemmai/newsv
 - ymali/bipolar
+- subarnoM/Qwen3-Embedding-0.6B
 - Lyte/Qwen3-Embedding-0.6B
 - meandyou200175/demo_intent
 - CK-Explorer/DuoSubs
-- subarnoM/Qwen3-Embedding-0.6B
 - yucxy/semsearch_chat_demo
 - shanaka95/gemma-3-270m-it-rag-finetune
-- venkatasg/kural
-- yucxy/semsearch_demo
-- digihind/Qwen-Qwen3-Embedding-0.6B
-- cavalierplance/gradio-refund-predicter
-- lake-synctv/leaderboard
-- marcsixtysix/rag_chat_
-- Ahmed-El-Zainy/Autism_QA
-- rocket1010101/Qwen_0.6
-- Ojochegbeng/Pansgpt
-- jonathanjordan21/Job_Recommender
 - nishantrajpoot/Data-Reclassifier
+- yucxy/semsearch_demo
+- venkatasg/kural
+- digihind/Qwen-Qwen3-Embedding-0.6B
+- jonathanjordan21/Job_Recommender
+- SmartDataAlex/Jupyter
 - nishantrajpoot/INTERNAL-RAG-CHATBOT
-- leosilvasantos/Qwen-Qwen3-Embedding-0.6B
-- samsaara/hyde_rag
 - Akhdan/demo-rag
 - jonathanjordan21/api-recruitment-demo
+- leosilvasantos/Qwen-Qwen3-Embedding-0.6B
+- samsaara/hyde_rag
+- cavalierplance/gradio-refund-predicter
+- cimejia/SoilsEcAssistant
 - nishantrajpoot/Streamlit-X-Chromadb
+- rocket1010101/Qwen_0.6
+- marcsixtysix/rag_chat_
+- Ahmed-El-Zainy/Autism_QA
+- Ojochegbeng/Pansgpt
 - Lumokinesis/embeddings-as-cognition-umap
 - Leningoud/Qwen-Qwen3-Embedding-0.6B
 - VicVald/Qwen-Qwen3-Embedding-0.6B
@@ -174,41 +197,25 @@ spaces:
 - nishantrajpoot/Data-Reclassifier-for-NEW-SHEET-Format
 - romybeaute/MOSAICapp
 - Calistusmwonga/ai-first-aid-chatbot
-- itslikethisnow/rubric-ai
+- akadhim/OncoScout
 - ginntonics/This-Is-So-You
-- jme-datasci/cville-assistant
+- itslikethisnow/rubric-ai
 - Vyuura/Qwen-Qwen3-Embedding-0.6B
-- Jakij4ki/nutrimori-api
-- ksg-dfci/MatchMiner-AI-Trial-Search-1225
-- feersdilaa/ai-rag
-- ksg-dfci/MatchMiner-AI-Patient-Search-1225
-- jme-datasci/cville-assistant-embed
-- EF54321/Qwen-Qwen3-Embedding-0.6B-auto
-- Purgatorium/embedding
-- gz987/Qwen3-Embedding-0.6B-Demo
-- incllude/News_TG_Channel_RAG
-- yimiii/hello
-- hit-prediction/hit-prediction-app
-- ZhangNy/Chat-OmniX
-- sudormrfbin/binary-shield
-- jadenhochh/Qwen3-Embedding-0.6B
-- daniel-was-taken/CompifAI
-- joaopedrocgf/cdv-teste
-- gutman/lok
-- asd-aditya/Qwen-Qwen3-Embedding-0.6B
-- adityadeshmukh2384/Qwen-Qwen3-Embedding-0.6B
-- sudormrfbin/cyvia-fingerprint
-- Molbap/modular-detector-v2
-- incllude/Test
-- wbzdghdn/bbs
+- jme-datasci/cville-assistant
 createdAt: '2025-06-03T14:25:32.000Z'
 safetensors:
   parameters:
     BF16: 595776512
   total: 595776512
+inference: warm
 usedStorage: 10170768124
-downloadsAllTime: 54211412
+downloadsAllTime: 107303796
 inferenceProviderMapping:
+  deepinfra:
+    status: live
+    providerId: Qwen/Qwen3-Embedding-0.6B
+    task: feature-extraction
+    isModelAuthor: false
   hf-inference:
     status: error
     providerId: Qwen/Qwen3-Embedding-0.6B
@@ -245,4 +252,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1191.6
 approxSizeMb: 1191.6
-fetchedAt: '2026-06-08T03:51:12.000Z'
+fetchedAt: '2026-12-05T11:43:48.000Z'

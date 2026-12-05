@@ -16,8 +16,8 @@ tags:
 - arxiv:2403.01616
 - license:apache-2.0
 - region:us
-downloads: 503503
-likes: 74
+downloads: 585762
+likes: 72
 modelId: bkai-foundation-models/vietnamese-bi-encoder
 author: bkai-foundation-models
 sha: 84f9d9ada0d1a3c37557398b9ae9fcedcdf40be0
@@ -41,12 +41,12 @@ config:
   model_type: roberta
   tokenizer_config:
     bos_token: <s>
-    cls_token: <s>
     eos_token: </s>
-    mask_token: <mask>
-    pad_token: <pad>
-    sep_token: </s>
     unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
+    mask_token: <mask>
 cardData:
   pipeline_tag: sentence-similarity
   tags:
@@ -91,27 +91,26 @@ siblings:
 - rfilename: vocab.txt
 spaces:
 - mteb/leaderboard
-- vietfinn9/medical-ai-chatbot-backend
-- doducdat642004/LuatGiaoThongDuongBoAI
-- eduagarcia/multilingual-tokenizer-leaderboard
 - NghiaUS/vietfactcheck-demo
 - darkjeanne/RatAoGiac-VietnameseRAG
 - fisherman611/vietnamese-legal-chatbot
 - entidi2608/juribot-backend
-- BPhuc/Luat_Cong_Nghe_ChatBot
 - hmqid03/vietqa-api
 - Tuandaca/backend-travelAI
 - Chatbot-TLU/M_chatbot
+- vietfinn9/medical-ai-chatbot-backend
 - maxpar1/leaderboard
 - quoc123kaka/test_rag
+- doducdat642004/LuatGiaoThongDuongBoAI
+- BPhuc/vietnamese-legal-rag-langgraph
 - Linhz/Demo_final
 - nkcong206/demo_huggingface
 - nkcong206/AskUSTH
 - hoangnb/vietnamese-bi-encoder
 - ngcanh/MBAL_chatbot
 - deddoggo/chatbot_demo
-- loringuyen/QA-system-in-Vietnamese-law
 - QuyUET/mmqa-chatbot
+- loringuyen/QA-system-in-Vietnamese-law
 - Sukmadi/mcq-gen
 - Timmiethy/summ-demo
 - Timmiethy/sum-demo
@@ -119,9 +118,9 @@ spaces:
 - dorangao/landify-chatbot-v2
 - Nhom05TLCN/Fake_News_detection
 - davidtran999/hue-portal-backend
+- davidtran999/hue-portal-backendDocker
 - vietfinn9/FNC
 - Nhom05TLCN/fake_news_checker
-- davidtran999/hue-portal-backendDocker
 - davidtran999/hue-portal-backend-v2
 - lmt12335/chatbot-phap-luat-backend
 - nhttdo/MedChat
@@ -131,22 +130,28 @@ spaces:
 - longnguyen34/AIReFound_Core3_Embedding_V2
 - longnguyen34/AIReFound_Core3_Embedding
 - kiedistv/leaderboard
+- ntthanh0307/vimedaqa-chatbot-final
+- duc08042006/Rag_ChatBot
+- qiaosong88/leaderboard
+- ArtemBolgov/leaderboard
+- tanh17042004/cv-analyzer-backend
 - ntthanh0307/vimedaqa-medical-chatbot
 - malyvena/leaderboard
 - HuggingLLM/leaderboard
 - wangsh0111/leaderboard
 - kaotd/leaderboard
-- ntthanh0307/vimedaqa-chatbot-final
-- duc08042006/Rag_ChatBot
-- qiaosong88/leaderboard
-- ArtemBolgov/leaderboard
+- DHVux/ecom_embedding
+- tranth3truong/carepath-api
+- doremonn2847/Vietnamese-Legal-Chatbot
+- Phatapcs23/Ecommerce-Agentic-RAG
+- phamluan/namboqa-api
 createdAt: '2023-09-09T04:19:59.000Z'
 safetensors:
   parameters:
     F32: 134998272
   total: 134998272
 usedStorage: 2158103943
-downloadsAllTime: 1991929
+downloadsAllTime: 5525459
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: output/train_bi-encoder-mnrl-vinai-phobert-base-v2-margin_3.0-2023-08-27_23-13-25/
@@ -177,4 +182,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 540.0
 approxSizeMb: 540.0
-fetchedAt: '2026-06-08T00:55:47.000Z'
+fetchedAt: '2026-12-05T11:43:48.000Z'

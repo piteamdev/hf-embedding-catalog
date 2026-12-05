@@ -21,9 +21,10 @@ tags:
 - model-index
 - text-embeddings-inference
 - endpoints_compatible
+- deploy:sagemaker
 - region:us
-downloads: 2372260
-likes: 156
+downloads: 935825
+likes: 159
 modelId: intfloat/e5-base-v2
 author: intfloat
 sha: f52bf8ec8c7124536f0efb74aca902b2995e5bcd
@@ -3627,11 +3628,11 @@ config:
   - BertModel
   model_type: bert
   tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
     cls_token: '[CLS]'
     mask_token: '[MASK]'
-    pad_token: '[PAD]'
-    sep_token: '[SEP]'
-    unk_token: '[UNK]'
 cardData:
   tags:
   - mteb
@@ -7252,11 +7253,9 @@ siblings:
 - rfilename: tokenizer_config.json
 - rfilename: vocab.txt
 spaces:
-- mteb/leaderboard
 - nickmuchi/semantic-search-with-retrieve-and-rerank
-- mteb/leaderboard_legacy
+- hakari-bench/leaderboard
 - radames/Candle-BERT-Semantic-Similarity-Wasm
-- SmileXing/leaderboard
 - Tarka-AIR/Tarka-Embedding
 - Lihuchen/pearl_leaderboard
 - ipepe/nomic-embeddings
@@ -7264,79 +7263,69 @@ spaces:
 - amryassin/embedding-bench
 - u-r-a-bot/RAGassignment
 - Rohith2026/hybrid-rag-demo
-- Rohith2026/hybrid-rag-api
-- maxpar1/leaderboard
 - Samajit7/nda-analyser
+- souzanaHa/seluze-agent
 - Ary-007/Payer-Policy-MCP_Server
+- IamBatman07/Semantic-Movie-Recommender
 - thisis-it/semantic-search-with-retrieve-and-rerank
+- salgadev/dolly-expert-builder
 - clarin-knext/IR-Demo
 - HF-test-lab/bulk_embeddings
-- salgadev/dolly-expert-builder
-- hikinegi/NegiProGPT
-- ABCASDFG98765432/semantic-search-with-retrieve-and-rerank
-- ABCASDFG98765432/Candle-BERT-Semantic-Similarity-Wasm
-- ABCASDFG98765432/semantic-search
-- ALVHB95/TFM_DataScience_APP
 - csalabs/AI-EMBD
+- hikinegi/NegiProGPT
 - csalabs/Replicate-7b-chat-Llama-streamlit
 - dkdaniz/katara
+- ABCASDFG98765432/semantic-search
+- ABCASDFG98765432/Candle-BERT-Semantic-Similarity-Wasm
+- ABCASDFG98765432/semantic-search-with-retrieve-and-rerank
+- ALVHB95/TFM_DataScience_APP
 - DarForm/ProHelper
 - ajv009/semantic-search-with-retrieve-and-rerank
-- MECHUK/intfloat-e5-base-v2
 - mshook/Candle-BERT-Semantic-Similarity-Wasm
 - emiliol/Candle-BERT-Semantic-Similarity-Wasm-duplicated
 - ajalisatgi/Gradio
-- sq66/leaderboard_legacy
-- TONGT/intfloat-e5-base-v2
 - kpawargi/PDF_Query_Chatbot
+- TONGT/intfloat-e5-base-v2
 - allenlsl/legal_rag
 - FrancescoArno94/Unit_3_Agentic_RAG
 - Rafaili/Juridical
-- q275343119/leaderboard
 - AletiAdarsh/vehicle-pedia
 - hp1307/rag-ollama-bot
 - Bartix84/PoliticBot
 - BuildNg/moffitt-rag-demo
-- Siddharth63/embeddings_fashion
-- Chengyanci/11
-- yanciyuyu/1
 - Waleed765/chatbot-rag
+- Siddharth63/embeddings_fashion
 - yashjindal07/movie-recommender
 - hardikpandya/moviesta
 - silverspoonnik/sahyog_bot
 - beriond/CS_Search_engine
-- vip11017/auro_chatbot_backend
 - Shrook21/Code-Assistant
-- n8n-1/8
-- reader-1/1
-- tejaskkkk/portfolio_backend
-- barakb21/StartupNameRecommender
 - MeirL2025/VibeMatch
 - stranzersweb/youtube-financial-digest
 - Danielos100/Gifty
+- tejaskkkk/portfolio_backend
 - aminulhussain27/ai-voice-interviwer
+- barakb21/StartupNameRecommender
 - akshaynayaks9845/rml-ai-demo
 - rohakpc/final_rag
 - nakhzai/RAG-Based-Text-Extraction-Application
-- lake-synctv/leaderboard
-- foramspace/jiopay-rag
 - MacaroniMutton/jiopay-chatbot
-- shiwan7788/leaderboard-uni
+- foramspace/jiopay-rag
 - SiwadonB/NewRAGCloud
-- Priyanks27/dracula-character-chat
 - Cardiosense-AG/ai_econsult_demo
+- Priyanks27/dracula-character-chat
 - Pritamdas14/medical-chatbot
 - venkateshvish/The-Reviewer-Puzzle
-- JatinAutonomousLabs/HonestAI
-- vip11017/centraldrugs_chat_backend
 - Vedu12/ceadar-rag
 - Vedu12/ceadar_rag_2
+- JatinAutonomousLabs/HonestAI
 - annkabura/scholar-transform-service
 - FOMO-org/FOMO-app
 - SiwadonB/Test
 - benny2199/rag-microservice
 - jim-bo/cbio-vec
 - Sanjai2004/Veritasq
+- akadhim/OncoScout
 - eeshanyaj/questrag-backend
 - Namiek/Deduplication
 - Samicc/1st_time_langchain_chatbot
@@ -7344,23 +7333,45 @@ spaces:
 - souzanaHa/smart-shop-ai
 - Akenzz/Health-Desk-AI
 - asafmak/TripMind
+- Re-35/AI_Learning_ML
 - Ary-007/PDF-QA-Bot
 - omravalccc/rag
-- Re-35/AI_Learning_ML
-- mrshibly/QNARag
 - ndileep/thebigbangtheorytweet
+- mrshibly/QNARag
 - RCaz/Avatar_bot
 - Omrihahami/Tripmind
 - tamarabanaim/Ski_Mood
+- omravalccc/chatbot
+- mrshibly/MedicalRAG
+- omravalccc/rag_final_optimized
+- AdamTT/Model_Fit_Finder
+- omravalccc/rag_sop_final
+- hashirama7x/multimodal-rag
+- srivalli-chengalva/RAG-AA-Demo
+- omravalccc/rag_textbook
+- Manchivishyam/rag-document-assistant
+- flavianv/reco-protocol-a-leaderboard
+- semsai-team/semsai-agents
+- dataTeam24/GeneralPurposeRAG
 createdAt: '2023-05-19T07:21:14.000Z'
+safetensors:
+  parameters:
+    I64: 512
+    F32: 109482240
+  total: 109482752
 inference: warm
 usedStorage: 2185255748
-downloadsAllTime: 23984100
+downloadsAllTime: 31423819
 inferenceProviderMapping:
   hf-inference:
     status: live
     providerId: intfloat/e5-base-v2
     task: sentence-similarity
+    isModelAuthor: false
+  deepinfra:
+    status: live
+    providerId: intfloat/e5-base-v2
+    task: feature-extraction
     isModelAuthor: false
 configJson:
   _name_or_path: tmp/
@@ -7391,5 +7402,5 @@ onnxFiles:
   onnx/model_O4.onnx: 217.8
   onnx/model_qint8_avx512_vnni.onnx: 110.1
 safetensorsSizeMb: 438.0
-approxSizeMb: 0.0
-fetchedAt: '2026-06-08T00:55:47.000Z'
+approxSizeMb: 437.9
+fetchedAt: '2026-12-05T11:43:48.000Z'

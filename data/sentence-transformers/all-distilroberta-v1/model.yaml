@@ -46,8 +46,8 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 2458666
-likes: 42
+downloads: 294695
+likes: 44
 modelId: sentence-transformers/all-distilroberta-v1
 author: sentence-transformers
 sha: 842eaed40bee4d61673a81c92d5689a8fed7a09f
@@ -67,12 +67,12 @@ config:
   - RobertaForMaskedLM
   model_type: roberta
   tokenizer_config:
-    unk_token: <unk>
     bos_token: <s>
     eos_token: </s>
+    unk_token: <unk>
     sep_token: </s>
-    cls_token: <s>
     pad_token: <pad>
+    cls_token: <s>
     mask_token: <mask>
 cardData:
   language: en
@@ -142,7 +142,9 @@ siblings:
 - rfilename: train_script.py
 - rfilename: vocab.json
 spaces:
+- embedl/hfviewer
 - Gradio-Blocks/pubmed-abstract-retriever
+- emanforhelp/model-pulse
 - pritamdeka/health-article-keyphrase-generator
 - pritamdeka/pubmed-abstract-retriever
 - samarthagarwal23/Scotch_recommendation
@@ -154,32 +156,35 @@ spaces:
 - isl-research/books-discovery
 - NoLev/NovelCrafter
 - sdin99/sentence-transformers-all-distilroberta-v1
-- CabraVC/holiday_testing
+- RomyMy/EcomShoppingBuddy
 - rairo/sonitycom
+- CabraVC/holiday_testing
 - vishnumg/RAG-Motor
 - mediawrite/embeddings
-- RomyMy/EcomShoppingBuddy
 - theArijitDas/Product-Update-Validator
 - zzarif/AI-Detector
-- Beav3r/Dark_humor_generator
 - bohdan96/nlp_lab
 - sofiia19/rag_app
+- Beav3r/Dark_humor_generator
 - linubah/k8s-rag
 - PavloSt/pythonProject3
 - olenkap/RAG
 - komalbagwe/RAG
 - isl-research/sparksearch-demo
-- Tharindu1527/Gradio_space
-- theterryzhang/submission-template
-- georgeek/HF-LLM-Intent-Detection
 - frugal-ai-challenge/text-theterryzhang
+- Tharindu1527/Gradio_space
 - this-tushr/Semantic-Similarity
+- georgeek/HF-LLM-Intent-Detection
 - kushalpatel0265/simppl
 - HealthifyLK/vedaMD
 - YaminiVJ/AI_Resume-Reviewer
 - Pavlo-St/RAG
 - donato11/Capibara
 - salirafi/AstRoBERT
+- Lower78/chat-bot-rag-diabetes
+- tostido/meshscale-worker-template
+- talhaahmad211/signai-registry
+- Dharani2003/PaperPilot
 createdAt: '2022-03-02T23:29:05.000Z'
 safetensors:
   parameters:
@@ -188,7 +193,7 @@ safetensors:
   total: 82118914
 inference: warm
 usedStorage: 3026001261
-downloadsAllTime: 35962160
+downloadsAllTime: 49838384
 inferenceProviderMapping:
   hf-inference:
     status: live
@@ -231,4 +236,4 @@ onnxFiles:
   onnx/model_quint8_avx2.onnx: 82.2
 safetensorsSizeMb: 328.5
 approxSizeMb: 328.5
-fetchedAt: '2026-06-08T00:55:47.000Z'
+fetchedAt: '2026-12-05T11:43:48.000Z'

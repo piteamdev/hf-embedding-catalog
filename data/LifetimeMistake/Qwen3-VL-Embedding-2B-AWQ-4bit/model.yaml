@@ -25,8 +25,8 @@ tags:
 - license:apache-2.0
 - endpoints_compatible
 - region:us
-downloads: 281473
-likes: 0
+downloads: 391
+likes: 2
 modelId: LifetimeMistake/Qwen3-VL-Embedding-2B-AWQ-4bit
 author: LifetimeMistake
 sha: c6c8b89efbd4ceef35da5369da9f8902a4369aeb
@@ -39,6 +39,14 @@ config:
   - Qwen3VLForConditionalGeneration
   model_type: qwen3_vl
   quantization_config:
+    config_groups:
+      group_0:
+        format: pack-quantized
+        targets:
+        - Linear
+        weights:
+          num_bits: 4
+    format: pack-quantized
     quant_method: compressed-tensors
   tokenizer_config:
     bos_token: null
@@ -115,7 +123,7 @@ cardData:
   - zh
   - multilingual
 transformersInfo:
-  auto_model: AutoModelForImageTextToText
+  auto_model: AutoModelForMultimodalLM
   pipeline_tag: image-text-to-text
   processor: AutoProcessor
 siblings:
@@ -145,7 +153,7 @@ safetensors:
     BF16: 1040420864
   total: 2460717448
 usedStorage: 2802569321
-downloadsAllTime: 282367
+downloadsAllTime: 456416
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -342,4 +350,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 2791.1
 approxSizeMb: 7762.0
-fetchedAt: '2026-06-08T03:51:12.000Z'
+fetchedAt: '2026-12-05T11:43:48.000Z'

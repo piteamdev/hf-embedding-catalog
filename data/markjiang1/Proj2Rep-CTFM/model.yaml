@@ -1,0 +1,135 @@
+_id: 6b13dace33d79537dca14c7a
+id: markjiang1/Proj2Rep-CTFM
+private: false
+pipeline_tag: feature-extraction
+library_name: pytorch
+tags:
+- pytorch
+- medical-imaging
+- ct
+- feature-extraction
+- research
+- en
+- region:us
+downloads: 0
+likes: 1
+modelId: markjiang1/Proj2Rep-CTFM
+author: markjiang1
+sha: 76eb7b3b153175bde41be999d25357717ead6dc1
+lastModified: '2026-12-05T10:11:22.000Z'
+gated: false
+disabled: false
+model-index: null
+config: {}
+cardData:
+  library_name: pytorch
+  language:
+  - en
+  tags:
+  - medical-imaging
+  - ct
+  - feature-extraction
+  - research
+siblings:
+- rfilename: .gitattributes
+- rfilename: LICENSE
+- rfilename: README.md
+- rfilename: USAGE.md
+- rfilename: adaptive/README.md
+- rfilename: adaptive/ge/abdomen_draw0.npz
+- rfilename: adaptive/ge/abdomen_draw1.npz
+- rfilename: adaptive/ge/base.pt
+- rfilename: adaptive/ge/chest_draw0.npz
+- rfilename: adaptive/ge/chest_draw1.npz
+- rfilename: adaptive/siemens/abdomen_draw0.npz
+- rfilename: adaptive/siemens/abdomen_draw1.npz
+- rfilename: adaptive/siemens/base.pt
+- rfilename: adaptive/siemens/chest_draw0.npz
+- rfilename: adaptive/siemens/chest_draw1.npz
+- rfilename: config.json
+- rfilename: convention.json
+- rfilename: figures/routine_demo.pdf
+- rfilename: figures/routine_demo.png
+- rfilename: figures/routine_results.pdf
+- rfilename: figures/routine_results.png
+- rfilename: figures/workflow.pdf
+- rfilename: figures/workflow.png
+- rfilename: infer.py
+- rfilename: manifest.json
+- rfilename: preprocessing/ge/denoiser.pt
+- rfilename: preprocessing/siemens/denoiser.pt
+- rfilename: proj2rep/__init__.py
+- rfilename: proj2rep/__main__.py
+- rfilename: proj2rep/bank.py
+- rfilename: proj2rep/calibrate_cli.py
+- rfilename: proj2rep/data.py
+- rfilename: proj2rep/dist.py
+- rfilename: proj2rep/encode.py
+- rfilename: proj2rep/evaluate.py
+- rfilename: proj2rep/feature_offset.py
+- rfilename: proj2rep/geometry.py
+- rfilename: proj2rep/lesion.py
+- rfilename: proj2rep/models.py
+- rfilename: proj2rep/report.py
+- rfilename: proj2rep/stress.py
+- rfilename: proj2rep/train_denoiser.py
+- rfilename: proj2rep/train_encoder.py
+- rfilename: readout.py
+- rfilename: refined/README.md
+- rfilename: refined/ge/draw0.pt
+- rfilename: refined/ge/draw1.pt
+- rfilename: refined/siemens/draw0.pt
+- rfilename: refined/siemens/draw1.pt
+- rfilename: requirements.txt
+- rfilename: results/adaptation.csv
+- rfilename: results/cv.csv
+- rfilename: results/overall.csv
+- rfilename: universal/README.md
+- rfilename: universal/convention.json
+- rfilename: universal/denoiser/fold-1.pt
+- rfilename: universal/encoder/fold-1.pt
+spaces: []
+createdAt: '2026-12-05T09:35:10.000Z'
+usedStorage: 2249057635
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson:
+  package_name: Proj2Rep-CTFM
+  repository_id: markjiang1/Proj2Rep-CTFM
+  weight_files:
+  - adaptive/ge/abdomen_draw0.npz
+  - adaptive/ge/abdomen_draw1.npz
+  - adaptive/ge/base.pt
+  - adaptive/ge/chest_draw0.npz
+  - adaptive/ge/chest_draw1.npz
+  - adaptive/siemens/abdomen_draw0.npz
+  - adaptive/siemens/abdomen_draw1.npz
+  - adaptive/siemens/base.pt
+  - adaptive/siemens/chest_draw0.npz
+  - adaptive/siemens/chest_draw1.npz
+  - preprocessing/ge/denoiser.pt
+  - preprocessing/siemens/denoiser.pt
+  - refined/ge/draw0.pt
+  - refined/ge/draw1.pt
+  - refined/siemens/draw0.pt
+  - refined/siemens/draw1.pt
+  - universal/denoiser/fold-1.pt
+  - universal/encoder/fold-1.pt
+  configuration_scope: Repository package metadata. Use the documented inference entry point and runtime configuration to
+    load the model.
+  model_family: Proj2Rep
+  variants:
+  - Universal
+  - Adaptive
+  - Refined
+  embedding_dim: 512
+  runtime_manifest: manifest.json
+  scanner_conventions: convention.json
+  minimum_python_version: '3.11'
+  entry_points:
+    universal: python -m proj2rep encode
+    adaptive_and_refined: python infer.py scan
+onnxFiles: {}
+safetensorsSizeMb: 0.0
+approxSizeMb: 0.0
+fetchedAt: '2026-12-05T11:43:48.000Z'

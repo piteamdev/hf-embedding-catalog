@@ -23,8 +23,8 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 1687223
-likes: 237
+downloads: 896237
+likes: 238
 modelId: WhereIsAI/UAE-Large-V1
 author: WhereIsAI
 sha: 9c9b2c999b3350cfb3171ed429320668e39b00b8
@@ -3622,11 +3622,11 @@ config:
   - BertModel
   model_type: bert
   tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
     cls_token: '[CLS]'
     mask_token: '[MASK]'
-    pad_token: '[PAD]'
-    sep_token: '[SEP]'
-    unk_token: '[UNK]'
 cardData:
   tags:
   - mteb
@@ -7249,73 +7249,56 @@ siblings:
 - rfilename: tokenizer_config.json
 - rfilename: vocab.txt
 spaces:
-- mteb/leaderboard
-- mteb/leaderboard_legacy
 - AI-ANK/RAGArch
 - Nocigar/sillytavern
-- SmileXing/leaderboard
 - owaiskha9654/MANUU_Demo_Test
 - erin99/code-similarity-check
 - testcolab2/RAG_SOC_BOT
 - JPLTedCas/chat-PDF-demo
 - Abhaykumar04/Smart-Course-Search
 - zye784581395/silly
-- maxpar1/leaderboard
+- sav5678/WhereIsAI-UAE-Large-V1
+- nitinbhayana/search-term-indexing
 - JPBianchi/vectorsearch
 - bobsbimal58/TsetlinMachineBot
 - Mischa88/WhereIsAI-UAE-Large-V1
-- aashishs101/WhereIsAI-UAE-Large-V1
-- nitinbhayana/search-term-indexing
-- sav5678/WhereIsAI-UAE-Large-V1
-- kennethli319/RAGArch
 - MatteoNewTec/RAGArch
 - Biswa28/ask-pdf
+- aashishs101/WhereIsAI-UAE-Large-V1
 - leofan/pcr_rag_v2
-- rahul-bhoyar-1995/Webpage-Querier
 - jordyvl/ask_my_thesis
-- BastienHot/RAG-Llama-2-7B-MiddleEast-Conflict
 - kkasiviswanath/sample-app-one
+- rahul-bhoyar-1995/Webpage-Querier
 - itod/embeddings
+- BastienHot/RAG-Llama-2-7B-MiddleEast-Conflict
 - AkshayaVarshiniReddyJ/chatbot
 - Zethris-Temporal-Loom/Folio3_Employee_Handbook_Assistant
 - 1MR/TestARag
 - 1MR/ragopenai
-- sq66/leaderboard_legacy
 - stail00016/workman
 - khalidsabri/emailresponding
 - 1MR/GraduationChatbot
-- q275343119/leaderboard
 - 1MR/ChatbotGrad
 - 1MB1/ChatbotGraduation
 - dwf89044485/SillyTavern
-- Jaswinjose/biblellm
-- Jaswinjose/DivineVoice
 - liucy98/tavern
 - WhereIsAI/Flickr30k-Search
+- Jaswinjose/biblellm
+- Jaswinjose/DivineVoice
 - Mohamed12e12/ChatbotGraduation22
 - Haay/haasillytavern
-- Chengyanci/11
-- yanciyuyu/1
-- n8n-1/8
-- reader-1/1
-- lake-synctv/leaderboard
-- shiwan7788/leaderboard-uni
 - TianTianr/sy
 - SCritter/st-mobile
-- banys89/Aria
 - banys89/Moja-Aria-Asystentka
+- banys89/Aria
 - duzhong/intern-creative-platform
 - duzhong/intern-narrative-platform
 - duzhong/novel-narrative-engine
 - duzhong/sillytavern-intern-v3
-- hhyz/Leaderboard
-- kiedistv/leaderboard
-- malyvena/leaderboard
-- HuggingLLM/leaderboard
-- wangsh0111/leaderboard
-- kaotd/leaderboard
-- qiaosong88/leaderboard
-- ArtemBolgov/leaderboard
+- xipinfan1/geminiweb2api
+- lilino/SillyTavern
+- Iushub/chatbot
+- victorisgee/Sllytvn
 createdAt: '2023-12-04T02:03:27.000Z'
 safetensors:
   parameters:
@@ -7323,7 +7306,7 @@ safetensors:
   total: 335141888
 inference: warm
 usedStorage: 5356411370
-downloadsAllTime: 46647469
+downloadsAllTime: 53562757
 inferenceProviderMapping:
   hf-inference:
     status: live
@@ -7360,4 +7343,4 @@ onnxFiles:
   onnx/model_quantized.onnx: 337.0
 safetensorsSizeMb: 1340.6
 approxSizeMb: 1340.6
-fetchedAt: '2026-06-08T03:51:12.000Z'
+fetchedAt: '2026-12-05T11:43:48.000Z'

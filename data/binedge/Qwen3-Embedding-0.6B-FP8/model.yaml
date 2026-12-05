@@ -20,7 +20,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 139900
+downloads: 161
 likes: 1
 modelId: binedge/Qwen3-Embedding-0.6B-FP8
 author: binedge
@@ -34,6 +34,14 @@ config:
   - Qwen3Model
   model_type: qwen3
   quantization_config:
+    config_groups:
+      group_0:
+        format: float-quantized
+        targets:
+        - Linear
+        weights:
+          num_bits: 8
+    format: float-quantized
     quant_method: compressed-tensors
   tokenizer_config:
     bos_token: null
@@ -112,7 +120,7 @@ safetensors:
     F8_E4M3: 440401920
   total: 596120576
 usedStorage: 763318819
-downloadsAllTime: 140257
+downloadsAllTime: 143574
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -216,4 +224,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 751.9
 approxSizeMb: 2073.0
-fetchedAt: '2026-06-08T03:51:12.000Z'
+fetchedAt: '2026-12-05T11:43:48.000Z'

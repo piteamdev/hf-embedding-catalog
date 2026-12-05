@@ -23,10 +23,11 @@ tags:
 - model-index
 - text-embeddings-inference
 - endpoints_compatible
+- deploy:sagemaker
 - deploy:azure
 - region:us
-downloads: 56950943
-likes: 483
+downloads: 41027160
+likes: 575
 modelId: BAAI/bge-small-en-v1.5
 author: BAAI
 sha: 5c38ec7c405ec4b44b94cc5a9bb96e735b38267a
@@ -3624,11 +3625,11 @@ config:
   - BertModel
   model_type: bert
   tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
     cls_token: '[CLS]'
     mask_token: '[MASK]'
-    pad_token: '[PAD]'
-    sep_token: '[SEP]'
-    unk_token: '[UNK]'
 cardData:
   tags:
   - sentence-transformers
@@ -7245,23 +7246,32 @@ siblings:
 - rfilename: vocab.txt
 spaces:
 - mteb/leaderboard
-- LovnishVerma/pdf-rag-chatbot
-- ImtiyazLentra1/VicoXOddyseus
-- Abeshith/RAG-Project
-- Raghav-1729/diablo-ai-agent
+- MTEB-BR/leaderboard
+- Dhshshd/Ninqggoai
+- embedl/hfviewer
+- cfahlgren1/pixel-search
+- uv-scripts/run-on-jobs
+- dhanrajpandya/autoarchitect-ai
+- SachiK/medrag
+- Swastik1005A/datalab-studio-api
+- Shyam-sunder-Chiliveri/materials-intelligence
 - mteb/leaderboard_legacy
 - Sarath0x8f/Document-QA-bot
+- hakari-bench/leaderboard
 - AI-ANK/RAGArch
 - fau/videoxity
+- emanforhelp/model-pulse
 - Mr-Vicky-01/chat-with-PDF
 - lightmate/llm-chatbot
 - thisisrishi/chat-with-pdf
-- suriya7/Chatbot-PDF
 - m-ric/Quotes
+- suriya7/Chatbot-PDF
 - lihuigu/SciPIP
 - Shreyas094/SearXNG-WebSearch-Agent
+- build-small-hackathon/HearthNet
+- build-small-hackathon/WanderLust
+- Mattral/RAG-Financial-Multimodal
 - lingyit1108/ragtest-sakimilo
-- limcheekin/bge-small-en-v1.5
 - phucbienvan/AppChat
 - SmileXing/leaderboard
 - TeamSAS/UB_VSA
@@ -7269,18 +7279,22 @@ spaces:
 - MCP-1st-Birthday/Shyam-Kathir-mcp-in-action-track-creative
 - Shivamsinghtomar78/ChatWithPDF
 - Agents-MCP-Hackathon/AgentPimentBleu
+- Ab-Romia/Context-Aware-AI
+- build-small-hackathon/WitGym
 - monsterapi/RAG-Chat
+- aelitta/BioMistral_gradio
 - henry2024/ARIN_7102
 - SaranyaR/chatbot
-- aelitta/BioMistral_gradio
 - olamideba/rag-chatbot
 - datajoi/Domain-Document-Indexing
+- universalsoftware/uchat
 - re-mind/Crawl4AI
 - Steven10429/apply_lora_and_quantize
-- anu151105/agentic-browser
 - koler/Agentic-ai-With-RAG
 - ipepe/nomic-embeddings
+- anu151105/agentic-browser
 - aloshy-ai/deep-job-seek-mini
+- kunal267/StudyMate
 - bSonali/healthcare-ai-assistant
 - jnalv/embedding-fingerprints
 - Muqadas-13/complyflow-ai
@@ -7289,61 +7303,48 @@ spaces:
 - CGIAR/ifpri-dp-rag
 - amryassin/embedding-bench
 - kbsss/healthcare-qa-api
+- Becher-zribi/prompt-forge-rag
 - Urvikava/EdgeQuant-Agent
-- hakari-bench/leaderboard
+- LovnishVerma/pdf-rag-chatbot
+- Shive-69/Raggy
+- ImtiyazLentra1/VicoXOddyseus
+- build-small-hackathon/Paper2Lab
+- rajivranjan3961/Rag
+- PhysiQuanty/Searching-For-HuggingFace-Users
 - HF-Collab-Center/Searching-For-HuggingFace-Users
 - LovnishVerma/rag
+- Abhi2280/Intelligent-Candidate-Discovery
+- legitm0nkey/parakeet-flashcard-guru
+- agent-dg21/redrob-ranker
+- anish-shrestha/evoke-demo
+- Krishu079/multimodal-pdf-chatbot
+- elg4/gym-sales-coach
+- leopardyzzj/ai-signals-daily
+- Piyushdash94/cricket-rag
+- Varun2007/document-qa-system
+- ManFrag/translatetopic
+- ayaanzaveri/bge-large-en-v1.5
 - Chris4K/rag-tool
 - ubermenchh/article_chat
 - junaidiqbalsyed/qa_hr_chatbot
 - somewheresystems/dataclysm
-- ManFrag/translatetopic
-- lakshmivairamani/pdf_chatbot
 - AI-ANK/AI-Real-Estate-Search-Qdrant-Llamaindex
-- DayanaGCruz/DayiLlama
 - whoami02/bot_manuals
-- yuvaranianandhan24/chat_with_pdf
-- ayaanzaveri/bge-large-en-v1.5
 - Dobby091/koko
+- DayanaGCruz/DayiLlama
 - Nithi123/DataScience_ChatAssistant_Llma3_Chatgroq
 - dryouviavant/Ilya-Docs_RAG-INFO-Custodian-CHAT_by-lAIl
+- lakshmivairamani/pdf_chatbot
+- yuvaranianandhan24/chat_with_pdf
 - malvika2003/openvino_notebooks
-- dixiyao/chatbot-professor
-- universalsoftware/uchat
 - Prat0/ClarifyAI
-- Sachitksh/Document_bot_by_team_bhumi
 - Jashu/HeartDiseaseChatbot
+- dixiyao/chatbot-professor
+- 1AbdullahButt/AI-Chat-Bot-RAG
 - gufett0/chatbot-llamaindex
 - Deddy/Quotes_Terbaik_Dunia
 - Jashu/diabetesDiseaseBot
-- Draichi/Formula1-race-debriefing
-- Wedyan2023/Data_Generation_LabelingCopy
-- AI-RESEARCHER-2024/Computing-Chatbot
-- gabrolo/StudyBuddy
-- sushildhakal/embd
-- ryadav2/Talk2Docs
-- efeideo/open-belinostat
-- kevinhug/ai
-- zy2582/WithSandra_Chatbot
-- Aedelon/GAIA_Agent
-- gm42/esi-hf
-- Agents-MCP-Hackathon/ai-cybersecurity-agent
-- Agents-MCP-Hackathon/egg_tart_agent
-- parthbisht/Agents-MCP-Hackathon
-- swan1/QA-Voices-V3
-- vinimoreira/RAG_backend
-- satish1373/rag-hf
-- SWARIM/professional-portfolio-chatbot
-- jagannathsameer121/Sales_bot
-- krushnakant27/RAGChatbot_AirportChangi
-- joserman/kurian-portfolio-backend
-- Rishabh2254/scientific-rag
-- jzh001/ArchGen
-- jagadishwar/DocSphere
-- korayercan/data-science-interview-coach
-- Muhammad-Umer-Khan/PersonalAssistant
-- abc12342/AI_assistant_Genshin_Miliastra_Wonderland_UGC
-- abc12342/AI_miliastra_assistant
+- Sachitksh/Document_bot_by_team_bhumi
 createdAt: '2023-09-12T05:20:55.000Z'
 safetensors:
   parameters:
@@ -7351,8 +7352,8 @@ safetensors:
     F32: 33360000
   total: 33360512
 inference: warm
-usedStorage: 834515761
-downloadsAllTime: 221817781
+usedStorage: 900980756
+downloadsAllTime: 592548781
 inferenceProviderMapping:
   hf-inference:
     status: live
@@ -7390,4 +7391,4 @@ onnxFiles:
   onnx/model.onnx: 133.1
 safetensorsSizeMb: 133.5
 approxSizeMb: 133.4
-fetchedAt: '2026-06-08T03:51:12.000Z'
+fetchedAt: '2026-12-05T11:43:48.000Z'

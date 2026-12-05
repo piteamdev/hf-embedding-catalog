@@ -1,0 +1,152 @@
+_id: 6b12d89aaa1bceb007dc3ed3
+id: ridloabelian/turath-fiqh-embed-onnx
+private: false
+pipeline_tag: feature-extraction
+library_name: onnx
+tags:
+- onnx
+- safetensors
+- int8
+- embeddings
+- matryoshka
+- islamic-studies
+- quran
+- hadith
+- fiqh
+- indonesian
+- arabic
+- feature-extraction
+- ar
+- id
+- en
+- dataset:ridloabelian/fiqh-muashir
+- dataset:ridloabelian/indonesian-ziswaf-standards
+- dataset:ridloabelian/dalil-citation-bench
+- base_model:intfloat/multilingual-e5-small
+- base_model:quantized:intfloat/multilingual-e5-small
+- license:mit
+- region:us
+downloads: 59
+likes: 0
+modelId: ridloabelian/turath-fiqh-embed-onnx
+author: ridloabelian
+sha: ea9d5866cf754143cb0a9861f98c06292bece668
+lastModified: '2026-12-04T15:14:40.000Z'
+gated: false
+disabled: false
+mask_token: <mask>
+model-index: null
+config:
+  tokenizer_config:
+    bos_token: <s>
+    eos_token: </s>
+    unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
+    mask_token:
+      __type: AddedToken
+      content: <mask>
+      lstrip: true
+      normalized: true
+      rstrip: false
+      single_word: false
+cardData:
+  license: mit
+  library_name: onnx
+  pipeline_tag: feature-extraction
+  language:
+  - ar
+  - id
+  - en
+  base_model: intfloat/multilingual-e5-small
+  datasets:
+  - ridloabelian/fiqh-muashir
+  - ridloabelian/indonesian-ziswaf-standards
+  - ridloabelian/dalil-citation-bench
+  tags:
+  - onnx
+  - int8
+  - safetensors
+  - embeddings
+  - matryoshka
+  - islamic-studies
+  - quran
+  - hadith
+  - fiqh
+  - indonesian
+  - arabic
+siblings:
+- rfilename: .gitattributes
+- rfilename: README.md
+- rfilename: checksums.sha256
+- rfilename: config.json
+- rfilename: dataset_audit.json
+- rfilename: eval_metrics.json
+- rfilename: inference_example.py
+- rfilename: model.safetensors
+- rfilename: onnx/turath-fiqh-embed-v1-int8.onnx
+- rfilename: sentencepiece.bpe.model
+- rfilename: special_tokens_map.json
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+spaces: []
+createdAt: '2026-12-04T15:13:30.000Z'
+safetensors:
+  parameters:
+    F16: 117653760
+  total: 117653760
+usedStorage: 375771415
+downloadsAllTime: 59
+inferenceProviderMapping: {}
+configJson:
+  model_id: turath-fiqh-embed-v1
+  repo_id: ridloabelian/turath-fiqh-embed-onnx
+  architecture: TurathFiqhEmbedder
+  base_model: intfloat/multilingual-e5-small
+  license: mit
+  languages:
+  - ar
+  - id
+  - en
+  embedding_dim: 384
+  matryoshka_dims:
+  - 384
+  - 256
+  - 128
+  pooling: mean_l2_normalized
+  similarity: cosine
+  arabic_diacritic_stripping: true
+  wise_ft_alpha: 0.55
+  query_prefix: 'query: '
+  passage_prefix: 'passage: '
+  max_length: 256
+  opset_version: 17
+  onnx_file: onnx/turath-fiqh-embed-v1-int8.onnx
+  quantization_mode: int8_qint8_per_channel_gather
+  safetensors_file: model.safetensors
+  input_names:
+  - input_ids
+  - attention_mask
+  output_names:
+  - embeddings
+  tokenizer_type: xlm-roberta-sentencepiece
+  special_tokens:
+    bos_token_id: 0
+    pad_token_id: 1
+    eos_token_id: 2
+    unk_token_id: 3
+  created_utc: '2026-12-04T15:09:57Z'
+  eval_summary:
+    quran_id_ar_mrr10_384: 0.9109
+    quran_id_ar_mrr10_128: 0.8819
+    hadith_en_ar_mrr10_384: 0.9158
+    fiqh_ar_id_mrr10_384: 0.8054
+    fiqh_en_id_mrr10_384: 0.7963
+    turath_id_ruling_mrr10_384: 0.9306
+    ziswaf_psak_mrr10_384: 0.2852
+onnxFiles:
+  onnx/turath-fiqh-embed-v1-int8.onnx: 118.3
+safetensorsSizeMb: 235.3
+approxSizeMb: 235.3
+fetchedAt: '2026-12-05T11:43:48.000Z'

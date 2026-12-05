@@ -19,10 +19,11 @@ tags:
 - eval-results
 - text-embeddings-inference
 - endpoints_compatible
+- deploy:sagemaker
 - deploy:azure
 - region:us
-downloads: 31803722
-likes: 3090
+downloads: 37539449
+likes: 3661
 modelId: BAAI/bge-m3
 author: BAAI
 sha: 5617a9f61b028005a4858fdac845db406aefb181
@@ -43,8 +44,11 @@ config:
   model_type: xlm-roberta
   tokenizer_config:
     bos_token: <s>
-    cls_token: <s>
     eos_token: </s>
+    unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
     mask_token:
       __type: AddedToken
       content: <mask>
@@ -52,9 +56,6 @@ config:
       normalized: true
       rstrip: false
       single_word: false
-    pad_token: <pad>
-    sep_token: </s>
-    unk_token: <unk>
 cardData:
   pipeline_tag: sentence-similarity
   tags:
@@ -95,44 +96,62 @@ siblings:
 - rfilename: tokenizer_config.json
 spaces:
 - mteb/leaderboard
+- MTEB-BR/leaderboard
+- Dhshshd/Ninqggoai
 - SAkizuki/DanbooruSearch
+- embedl/hfviewer
 - SAkizuki/WenQiuYue
-- Chris4K/Layers
-- Nattapat-Intara/AI-Agent
-- mteb-pt/leaderboard
+- uv-scripts/run-on-jobs
+- VAGOsolutions/german-legal-embedding-leaderboard
+- juanjoselopez840/jobmatch-ia
+- VAGOsolutions/german-english-finance-embedding-benchmark
+- quocbao747/embedding-model-benchmark
 - mteb/leaderboard_legacy
+- hakari-bench/leaderboard
 - panuthept/thai_sentence_embedding_benchmark
+- eduagarcia/multilingual-tokenizer-leaderboard
 - antoinelouis/mtem-pruner
+- emanforhelp/model-pulse
 - alienet/BookWorld
 - lightmate/llm-chatbot
-- eduagarcia/multilingual-tokenizer-leaderboard
+- kaengreg/rusBEIR
+- davanstrien/prelinger-moments-space
 - Clarymind/BAAI-bge-m3
 - SmileXing/leaderboard
-- jglowa/bielik-czat
+- jaymeen1405/text2sql-ai-agent
 - TheJimmy/ai-builder-bookIdentifier-HF
 - NaikPriyank/ConvoTrack
 - denniscraandijk/mtem-pruner
+- Shriharshan/Autism-RAG
 - aihuashanying/aileeao
+- Agents-MCP-Hackathon/DocuCite-Agent
 - ZalzalaKhan/disaster-rag
+- Chris4K/Layers
+- GiacomoDeLuca/orrery-demo
+- sergeyzh/rusBEIR-lite
+- saja55/smart-advisor
 - anpigon/law-bot
+- universalsoftware/uchat
+- Someshfengde/Visualized_BGE_demo
 - XiaoxiongLee/D2Cell-chatbot
 - evgensoft/baai-m3
-- Someshfengde/Visualized_BGE_demo
-- Shriharshan/Autism-RAG
-- Agents-MCP-Hackathon/DocuCite-Agent
 - ipepe/nomic-embeddings
 - ChatVLD/CHATVLD
 - XiaoxiongLee/D2Cell_chatbot
-- Luigi/tiny-scribe
+- paradism/kigam-regulation
 - ahmedsaeed2515/AgriRAG-API
 - amryassin/embedding-bench
-- hakari-bench/leaderboard
+- Becher-zribi/prompt-forge-rag
+- ridhimagarg23/pdf-intelligence-assistant
 - Abdelrahman023/edu-egypt
-- TheDrakosfire/RuleLawyer
+- abalanescu/flow2
+- ozdentarikcan/ConvDeck
+- leopardyzzj/ai-signals-daily
+- Mavigal/RAG_VGR_Oct
 - SujonPro24/sentence_similairty
+- TheDrakosfire/RuleLawyer
 - anpigon/langchain-qa-bot
 - rishisim/aiotsmartlabs-assistant
-- universalsoftware/uchat
 - LISA-Kadi/LISA-demo
 - AminFaraji/SecondSpace
 - Yadanar1010/athena-ai-programming-mentor
@@ -143,18 +162,16 @@ spaces:
 - xeoyeon/WhyFi
 - ItzRoBeerT/WAIter
 - AidenMcC/rf-drill-labeler
-- kxm1k4m1/bge-m3
-- vinimoreira/RAG_backend
 - al1kss/safetyAI
 - LKTs/CafeAgentX
+- vinimoreira/RAG_backend
+- kxm1k4m1/bge-m3
 - NLG01/chatbot_aivancity
 - lolo1809/ChatBot
 - drwlf/medical-pdf-ingestion
 - hieuailearning/BAAI_bge_m3_api
 - Oussama-TH/Ai_mate
 - chouchouvs/DeepIndex
-- Erik1998/CvRag
-- danishmustafa86/healthtech
 - akryldigital/audit_assistant
 - akage99/article-model-digifeed
 - LibrAI/uae-kb
@@ -162,47 +179,41 @@ spaces:
 - akage99/article-classifier-vectordb
 - necajesus/lexclara-chatbot
 - Abdulrhmanalatab/text_summrization
-- paradism/kigam-regulation
 - AmbitiousPotato/SingaporeAiBackend
 - AshJem/Nolej
+- Sliverboy/heal-her-backend
 - Om-2003/steam-game-search-ui
 - Vanshcc/RamayanaOg
 - masterzhan/zhehelima
 - crgmail/bge
 - omark3405/boss-restaurant-chat
 - GabeA/chatbench-leaderboard
-- Ashanasri/construction-rag
 - ahmedsaeed111/AgriRAG_Pro
-- vcasas/sistema-experto-codigo-penal
 - doniyor117/yurika-backend
-- Hygroskopisch/ifc-kbob-ai-matcher
 - bqtankiet/travel-chatbot
+- H-Salah/online-efteely
 - saadimam/Basketball-RAG
+- anwarkxc/trackademi
 - wathoresanket/multimodal-semantic-pricing
-- amrit55555/neural-rag-explorer
-- Manar13/Yusr-Hajj-API
-- profsuccofrutta/ai-act-advisor
-- driodnexus/droidnexus-labs-hub
-- MuhammadHamza33/RAG-e-Qanoon
-- Askaarr/Yangtez-beta
-- akra35567/AKIRA-SOFTEDGE
-- sanjiv2311/kaisanlegal
-- rajann/legalAI
-- Hygros-LCA/ifc-kbob-ai-matcher
-- maxpar1/leaderboard
-- Peterase/rag-api-node-1
-- mastershlfu/embeddingvector
-- hritikm15/kcc-agri
-- Vincsipe/paperhawk
 createdAt: '2024-01-27T17:07:29.000Z'
 inference: warm
 usedStorage: 13704659878
-downloadsAllTime: 180188010
+downloadsAllTime: 397443358
 inferenceProviderMapping:
   hf-inference:
     status: live
     providerId: BAAI/bge-m3
     task: sentence-similarity
+    isModelAuthor: false
+  deepinfra:
+    status: live
+    providerId: baai/bge-m3
+    task: feature-extraction
+    isModelAuthor: false
+  parasail:
+    status: live
+    providerId: baai/bge-m3
+    task: feature-extraction
     isModelAuthor: false
 configJson:
   _name_or_path: ''
@@ -234,4 +245,4 @@ onnxFiles:
   onnx/model.onnx: 0.7
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T00:55:47.000Z'
+fetchedAt: '2026-12-05T11:43:48.000Z'

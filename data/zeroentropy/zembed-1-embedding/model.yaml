@@ -19,16 +19,16 @@ tags:
 - arxiv:2509.12541
 - base_model:Qwen/Qwen3-4B
 - base_model:finetune:Qwen/Qwen3-4B
-- license:cc-by-nc-4.0
+- license:apache-2.0
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 262111
-likes: 111
+downloads: 3205
+likes: 133
 modelId: zeroentropy/zembed-1-embedding
 author: zeroentropy
-sha: 10378878bba40172305a1a979db64a413ab7da7b
-lastModified: '2026-03-12T21:10:43.000Z'
+sha: cf13c81f3274394053d166740294f7eea4586f7a
+lastModified: '2026-07-24T02:02:18.000Z'
 gated: false
 disabled: false
 model-index: null
@@ -78,7 +78,7 @@ config:
     {%- if add_generation_prompt %}\n    {{- '<|im_start|>assistant\\n' }}\n    {%- if enable_thinking is defined and enable_thinking\
     \ is false %}\n        {{- '<think>\\n\\n</think>\\n\\n' }}\n    {%- endif %}\n{%- endif %}"
 cardData:
-  license: cc-by-nc-4.0
+  license: apache-2.0
   language:
   - en
   - multilingual
@@ -98,6 +98,7 @@ cardData:
 siblings:
 - rfilename: .gitattributes
 - rfilename: 1_Pooling/config.json
+- rfilename: LICENSE
 - rfilename: README.md
 - rfilename: added_tokens.json
 - rfilename: assets/.gitkeep
@@ -119,22 +120,14 @@ siblings:
 - rfilename: tokenizer_config.json
 - rfilename: vocab.json
 spaces:
-- mteb/leaderboard
-- maxpar1/leaderboard
-- malyvena/leaderboard
-- HuggingLLM/leaderboard
-- kiedistv/leaderboard
-- wangsh0111/leaderboard
-- kaotd/leaderboard
-- qiaosong88/leaderboard
-- ArtemBolgov/leaderboard
+- dlhyl/zerogpu-zeroentropy
 createdAt: '2026-03-02T07:11:05.000Z'
 safetensors:
   parameters:
     BF16: 4022468096
   total: 4022468096
 usedStorage: 8074012713
-downloadsAllTime: 533680
+downloadsAllTime: 580727
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -205,4 +198,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 8062.5
 approxSizeMb: 8044.9
-fetchedAt: '2026-06-08T03:51:12.000Z'
+fetchedAt: '2026-12-05T11:43:48.000Z'

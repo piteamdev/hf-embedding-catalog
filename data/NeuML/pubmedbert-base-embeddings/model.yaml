@@ -19,8 +19,8 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 585696
-likes: 189
+downloads: 811833
+likes: 198
 modelId: NeuML/pubmedbert-base-embeddings
 author: NeuML
 sha: b79526d6ef3645e0df4530322e266f24c829f5ef
@@ -40,11 +40,11 @@ config:
   - BertModel
   model_type: bert
   tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
     cls_token: '[CLS]'
     mask_token: '[MASK]'
-    pad_token: '[PAD]'
-    sep_token: '[SEP]'
-    unk_token: '[UNK]'
 cardData:
   pipeline_tag: sentence-similarity
   tags:
@@ -83,10 +83,11 @@ spaces:
 - drkareemkamal/Harrison_chatbot
 - anishas19/caremedbot
 - DrishtiSharma/interim-medical-text-summarization
+- ybchen928/oncall-guide-ai
 - ikmalbasirun/medical-rag-chatbot-streamlit
-- oviya08/AlzDetect-AI
-- ceejaytheanalyst/Insurance_code_mapping
+- arnavmishra4/NeuroBio
 - fiszmanm/NeuML-pubmedbert-base-embeddings
+- ceejaytheanalyst/Insurance_code_mapping
 - titanhacker/med-bot
 - arifdroid/med_notes_demo
 - architojha/ClinGraph_API
@@ -98,12 +99,11 @@ spaces:
 - alvinhenrick/medirag
 - vmshankar86/BioMistral_Medical_Chatbot
 - Haseeb-001/medi-call
-- sailokesh/Hello_GPT
 - copywr1ter/NeuML-pubmedbert-base-embeddings
+- sailokesh/Hello_GPT
 - Tarunpadavala17/DearHRSpeakWithMy2.0
 - Hamza-50/NeuroGuard
 - daksh2004/medical-rag-qa
-- ybchen928/oncall-guide-ai
 - JohanMalmqvist/SmartMeSH
 - rafif2/RAG_System_Application
 - wldd101/Document-QA-bot
@@ -115,13 +115,30 @@ spaces:
 - Meownosaur/graph_lab03
 - Agrima20/medical-rag-agent
 - mokshada-n-14/MedAssist
-- joelthomas77/VoxDoc
-- ArunMendu/Med_mao
 - ahmedheikal/medical-specialty-classifier
+- joelthomas77/VoxDoc
 - hetsheta/MedRAG
 - achraf2203/rare-disease-diagnostic
 - ryczard/medical-rag-chatbot
 - thisismrismail/scenarist
+- azan42011/geo-llm
+- ArunMendu/Med_mao
+- addssdsa/medical-chatbot
+- manan77709/clearvoice-api
+- pavankumarkundeti/clinical-trial-matcher
+- Dikshant1235463/healthcare-rag
+- beingniki/biomedical-qa
+- MarwanAmin/VoxMedAI
+- ruchira1212/medical-rag-bot
+- hbenali/Cabinos-ai
+- samandar1105/medhelp-ai-backend
+- Nadeem005/diabetic_retinopathy
+- Zikorao/medbillcodes-api
+- asadanwar60/medical-bot
+- okhan14/oncorag
+- sahoosatyaprangya/medical-rag
+- PYTHAI/drAIML
+- noeliarey/rag-shock
 createdAt: '2023-10-18T14:22:18.000Z'
 safetensors:
   parameters:
@@ -129,7 +146,7 @@ safetensors:
   total: 109482240
 inference: warm
 usedStorage: 875947017
-downloadsAllTime: 12783912
+downloadsAllTime: 18550108
 inferenceProviderMapping:
   hf-inference:
     status: live
@@ -162,4 +179,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 438.0
 approxSizeMb: 437.9
-fetchedAt: '2026-06-08T00:55:47.000Z'
+fetchedAt: '2026-12-05T11:43:48.000Z'

@@ -1,0 +1,131 @@
+_id: 6b12b64c18ba9262e41454fd
+id: toilaluan/mini-text-encoder
+private: false
+pipeline_tag: feature-extraction
+library_name: transformers
+tags:
+- transformers
+- safetensors
+- looped_dit_text_encoder
+- feature-extraction
+- text-encoder
+- looped-dit
+- t5
+- custom_code
+- base_model:google/flan-t5-large
+- base_model:finetune:google/flan-t5-large
+- license:other
+- region:us
+downloads: 27
+likes: 0
+modelId: toilaluan/mini-text-encoder
+author: toilaluan
+sha: 07a5b50a5828ecde4f1617e216e9d193d70d4b4e
+lastModified: '2026-12-04T12:47:42.000Z'
+gated: false
+disabled: false
+model-index: null
+config:
+  architectures:
+  - LoopedDiTTextModel
+  auto_map:
+    AutoConfig: modeling_looped_dit_text.LoopedDiTTextConfig
+    AutoModel: modeling_looped_dit_text.LoopedDiTTextModel
+  model_type: looped_dit_text_encoder
+  tokenizer_config:
+    eos_token: </s>
+    unk_token: <unk>
+    pad_token: <pad>
+cardData:
+  library_name: transformers
+  license: other
+  license_name: apache-2.0-and-mit
+  license_link: LICENSE
+  base_model:
+  - google/flan-t5-large
+  - sensenova/Looped-DiT-B16
+  tags:
+  - text-encoder
+  - looped-dit
+  - t5
+transformersInfo:
+  auto_model: AutoModel
+  custom_class: modeling_looped_dit_text.LoopedDiTTextModel
+  pipeline_tag: feature-extraction
+siblings:
+- rfilename: .gitattributes
+- rfilename: LICENSE
+- rfilename: LICENSE-Apache-2.0
+- rfilename: LICENSE-MIT
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: model.safetensors
+- rfilename: modeling_looped_dit_text.py
+- rfilename: special_tokens_map.json
+- rfilename: spiece.model
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+- rfilename: validation.json
+spaces: []
+createdAt: '2026-12-04T12:47:08.000Z'
+safetensors:
+  parameters:
+    BF16: 356183808
+  total: 356183808
+usedStorage: 713188984
+downloadsAllTime: 27
+inferenceProviderMapping: {}
+configJson:
+  architectures:
+  - LoopedDiTTextModel
+  auto_map:
+    AutoConfig: modeling_looped_dit_text.LoopedDiTTextConfig
+    AutoModel: modeling_looped_dit_text.LoopedDiTTextModel
+  dtype: bfloat16
+  head_dim: 64
+  hidden_size: 768
+  mlp_ratio: 2.6667
+  model_type: looped_dit_text_encoder
+  num_attention_heads: 12
+  num_refinement_blocks: 2
+  pad_token_id: 0
+  prompt_length: 256
+  provenance:
+    flan_t5:
+      repo_id: google/flan-t5-large
+      revision: 0613663d0d48ea86ba8cb3d7a44f0f65dc596a2a
+    looped_dit:
+      ema_step: 580000
+      repo_id: sensenova/Looped-DiT-B16
+      revision: 7436a1994bc9d0d8d176525d0dad2be458fbe4df
+    looped_dit_code_revision: 18ad35c0e35857fd3de8ba2fa8be8e0ac27eb341
+  t5_config:
+    architectures:
+    - T5EncoderModel
+    classifier_dropout: 0.0
+    d_ff: 2816
+    d_kv: 64
+    d_model: 1024
+    decoder_start_token_id: 0
+    dense_act_fn: gelu_new
+    dropout_rate: 0.1
+    feed_forward_proj: gated-gelu
+    initializer_factor: 1.0
+    is_encoder_decoder: false
+    is_gated_act: true
+    layer_norm_epsilon: 1.0e-06
+    model_type: t5
+    n_positions: 512
+    num_decoder_layers: 24
+    num_heads: 16
+    num_layers: 24
+    output_past: true
+    relative_attention_max_distance: 128
+    relative_attention_num_buckets: 32
+    use_cache: false
+    vocab_size: 32128
+  transformers_version: 4.57.6
+onnxFiles: {}
+safetensorsSizeMb: 712.4
+approxSizeMb: 712.4
+fetchedAt: '2026-12-05T11:43:48.000Z'

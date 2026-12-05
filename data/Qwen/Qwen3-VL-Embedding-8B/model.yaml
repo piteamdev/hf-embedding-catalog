@@ -19,8 +19,8 @@ tags:
 - license:apache-2.0
 - endpoints_compatible
 - region:us
-downloads: 1593413
-likes: 426
+downloads: 173226
+likes: 501
 modelId: Qwen/Qwen3-VL-Embedding-8B
 author: Qwen
 sha: 2c4565515e0f265c6511776e7193b22c0968ddc7
@@ -41,8 +41,8 @@ config:
   tokenizer_config:
     bos_token: null
     eos_token: <|im_end|>
-    pad_token: <|endoftext|>
     unk_token: null
+    pad_token: <|endoftext|>
   chat_template_jinja: "{%- set default_system_message = 'Represent the user\\'s input.' -%}\n{%- if tools %}\n    {{- '<|im_start|>system\\\
     n' }}\n    {%- if messages[0].role == 'system' %}\n        {%- if messages[0].content is string %}\n            {{- messages[0].content\
     \ }}\n        {%- else %}\n            {%- for content in messages[0].content %}\n                {%- if 'text' in content\
@@ -104,7 +104,7 @@ cardData:
   - qwen
   - embedding
 transformersInfo:
-  auto_model: AutoModelForImageTextToText
+  auto_model: AutoModelForMultimodalLM
   pipeline_tag: image-text-to-text
   processor: AutoProcessor
 siblings:
@@ -131,27 +131,20 @@ siblings:
 - rfilename: video_preprocessor_config.json
 - rfilename: vocab.json
 spaces:
-- mteb/leaderboard
 - baohuynhbk14/Qwen3-VL-Multimodal-Search-DEMO
-- maxpar1/leaderboard
+- nanovdr/distilling-the-document-tower
 - KinetoLabs/SmokeScan
 - on1onmangoes/Qwen3-VL-Multimodal-Search-DEMO
 - xavier-fuentes/vl-embeddings
-- kiedistv/leaderboard
 - teryryy/vector-match-api
-- malyvena/leaderboard
-- HuggingLLM/leaderboard
-- wangsh0111/leaderboard
-- kaotd/leaderboard
-- qiaosong88/leaderboard
-- ArtemBolgov/leaderboard
+- gspin/phd-report
 createdAt: '2026-01-07T03:02:55.000Z'
 safetensors:
   parameters:
     BF16: 8144793840
   total: 8144793840
 usedStorage: 16301103329
-downloadsAllTime: 4723426
+downloadsAllTime: 12130109
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -214,4 +207,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 16289.7
 approxSizeMb: 16289.6
-fetchedAt: '2026-06-08T00:55:47.000Z'
+fetchedAt: '2026-12-05T11:43:48.000Z'

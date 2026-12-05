@@ -24,8 +24,8 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 443052
-likes: 72
+downloads: 81074
+likes: 73
 modelId: Snowflake/snowflake-arctic-embed-m-v1.5
 author: Snowflake
 sha: e58a8f756156a1293d763f17e3aae643474e9b8a
@@ -25359,6 +25359,7 @@ gguf:
   architecture: bert
   context_length: 512
   causal: false
+  pooling_type: 2
   totalFileSize: 219454752
 siblings:
 - rfilename: .gitattributes
@@ -25387,20 +25388,14 @@ siblings:
 - rfilename: tokenizer_config.json
 - rfilename: vocab.txt
 spaces:
-- mteb/leaderboard
-- maxpar1/leaderboard
 - jimmydzj2006/ai-policy-reader
 - CatoG/CG_AskPDF
 - jadenhoch/Expert_Finder_snowflake-arctic-embed-m-v1.5
-- Executor-Tyrant-Framework/NuWave
 - Executor-Tyrant-Framework/Working-in-a-Codemine
-- kiedistv/leaderboard
-- malyvena/leaderboard
-- HuggingLLM/leaderboard
-- wangsh0111/leaderboard
-- kaotd/leaderboard
-- qiaosong88/leaderboard
-- ArtemBolgov/leaderboard
+- Executor-Tyrant-Framework/NuWave
+- Executor-Tyrant-Framework/splat-lenia-living-compression
+- Prataykarali/archipelago
+- StavanShah01/grownxt-server
 createdAt: '2024-07-03T18:46:29.000Z'
 safetensors:
   parameters:
@@ -25408,7 +25403,7 @@ safetensors:
   total: 108891648
 inference: warm
 usedStorage: 2735208901
-downloadsAllTime: 2600697
+downloadsAllTime: 3845993
 inferenceProviderMapping:
   hf-inference:
     status: live
@@ -25451,4 +25446,4 @@ onnxFiles:
   onnx/model_uint8.onnx: 110.1
 safetensorsSizeMb: 435.6
 approxSizeMb: 435.6
-fetchedAt: '2026-06-08T00:55:47.000Z'
+fetchedAt: '2026-12-05T11:43:48.000Z'

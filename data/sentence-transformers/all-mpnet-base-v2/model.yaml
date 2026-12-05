@@ -47,14 +47,15 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 35173402
-likes: 1304
+downloads: 17463749
+likes: 1322
 modelId: sentence-transformers/all-mpnet-base-v2
 author: sentence-transformers
 sha: e8c3b32edf5434bc2275fc9bab85f82640a19130
 lastModified: '2025-08-19T10:14:25.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 widgetData:
 - source_sentence: That is a happy person
   sentences:
@@ -69,10 +70,10 @@ config:
   tokenizer_config:
     bos_token: <s>
     eos_token: </s>
-    sep_token: </s>
-    cls_token: <s>
     unk_token: '[UNK]'
+    sep_token: </s>
     pad_token: <pad>
+    cls_token: <s>
     mask_token: <mask>
 cardData:
   language: en
@@ -141,106 +142,106 @@ siblings:
 - rfilename: train_script.py
 - rfilename: vocab.txt
 spaces:
-- mteb/leaderboard
-- berndf/EmbeddingVisualizer
-- gtech13/Topic-Modeling-BERTopic-Math-Visualization
-- mteb-pt/leaderboard
+- MTEB-BR/leaderboard
+- embedl/hfviewer
+- cfahlgren1/pixel-search
+- uv-scripts/run-on-jobs
 - sentence-transformers/embeddings-semantic-search
 - huggingface/data-measurements-tool
 - nickmuchi/semantic-search-with-retrieve-and-rerank
-- mteb/leaderboard_legacy
 - nickmuchi/Earnings-Call-Analysis-Whisperer
 - garage-lab/MCP_HTML2JSON
 - fisherman611/gaia-agent
+- hakari-bench/leaderboard
+- galilai-group/prh_demo
 - Zenne/chatbot_for_files_langchain
 - Gradio-Blocks/pubmed-abstract-retriever
 - antonovmaxim/text-generation-webui-space
+- emanforhelp/model-pulse
 - Agents-MCP-Hackathon/MCP_Server_Web2JSON
 - cropinailab/aksara
 - luis112/text-generation-webui
-- pritamdeka/health-article-keyphrase-generator
 - nickmuchi/Netflix-Semantic-Search-Whisperer
+- pritamdeka/health-article-keyphrase-generator
 - EuroPython2022/clickbaitonator
 - nickmuchi/fintweet-GPT-Search
 - firefighter/TransDis-CreativityAutoAssessment
 - MarkoVidrih/Chat-With-PDF-document
 - samim2024/PDF-RAG
-- magnolia-psychometrics/synth-net
 - pritamdeka/pubmed-abstract-retriever
 - ysharma/Blip_PlaygroundAI
 - Aabbhishekk/ChatPdf
 - dorkai/text-generation-webui-main
 - yaoshining/text-generation-webui
 - bhavyagiri/retrieving-memes
-- eduagarcia/multilingual-tokenizer-leaderboard
+- Shouryahere/infy
 - raphaelsty/games
 - awinml/2-qa-earnings-sentencewise
 - BIOML-SVM/SVM
 - captain-awesome/Docuverse-zephyr-beta
 - avilum/anomaly-detection
-- SmileXing/leaderboard
-- Shouryahere/infy
+- GovindKurapati/dev_docs_chat
 - Hellisotherpeople/DebateKG
 - Aabbhishekk/Chat-Pdf-With-Search-Assistant
 - vaishnaveswar/AIVIZ-BOT
 - GeorgiosIoannouCoder/cuny-tech-prep-tutorial-5
-- m96tkmok/llama3.2_RAG_PDF_Chatbot
 - lukasgarbas/transformer-ranker
 - ZeroTimo/RobotPai
-- GovindKurapati/dev_docs_chat
 - rivapereira123/firstaid
 - summerstay/vectorAPI
 - hf-task-exploration/ExploreACMnaacl
 - srush/minichain
-- xsigus24/text-generation-webui
-- Reiner4/extras
-- lonardonifabio/MistralUncensoredChat
 - HuggingFaceM4/IDEFICS_Data_Measurement_Tool
-- tensorgirl/Restaurant-Chatbot
-- Udbhav44/VOX_RAG
+- Reiner4/extras
 - W404NET/My-Chat
+- lonardonifabio/MistralUncensoredChat
+- xsigus24/text-generation-webui
+- Udbhav44/VOX_RAG
+- tensorgirl/Restaurant-Chatbot
 - theArijitDas/Product-Description-Similarity
 - Mishal23/e-commerce-customer-support-chatbot
 - prathameshks/Multi-File-Chatting
+- m96tkmok/llama3.2_RAG_PDF_Chatbot
 - RaghuCourage9605/Multi-Modal-RAG
 - Reality123b/XylariaDeepReason
 - alx-d/PhiRAG
 - vikramronavrsc/BLOCHAIN_RAG_FOR_LASTDAY_EXAM_PREP
 - ChienChung/SmartRAG_Multi-Agent_Assistant_
 - KingName1/recipe_recommendation_system
-- atrmkj/medTranscript_QA_agent
 - Gabriel382/Final_Assignment_Template
+- atrmkj/medTranscript_QA_agent
 - pranavupadhyaya52/MediWiki_Medical_Assistant
-- Chinar-Q-AI/Resume-Matcher-Advisor
 - MahekTrivedi/forensiqally
+- Chinar-Q-AI/Resume-Matcher-Advisor
 - yliu38/PhD-Graduation-UTH
-- anu151105/agentic-browser
 - ipepe/nomic-embeddings
+- anu151105/agentic-browser
 - martintaki/rp-chatbot
-- satyaki-mitra/Text_Authenticator
 - jnalv/embedding-fingerprints
 - sanket-ai-builder/medical-chatbot
-- faris-abuali/kbdebugger-demo
 - pmikh26/emotion-speech-analyzer
 - amryassin/embedding-bench
-- Dusan/clickbaitonator
+- bchoudha/C7HackathonGroup4
 - rizam/literature-research-tool
-- at2507/SM_NLP_RecoSys
-- simplyjaga/movie_genius
+- Dusan/clickbaitonator
 - haoqi7/research
 - Devap001/top-5_movies_recommendation
-- anandaa/careerpal
+- simplyjaga/movie_genius
+- at2507/SM_NLP_RecoSys
 - czczycz/QABot
-- andreasmartin/faq
-- autumn8/selectModel
-- ashercn97/AsherTesting
+- anandaa/careerpal
 - pikto/Elite-text-gen-web
+- ashercn97/AsherTesting
 - jdonovan/text-generation-webui
-- fittar/summagary
-- teganmosi/medicalchatbot
-- ashwinpatti/indian_movie_search
-- rngd/text-generation-webui
-- lonardonifabio/MistralDocIngestion
+- autumn8/selectModel
+- czwQAQ/extras
+- anilkumar-kanasani/chat-with-your-pdf
+- angelayeu/my_hf_space
+- aiswaryamlds/YoutubeQA
+- anilkumar-kanasani/cloths_order_bot
+- zzzzred/extras
+- Anew5128/Anew51
+- Anew1007/extras
 createdAt: '2022-03-02T23:29:05.000Z'
 safetensors:
   parameters:
@@ -249,12 +250,17 @@ safetensors:
   total: 109486978
 inference: warm
 usedStorage: 4105073268
-downloadsAllTime: 1242803018
+downloadsAllTime: 1389739261
 inferenceProviderMapping:
   hf-inference:
     status: live
     providerId: sentence-transformers/all-mpnet-base-v2
     task: sentence-similarity
+    isModelAuthor: false
+  deepinfra:
+    status: live
+    providerId: sentence-transformers/all-mpnet-base-v2
+    task: feature-extraction
     isModelAuthor: false
 configJson:
   _name_or_path: microsoft/mpnet-base
@@ -289,4 +295,4 @@ onnxFiles:
   onnx/model_quint8_avx2.onnx: 110.2
 safetensorsSizeMb: 438.0
 approxSizeMb: 437.9
-fetchedAt: '2026-06-08T00:55:47.000Z'
+fetchedAt: '2026-12-05T11:43:48.000Z'

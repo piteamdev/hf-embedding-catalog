@@ -9,17 +9,17 @@ tags:
 - xlm-roberta
 - feature-extraction
 - sentence-similarity
-- license:apache-2.0
+- license:mit
 - text-embeddings-inference
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 366286
-likes: 3
+downloads: 1007861
+likes: 4
 modelId: Qdrant/multilingual-e5-large-onnx
 author: Qdrant
-sha: 66076b8dc6e367337e3e90e6fb309fb0f3addaf6
-lastModified: '2024-07-15T12:53:04.000Z'
+sha: ac6781cd1cf88b8306a536d7c9d18a5bd57cc14b
+lastModified: '2026-09-24T09:17:37.000Z'
 gated: false
 disabled: false
 mask_token: <mask>
@@ -36,14 +36,14 @@ config:
   model_type: xlm-roberta
   tokenizer_config:
     bos_token: <s>
-    cls_token: <s>
     eos_token: </s>
-    mask_token: <mask>
-    pad_token: <pad>
-    sep_token: </s>
     unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
+    mask_token: <mask>
 cardData:
-  license: apache-2.0
+  license: mit
   pipeline_tag: sentence-similarity
 transformersInfo:
   auto_model: AutoModel
@@ -61,9 +61,10 @@ siblings:
 - rfilename: tokenizer_config.json
 spaces:
 - DAVENCHI/Qdrant-multilingual-e5-large-onnx
+- clrestrepo12/vera
 createdAt: '2024-01-16T08:10:48.000Z'
 usedStorage: 2258060986
-downloadsAllTime: 1229728
+downloadsAllTime: 4838892
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: intfloat/multilingual-e5-large
@@ -95,4 +96,4 @@ onnxFiles:
   model.onnx: 0.5
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T00:55:47.000Z'
+fetchedAt: '2026-12-05T11:43:48.000Z'

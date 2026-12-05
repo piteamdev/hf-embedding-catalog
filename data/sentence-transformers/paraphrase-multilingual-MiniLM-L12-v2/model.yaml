@@ -68,36 +68,37 @@ tags:
 - license:apache-2.0
 - text-embeddings-inference
 - endpoints_compatible
+- deploy:sagemaker
 - deploy:azure
 - region:us
-downloads: 50612915
-likes: 1259
+downloads: 23851417
+likes: 1399
 modelId: sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2
 author: sentence-transformers
 sha: e8f8c211226b894fcb81acc59f3b34ba3efd5f42
 lastModified: '2026-01-28T10:02:26.000Z'
 gated: false
 disabled: false
-mask_token: '[MASK]'
+mask_token: <mask>
 model-index: null
 config:
   architectures:
   - BertModel
   model_type: bert
   tokenizer_config:
+    bos_token: <s>
+    eos_token: </s>
     unk_token: <unk>
     sep_token: </s>
     pad_token: <pad>
     cls_token: <s>
     mask_token:
-      content: <mask>
-      single_word: false
-      lstrip: true
-      rstrip: false
-      normalized: true
       __type: AddedToken
-    bos_token: <s>
-    eos_token: </s>
+      content: <mask>
+      lstrip: true
+      normalized: true
+      rstrip: false
+      single_word: false
 cardData:
   language:
   - multilingual
@@ -197,21 +198,27 @@ siblings:
 - rfilename: tokenizer_config.json
 - rfilename: unigram.json
 spaces:
-- mteb/leaderboard
-- Fronic/EgyDocker
-- mteb-pt/leaderboard
-- mteb/leaderboard_legacy
+- MTEB-BR/leaderboard
+- Dhshshd/Ninqggoai
+- embedl/hfviewer
+- uv-scripts/run-on-jobs
+- VAGOsolutions/german-legal-embedding-leaderboard
+- AngeloUNIMI/document_exam_trainer
+- ArielJoe/Prompt-Builder
+- VAGOsolutions/german-english-finance-embedding-benchmark
+- quocbao747/embedding-model-benchmark
+- pollen-robotics/reachy_mini_conversation_app
 - yenniejun/tokenizers-languages
+- hakari-bench/leaderboard
 - derek-thomas/arabic-RAG
+- emanforhelp/model-pulse
 - Waflon/mistral-PDF-chat
 - hahahafofo/ChatGLM-Chinese-Summary
-- firefighter/TransDis-CreativityAutoAssessment
 - aseifert/ExplaiNER
+- firefighter/TransDis-CreativityAutoAssessment
 - somosnlp-hackathon-2023/learning-assistance
 - 5w4n/burmese-tokenizers
 - sfha/teacher-reviews-rag-advisor
-- eduagarcia/multilingual-tokenizer-leaderboard
-- SmileXing/leaderboard
 - jatainkumar/ankur_the_agribot
 - emmetmayer/Large-Context-Question-and-Answering
 - hahahafofo/ChatPDF
@@ -220,11 +227,10 @@ spaces:
 - Peersik/poi_model
 - politweet-sh/politweet
 - syx948/ChatPDF
-- ifmain/moderation-2
 - eminAydin/RAG_CHATBOT
 - xefr762/Movie_finder
-- Nekoko/NekoAI-Lab
 - vikramronavrsc/BLOCHAIN_RAG_FOR_LASTDAY_EXAM_PREP
+- Nekoko/NekoAI-Lab
 - ipepe/nomic-embeddings
 - talhasideline/hockey-mind-db
 - vikramvasudevan/youtube-channel-surfer-ai
@@ -233,27 +239,30 @@ spaces:
 - MaksPun/rag-ukraine-history
 - jnalv/embedding-fingerprints
 - rvc-001/ssipmt-chatbot
-- faris-abuali/kbdebugger-demo
 - amryassin/embedding-bench
+- Becher-zribi/prompt-forge-rag
 - panpho273/cookiecloudyday-demi
 - Naphatbo/prixxy-cafe
+- tanmoy96/smart-doc-qa
+- samuelashu/multilingual-healthcare-rag
+- leopardyzzj/ai-signals-daily
 - Endre/SemanticSearch-HU
 - twinpiks/tst
-- ceyda/ExplaiNER
 - sinksmell/ChatPDF
 - Jerry0203/sentence_embedding
-- NechuBM/preguntaDOC
 - azuboguko/sentence-transformers-paraphrase-multilingual-MiniLM-L12-v2
+- NechuBM/preguntaDOC
+- abidlabs/mteb-leaderboard
 - aymanemalih/qdrant-flask
 - aymanemalih/sentence-transformers-paraphrase-multilingual-MiniLM-L12-v2
-- nnngoc/chatbot_bk1
 - Waflon/FAQ_SSI_CHILE
 - Waflon/mixtral_chatbot
+- nnngoc/chatbot_bk1
 - ali121300/mistral-PDF-chat_B5
-- abidlabs/mteb-leaderboard
 - forestav/jobsai
 - isl-research/books-discovery
 - Icarus011/inttrn
+- FajarHidaa/WeatherData
 - alirayanfilms/Pak-Legal-Assist
 - cdxxi/find_my_book_pr
 - Sergei-Ch/find_my_movie
@@ -261,42 +270,34 @@ spaces:
 - theshresthshukla/rjchatbot
 - Sidoineko/cv-chatbot
 - fisherman611/vietnamese-legal-chatbot
+- Khdidij/etsy-review-intelligence
 - als106/RagNa
-- Hdelmonte/Agente-editorial-novela
 - heliusdev/bnsinfoapi
-- vikramvasudevan/sanatan_ai
+- Hdelmonte/Agente-editorial-novela
 - hy7haseeb/UrduRAGChatBot
+- vikramvasudevan/sanatan_ai
 - Bedarev/bedarev-clinic-bot
-- camelfilm/palisade
+- Paporn/copa-kku-faq
 - Sukmadi/test-generator
 - allbibek/semanticsphrase
 - hajimammad/mahoon-legal-ai
 - hajimammad/demo
 - cjian2025/8KindsRAG
+- camelfilm/palisade
 - khazarai/Agentic-ATS
 - trangluc/Chatbot_topcv
-- XingeTong/GameReviewAnalysis_StardewValley_demo
 - Dama03/medilang-tech
 - yehonatanmabari/plnkton
-- galihboy/semantic-embedding-api
-- Hamdy005/raij-ai
 - ADMEICD/ChatBot
+- galihboy/semantic-embedding-api
+- Sirin2412/VietNomNom-AI
+- Hamdy005/raij-ai
 - ninooo96/SemanticBookSearch
+- selcuksey/rag-with-pdf
 - sarpbilgic/emu-rag
 - bshk57/ASKSASTRA
-- kathagcam/cr-electoral-2026
 - Vidhiyasb0812/Ponniyin-Selvan-Chatbot
-- iamDipanshuK04/Multilingual_Document_Intelligence
-- jimmyyzz/Audio-or-Video-Transcription-and-Summarization-Application
-- FauzanAriyatmoko/LLM-ChatBot-Document
-- Aiden3630/argus-api
-- sitayeb/sentiment-rag-chatbot
-- sreejang/Voice_and_pdf_transcribe
-- Fhurky/ResumeAssistant
-- ICMLABS/Terrasyncra
-- sitayeb/Scientific_Paper_Discovery_Bot
-- Evrardodicaprio/RAG
-- isgr9801/DMj_backend
+- kathagcam/cr-electoral-2026
 createdAt: '2022-03-02T23:29:05.000Z'
 safetensors:
   parameters:
@@ -305,7 +306,7 @@ safetensors:
   total: 117654272
 inference: warm
 usedStorage: 6650862358
-downloadsAllTime: 424459593
+downloadsAllTime: 692952064
 inferenceProviderMapping:
   hf-inference:
     status: live
@@ -346,4 +347,4 @@ onnxFiles:
   onnx/model_quint8_avx2.onnx: 118.5
 safetensorsSizeMb: 470.6
 approxSizeMb: 470.6
-fetchedAt: '2026-06-08T00:55:47.000Z'
+fetchedAt: '2026-12-05T11:43:48.000Z'

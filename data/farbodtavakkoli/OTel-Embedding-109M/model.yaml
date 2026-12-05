@@ -8,21 +8,26 @@ tags:
 - telecom
 - telecommunications
 - gsma
+- rag
+- full-parameter-fine-tuning
 - fine-tuned
 - feature-extraction
 - en
+- dataset:farbodtavakkoli/OTel-Embedding
+- arxiv:2610.07766
 - base_model:sentence-transformers/all-mpnet-base-v2
 - base_model:finetune:sentence-transformers/all-mpnet-base-v2
 - license:apache-2.0
 - region:us
-downloads: 152546
+downloads: 305
 likes: 1
 modelId: farbodtavakkoli/OTel-Embedding-109M
 author: farbodtavakkoli
-sha: e0170f4f7e8af35db07186a5314afb3b4cc581d8
-lastModified: '2026-05-07T09:50:21.000Z'
+sha: 7506d586172275dc2f17a191dde2cfff35a604bb
+lastModified: '2026-11-01T12:41:31.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -30,22 +35,26 @@ config:
   model_type: mpnet
   tokenizer_config:
     bos_token: <s>
-    cls_token: <s>
     eos_token: </s>
-    mask_token: <mask>
-    pad_token: <pad>
-    sep_token: </s>
     unk_token: '[UNK]'
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
+    mask_token: <mask>
 cardData:
   license: apache-2.0
   language:
   - en
   base_model:
   - sentence-transformers/all-mpnet-base-v2
+  datasets:
+  - farbodtavakkoli/OTel-Embedding
   tags:
   - telecom
   - telecommunications
   - gsma
+  - rag
+  - full-parameter-fine-tuning
   - fine-tuned
   pipeline_tag: feature-extraction
 siblings:
@@ -66,7 +75,7 @@ safetensors:
     BF16: 109486464
   total: 109486464
 usedStorage: 218994800
-downloadsAllTime: 1208356
+downloadsAllTime: 1213652
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -94,4 +103,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 219.0
 approxSizeMb: 219.0
-fetchedAt: '2026-06-08T03:51:12.000Z'
+fetchedAt: '2026-12-05T11:43:48.000Z'

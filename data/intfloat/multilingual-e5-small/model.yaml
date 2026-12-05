@@ -117,15 +117,15 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 8966247
-likes: 335
+downloads: 10262753
+likes: 432
 modelId: intfloat/multilingual-e5-small
 author: intfloat
 sha: 614241f622f53c4eeff9890bdc4f31cfecc418b3
 lastModified: '2026-04-02T02:16:05.000Z'
 gated: false
 disabled: false
-mask_token: '[MASK]'
+mask_token: <mask>
 model-index:
 - name: intfloat/multilingual-e5-small
   results:
@@ -23670,8 +23670,11 @@ config:
   model_type: bert
   tokenizer_config:
     bos_token: <s>
-    cls_token: <s>
     eos_token: </s>
+    unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
     mask_token:
       __type: AddedToken
       content: <mask>
@@ -23679,9 +23682,6 @@ config:
       normalized: true
       rstrip: false
       single_word: false
-    pad_token: <pad>
-    sep_token: </s>
-    unk_token: <unk>
 cardData:
   language:
   - multilingual
@@ -47367,23 +47367,33 @@ siblings:
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
 spaces:
-- mteb/leaderboard
-- Lana49/engineering-ai-assistant
-- chinhde/fake-news-detection-backend
-- mteb-pt/leaderboard
+- MTEB-BR/leaderboard
+- embedl/hfviewer
+- uv-scripts/run-on-jobs
+- VAGOsolutions/german-legal-embedding-leaderboard
+- FayezAlkh12/darby
+- ArielJoe/Prompt-Builder
+- VAGOsolutions/german-english-finance-embedding-benchmark
+- quocbao747/embedding-model-benchmark
 - mteb/arena
-- mteb/leaderboard_legacy
+- hakari-bench/leaderboard
 - radames/Candle-BERT-Semantic-Similarity-Wasm
 - antoinelouis/mtem-pruner
+- emanforhelp/model-pulse
 - hotchpotch/wikipedia-japanese-rag-qa
+- kaengreg/rusBEIR
 - RJuro/scifact-semantic-search
-- SmileXing/leaderboard
 - Mohamed-Maher/Hadith-QA
 - denniscraandijk/mtem-pruner
 - Romanes/Revistas
 - JiashengGuo/ExpressEdit-RAG
+- trong333tn/chatbotai_rag
 - hamba-ho/Assistant-Web-Educatif
+- sergeyzh/rusBEIR-lite
 - amryassin/embedding-bench
+- brk9999/bal-chatbot
+- ansh123456789/ragingoa
+- malmarri/team-qh-167-qatarsignals-app
 - abidlabs/mteb-leaderboard
 - segoedu/botpoet
 - aidoskanapyanov/saiga_llama3_8b_gguf_llamacpp_retrieval_qa
@@ -47395,43 +47405,61 @@ spaces:
 - yunlonggong/meridian-ml-service
 - als106/RagNa
 - lupinerh/movie-recommender-app
-- moazx/Agentic-Medical-RAG-Chatbot
 - Bedarev/bedarev-clinic-bot
+- moazx/Agentic-Medical-RAG-Chatbot
 - taha454/AidMateLLM
+- mokh2x/HNU-Final
 - atkiya110/rasabot
 - atkiya110/rasa_actions
 - atkiya110/hybrid_rasa_server
 - atkiya110/hybrid_actions
-- atkiya110/rag_server
 - LibrAI/uae-kb
 - Cassius1Morbant/French_Legal_Chatbot
-- Lannn17/Astro
+- AIFreund/luther-bible
 - ecotecds/Chatbot-RAG-v4
 - ssj122/MAX
-- maxpar1/leaderboard
 - sanim05/RAG-disease
+- SangDinhVan/Sang-DocAI
+- chinhde/fake-news-detection-backend
+- jimstechai/jimsai-embedding-service
+- MohammedSunoqrot/healdar
+- tranduyvuong/idoc-agent
 - maliblgn/selcuk-rag-asistan
 - Neshaki/ARQ-RAG-Turboquant
+- PETEROCVILLE35/agente_scout
 - rafilovestosuffer/skinai-bangladesh
-- Utkarsh20/Manas-Mitra
 - HemanM/EvoTransformerV11
-- SangDinhVan/Sang-DocAI
-- jimstechai/jimsai-embedding-service
-- itsbashi/ipbot
+- Utkarsh20/Manas-Mitra
+- alpha24-rz/orlith-ai
+- NajdNagati/truthnovel-search
+- hbauzan/llm-semantic-visualizer
+- fabianalvarez7/asistente-fisica-unr
+- isshak-abd/ulit-backend
+- Yashmit/legal-rag
+- Sathvik0101/Avyaya-voice-intelligence
+- prosahil/voicegoarag
+- NoiwaDEX/SvaraSetu
+- JeremyMikaleff/Anderson-Semantic_Retrieval_for_RAG
+- Lamboooor/MediRAG
+- priyanshiiitr/news-knowledge-graph
+- Areftawana3/Knowledge-Assistant
+- YK909/biology-olympiad-search
+- ayaxrojo/tesis_scjn
+- Jclo/offside
 - HF-test-lab/bulk_embeddings
-- ABCASDFG98765432/Candle-BERT-Semantic-Similarity-Wasm
-- Abmj/intfloat-multilingual-e5-small-v4
 - Abmj/intfloat-multilingual-e5-small
-- luis-mi/hf-iiee-msm
-- luis-mi/hf-iiee-st
-- pngwn/df_scroll_bug_fix-two
-- danielpleus/emsland-bot
-- segoedu/QuestionPDF
-- pngwn/df_scroll_bug_fix
+- Abmj/intfloat-multilingual-e5-small-v4
+- ABCASDFG98765432/Candle-BERT-Semantic-Similarity-Wasm
 - pngwn/df_scroll_bug_repo
+- pngwn/df_scroll_bug_fix
+- danielpleus/emsland-bot
 - zahraghamari/QA
-- Nymbo/MTEB-Arena
+- lubauss/hf-iiee-msm
+- lubauss/hf-iiee-st
+- pngwn/df_scroll_bug_fix-two
+- segoedu/QuestionPDF
 - saeidsds/test
+- Nymbo/MTEB-Arena
 - mshook/Candle-BERT-Semantic-Similarity-Wasm
 - lintasmediadanawa/dummy-license-plate
 - EbeshaAI/dummy-license-plate
@@ -47439,34 +47467,6 @@ spaces:
 - emiliol/Candle-BERT-Semantic-Similarity-Wasm-duplicated
 - manhteky123/VN_law_chat
 - EbeshaAI/dummy-license-plate-api
-- EbeshaAI/dummy-license-plate-api-2
-- iamboolean/set50-rag
-- abidlabs/df_scroll_bug_fix
-- georgeek/HF-LLM-Intent-Detection
-- tollefj/siktsok
-- sq66/leaderboard_legacy
-- CarlosRCDev/mtem-pruner-spanish
-- Walelign/amharic-srh-chatbot
-- q275343119/leaderboard
-- pin1/gradio-demo
-- Hammad712/hadith-finder
-- pin1/demo
-- thetamiraa/mazu
-- meryem711/nutribot
-- Toleenyang/OA_LLM
-- Howarddddd/NTHU_Chatbot
-- Toleenyang/OA_LLM_11Textbook
-- ghost1112/LAWCHAT
-- Doofenshmritz/KairoBot
-- YITxx/try
-- jotaefecueme/embedding-retriever
-- YITxx/RAG_Picsnmusic
-- BookingCare/mtem-pruner
-- CEOSafwat/AnswersWithWeoryx
-- Surajkumaar/KairoDigital
-- anji29/text-embedder-app
-- rifat32/Medically
-- OnaizaReaz/Urdu_Story_Summary
 createdAt: '2023-06-30T07:31:03.000Z'
 safetensors:
   parameters:
@@ -47475,7 +47475,7 @@ safetensors:
   total: 117654272
 inference: warm
 usedStorage: 4020901878
-downloadsAllTime: 67559010
+downloadsAllTime: 139997031
 inferenceProviderMapping:
   hf-inference:
     status: live
@@ -47512,4 +47512,4 @@ onnxFiles:
   onnx/model_qint8_avx512_vnni.onnx: 118.3
 safetensorsSizeMb: 470.6
 approxSizeMb: 470.6
-fetchedAt: '2026-06-08T00:55:47.000Z'
+fetchedAt: '2026-12-05T11:43:48.000Z'

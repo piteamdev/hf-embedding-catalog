@@ -9,16 +9,16 @@ tags:
 - bert
 - feature-extraction
 - sentence-similarity
-- license:apache-2.0
+- license:mit
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 763261
-likes: 2
+downloads: 2794491
+likes: 4
 modelId: Qdrant/bge-small-en-v1.5-onnx-Q
 author: Qdrant
-sha: 52398278842ec682c6f32300af41344b1c0b0bb2
-lastModified: '2024-07-15T12:50:23.000Z'
+sha: aa8f8b060edb00e03bfdd08813a2949946c8ba55
+lastModified: '2026-09-24T09:15:59.000Z'
 gated: false
 disabled: false
 mask_token: '[MASK]'
@@ -34,13 +34,13 @@ config:
   - BertModel
   model_type: bert
   tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
     cls_token: '[CLS]'
     mask_token: '[MASK]'
-    pad_token: '[PAD]'
-    sep_token: '[SEP]'
-    unk_token: '[UNK]'
 cardData:
-  license: apache-2.0
+  license: mit
   pipeline_tag: sentence-similarity
 transformersInfo:
   auto_model: AutoModel
@@ -56,10 +56,12 @@ siblings:
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
 - rfilename: vocab.txt
-spaces: []
+spaces:
+- shivamr021/codebase-intelligence
+- AnthropicallyHuggingFaces/chat-directed-ingestion
 createdAt: '2024-01-15T06:19:25.000Z'
 usedStorage: 265840222
-downloadsAllTime: 6854665
+downloadsAllTime: 15932656
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: BAAI/bge-small-en-v1.5
@@ -92,4 +94,4 @@ onnxFiles:
   model_optimized.onnx: 66.5
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T00:55:47.000Z'
+fetchedAt: '2026-12-05T11:43:48.000Z'

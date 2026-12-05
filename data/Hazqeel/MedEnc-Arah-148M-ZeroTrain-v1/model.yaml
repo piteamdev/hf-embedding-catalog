@@ -1,0 +1,382 @@
+_id: 6b13a0d235f8a6a66b06a4cd
+id: Hazqeel/MedEnc-Arah-148M-ZeroTrain-v1
+private: false
+pipeline_tag: feature-extraction
+library_name: transformers
+tags:
+- transformers
+- safetensors
+- medenc_arah
+- feature-extraction
+- sentence-transformers
+- biomedical
+- medical-retrieval
+- dense-retrieval
+- zero-training
+- training-free
+- arah
+- medgemma
+- mla
+- long-context
+- provenance
+- cyclonedx
+- in-toto
+- custom_code
+- en
+- base_model:dmis-lab/UltraBERT-Embed-150M
+- base_model:finetune:dmis-lab/UltraBERT-Embed-150M
+- license:apache-2.0
+- model-index
+- region:us
+downloads: 2
+likes: 0
+modelId: Hazqeel/MedEnc-Arah-148M-ZeroTrain-v1
+author: Hazqeel
+sha: c95b7532ad2a1b0adb91a297da706ef98cf9f4bc
+lastModified: '2026-12-05T11:41:28.000Z'
+gated: false
+disabled: false
+mask_token: <|mask|>
+model-index:
+- name: MedEnc-Arah-148M-ZeroTrain-v1
+  results:
+  - task:
+      type: retrieval
+      name: Biomedical & Clinical Information Retrieval (nDCG@10)
+    dataset:
+      name: Medical-8 Pooled Benchmark Suite (n=1,794 queries)
+      type: medical-8
+    metrics:
+    - name: Macro nDCG@10 (Medical-8)
+      type: ndcg_at_10
+      value: 0.6473
+      verified: false
+    - name: Micro nDCG@10 (Medical-8)
+      type: ndcg_at_10
+      value: 0.6505
+      verified: false
+    - name: All-9 Macro nDCG@10 (incl. SciDOCS)
+      type: ndcg_at_10
+      value: 0.6
+      verified: false
+    - name: NFCorpus Test nDCG@10
+      type: ndcg_at_10
+      value: 0.3934
+      verified: false
+    - name: SciFact Test nDCG@10
+      type: ndcg_at_10
+      value: 0.7787
+      verified: false
+    - name: PubMedQA Holdout nDCG@10
+      type: ndcg_at_10
+      value: 0.9922
+      verified: false
+    - name: TREC-COVID Test nDCG@10
+      type: ndcg_at_10
+      value: 0.7665
+      verified: false
+    - name: CUREv1 Genetics Holdout nDCG@10
+      type: ndcg_at_10
+      value: 0.5915
+      verified: false
+    - name: CUREv1 Gastroenterology (First-Look) nDCG@10
+      type: ndcg_at_10
+      value: 0.5542
+      verified: false
+    - name: CUREv1 Neurology (First-Look) nDCG@10
+      type: ndcg_at_10
+      value: 0.4905
+      verified: false
+    - name: CUREv1 Dermatology (First-Look) nDCG@10
+      type: ndcg_at_10
+      value: 0.6113
+      verified: false
+    - name: SciDOCS Test nDCG@10
+      type: ndcg_at_10
+      value: 0.2215
+      verified: false
+config:
+  architectures:
+  - MedEncArahModel
+  auto_map:
+    AutoConfig: configuration_medenc_arah.MedEncArahConfig
+    AutoModel: modeling_medenc_arah.MedEncArahModel
+  model_type: medenc_arah
+  tokenizer_config:
+    bos_token: <|endoftext|>
+    eos_token: <|endoftext|>
+    unk_token: <|endoftext|>
+    sep_token: <|sep|>
+    pad_token: <|endoftext|>
+    mask_token: <|mask|>
+cardData:
+  language:
+  - en
+  license: apache-2.0
+  library_name: transformers
+  pipeline_tag: feature-extraction
+  tags:
+  - sentence-transformers
+  - biomedical
+  - medical-retrieval
+  - dense-retrieval
+  - zero-training
+  - training-free
+  - arah
+  - medgemma
+  - mla
+  - long-context
+  - provenance
+  - cyclonedx
+  - in-toto
+  base_model: dmis-lab/UltraBERT-Embed-150M
+  model-index:
+  - name: MedEnc-Arah-148M-ZeroTrain-v1
+    results:
+    - task:
+        type: retrieval
+        name: Biomedical & Clinical Information Retrieval (nDCG@10)
+      dataset:
+        name: Medical-8 Pooled Benchmark Suite (n=1,794 queries)
+        type: medical-8
+      metrics:
+      - name: Macro nDCG@10 (Medical-8)
+        type: ndcg_at_10
+        value: 0.6473
+        verified: false
+      - name: Micro nDCG@10 (Medical-8)
+        type: ndcg_at_10
+        value: 0.6505
+        verified: false
+      - name: All-9 Macro nDCG@10 (incl. SciDOCS)
+        type: ndcg_at_10
+        value: 0.6
+        verified: false
+      - name: NFCorpus Test nDCG@10
+        type: ndcg_at_10
+        value: 0.3934
+        verified: false
+      - name: SciFact Test nDCG@10
+        type: ndcg_at_10
+        value: 0.7787
+        verified: false
+      - name: PubMedQA Holdout nDCG@10
+        type: ndcg_at_10
+        value: 0.9922
+        verified: false
+      - name: TREC-COVID Test nDCG@10
+        type: ndcg_at_10
+        value: 0.7665
+        verified: false
+      - name: CUREv1 Genetics Holdout nDCG@10
+        type: ndcg_at_10
+        value: 0.5915
+        verified: false
+      - name: CUREv1 Gastroenterology (First-Look) nDCG@10
+        type: ndcg_at_10
+        value: 0.5542
+        verified: false
+      - name: CUREv1 Neurology (First-Look) nDCG@10
+        type: ndcg_at_10
+        value: 0.4905
+        verified: false
+      - name: CUREv1 Dermatology (First-Look) nDCG@10
+        type: ndcg_at_10
+        value: 0.6113
+        verified: false
+      - name: SciDOCS Test nDCG@10
+        type: ndcg_at_10
+        value: 0.2215
+        verified: false
+transformersInfo:
+  auto_model: AutoModel
+  custom_class: modeling_medenc_arah.MedEncArahModel
+  pipeline_tag: feature-extraction
+siblings:
+- rfilename: .gitattributes
+- rfilename: 1_Pooling/config.json
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: config_sentence_transformers.json
+- rfilename: configuration_medenc_arah.py
+- rfilename: model.safetensors
+- rfilename: modeling_medenc_arah.py
+- rfilename: modules.json
+- rfilename: provenance/architecture_cut_glue_pebble_kernel_cert.json
+- rfilename: provenance/claim_graph.json
+- rfilename: provenance/cyclonedx_ml_bom.json
+- rfilename: provenance/in_toto_dsse_envelope.json
+- rfilename: provenance/medgemma_causal_transfer_audit.json
+- rfilename: provenance/protocol_compliance_certificate.json
+- rfilename: provenance/report_guard_summary.json
+- rfilename: provenance/standalone_subprocess_certificate.json
+- rfilename: provenance/training_free_certificate.json
+- rfilename: sentence_bert_config.json
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+spaces: []
+createdAt: '2026-12-05T05:27:46.000Z'
+safetensors:
+  parameters:
+    F32: 5900801
+    BF16: 142478592
+  total: 148379393
+usedStorage: 615593268
+downloadsAllTime: 2
+inferenceProviderMapping: {}
+configJson:
+  architectures:
+  - MedEncArahModel
+  auto_map:
+    AutoConfig: configuration_medenc_arah.MedEncArahConfig
+    AutoModel: modeling_medenc_arah.MedEncArahModel
+  model_type: medenc_arah
+  vocab_size: 49152
+  hidden_size: 768
+  intermediate_size: 1024
+  num_hidden_layers: 24
+  num_attention_heads: 6
+  num_key_value_heads: 6
+  head_dim: 128
+  rms_norm_eps: 1.0e-06
+  attention_windows:
+  - 128
+  - 128
+  - null
+  - 128
+  - 128
+  - null
+  - 128
+  - 128
+  - null
+  - 128
+  - 128
+  - null
+  - 128
+  - 128
+  - null
+  - 128
+  - 128
+  - null
+  - 128
+  - 128
+  - null
+  - 128
+  - 128
+  - null
+  rope_theta:
+  - 10000.0
+  - 10000.0
+  - 2560000.0
+  - 10000.0
+  - 10000.0
+  - 2560000.0
+  - 10000.0
+  - 10000.0
+  - 2560000.0
+  - 10000.0
+  - 10000.0
+  - 2560000.0
+  - 10000.0
+  - 10000.0
+  - 2560000.0
+  - 10000.0
+  - 10000.0
+  - 2560000.0
+  - 10000.0
+  - 10000.0
+  - 2560000.0
+  - 10000.0
+  - 10000.0
+  - 2560000.0
+  active_attn_mask:
+  - true
+  - true
+  - true
+  - false
+  - true
+  - true
+  - true
+  - true
+  - true
+  - false
+  - true
+  - true
+  - true
+  - true
+  - true
+  - true
+  - true
+  - true
+  - true
+  - true
+  - true
+  - true
+  - true
+  - true
+  active_mlp_mask:
+  - true
+  - true
+  - true
+  - true
+  - true
+  - true
+  - true
+  - true
+  - true
+  - true
+  - true
+  - true
+  - true
+  - true
+  - true
+  - true
+  - true
+  - true
+  - true
+  - true
+  - true
+  - true
+  - true
+  - true
+  mla_layer_indices:
+  - 1
+  - 4
+  - 6
+  - 7
+  - 10
+  - 12
+  - 13
+  - 15
+  - 16
+  - 18
+  - 19
+  - 21
+  - 22
+  mla_latent_dim_dc: 384
+  has_semantic_head: true
+  semantic_head_in_dim: 2304
+  semantic_head_bias: false
+  semantic_head_blend_alpha: 1.0
+  view_names:
+  - cls_last
+  - salience_mean_last
+  - cls_L-3
+  salience_power: 1.0
+  has_residual_block: true
+  residual_hidden_dim: 1024
+  residual_activation: silu
+  residual_damping: 0.0654250904917717
+  has_post_metric: true
+  post_metric_bias: false
+  has_clinical_specialist: true
+  clinical_specialist_rank: 256
+  pad_token_id: 0
+  bos_token_id: 0
+  eos_token_id: 0
+  tie_word_embeddings: false
+  dtype: bfloat16
+onnxFiles: {}
+safetensorsSizeMb: 308.6
+approxSizeMb: 308.6
+fetchedAt: '2026-12-05T11:43:48.000Z'

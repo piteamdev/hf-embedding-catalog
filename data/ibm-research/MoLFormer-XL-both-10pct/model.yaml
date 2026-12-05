@@ -5,7 +5,6 @@ pipeline_tag: feature-extraction
 library_name: transformers
 tags:
 - transformers
-- pytorch
 - safetensors
 - molformer
 - fill-mask
@@ -15,14 +14,15 @@ tags:
 - arxiv:2106.09553
 - license:apache-2.0
 - region:us
-downloads: 542542
-likes: 35
+downloads: 141934
+likes: 44
 modelId: ibm-research/MoLFormer-XL-both-10pct
 author: ibm-research
-sha: 7b12d946c181a37f6012b9dc3b002275de070314
-lastModified: '2024-03-31T02:42:01.000Z'
+sha: 361063d0ad524ef77cf39b08469f6be770dc550f
+lastModified: '2026-07-23T14:28:52.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -34,7 +34,9 @@ config:
     AutoModelForSequenceClassification: modeling_molformer.MolformerForSequenceClassification
   model_type: molformer
   tokenizer_config:
+    bos_token: <bos>
     cls_token: <bos>
+    eos_token: <eos>
     mask_token: <mask>
     pad_token: <pad>
     sep_token: <eos>
@@ -58,27 +60,28 @@ siblings:
 - rfilename: model.safetensors
 - rfilename: modeling_molformer.py
 - rfilename: pipeline.jpeg
-- rfilename: pytorch_model.bin
-- rfilename: special_tokens_map.json
-- rfilename: tokenization_molformer.py
-- rfilename: tokenization_molformer_fast.py
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
-- rfilename: vocab.json
 spaces:
-- eduagarcia/multilingual-tokenizer-leaderboard
 - ibm-research/fm4m-eval-demo
 - Zhaohan-Meng/ExplainBind
 - indra-ipd/test
 - Arj321/hiv-screen
 - sahrasari/muchem-backendmu
+- IAmKarthik/protein-compound-affinity
+- P0781chunli/hk-metabolite-predictor
+- hannadmochowska/rem-sleep-profiler
+- moleculeAI/ClinSift
+- liupf/SMART
+- Corollary-Labs/molformer-online
+- cypress-ridge/cyp-method-report
 createdAt: '2023-10-20T20:14:50.000Z'
 safetensors:
   parameters:
     F32: 46805760
   total: 46805760
 usedStorage: 374640429
-downloadsAllTime: 8316086
+downloadsAllTime: 9572724
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -113,4 +116,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 187.2
 approxSizeMb: 187.2
-fetchedAt: '2026-06-08T03:51:12.000Z'
+fetchedAt: '2026-12-05T11:43:48.000Z'

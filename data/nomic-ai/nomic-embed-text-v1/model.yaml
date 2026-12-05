@@ -22,14 +22,15 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 5852047
-likes: 573
+downloads: 1183533
+likes: 589
 modelId: nomic-ai/nomic-embed-text-v1
 author: nomic-ai
 sha: 3ac47f125a41961d13b397d0332866be2f9152e1
 lastModified: '2026-04-07T14:16:41.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: That is a happy person
   sentences:
@@ -3630,11 +3631,11 @@ config:
     AutoModelForMaskedLM: nomic-ai/nomic-bert-2048--modeling_hf_nomic_bert.NomicBertForPreTraining
   model_type: nomic_bert
   tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
     cls_token: '[CLS]'
     mask_token: '[MASK]'
-    pad_token: '[PAD]'
-    sep_token: '[SEP]'
-    unk_token: '[UNK]'
 cardData:
   library_name: sentence-transformers
   pipeline_tag: sentence-similarity
@@ -7254,15 +7255,11 @@ siblings:
 - rfilename: tokenizer_config.json
 - rfilename: vocab.txt
 spaces:
-- mteb/leaderboard
-- Mahmoud199717/ZUM-IT_Development_Assistant
-- mteb/leaderboard_legacy
-- harshitv804/MedChat
+- embedl/hfviewer
+- emanforhelp/model-pulse
 - harshitv804/LawGPT
 - LAWGPT/attorneygpt
-- eduagarcia/multilingual-tokenizer-leaderboard
 - reddit-tools-HF/processing-bestofredditorupdates
-- SmileXing/leaderboard
 - shreyasr09/lexi
 - Mahnoor00/advance-multidoc-rag
 - sairamn/Ai-Law-Services
@@ -7272,95 +7269,99 @@ spaces:
 - BOT-X/Qanoon-Bot
 - aniudupa/ani
 - Krrish-shetty/jurisproAI
+- syzdekbr/item_text_referencing_rag
 - Vedang2004/prediction_api
-- maxpar1/leaderboard
+- Mahmoud199717/ZUM-IT_Development_Assistant
+- MJ-Prod/Fiscal
 - Nattyboi/resume-api
-- divy131/legalapp
-- divy131/legal
-- divy131/legalchat
 - rajesh1501/Law-GPT
-- spkkrishna/LexiGuide
-- BluechipTechnologiesAsia/medical-chat
-- saptharishi/aibot
-- Thrinadh00-19/Goodachari-511
 - Umama-at-Bluchip/Medical-Chat
+- spkkrishna/LexiGuide
+- saptharishi/aibot
 - Harsimran19/MedChat
 - SwastikM/Phi3-Mini-ONXX
-- Saee/embedding_visualisation
-- ironserengety/MedicalHandbookChat
-- AzizTh/Hotel-Semantic-Search
-- SoDa12321/LawGPT
-- tuwaiq-allam/GroupZero_Week3_SemanticSearch
+- Thrinadh00-19/Goodachari-511
+- divy131/legalchat
+- divy131/legalapp
+- divy131/legal
+- BluechipTechnologiesAsia/medical-chat
 - Chirag01/MedChat
 - hatim00101/hotel_search_engine
+- Saee/embedding_visualisation
 - ironserengety/GraphRAG-Local-to-Global
+- ironserengety/MedicalHandbookChat
 - sairamn/LawGPT
 - Sri-Harsha/New_IR
+- tuwaiq-allam/GroupZero_Week3_SemanticSearch
+- AzizTh/Hotel-Semantic-Search
+- SoDa12321/LawGPT
 - johannoriel/OlympIA
 - Krrish-shetty/LawGPTD
 - DaimonKing/Website_RAG
 - Tanmay09516/langchat-backend
-- proj1/ayurvedabot
 - chaithanyashaji/lawforher
 - chaithanyashaji/lawapi
 - Sri-Harsha/Gen_AI_Jira
+- proj1/ayurvedabot
+- noochila/LawGPT
 - chaithanyashaji/BNS-Law4her
 - chaithanyashaji/law4her_bns
 - chaithanyashaji21/bnsapi
 - aniudupa/fir-gen
-- noochila/LawGPT
-- sq66/leaderboard_legacy
 - Samizie/Chat_RAG
 - VenkataGopi112/lawgpt
-- stringYH/First_agent_template
-- Nattyboi/crayonics-sandbox
-- abhiram2k03/legalsphere
-- NCTCMumbai/NCTC_SlideFinder
 - joevr/fda-citizen-petition-project
+- stringYH/First_agent_template
 - iwashuman0405/rag_app
+- abhiram2k03/legalsphere
 - iwashuman0405/api-rag
-- iwashuman0405/json-rag
 - iwashuman0405/api-json-rag
+- iwashuman0405/json-rag
+- Nattyboi/crayonics-sandbox
 - iwashuman0405/RAG_API
 - iwashuman0405/RAG_endpoint
 - Krrish-shetty/AILawyer
 - Krrish-shetty/LawGpt-Adv
-- Krrish-shetty/AILawgpt
-- Krrish-shetty/LAWGPT_GENAI
-- userlele/mbal-chat-with-db-chatbot
-- q275343119/leaderboard
-- userlele/21thang4
-- NCTCMumbai/RRR
-- mohammed242/Hotel-Semantic-Search
 - melk2025/Chatbot
+- Krrish-shetty/AILawgpt
+- userlele/mbal-chat-with-db-chatbot
+- Krrish-shetty/LAWGPT_GENAI
+- userlele/21thang4
 - chaaim123/Similarity_search
+- mohammed242/Hotel-Semantic-Search
+- NCTCMumbai/RRR
 - irpolo/ai_recipe_generator
 - jyotimaurya2610/Chatbot
+- HuggingFace169/EzyLegal
 - melk2025/New_MoodleChatbot
 - KJ24/embedding-api
-- HuggingFace169/EzyLegal
 - phanhoang1205/embed_model
 - technicolor/InteractiveSurvey
 - Saransh270504/nomic-v2-api
-- Chengyanci/11
-- yanciyuyu/1
-- syzdekbr/item_text_referencing_rag
 - Rithveckh/INSURABOT
-- n8n-1/8
-- reader-1/1
 - tech-fyzz/chatbot-davince-backend
-- lake-synctv/leaderboard
-- shiwan7788/leaderboard-uni
 - Lem0nBerry/IIB-M
 - brianmabunda00/ui_ai_agent
 - ElVis04/campus-sathi-backend
+- Yashodeep7/Assessment_new
+- brianmabunda00/adviser-back-end
+- Vishnu1998/job-finder-agent-ai
+- vsm5/ysda_hw4_try2
+- harirchandran/Muli-Source-RAGApp
+- Karthik-2616/Epiplex_internship
+- YogPandya/personal-rag-backend
+- Karthik-2616/aiml_project
+- gkanter-goodell/maritime-med
+- MohamedBIqbal/AllerChef
+- Noorish99/dociq-backend
+- harshrawat18/govbridge-api
 createdAt: '2024-01-31T20:26:50.000Z'
 safetensors:
   parameters:
     F32: 136731648
   total: 136731648
 usedStorage: 3202383417
-downloadsAllTime: 42084845
+downloadsAllTime: 61092236
 inferenceProviderMapping: {}
 configJson:
   activation_function: swiglu
@@ -7436,4 +7437,4 @@ onnxFiles:
   onnx/model_quantized.onnx: 138.4
 safetensorsSizeMb: 546.9
 approxSizeMb: 546.9
-fetchedAt: '2026-06-08T00:55:47.000Z'
+fetchedAt: '2026-12-05T11:43:48.000Z'

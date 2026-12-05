@@ -13,14 +13,15 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 530112
-likes: 73
+downloads: 1005163
+likes: 86
 modelId: laion/clap-htsat-unfused
 author: laion
 sha: 8fa0f1c6d0433df6e97c127f64b2a1d6c0dcda8a
 lastModified: '2023-04-24T14:39:57.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -28,12 +29,12 @@ config:
   model_type: clap
   tokenizer_config:
     bos_token: <s>
-    cls_token: <s>
     eos_token: </s>
-    mask_token: <mask>
-    pad_token: <pad>
-    sep_token: </s>
     unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
+    mask_token: <mask>
 cardData:
   license: apache-2.0
 transformersInfo:
@@ -52,78 +53,109 @@ siblings:
 - rfilename: tokenizer_config.json
 - rfilename: vocab.json
 spaces:
-- mteb/leaderboard
-- kxic/EscherNet
 - M2UGen/M2UGen-Demo
+- kxic/EscherNet
 - Fabrice-TIERCELIN/Text-to-Audio
 - JinhuaL1ANG/AudioMorphix
 - OpenSound/FlexSED
 - chenxie95/xlance-msr
+- BenchLabs/Demo-FAST
+- BenchLabs/Demo
 - Babyloncoder/zeroshot-audio-classification
 - awacke1/MusicChatGenWithMuGen
 - DennisHung/DiffmorpherXAp-adapter
 - trungmin/Multimodal-RAG
 - Ane4ka/422_MTDDP
 - pratik-250620/MultiModal-Coherence-AI
+- vrishv/graphics-studio
 - jordonpeter01/M2UGen-Super-30s
 - Fotiboa/Music-TTA
 - jacob1576/AudioTextHTDemucs
 - marshal-yash/LAION-CLAP
-- maxpar1/leaderboard
+- lukkawolff/comic-panel-search
+- mocomoco-inc/AudioDecisionModel
 - VarunKumarGupta2003/MusicGen
 - MakiAi/M2UGen-Demo
-- colerobertson/child_speech
 - divyareddy/M2UGen-Demo
-- Fabrice-TIERCELIN/for-pinokio
+- colerobertson/child_speech
 - TobDeBer/M2UGen330-Demo
-- WeixuanYuan/DiffuSynth
 - WeixuanYuan/DiffuSynthV0.2
+- WeixuanYuan/DiffuSynth
 - adityas2410/Zero-Shot_Classification_App
 - Fotiboa/music
 - biancataz/SoundTrack
-- marko-mijalkovic/M2UGen-Demo
 - Kaworu17/Audtheia-CLAP
+- marko-mijalkovic/M2UGen-Demo
 - KavinThangavel2003/voice-stress-app
-- haoheliu/M2UGen-Demo
 - jsd219/laion-clap-htsat-unfused
+- haoheliu/M2UGen-Demo
 - Tomershor1/EchoArt
 - dish0nest2/422_PNA_audio_video
 - cyberluke/CyberLukes_Next_Gen_GenAI_SOTA_Music_Platform_for_Producers_with_Ethics_AI
 - Tibox59/musicviberecommender
 - Marcusfam/11-422_Browin_audio_video
 - AlsuGibadullina/Image
-- jens328/BarkingDetection
 - Ulyha/422-transformers-hw
+- jens328/BarkingDetection
 - Ulyha/audio-hw
-- chenjun8866/laion-clap-htsat-unfused
 - aiivar/Transformers
-- dayunsom/Image_to_music_recommender
-- anggars/neural-mathrock
+- chenjun8866/laion-clap-htsat-unfused
 - gwodu/STELLOS
+- dayunsom/Image_to_music_recommender
 - SoundMissionAnalysis/music_analysis
 - devscofee/sfx-search-api
 - snoosha/harmonic-dissonance-analyser
 - osewanin/SoundMissionAI
+- michal-giza/audio-detector-backend
 - Toadied/agent
 - dsa222ffd/filtro-scoperta-worker
-- kiedistv/leaderboard
-- Tabish17110/familio-v2-ai
-- bohem001/clan-ai-music-supervisor
-- bohem001/clan-ai-music-supervisor-200
-- walktowalk/atmospheric-ai
-- Tabish17110/Familio-AI-V2
-- emresar/sync-pilot
-- malyvena/leaderboard
-- HuggingLLM/leaderboard
-- wangsh0111/leaderboard
-- bohem001/ai-music-supervisor
-- kaotd/leaderboard
 - sg234/AudioClassifier
-- qiaosong88/leaderboard
-- ArtemBolgov/leaderboard
+- Tabish17110/familio-v2-ai
+- bohem001/clan-ai-music-supervisor-200
+- Tabish17110/Familio-AI-V2
+- aynez/llmusic
+- bohem001/ai-music-supervisor
+- sivasangar/moodify
+- kxmWebwe/trackembeddingapi
+- CastBison/heidi
+- stevafernandes/bee-ai
+- PatelRudra/audio-extractor
+- 1978rhata/jhandy
+- babamov/song-vector-similarity
+- Neptune9728/sound-insight-api
+- Yarllik/Text-to-Audio
+- apolithosstudios/second-ear
+- bluman1/animap-inference
+- bluman1/animap-gpu
+- mckova/CADABRA
+- stevafernandes/bee-sound
+- mckova/CADABRA-RAG
+- ManasKumar28/SED
+- Spacecraft21/text-to-music-explorer
+- eiheieihei111/nlp-nextgpt-reproduction
+- Ethan0300/nlp-next-gpt-reproduction
+- GohanLai309/next-gpt-homework
+- BigCic/nextgpt-reproduction
+- KKIRI722/kkiri722-hit-backend
+- 87361Yly/next-gpt-reproduction
+- jp2023213625/nlp-chapter6-nextgpt
+- Xinyi1227/nlp-nextgpt
+- YukiMofu/nextgpt-any2any
+- Zhang-Qingwei/next-gpt-c6
+- caizz/nextgpt-v0-source
+- Operaer/nextgpt-reproduction
+- DanteSolomon/nextgpt-reproduction
+- BillyChen1103/nextgpt-chapter6
+- yunyunvan/nlp-chapter6-nextgpt
+- CollinMa/nextgpt-chapter6-report
+- kljsfdalkasjfokwafe/nextgpt-homework
+- setariaa/next-gpt-lite
+- chenweiye/nextgpt-mllm-reproduction
+- StAndrewsFall/nextgpt-reproduction
+- miojaku/nextgpt-demo
 createdAt: '2023-02-16T20:47:08.000Z'
 usedStorage: 1228957273
-downloadsAllTime: 5360193
+downloadsAllTime: 10702569
 inferenceProviderMapping:
   hf-inference:
     status: error
@@ -328,4 +360,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T03:51:12.000Z'
+fetchedAt: '2026-12-05T11:43:48.000Z'

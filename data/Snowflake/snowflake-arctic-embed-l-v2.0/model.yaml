@@ -94,9 +94,10 @@ tags:
 - eval-results
 - text-embeddings-inference
 - endpoints_compatible
+- deploy:azure
 - region:us
-downloads: 1062514
-likes: 247
+downloads: 7300283
+likes: 256
 modelId: Snowflake/snowflake-arctic-embed-l-v2.0
 author: Snowflake
 sha: ac6544c8a46e00af67e330e85a9028c66b8cfd9a
@@ -13187,12 +13188,12 @@ config:
   model_type: xlm-roberta
   tokenizer_config:
     bos_token: <s>
-    cls_token: <s>
     eos_token: </s>
-    mask_token: <mask>
-    pad_token: <pad>
-    sep_token: </s>
     unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
+    mask_token: <mask>
 cardData:
   pipeline_tag: sentence-similarity
   tags:
@@ -26384,14 +26385,14 @@ siblings:
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
 spaces:
-- mteb/leaderboard
-- mteb-pt/leaderboard
+- MTEB-BR/leaderboard
+- hakari-bench/leaderboard
 - lamhieu/lightweight-embeddings
 - denniscraandijk/mtem-pruner
+- sergeyzh/rusBEIR-lite
 - ariansyahdedy/chat
 - Aedelon/GAIA_Agent
 - GabeA/chatbench-leaderboard
-- maxpar1/leaderboard
 - aibmedia/aibsimilarityllm
 - mariemerenc/Agente-Turistico
 - mariemerenc/Agentic_RAG
@@ -26399,16 +26400,10 @@ spaces:
 - dasomaru/docker-api
 - BookingCare/mtem-pruner
 - CatoG/CG_AskPDF
-- elikoy/Snowflake-snowflake-arctic-embed-l-v2.0
-- kiedistv/leaderboard
 - kairavaclfe/lightweight-embeddings
 - kairavaclfe/myownembedding
-- malyvena/leaderboard
-- HuggingLLM/leaderboard
-- wangsh0111/leaderboard
-- kaotd/leaderboard
-- qiaosong88/leaderboard
-- ArtemBolgov/leaderboard
+- MrBlack101/ramayana-rag
+- Hypn0/factory-rag
 createdAt: '2024-11-08T16:55:31.000Z'
 safetensors:
   parameters:
@@ -26416,7 +26411,7 @@ safetensors:
   total: 567754752
 inference: warm
 usedStorage: 10583047197
-downloadsAllTime: 10289273
+downloadsAllTime: 24978110
 inferenceProviderMapping:
   hf-inference:
     status: live
@@ -26463,4 +26458,4 @@ onnxFiles:
   onnx/model_uint8.onnx: 569.7
 safetensorsSizeMb: 2271.1
 approxSizeMb: 2271.0
-fetchedAt: '2026-06-08T00:55:47.000Z'
+fetchedAt: '2026-12-05T11:43:48.000Z'

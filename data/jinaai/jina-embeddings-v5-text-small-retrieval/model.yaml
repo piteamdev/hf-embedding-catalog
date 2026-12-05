@@ -24,9 +24,8 @@ tags:
 - license:cc-by-nc-4.0
 - text-embeddings-inference
 - region:eu
-- conversational
-downloads: 215962
-likes: 24
+downloads: 103771
+likes: 31
 modelId: jinaai/jina-embeddings-v5-text-small-retrieval
 author: jinaai
 sha: 6856e76bb72982e58de0620458a4e8b3614da340
@@ -140,6 +139,7 @@ gguf:
     \ is false %}\n        {{- '<think>\\n\\n</think>\\n\\n' }}\n    {%- endif %}\n{%- endif %}"
   bos_token: <|endoftext|>
   eos_token: <|im_end|>
+  pooling_type: 3
   totalFileSize: 1198182464
 siblings:
 - rfilename: .gitattributes
@@ -171,24 +171,25 @@ siblings:
 - rfilename: v5-small-retrieval-Q8_0.gguf
 - rfilename: vocab.json
 spaces:
-- awinml/jina-embeddings-v5-text-small-retrieval-1
-- awinml/jina-embeddings-v5-text-small-retrieval-2
-- awinml/jina-embeddings-v5-text-small-retrieval-3
-- awinml/jina-embeddings-v5-text-small-retrieval-4
-- awinml/jina-embeddings-v5-text-small-retrieval-5
-- awinml/jina-embeddings-v5-text-small-retrieval-6
-- awinml/jina-embeddings-v5-text-small-retrieval-7
-- awinml/jina-embeddings-v5-text-small-retrieval-8
+- abidlabs/grabhub
 - awinml/jina-embeddings-v5-text-small-retrieval-9
+- awinml/jina-embeddings-v5-text-small-retrieval-7
 - awinml/jina-embeddings-v5-text-small-retrieval-10
-- awinml/jina-embeddings-v5-text-small-retrieval-11
-- awinml/jina-embeddings-v5-text-small-retrieval-12
+- awinml/jina-embeddings-v5-text-small-retrieval-3
+- awinml/jina-embeddings-v5-text-small-retrieval-5
+- awinml/jina-embeddings-v5-text-small-retrieval-2
+- awinml/jina-embeddings-v5-text-small-retrieval-8
+- awinml/jina-embeddings-v5-text-small-retrieval-4
+- awinml/jina-embeddings-v5-text-small-retrieval-6
+- awinml/jina-embeddings-v5-text-small-retrieval-1
 - awinml/jina-embeddings-v5-text-small-retrieval-13
-- awinml/jina-embeddings-v5-text-small-retrieval-14
-- awinml/jina-embeddings-v5-text-small-retrieval-15
-- awinml/jina-embeddings-v5-text-small-retrieval-16
 - awinml/jina-embeddings-v5-text-small-retrieval-17
 - awinml/jina-embeddings-v5-text-small-retrieval-18
+- awinml/jina-embeddings-v5-text-small-retrieval-16
+- awinml/jina-embeddings-v5-text-small-retrieval-11
+- awinml/jina-embeddings-v5-text-small-retrieval-12
+- awinml/jina-embeddings-v5-text-small-retrieval-14
+- awinml/jina-embeddings-v5-text-small-retrieval-15
 - 56logo/embeddings
 - dhammadassana/tipitaka
 - Mohamed-20/sahel-api
@@ -198,7 +199,7 @@ safetensors:
     BF16: 596049920
   total: 596049920
 usedStorage: 21355186107
-downloadsAllTime: 523777
+downloadsAllTime: 1288844
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -268,4 +269,4 @@ onnxFiles:
   onnx/model.onnx: 1.3
 safetensorsSizeMb: 1192.1
 approxSizeMb: 1192.1
-fetchedAt: '2026-06-08T00:55:47.000Z'
+fetchedAt: '2026-12-05T11:43:48.000Z'

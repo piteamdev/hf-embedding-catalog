@@ -17,8 +17,8 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 191515
-likes: 100
+downloads: 83201
+likes: 122
 modelId: naver/splade-v3
 author: naver
 sha: fdfeceb91d7b9de7985b38addd3ba9f53a59a355
@@ -32,11 +32,11 @@ config:
   - BertForMaskedLM
   model_type: bert
   tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
     cls_token: '[CLS]'
     mask_token: '[MASK]'
-    pad_token: '[PAD]'
-    sep_token: '[SEP]'
-    unk_token: '[UNK]'
 cardData:
   license: cc-by-nc-sa-4.0
   language:
@@ -67,20 +67,14 @@ siblings:
 spaces:
 - hakari-bench/leaderboard
 - nus-cs5242-team-3/project
-- CandidAI/ask-candid
 - shenjingwen/live_speech_test
 - amyxcao/umag_backend
 createdAt: '2024-03-08T15:40:21.000Z'
 usedStorage: 876229969
-downloadsAllTime: 2288886
-inferenceProviderMapping:
-  hf-inference:
-    status: error
-    providerId: naver/splade-v3
-    task: feature-extraction
-    isModelAuthor: false
+downloadsAllTime: 2942942
+inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T03:51:12.000Z'
+fetchedAt: '2026-12-05T11:43:48.000Z'

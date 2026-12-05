@@ -17,14 +17,15 @@ tags:
 - base_model:finetune:EuroBERT/EuroBERT-210m
 - license:cc-by-nc-4.0
 - region:eu
-downloads: 521335
-likes: 74
+downloads: 72955
+likes: 107
 modelId: jinaai/jina-embeddings-v5-text-nano
 author: jinaai
 sha: 8a7f00aac812071b69403df470f1038ec85f8925
 lastModified: '2026-04-15T09:15:08.000Z'
 gated: false
 disabled: false
+mask_token: <|mask|>
 model-index: null
 config:
   architectures:
@@ -36,8 +37,8 @@ config:
   tokenizer_config:
     bos_token: <|begin_of_text|>
     eos_token: <|end_of_text|>
-    mask_token: <|mask|>
     pad_token: <|pad|>
+    mask_token: <|mask|>
 cardData:
   license: cc-by-nc-4.0
   language:
@@ -77,24 +78,21 @@ siblings:
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
 spaces:
-- mteb/leaderboard
-- mteb-pt/leaderboard
+- MTEB-BR/leaderboard
+- quocbao747/embedding-model-benchmark
+- hakari-bench/leaderboard
+- seanpedrickcase/Light-PDF-Web-QA-Chatbot
 - AbdullahKhanSherwani/BlackBox
-- maxpar1/leaderboard
-- kiedistv/leaderboard
-- malyvena/leaderboard
-- HuggingLLM/leaderboard
-- wangsh0111/leaderboard
-- kaotd/leaderboard
-- qiaosong88/leaderboard
-- ArtemBolgov/leaderboard
+- kazutab/mindmap-studio
+- pranaysuyash/shopstack
+- rjsins/smart-resume-ranker
 createdAt: '2026-01-22T09:42:12.000Z'
 safetensors:
   parameters:
     BF16: 211766016
   total: 211766016
 usedStorage: 535863051
-downloadsAllTime: 1093351
+downloadsAllTime: 3374568
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -139,4 +137,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 477.9
 approxSizeMb: 423.5
-fetchedAt: '2026-06-08T03:51:12.000Z'
+fetchedAt: '2026-12-05T11:43:48.000Z'

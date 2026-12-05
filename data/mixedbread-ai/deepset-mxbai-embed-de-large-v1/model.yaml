@@ -20,8 +20,8 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 502836
-likes: 59
+downloads: 613755
+likes: 62
 modelId: mixedbread-ai/deepset-mxbai-embed-de-large-v1
 author: mixedbread-ai
 sha: cbbec43ebdf8b2d8304d3093781eee56a8cdfb69
@@ -36,12 +36,12 @@ config:
   model_type: xlm-roberta
   tokenizer_config:
     bos_token: <s>
-    cls_token: <s>
     eos_token: </s>
-    mask_token: <mask>
-    pad_token: <pad>
-    sep_token: </s>
     unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
+    mask_token: <mask>
 cardData:
   tags:
   - sentence_embedding
@@ -83,9 +83,10 @@ siblings:
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
 spaces:
-- eduagarcia/multilingual-tokenizer-leaderboard
 - ki-adventskalender/ki-adventskalender-aufgabe-24
 - Sheller/north-pole-data-center
+- Sieddi/hdp-embedder
+- Sieddi/mteb-mindsmall-runner
 createdAt: '2024-07-12T06:45:32.000Z'
 safetensors:
   parameters:
@@ -93,7 +94,7 @@ safetensors:
   total: 487066624
 inference: warm
 usedStorage: 7255936977
-downloadsAllTime: 3052489
+downloadsAllTime: 4874040
 inferenceProviderMapping:
   hf-inference:
     status: live
@@ -137,4 +138,4 @@ onnxFiles:
   onnx/model_uint8.onnx: 487.9
 safetensorsSizeMb: 974.2
 approxSizeMb: 974.1
-fetchedAt: '2026-06-08T03:51:12.000Z'
+fetchedAt: '2026-12-05T11:43:48.000Z'

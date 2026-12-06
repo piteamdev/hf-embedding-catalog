@@ -19,7 +19,7 @@ tags:
 - license:apache-2.0
 - endpoints_compatible
 - region:us
-downloads: 56
+downloads: 30
 likes: 4
 modelId: OrdalieTech/Solon-embeddings-mini-beta-1.1
 author: OrdalieTech
@@ -27,6 +27,7 @@ sha: 8e4ea66eb7eb6109b47b7d97d7556f154d9aec4a
 lastModified: '2025-08-27T16:21:43.000Z'
 gated: false
 disabled: false
+mask_token: <|mask|>
 widgetData:
 - source_sentence: C'est une personne heureuse
   sentences:
@@ -79,34 +80,25 @@ siblings:
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
 spaces:
-- mteb/leaderboard
-- maxpar1/leaderboard
 - OUAREDAEK/AskLAQ2
 - OUAREDAEK/AskLAQ3
 - Hakim18/Space1
 - Hakim18/Space2
 - Hakim18/Space3
+- Hakim18/Space6
 - Hakim18/Space4
 - Hakim18/Space5
-- Hakim18/Space6
 - Hakim18/Space07
-- kiedistv/leaderboard
 - Hakim18/Space08
 - Hakim18/Organisations
 - Hakim18/FinalOrganisations
-- malyvena/leaderboard
-- HuggingLLM/leaderboard
-- wangsh0111/leaderboard
-- kaotd/leaderboard
-- qiaosong88/leaderboard
-- ArtemBolgov/leaderboard
 createdAt: '2025-08-27T16:19:14.000Z'
 safetensors:
   parameters:
     F32: 211766016
   total: 211766016
 usedStorage: 864285965
-downloadsAllTime: 1481
+downloadsAllTime: 1922
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -153,4 +145,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 847.1
 approxSizeMb: 847.1
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

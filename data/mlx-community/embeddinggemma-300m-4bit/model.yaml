@@ -6,14 +6,16 @@ library_name: sentence-transformers
 tags:
 - sentence-transformers
 - safetensors
+- gemma3_text
 - sentence-similarity
 - feature-extraction
 - mlx
 - license:gemma
+- text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 1945
-likes: 5
+downloads: 1876
+likes: 8
 modelId: mlx-community/embeddinggemma-300m-4bit
 author: mlx-community
 sha: 5d9ef074df3957afc5c77127f208fddbc3c54187
@@ -27,7 +29,16 @@ widgetData:
   - That is a very happy person
   - Today is a sunny day
 model-index: null
-config: {}
+config:
+  architectures:
+  - Gemma3TextModel
+  model_type: gemma3_text
+  tokenizer_config:
+    bos_token: <bos>
+    eos_token: <eos>
+    pad_token: <pad>
+    unk_token: <unk>
+    use_default_system_prompt: false
 cardData:
   license: gemma
   pipeline_tag: sentence-similarity
@@ -60,17 +71,12 @@ spaces: []
 createdAt: '2025-09-04T16:52:39.000Z'
 safetensors:
   parameters:
-    F16: 9696000
-    U32: 38436864
-  total: 48132864
+    U32: 307494912
+    F16: 86784
+  total: 307581696
 usedStorage: 211284833
-downloadsAllTime: 21342
-inferenceProviderMapping:
-  hf-inference:
-    status: error
-    providerId: mlx-community/embeddinggemma-300m-4bit
-    task: sentence-similarity
-    isModelAuthor: false
+downloadsAllTime: 31847
+inferenceProviderMapping: {}
 configJson:
   _sliding_window_pattern: 6
   architectures:
@@ -133,5 +139,5 @@ configJson:
   vocab_size: 262144
 onnxFiles: {}
 safetensorsSizeMb: 173.2
-approxSizeMb: 173.1
-fetchedAt: '2026-06-08T13:32:59.000Z'
+approxSizeMb: 1230.2
+fetchedAt: '2026-12-06T11:41:02.000Z'

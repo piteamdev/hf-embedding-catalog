@@ -15,7 +15,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 2331
+downloads: 1683
 likes: 15
 modelId: tomaarsen/mpnet-base-nli-matryoshka
 author: tomaarsen
@@ -23,6 +23,7 @@ sha: ea34095b6563c56356bdd077f71776b2926a7272
 lastModified: '2025-06-04T11:34:22.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 widgetData:
 - source_sentence: That is a happy person
   sentences:
@@ -80,22 +81,15 @@ siblings:
 - rfilename: tokenizer_config.json
 - rfilename: training_nli_matryoshka.py
 - rfilename: vocab.txt
-spaces:
-- eduagarcia/multilingual-tokenizer-leaderboard
+spaces: []
 createdAt: '2024-02-19T08:51:41.000Z'
 safetensors:
   parameters:
     F32: 109486464
   total: 109486464
-inference: warm
 usedStorage: 3054584970
-downloadsAllTime: 179633
-inferenceProviderMapping:
-  hf-inference:
-    status: live
-    providerId: tomaarsen/mpnet-base-nli-matryoshka
-    task: sentence-similarity
-    isModelAuthor: false
+downloadsAllTime: 192599
+inferenceProviderMapping: {}
 configJson:
   _name_or_path: tomaarsen/mpnet-base-nli-matryoshka
   architectures:
@@ -130,4 +124,4 @@ onnxFiles:
   onnx/model_quint8_avx2.onnx: 110.1
 safetensorsSizeMb: 438.0
 approxSizeMb: 437.9
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

@@ -14,7 +14,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 7
+downloads: 27
 likes: 0
 modelId: kornwtp/mixsp-simcse-bert-base
 author: kornwtp
@@ -34,6 +34,7 @@ config:
   architectures:
   - BertModel
   model_type: bert
+  num_experts: 2
   tokenizer_config:
     cls_token: '[CLS]'
     mask_token: '[MASK]'
@@ -65,7 +66,7 @@ siblings:
 spaces: []
 createdAt: '2024-05-28T05:05:24.000Z'
 usedStorage: 1064869022
-downloadsAllTime: 31
+downloadsAllTime: 382
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: princeton-nlp/sup-simcse-bert-base-uncased
@@ -99,4 +100,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

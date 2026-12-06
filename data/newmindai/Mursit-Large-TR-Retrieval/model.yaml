@@ -30,14 +30,15 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 991
-likes: 7
+downloads: 1798
+likes: 8
 modelId: newmindai/Mursit-Large-TR-Retrieval
 author: newmindai
 sha: eb97c09f1dc97d531f8a42e9e8bb966f84e12768
 lastModified: '2026-01-23T12:06:29.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -94,15 +95,22 @@ siblings:
 - rfilename: special_tokens_map.json
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
-spaces: []
+spaces:
+- hllerdgn/LawAgent-backend
 createdAt: '2026-01-16T13:59:40.000Z'
 safetensors:
   parameters:
     F32: 403629056
   total: 403629056
+inference: warm
 usedStorage: 3230195658
-downloadsAllTime: 3507
-inferenceProviderMapping: {}
+downloadsAllTime: 27632
+inferenceProviderMapping:
+  hf-inference:
+    status: live
+    providerId: newmindai/Mursit-Large-TR-Retrieval
+    task: sentence-similarity
+    isModelAuthor: false
 configJson:
   architectures:
   - ModernBertModel
@@ -150,4 +158,4 @@ onnxFiles:
   model.onnx: 1615.4
 safetensorsSizeMb: 1614.5
 approxSizeMb: 1614.5
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

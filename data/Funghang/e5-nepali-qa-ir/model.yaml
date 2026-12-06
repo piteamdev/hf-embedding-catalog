@@ -20,15 +20,16 @@ tags:
 - arxiv:2402.05672
 - base_model:intfloat/multilingual-e5-base
 - base_model:finetune:intfloat/multilingual-e5-base
+- license:cc-by-nc-4.0
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 94
-likes: 1
+downloads: 26
+likes: 3
 modelId: Funghang/e5-nepali-qa-ir
 author: Funghang
-sha: 263b5a3e22b84b7b37aacee95f185b7a32edc43b
-lastModified: '2026-05-22T12:09:38.000Z'
+sha: 7b9b5c30a3ea7996f33f820d74c3475318c75a33
+lastModified: '2026-06-11T10:05:12.000Z'
 gated: false
 disabled: false
 mask_token: <mask>
@@ -135,6 +136,7 @@ cardData:
   - ne
   metrics:
   - recall
+  license: cc-by-nc-4.0
 siblings:
 - rfilename: .gitattributes
 - rfilename: 1_Pooling/config.json
@@ -152,7 +154,7 @@ safetensors:
     F32: 278043648
   total: 278043648
 usedStorage: 1129280051
-downloadsAllTime: 298
+downloadsAllTime: 1009
 inferenceProviderMapping: {}
 configJson:
   add_cross_attention: false
@@ -185,4 +187,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1112.2
 approxSizeMb: 1112.2
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

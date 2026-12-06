@@ -2,30 +2,23 @@ _id: 68825d10ad9d7675d3ad4f17
 id: LNTTushar/tryn-mini-7m
 private: false
 pipeline_tag: sentence-similarity
-library_name: sentence-transformers
 tags:
-- sentence-transformers
 - pytorch
 - bert
-- feature-extraction
+- sentence-embeddings
 - sentence-similarity
-- transformers
-- semantic-search
-- custom-architecture
-- automated-tokenizer
+- transformer
+- from-scratch
+- educational
 - en
-- dataset:mteb/stsbenchmark-sts
-- dataset:synthetic-similarity-data
 - license:apache-2.0
-- model-index
-- endpoints_compatible
 - region:us
-downloads: 9
+downloads: 22
 likes: 0
 modelId: LNTTushar/tryn-mini-7m
 author: LNTTushar
-sha: b91f8d3b55c718811a2f0491d2278265281f2c9f
-lastModified: '2025-07-24T16:57:02.000Z'
+sha: 32aa11b252231964d2575bfceb082201ebd91023
+lastModified: '2026-10-04T21:20:52.000Z'
 gated: false
 disabled: false
 mask_token: '[MASK]'
@@ -35,23 +28,7 @@ widgetData:
   - That is a happy dog
   - That is a very happy person
   - Today is a sunny day
-model-index:
-- name: Sentence Embedding Model
-  results:
-  - task:
-      type: STS
-      dataset:
-        type: mteb/stsbenchmark-sts
-        name: MTEB STSBenchmark
-        config: default
-        split: test
-    metrics:
-    - type: cos_sim_spearman
-      value: 67.74
-      verified: false
-    - type: cos_sim_pearson
-      value: 67.21
-      verified: false
+model-index: null
 config:
   model_type: bert
   architectures:
@@ -63,46 +40,16 @@ config:
     cls_token: '[CLS]'
     mask_token: '[MASK]'
 cardData:
-  language: en
   license: apache-2.0
-  library_name: sentence-transformers
   pipeline_tag: sentence-similarity
   tags:
-  - sentence-transformers
-  - feature-extraction
+  - sentence-embeddings
   - sentence-similarity
-  - transformers
-  - pytorch
-  - semantic-search
-  - custom-architecture
-  - automated-tokenizer
-  datasets:
-  - mteb/stsbenchmark-sts
-  - synthetic-similarity-data
-  metrics:
-  - spearman_correlation
-  - pearson_correlation
-  model-index:
-  - name: Sentence Embedding Model
-    results:
-    - task:
-        type: STS
-        dataset:
-          type: mteb/stsbenchmark-sts
-          name: MTEB STSBenchmark
-          config: default
-          split: test
-      metrics:
-      - type: cos_sim_spearman
-        value: 67.74
-        verified: false
-      - type: cos_sim_pearson
-        value: 67.21
-        verified: false
-transformersInfo:
-  auto_model: AutoModel
-  pipeline_tag: feature-extraction
-  processor: AutoTokenizer
+  - transformer
+  - from-scratch
+  - educational
+  language:
+  - en
 siblings:
 - rfilename: .gitattributes
 - rfilename: 1_Pooling/config.json
@@ -123,7 +70,7 @@ siblings:
 spaces: []
 createdAt: '2025-07-24T16:19:28.000Z'
 usedStorage: 187796952
-downloadsAllTime: 93
+downloadsAllTime: 491
 inferenceProviderMapping: {}
 configJson:
   model_type: bert
@@ -150,4 +97,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

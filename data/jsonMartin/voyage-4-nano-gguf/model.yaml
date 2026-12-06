@@ -12,9 +12,9 @@ tags:
 - license:other
 - endpoints_compatible
 - region:us
-- conversational
-downloads: 180
-likes: 4
+- feature-extraction
+downloads: 161
+likes: 5
 modelId: jsonMartin/voyage-4-nano-gguf
 author: jsonMartin
 sha: 75e62c7dba5ee8156717a56920976ab128b8c693
@@ -68,6 +68,7 @@ gguf:
     \ %}\n    {{- '<|im_start|>assistant\\n' }}\n{%- endif %}\n"
   bos_token: <|endoftext|>
   eos_token: <|endoftext|>
+  pooling_type: 1
   totalFileSize: 694706144
 siblings:
 - rfilename: .gitattributes
@@ -79,10 +80,10 @@ siblings:
 spaces: []
 createdAt: '2026-01-30T04:33:00.000Z'
 usedStorage: 1079191108
-downloadsAllTime: 1074
+downloadsAllTime: 2253
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

@@ -20,7 +20,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 18
+downloads: 29
 likes: 4
 modelId: nickprock/Italian-ModernBERT-base-embed-mmarco-triplet
 author: nickprock
@@ -28,6 +28,7 @@ sha: a0c7b0d541b429093a62eeed2c3c2868fa35ee40
 lastModified: '2025-02-25T14:17:05.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: il lichen sclerosus può influenzare l'ano?
   sentences:
@@ -249,15 +250,14 @@ siblings:
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
 - rfilename: training_args.bin
-spaces:
-- eduagarcia/multilingual-tokenizer-leaderboard
+spaces: []
 createdAt: '2025-02-25T11:57:03.000Z'
 safetensors:
   parameters:
     F32: 134907648
   total: 134907648
 usedStorage: 539649328
-downloadsAllTime: 38
+downloadsAllTime: 437
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: DeepMount00/Italian-ModernBERT-base
@@ -309,4 +309,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 539.6
 approxSizeMb: 539.6
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

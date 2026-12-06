@@ -33,12 +33,12 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 4308
-likes: 29
+downloads: 10220
+likes: 30
 modelId: kalle07/embedder_collection
 author: kalle07
-sha: 2ed1b7452d57fe8b1223020015f9a0d65b325513
-lastModified: '2026-03-05T13:53:47.000Z'
+sha: 13779ddb49ddc402418b22370592df0f19456e09
+lastModified: '2026-10-10T17:07:22.000Z'
 gated: false
 disabled: false
 widgetData:
@@ -87,6 +87,7 @@ gguf:
   architecture: bert
   context_length: 512
   causal: false
+  pooling_type: 1
   totalFileSize: 46220288
 siblings:
 - rfilename: .gitattributes
@@ -105,6 +106,7 @@ siblings:
 - rfilename: bge-m3-q8_0.gguf
 - rfilename: bge-m3.F16.gguf
 - rfilename: bge-m3_en_ru-q8_0.gguf
+- rfilename: bge-reranker-v2-m3-FP16.gguf
 - rfilename: bge-reranker-v2-m3-q8_0.gguf
 - rfilename: cross-en-de-es-roberta-sentence-transformer-q8_0.gguf
 - rfilename: cross-en-de-es-roberta-sentence-transformer_F32.gguf
@@ -113,6 +115,7 @@ siblings:
 - rfilename: cross-en-de-roberta-sentence-transformer-fix-q8_0.gguf
 - rfilename: cross-en-de-roberta-sentence-transformer.F32.gguf
 - rfilename: e5-large-v2.f16.gguf
+- rfilename: embeddinggemma-2-BF16.gguf
 - rfilename: embeddinggemma-300M-F16.gguf
 - rfilename: embeddinggemma-300M-F32.gguf
 - rfilename: ger-RAG-bge-M3-merg-snowf-artic-hessian-AI.F32.gguf
@@ -155,11 +158,11 @@ siblings:
 - rfilename: toxic-prompt-roberta-q8_0.gguf
 spaces: []
 createdAt: '2025-03-03T16:46:55.000Z'
-usedStorage: 42817986464
-downloadsAllTime: 212941
+usedStorage: 44535713600
+downloadsAllTime: 276798
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

@@ -8,6 +8,7 @@ tags:
 - safetensors
 - modernbert
 - ColBERT
+- multi-vector
 - sentence-transformers
 - sentence-similarity
 - embeddings
@@ -26,14 +27,15 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:eu
-downloads: 190
+downloads: 49
 likes: 0
 modelId: lightonai/ColBERT-Zero-unsupervised-noprompts
 author: lightonai
-sha: 720f74652ae545dd85559bd0eaf7795ab84a0527
-lastModified: '2026-02-23T11:40:22.000Z'
+sha: e5ca44b6064192539878b8f69d00ab2ea0d179f7
+lastModified: '2026-08-21T10:51:46.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: That is a happy person
   sentences:
@@ -995,6 +997,7 @@ cardData:
   tags:
   - ColBERT
   - PyLate
+  - multi-vector
   - sentence-transformers
   - sentence-similarity
   - embeddings
@@ -1985,7 +1988,7 @@ safetensors:
     F32: 149015808
   total: 149015808
 usedStorage: 596469584
-downloadsAllTime: 287
+downloadsAllTime: 724
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: /Users/antoine/Downloads/ColBERT-Zero_release/ColBERT-Zero-unsupervised-noprompts
@@ -2035,4 +2038,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 596.5
 approxSizeMb: 596.1
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

@@ -9,8 +9,8 @@ tags:
 - base_model:quantized:Octen/Octen-Embedding-8B
 - endpoints_compatible
 - region:us
-- conversational
-downloads: 4
+- feature-extraction
+downloads: 33
 likes: 0
 modelId: EliXyRe/Octen-Embedding-8B-GGUF
 author: EliXyRe
@@ -58,6 +58,7 @@ gguf:
     \ %}\n    {{- '<|im_start|>assistant\\n' }}\n{%- endif %}\n"
   bos_token: <|endoftext|>
   eos_token: <|endoftext|>
+  pooling_type: 3
   totalFileSize: 15141156512
 siblings:
 - rfilename: .gitattributes
@@ -67,10 +68,10 @@ siblings:
 spaces: []
 createdAt: '2026-03-19T03:16:05.000Z'
 usedStorage: 19817961568
-downloadsAllTime: 95
+downloadsAllTime: 234
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-09T06:55:53.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

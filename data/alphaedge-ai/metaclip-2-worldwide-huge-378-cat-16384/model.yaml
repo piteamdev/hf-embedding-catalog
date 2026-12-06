@@ -9,7 +9,7 @@ tags:
 - metaclip_2
 - trimmed
 - sentence-similarity
-- cat
+- ca
 - dataset:lbourdois/fineweb-2-trimming
 - arxiv:2507.22062
 - base_model:facebook/metaclip-2-worldwide-huge-378
@@ -17,14 +17,15 @@ tags:
 - license:cc-by-nc-4.0
 - endpoints_compatible
 - region:eu
-downloads: 8
+downloads: 22
 likes: 0
 modelId: alphaedge-ai/metaclip-2-worldwide-huge-378-cat-16384
 author: alphaedge-ai
-sha: 1e943577266571984bb79355f4a4c9fa9a0bb8c4
-lastModified: '2026-05-20T11:54:07.000Z'
+sha: e9bee107c28154e2bafcaaad14062870002e31a4
+lastModified: '2026-11-18T12:07:53.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -32,15 +33,15 @@ config:
   model_type: metaclip_2
   tokenizer_config:
     bos_token: <s>
-    cls_token: <s>
     eos_token: </s>
-    mask_token: <mask>
-    pad_token: <pad>
-    sep_token: </s>
     unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
+    mask_token: <mask>
 cardData:
   pipeline_tag: sentence-similarity
-  language: cat
+  language: ca
   license: cc-by-nc-4.0
   tags:
   - trimmed
@@ -65,7 +66,7 @@ safetensors:
     F32: 952898304
   total: 952898304
 usedStorage: 3811704724
-downloadsAllTime: 8
+downloadsAllTime: 157
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -109,4 +110,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 3811.7
 approxSizeMb: 3811.6
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

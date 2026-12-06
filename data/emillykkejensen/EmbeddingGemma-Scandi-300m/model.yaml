@@ -27,7 +27,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 242
+downloads: 21227
 likes: 2
 modelId: emillykkejensen/EmbeddingGemma-Scandi-300m
 author: emillykkejensen
@@ -515,16 +515,26 @@ spaces:
 - mteb/leaderboard
 - maxpar1/leaderboard
 - kiedistv/leaderboard
+- qiaosong88/leaderboard
+- ArtemBolgov/leaderboard
 - malyvena/leaderboard
 - HuggingLLM/leaderboard
 - wangsh0111/leaderboard
 - kaotd/leaderboard
-- qiaosong88/leaderboard
-- ArtemBolgov/leaderboard
 createdAt: '2025-09-17T08:18:38.000Z'
+safetensors:
+  parameters:
+    F32: 302863104
+  total: 302863104
+inference: warm
 usedStorage: 1263745878
-downloadsAllTime: 3139
-inferenceProviderMapping: {}
+downloadsAllTime: 75734
+inferenceProviderMapping:
+  hf-inference:
+    status: live
+    providerId: emillykkejensen/EmbeddingGemma-Scandi-300m
+    task: sentence-similarity
+    isModelAuthor: false
 configJson:
   _sliding_window_pattern: 6
   architectures:
@@ -584,5 +594,5 @@ configJson:
   vocab_size: 262144
 onnxFiles: {}
 safetensorsSizeMb: 1230.4
-approxSizeMb: 0.0
-fetchedAt: '2026-06-08T13:32:59.000Z'
+approxSizeMb: 1211.5
+fetchedAt: '2026-12-06T11:41:02.000Z'

@@ -2,10 +2,13 @@ _id: 68a096d5b1d62b6149ac35f8
 id: NeuML/colbert-bert-tiny
 private: false
 pipeline_tag: sentence-similarity
+library_name: sentence-transformers
 tags:
+- sentence-transformers
 - safetensors
 - bert
 - ColBERT
+- multi-vector
 - sentence-similarity
 - feature-extraction
 - generated_from_trainer
@@ -16,13 +19,15 @@ tags:
 - base_model:google/bert_uncased_L-2_H-128_A-2
 - base_model:finetune:google/bert_uncased_L-2_H-128_A-2
 - license:apache-2.0
+- text-embeddings-inference
+- endpoints_compatible
 - region:us
-downloads: 2666
+downloads: 81336
 likes: 2
 modelId: NeuML/colbert-bert-tiny
 author: NeuML
-sha: e092c5122f46d53fc5f7db5fdc8ae7b27d8e5cb6
-lastModified: '2025-08-26T16:13:29.000Z'
+sha: 5967f70792ff2315c72c53a74e7cd5de2af4e209
+lastModified: '2026-08-21T15:38:16.000Z'
 gated: false
 disabled: false
 mask_token: '[MASK]'
@@ -49,6 +54,8 @@ cardData:
   - en
   tags:
   - ColBERT
+  - multi-vector
+  - sentence-transformers
   - sentence-similarity
   - feature-extraction
   - generated_from_trainer
@@ -76,7 +83,7 @@ safetensors:
     F32: 4402560
   total: 4402560
 usedStorage: 17614528
-downloadsAllTime: 16624
+downloadsAllTime: 371959
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: google/bert_uncased_L-2_H-128_A-2
@@ -104,4 +111,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 17.6
 approxSizeMb: 17.6
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

@@ -37,7 +37,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 1972
+downloads: 1015
 likes: 6
 modelId: mlx-community/all-MiniLM-L6-v2-4bit
 author: mlx-community
@@ -117,8 +117,13 @@ siblings:
 - rfilename: vocab.txt
 spaces: []
 createdAt: '2025-04-02T16:35:11.000Z'
+safetensors:
+  parameters:
+    F16: 31104
+    U32: 22682112
+  total: 22713216
 usedStorage: 12840715
-downloadsAllTime: 126015
+downloadsAllTime: 287446
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -146,5 +151,5 @@ configJson:
   vocab_size: 30522
 onnxFiles: {}
 safetensorsSizeMb: 12.8
-approxSizeMb: 0.0
-fetchedAt: '2026-06-08T13:32:59.000Z'
+approxSizeMb: 90.8
+fetchedAt: '2026-12-06T11:41:02.000Z'

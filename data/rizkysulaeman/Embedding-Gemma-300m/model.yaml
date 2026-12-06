@@ -20,8 +20,9 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 379
-likes: 0
+- feature-extraction
+downloads: 357
+likes: 2
 modelId: rizkysulaeman/Embedding-Gemma-300m
 author: rizkysulaeman
 sha: 3ebc8c5c3399cb86872e7179fb5a622cd53ece59
@@ -60,6 +61,7 @@ gguf:
   context_length: 2048
   bos_token: <bos>
   eos_token: <eos>
+  pooling_type: 1
   totalFileSize: 612430048
 siblings:
 - rfilename: .gitattributes
@@ -92,7 +94,7 @@ safetensors:
     F32: 302863104
   total: 302863104
 usedStorage: 2716541055
-downloadsAllTime: 1400
+downloadsAllTime: 4393
 inferenceProviderMapping: {}
 configJson:
   _sliding_window_pattern: 6
@@ -155,4 +157,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1254.4
 approxSizeMb: 1211.5
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

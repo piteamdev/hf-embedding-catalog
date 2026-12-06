@@ -20,8 +20,8 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 644
-likes: 15
+downloads: 1347
+likes: 16
 modelId: rufimelo/bert-large-portuguese-cased-sts
 author: rufimelo
 sha: e5c615d0dd46078764b7f58835b95af95f153e95
@@ -133,9 +133,15 @@ safetensors:
     I64: 512
     F32: 334396416
   total: 334396928
+inference: warm
 usedStorage: 2675353745
-downloadsAllTime: 53356
-inferenceProviderMapping: {}
+downloadsAllTime: 69760
+inferenceProviderMapping:
+  hf-inference:
+    status: live
+    providerId: rufimelo/bert-large-portuguese-cased-sts
+    task: sentence-similarity
+    isModelAuthor: false
 configJson:
   _name_or_path: /home/ruimelo/.cache/torch/sentence_transformers/neuralmind_bert-large-portuguese-cased
   architectures:
@@ -169,4 +175,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1337.6
 approxSizeMb: 1337.6
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

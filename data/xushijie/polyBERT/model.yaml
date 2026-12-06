@@ -14,8 +14,8 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 876
-likes: 0
+downloads: 2102
+likes: 2
 modelId: xushijie/polyBERT
 author: xushijie
 sha: e7dce434fb3eff37905dc114008660e5479ca9a8
@@ -80,9 +80,15 @@ safetensors:
     I64: 512
     F32: 25193544
   total: 25194056
+inference: warm
 usedStorage: 201882211
-downloadsAllTime: 876
-inferenceProviderMapping: {}
+downloadsAllTime: 11092
+inferenceProviderMapping:
+  hf-inference:
+    status: live
+    providerId: xushijie/polyBERT
+    task: sentence-similarity
+    isModelAuthor: false
 configJson:
   _name_or_path: polyBERT_sentence_transformers/
   architectures:
@@ -113,4 +119,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 100.8
 approxSizeMb: 100.8
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

@@ -209,7 +209,7 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 1058
+downloads: 3426
 likes: 11
 modelId: cointegrated/SONAR_200_text_encoder
 author: cointegrated
@@ -217,6 +217,7 @@ sha: 29f2eac73636d1548c2cb227dbfb2772b31ebc4f
 lastModified: '2024-11-08T16:27:21.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -467,15 +468,21 @@ siblings:
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
 spaces:
-- eduagarcia/multilingual-tokenizer-leaderboard
+- hugging-apps/cogito-estella-graph-demo
 createdAt: '2023-10-24T21:21:44.000Z'
 safetensors:
   parameters:
     F32: 766091264
   total: 766091264
+inference: warm
 usedStorage: 6151073903
-downloadsAllTime: 182056
-inferenceProviderMapping: {}
+downloadsAllTime: 204573
+inferenceProviderMapping:
+  hf-inference:
+    status: live
+    providerId: cointegrated/SONAR_200_text_encoder
+    task: sentence-similarity
+    isModelAuthor: false
 configJson:
   _name_or_path: tmp
   activation_dropout: 0.0
@@ -511,4 +518,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 3064.4
 approxSizeMb: 3064.4
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

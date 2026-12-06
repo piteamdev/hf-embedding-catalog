@@ -18,14 +18,15 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 105383
-likes: 78
+downloads: 20305
+likes: 79
 modelId: shibing624/text2vec-base-chinese-paraphrase
 author: shibing624
 sha: e90c150a9c7fb55a67712a766d6820c55fb83cdd
 lastModified: '2024-10-28T09:51:25.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: 那是 個快樂的人
   sentences:
@@ -78,18 +79,9 @@ siblings:
 - rfilename: training_progress_scores.csv
 - rfilename: vocab.txt
 spaces:
-- mteb/leaderboard
 - Zulelee/langchain-chatchat
-- maxpar1/leaderboard
 - timpan/summary-simi-check4qee
 - Beuys/chatbot
-- kiedistv/leaderboard
-- malyvena/leaderboard
-- HuggingLLM/leaderboard
-- wangsh0111/leaderboard
-- kaotd/leaderboard
-- qiaosong88/leaderboard
-- ArtemBolgov/leaderboard
 createdAt: '2023-06-19T12:48:16.000Z'
 safetensors:
   parameters:
@@ -98,7 +90,7 @@ safetensors:
   total: 117946880
 inference: warm
 usedStorage: 943681441
-downloadsAllTime: 1764240
+downloadsAllTime: 2405586
 inferenceProviderMapping:
   hf-inference:
     status: live
@@ -133,4 +125,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 471.8
 approxSizeMb: 471.8
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

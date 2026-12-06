@@ -19,7 +19,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 7
+downloads: 39
 likes: 1
 modelId: redis/langcache-embed-medical-v1
 author: redis
@@ -27,6 +27,7 @@ sha: a0c112e57f4214510e2de0ff9d96f1d8441c5608
 lastModified: '2025-05-22T23:31:33.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: That is a happy person
   sentences:
@@ -139,7 +140,7 @@ safetensors:
     F32: 149014272
   total: 149014272
 usedStorage: 1788600275
-downloadsAllTime: 1079
+downloadsAllTime: 1540
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -188,4 +189,4 @@ onnxFiles:
   onnx/model.onnx: 596.5
 safetensorsSizeMb: 596.1
 approxSizeMb: 596.1
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

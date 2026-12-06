@@ -22,8 +22,8 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 527
-likes: 0
+downloads: 100
+likes: 3
 modelId: 0xnbk/nbk-ats-semantic-v1-en
 author: 0xnbk
 sha: 3b0eccd525c6d0e50657cdb2f80b1b2cb19a1180
@@ -48,11 +48,11 @@ config:
     AutoModelForSequenceClassification: jinaai/jina-bert-implementation--modeling_bert.JinaBertForSequenceClassification
   model_type: bert
   tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
     cls_token: '[CLS]'
     mask_token: '[MASK]'
-    pad_token: '[PAD]'
-    sep_token: '[SEP]'
-    unk_token: '[UNK]'
 cardData:
   language:
   - en
@@ -89,14 +89,16 @@ siblings:
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
 - rfilename: universal_score_weights.json
-spaces: []
+spaces:
+- siddhartha1xl/Resume_Screening
+- MSuryakumar/hirecraft-ats-scorer
 createdAt: '2025-10-14T15:40:05.000Z'
 safetensors:
   parameters:
     F32: 32698880
   total: 32698880
 usedStorage: 274004430
-downloadsAllTime: 1493
+downloadsAllTime: 4148
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -137,4 +139,4 @@ onnxFiles:
   onnx/score_mapper.onnx: 0.0
 safetensorsSizeMb: 130.8
 approxSizeMb: 130.8
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

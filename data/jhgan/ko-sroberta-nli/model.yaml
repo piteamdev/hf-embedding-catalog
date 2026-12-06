@@ -17,7 +17,7 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 1580
+downloads: 734
 likes: 9
 modelId: jhgan/ko-sroberta-nli
 author: jhgan
@@ -25,7 +25,7 @@ sha: c4e15f24df2aceadfc931e2a57094726b2409861
 lastModified: '2022-08-16T12:45:56.000Z'
 gated: false
 disabled: false
-mask_token: <mask>
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -69,15 +69,9 @@ siblings:
 - rfilename: vocab.txt
 spaces: []
 createdAt: '2022-03-02T23:29:05.000Z'
-inference: warm
 usedStorage: 1327797375
-downloadsAllTime: 192139
-inferenceProviderMapping:
-  hf-inference:
-    status: live
-    providerId: jhgan/ko-sroberta-nli
-    task: sentence-similarity
-    isModelAuthor: false
+downloadsAllTime: 201574
+inferenceProviderMapping: {}
 configJson:
   _name_or_path: klue/roberta-base
   architectures:
@@ -108,4 +102,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

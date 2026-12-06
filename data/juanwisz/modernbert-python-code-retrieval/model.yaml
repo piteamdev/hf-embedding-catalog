@@ -20,7 +20,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 12
+downloads: 76
 likes: 0
 modelId: juanwisz/modernbert-python-code-retrieval
 author: juanwisz
@@ -28,6 +28,7 @@ sha: 293923ae09d2c6ba479ee1794b06e41004b424c4
 lastModified: '2025-01-21T14:59:24.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: "Clip off all parts from all bounding boxes that are outside of the image.\n\n        Returns\n       \
     \ -------\n        imgaug.BoundingBoxesOnImage\n            Bounding boxes, clipped to fall within the image dimensions."
@@ -568,7 +569,7 @@ safetensors:
     F32: 149014272
   total: 149014272
 usedStorage: 596070136
-downloadsAllTime: 690
+downloadsAllTime: 1194
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: ./modernBERT-python-code-retrieval
@@ -618,4 +619,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 596.1
 approxSizeMb: 596.1
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

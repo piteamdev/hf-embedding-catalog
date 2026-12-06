@@ -14,7 +14,7 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 17
+downloads: 315
 likes: 1
 modelId: AIDA-UPM/MSTSb_paraphrase-xlm-r-multilingual-v1
 author: AIDA-UPM
@@ -37,17 +37,17 @@ config:
   tokenizer_config:
     bos_token: <s>
     eos_token: </s>
-    sep_token: </s>
-    cls_token: <s>
     unk_token: <unk>
+    sep_token: </s>
     pad_token: <pad>
+    cls_token: <s>
     mask_token:
-      content: <mask>
-      single_word: false
-      lstrip: true
-      rstrip: false
-      normalized: true
       __type: AddedToken
+      content: <mask>
+      lstrip: true
+      normalized: true
+      rstrip: false
+      single_word: false
 cardData:
   pipeline_tag: sentence-similarity
   tags:
@@ -80,7 +80,7 @@ siblings:
 spaces: []
 createdAt: '2022-03-02T23:29:04.000Z'
 usedStorage: 2229529482
-downloadsAllTime: 1520
+downloadsAllTime: 2323
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: /home/alvaro/.cache/torch/sentence_transformers/sentence-transformers_paraphrase-xlm-r-multilingual-v1/
@@ -110,4 +110,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

@@ -114,7 +114,7 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 25
+downloads: 118
 likes: 0
 modelId: maiyad/multilingual-e5-small
 author: maiyad
@@ -122,7 +122,7 @@ sha: f63b0f69f0e114b5999b2d1b52df852bc00290a9
 lastModified: '2024-01-17T17:21:26.000Z'
 gated: false
 disabled: false
-mask_token: '[MASK]'
+mask_token: <mask>
 model-index:
 - name: multilingual-e5-small
   results:
@@ -14932,25 +14932,14 @@ siblings:
 - rfilename: special_tokens_map.json
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
-spaces:
-- mteb/leaderboard_legacy
-- SmileXing/leaderboard
-- sq66/leaderboard_legacy
-- q275343119/leaderboard
-- Chengyanci/11
-- yanciyuyu/1
-- n8n-1/8
-- reader-1/1
-- lake-synctv/leaderboard
-- shiwan7788/leaderboard-uni
-- hhyz/Leaderboard
+spaces: []
 createdAt: '2024-01-17T17:20:46.000Z'
 safetensors:
   parameters:
     F32: 117653760
   total: 117653760
 usedStorage: 492789288
-downloadsAllTime: 1296
+downloadsAllTime: 1836
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: intfloat/multilingual-e5-small
@@ -14979,4 +14968,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 470.6
 approxSizeMb: 470.6
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

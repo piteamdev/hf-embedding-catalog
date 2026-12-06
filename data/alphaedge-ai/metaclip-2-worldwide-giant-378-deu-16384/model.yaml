@@ -9,7 +9,7 @@ tags:
 - metaclip_2
 - trimmed
 - sentence-similarity
-- deu
+- de
 - dataset:lbourdois/fineweb-2-trimming
 - arxiv:2507.22062
 - base_model:facebook/metaclip-2-worldwide-giant-378
@@ -17,14 +17,21 @@ tags:
 - license:cc-by-nc-4.0
 - endpoints_compatible
 - region:eu
-downloads: 11
+downloads: 24
 likes: 0
 modelId: alphaedge-ai/metaclip-2-worldwide-giant-378-deu-16384
 author: alphaedge-ai
-sha: 4c37c782586c7ada53add27e42920edec776d7da
-lastModified: '2026-05-20T12:06:59.000Z'
+sha: 401b2bcd8ff4e8ef0d4f12584df3b130dfa3895a
+lastModified: '2026-11-18T12:38:41.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
+widgetData:
+- source_sentence: Das ist eine glückliche Person
+  sentences:
+  - Das ist ein glücklicher Hund
+  - Das ist eine sehr glückliche Person
+  - Heute ist ein sonniger Tag
 model-index: null
 config:
   architectures:
@@ -32,15 +39,15 @@ config:
   model_type: metaclip_2
   tokenizer_config:
     bos_token: <s>
-    cls_token: <s>
     eos_token: </s>
-    mask_token: <mask>
-    pad_token: <pad>
-    sep_token: </s>
     unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
+    mask_token: <mask>
 cardData:
   pipeline_tag: sentence-similarity
-  language: deu
+  language: de
   license: cc-by-nc-4.0
   tags:
   - trimmed
@@ -65,7 +72,7 @@ safetensors:
     F32: 2498083456
   total: 2498083456
 usedStorage: 9992493156
-downloadsAllTime: 11
+downloadsAllTime: 154
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -109,4 +116,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 9992.5
 approxSizeMb: 9992.3
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

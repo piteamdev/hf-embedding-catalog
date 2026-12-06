@@ -9,7 +9,7 @@ tags:
 - xlm-roberta
 - trimmed
 - sentence-similarity
-- zho
+- zh
 - dataset:lbourdois/fineweb-2-trimming
 - arxiv:2502.20204
 - base_model:ibm-granite/granite-embedding-107m-multilingual
@@ -18,15 +18,21 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 11
+downloads: 26
 likes: 0
 modelId: alphaedge-ai/granite-embedding-107m-zho-16384
 author: alphaedge-ai
-sha: 44e8d8e45698cdcdb3e2c49b71804e5a5a1a087b
-lastModified: '2026-05-20T10:23:00.000Z'
+sha: daefb127786a832795f87c62cc676aca51fd9e3d
+lastModified: '2026-11-18T10:21:08.000Z'
 gated: false
 disabled: false
 mask_token: <mask>
+widgetData:
+- source_sentence: 那是 個快樂的人
+  sentences:
+  - 那是 條快樂的狗
+  - 那是 個非常幸福的人
+  - 今天是晴天
 model-index: null
 config:
   architectures:
@@ -34,15 +40,15 @@ config:
   model_type: xlm-roberta
   tokenizer_config:
     bos_token: <s>
-    cls_token: <s>
     eos_token: </s>
-    mask_token: <mask>
-    pad_token: <pad>
-    sep_token: </s>
     unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
+    mask_token: <mask>
 cardData:
   pipeline_tag: sentence-similarity
-  language: zho
+  language: zh
   license: apache-2.0
   tags:
   - trimmed
@@ -69,7 +75,7 @@ safetensors:
     F32: 17284992
   total: 17284992
 usedStorage: 69151280
-downloadsAllTime: 13
+downloadsAllTime: 357
 inferenceProviderMapping: {}
 configJson:
   add_cross_attention: false
@@ -101,4 +107,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 69.2
 approxSizeMb: 69.1
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

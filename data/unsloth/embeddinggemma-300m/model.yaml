@@ -6,6 +6,7 @@ library_name: sentence-transformers
 tags:
 - sentence-transformers
 - safetensors
+- gemma3_text
 - sentence-similarity
 - feature-extraction
 - text-embeddings-inference
@@ -13,8 +14,8 @@ tags:
 - license:gemma
 - endpoints_compatible
 - region:us
-downloads: 32923
-likes: 9
+downloads: 36911
+likes: 13
 modelId: unsloth/embeddinggemma-300m
 author: unsloth
 sha: bfa3c846ac738e62aa61806ef9112d34acb1dc5a
@@ -28,7 +29,16 @@ widgetData:
   - That is a very happy person
   - Today is a sunny day
 model-index: null
-config: {}
+config:
+  architectures:
+  - Gemma3TextModel
+  model_type: gemma3_text
+  tokenizer_config:
+    use_default_system_prompt: false
+    bos_token: <bos>
+    eos_token: <eos>
+    unk_token: <unk>
+    pad_token: <pad>
 cardData:
   license: gemma
   pipeline_tag: sentence-similarity
@@ -65,20 +75,15 @@ siblings:
 spaces:
 - surfiniaburger/ZK-JBFuzz
 - wheattoast11/unsloth-training-hub
+- qikp/tokenizers
 createdAt: '2025-09-04T16:30:30.000Z'
 safetensors:
   parameters:
     F32: 302863104
   total: 302863104
-inference: warm
 usedStorage: 1268434698
-downloadsAllTime: 272473
-inferenceProviderMapping:
-  hf-inference:
-    status: live
-    providerId: unsloth/embeddinggemma-300m
-    task: sentence-similarity
-    isModelAuthor: false
+downloadsAllTime: 572995
+inferenceProviderMapping: {}
 configJson:
   _sliding_window_pattern: 6
   architectures:
@@ -139,4 +144,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1230.4
 approxSizeMb: 1211.5
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

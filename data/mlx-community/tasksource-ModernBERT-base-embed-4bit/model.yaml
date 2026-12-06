@@ -39,7 +39,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 20
+downloads: 79
 likes: 0
 modelId: mlx-community/tasksource-ModernBERT-base-embed-4bit
 author: mlx-community
@@ -47,6 +47,7 @@ sha: 867d8445d157ee5c3d2b0387e221c551e33b1083
 lastModified: '2025-04-02T16:06:41.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: Daniel went to the kitchen. Sandra went back to the kitchen. Daniel moved to the garden. Sandra grabbed
     the apple. Sandra went back to the office. Sandra dropped the apple. Sandra went to the garden. Sandra went back to the
@@ -190,8 +191,13 @@ siblings:
 - rfilename: tokenizer_config.json
 spaces: []
 createdAt: '2025-04-02T15:41:22.000Z'
+safetensors:
+  parameters:
+    F16: 34560
+    U32: 148979712
+  total: 149014272
 usedStorage: 83901617
-downloadsAllTime: 297
+downloadsAllTime: 605
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -241,5 +247,5 @@ configJson:
   vocab_size: 50368
 onnxFiles: {}
 safetensorsSizeMb: 83.9
-approxSizeMb: 0.0
-fetchedAt: '2026-06-08T16:42:43.000Z'
+approxSizeMb: 596.0
+fetchedAt: '2026-12-06T11:41:02.000Z'

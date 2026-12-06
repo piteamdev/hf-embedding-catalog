@@ -20,7 +20,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 1175
+downloads: 1039
 likes: 3
 modelId: sentence-transformers/bert-base-nli-max-tokens
 author: sentence-transformers
@@ -96,15 +96,9 @@ safetensors:
     I64: 512
     F32: 109482240
   total: 109482752
-inference: warm
 usedStorage: 4917253126
-downloadsAllTime: 213445
-inferenceProviderMapping:
-  hf-inference:
-    status: live
-    providerId: sentence-transformers/bert-base-nli-max-tokens
-    task: sentence-similarity
-    isModelAuthor: false
+downloadsAllTime: 220384
+inferenceProviderMapping: {}
 configJson:
   _name_or_path: old_models/bert-base-nli-max-tokens/0_BERT
   architectures:
@@ -139,4 +133,4 @@ onnxFiles:
   onnx/model_quint8_avx2.onnx: 110.3
 safetensorsSizeMb: 438.0
 approxSizeMb: 437.9
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

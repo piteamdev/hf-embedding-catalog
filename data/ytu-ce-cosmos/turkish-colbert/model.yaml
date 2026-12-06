@@ -2,25 +2,30 @@ _id: 674f732dbb5f8a3d0637ea53
 id: ytu-ce-cosmos/turkish-colbert
 private: false
 pipeline_tag: sentence-similarity
+library_name: sentence-transformers
 tags:
+- sentence-transformers
 - safetensors
 - bert
 - Turkish
 - turkish
 - passage-retrieval
+- multi-vector
 - sentence-similarity
 - tr
 - arxiv:2307.14134
 - base_model:ytu-ce-cosmos/turkish-base-bert-uncased
 - base_model:finetune:ytu-ce-cosmos/turkish-base-bert-uncased
 - license:mit
+- text-embeddings-inference
+- endpoints_compatible
 - region:us
-downloads: 80
-likes: 43
+downloads: 132
+likes: 44
 modelId: ytu-ce-cosmos/turkish-colbert
 author: ytu-ce-cosmos
-sha: c8e79a22ea607c646282c4bed2baa1ab5de9d725
-lastModified: '2025-05-27T16:09:51.000Z'
+sha: d6cd4638259216e769feac1cacf6a3bc29c272ac
+lastModified: '2026-08-18T07:00:25.000Z'
 gated: false
 disabled: false
 mask_token: '[MASK]'
@@ -40,6 +45,8 @@ cardData:
   - Turkish
   - turkish
   - passage-retrieval
+  - multi-vector
+  - sentence-transformers
   license: mit
   language:
   - tr
@@ -55,15 +62,14 @@ siblings:
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
 - rfilename: vocab.txt
-spaces:
-- eduagarcia/multilingual-tokenizer-leaderboard
+spaces: []
 createdAt: '2024-12-03T21:07:57.000Z'
 safetensors:
   parameters:
     F32: 110813952
   total: 110813952
 usedStorage: 443279264
-downloadsAllTime: 39414
+downloadsAllTime: 40440
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: ytu-ce-cosmos/turkish-base-bert-uncased
@@ -91,4 +97,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 443.3
 approxSizeMb: 443.3
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

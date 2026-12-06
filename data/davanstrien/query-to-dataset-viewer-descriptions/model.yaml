@@ -25,7 +25,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 11
+downloads: 26
 likes: 1
 modelId: davanstrien/query-to-dataset-viewer-descriptions
 author: davanstrien
@@ -33,6 +33,7 @@ sha: 07c71d97861a73695f0c53cd6b4b32980007d908
 lastModified: '2024-09-17T19:36:31.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: 'USER_QUERY: mental health conversation dataset'
   sentences:
@@ -2846,15 +2847,14 @@ siblings:
 - rfilename: tokenizer_config.json
 - rfilename: training_args.bin
 - rfilename: vocab.txt
-spaces:
-- davanstrien/huggingface-datasets-search-v2
+spaces: []
 createdAt: '2024-09-17T19:35:53.000Z'
 safetensors:
   parameters:
     F32: 136776192
   total: 136776192
 usedStorage: 547141440
-downloadsAllTime: 309
+downloadsAllTime: 460
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: Alibaba-NLP/gte-base-en-v1.5
@@ -2899,4 +2899,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 547.1
 approxSizeMb: 547.1
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

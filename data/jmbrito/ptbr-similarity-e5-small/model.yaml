@@ -18,7 +18,7 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 1029
+downloads: 457
 likes: 4
 modelId: jmbrito/ptbr-similarity-e5-small
 author: jmbrito
@@ -26,7 +26,7 @@ sha: 26fa3496dbe1532ce0f567b8adc4bce51a23e3eb
 lastModified: '2023-09-01T12:38:33.000Z'
 gated: false
 disabled: false
-mask_token: '[MASK]'
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -78,15 +78,9 @@ siblings:
 spaces:
 - ibombonato/Semantic-search-br
 createdAt: '2023-08-25T21:54:52.000Z'
-inference: warm
 usedStorage: 1434152988
-downloadsAllTime: 21548
-inferenceProviderMapping:
-  hf-inference:
-    status: live
-    providerId: jmbrito/ptbr-similarity-e5-small
-    task: sentence-similarity
-    isModelAuthor: false
+downloadsAllTime: 24376
+inferenceProviderMapping: {}
 configJson:
   _name_or_path: ./models/assin-small/
   architectures:
@@ -114,4 +108,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

@@ -9,7 +9,7 @@ tags:
 - xlm-roberta
 - trimmed
 - sentence-similarity
-- ita
+- it
 - dataset:lbourdois/fineweb-2-trimming
 - arxiv:2402.05672
 - base_model:intfloat/multilingual-e5-base
@@ -18,15 +18,21 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 11
+downloads: 20
 likes: 0
 modelId: alphaedge-ai/multilingual-e5-base-ita-16384
 author: alphaedge-ai
-sha: 98d932ed8f57d0e6a43c0d444a3b94610d3cb882
-lastModified: '2026-05-20T12:34:00.000Z'
+sha: df0807cdfe6f11828616ec1970d6f08afd241294
+lastModified: '2026-11-18T09:46:10.000Z'
 gated: false
 disabled: false
 mask_token: <mask>
+widgetData:
+- source_sentence: Questa è una persona felice
+  sentences:
+  - Questo è un cane felice
+  - Questa è una persona molto felice
+  - Oggi è una giornata di sole
 model-index: null
 config:
   architectures:
@@ -34,15 +40,15 @@ config:
   model_type: xlm-roberta
   tokenizer_config:
     bos_token: <s>
-    cls_token: <s>
     eos_token: </s>
-    mask_token: <mask>
-    pad_token: <pad>
-    sep_token: </s>
     unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
+    mask_token: <mask>
 cardData:
   pipeline_tag: sentence-similarity
-  language: ita
+  language: it
   license: mit
   tags:
   - trimmed
@@ -69,7 +75,7 @@ safetensors:
     F32: 98625024
   total: 98625024
 usedStorage: 394522408
-downloadsAllTime: 16
+downloadsAllTime: 453
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -99,4 +105,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 394.5
 approxSizeMb: 394.5
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

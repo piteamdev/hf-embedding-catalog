@@ -18,7 +18,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 45
+downloads: 61
 likes: 0
 modelId: marma/sentence-bert-swedish-cased
 author: marma
@@ -109,6 +109,7 @@ gguf:
   causal: false
   bos_token: '[CLS]'
   eos_token: '[SEP]'
+  pooling_type: 1
   totalFileSize: 250281056
 siblings:
 - rfilename: .gitattributes
@@ -137,7 +138,7 @@ safetensors:
     F32: 124690944
   total: 124691456
 usedStorage: 1247906381
-downloadsAllTime: 225
+downloadsAllTime: 791
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: output/no-normalize-en-sv-2022-12-26_18-39-42/
@@ -167,4 +168,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 498.8
 approxSizeMb: 498.8
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

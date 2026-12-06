@@ -27,8 +27,8 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 389
-likes: 2
+downloads: 1758
+likes: 3
 modelId: jangedoo/all-MiniLM-L6-v2-nepali
 author: jangedoo
 sha: 4dd8c1f4cb4978aa03839d1ac36bde3594bf4add
@@ -513,9 +513,15 @@ safetensors:
   parameters:
     F32: 22713216
   total: 22713216
+inference: warm
 usedStorage: 6814935961
-downloadsAllTime: 8007
-inferenceProviderMapping: {}
+downloadsAllTime: 35982
+inferenceProviderMapping:
+  hf-inference:
+    status: live
+    providerId: jangedoo/all-MiniLM-L6-v2-nepali
+    task: sentence-similarity
+    isModelAuthor: false
 configJson:
   _name_or_path: ./models/all-MiniLM-L6-v2-nepali-qa-finetune/final/
   architectures:
@@ -543,4 +549,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 90.9
 approxSizeMb: 90.9
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

@@ -36,8 +36,8 @@ tags:
 - base_model:quantized:sentence-transformers/all-MiniLM-L6-v2
 - license:apache-2.0
 - region:us
-downloads: 1175
-likes: 7
+downloads: 189648
+likes: 11
 modelId: leliuga/all-MiniLM-L6-v2-GGUF
 author: leliuga
 sha: ddf2e25d5b8530422e7b14aa39f33a657ff9aec0
@@ -106,6 +106,7 @@ gguf:
   causal: false
   bos_token: '[CLS]'
   eos_token: '[SEP]'
+  pooling_type: 1
   totalFileSize: 45949216
 siblings:
 - rfilename: .gitattributes
@@ -128,7 +129,7 @@ siblings:
 spaces: []
 createdAt: '2024-03-15T12:02:17.000Z'
 usedStorage: 390605120
-downloadsAllTime: 30617
+downloadsAllTime: 830503
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -153,4 +154,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

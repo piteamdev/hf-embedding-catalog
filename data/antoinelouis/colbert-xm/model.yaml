@@ -8,6 +8,8 @@ tags:
 - safetensors
 - xmod
 - colbert
+- multi-vector
+- sentence-transformers
 - passage-retrieval
 - sentence-similarity
 - multilingual
@@ -99,14 +101,15 @@ tags:
 - license:mit
 - model-index
 - region:us
-downloads: 15413
-likes: 70
+downloads: 9620
+likes: 72
 modelId: antoinelouis/colbert-xm
 author: antoinelouis
-sha: 960de711799d210957d18df59c14c59a439b608a
-lastModified: '2024-09-29T10:07:29.000Z'
+sha: 43902562394103f089418dd8d9dd84cb4856572b
+lastModified: '2026-08-19T12:22:13.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index:
 - name: colbert-xm
   results:
@@ -537,6 +540,8 @@ cardData:
   - recall
   tags:
   - colbert
+  - multi-vector
+  - sentence-transformers
   - passage-retrieval
   library_name: colbert-ai
   base_model: facebook/xmod-base
@@ -1052,7 +1057,7 @@ safetensors:
     F32: 852570624
   total: 852570624
 usedStorage: 3427930076
-downloadsAllTime: 718354
+downloadsAllTime: 800181
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: facebook/xmod-base
@@ -1170,4 +1175,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 3410.8
 approxSizeMb: 3410.3
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

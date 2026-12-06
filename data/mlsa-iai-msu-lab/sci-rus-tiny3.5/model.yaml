@@ -16,7 +16,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 349
+downloads: 314
 likes: 2
 modelId: mlsa-iai-msu-lab/sci-rus-tiny3.5
 author: mlsa-iai-msu-lab
@@ -67,8 +67,12 @@ siblings:
 - rfilename: vocab.json
 spaces: []
 createdAt: '2025-07-09T15:59:49.000Z'
+safetensors:
+  parameters:
+    F32: 23038248
+  total: 23038248
 usedStorage: 92159008
-downloadsAllTime: 2223
+downloadsAllTime: 5539
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: /home/admin/gerasimenko/checkpoint/scirus_ch_tiny_bs_60x8/checkpoint-360685
@@ -97,5 +101,5 @@ configJson:
   vocab_size: 50265
 onnxFiles: {}
 safetensorsSizeMb: 92.2
-approxSizeMb: 0.0
-fetchedAt: '2026-06-08T13:32:59.000Z'
+approxSizeMb: 92.2
+fetchedAt: '2026-12-06T11:41:02.000Z'

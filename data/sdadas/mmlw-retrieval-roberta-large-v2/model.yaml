@@ -16,12 +16,12 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 14547
-likes: 2
+downloads: 5823
+likes: 3
 modelId: sdadas/mmlw-retrieval-roberta-large-v2
 author: sdadas
-sha: 7fd7d29116a15f26c6469811180dfa84eb0a01f1
-lastModified: '2026-01-27T17:22:43.000Z'
+sha: 13701958e518c47b1f3f91b4d2cdd5afb3eb9331
+lastModified: '2026-09-22T15:09:08.000Z'
 gated: false
 disabled: false
 mask_token: <mask>
@@ -85,9 +85,15 @@ safetensors:
   parameters:
     F32: 434961408
   total: 434961408
+inference: warm
 usedStorage: 1739890768
-downloadsAllTime: 101323
-inferenceProviderMapping: {}
+downloadsAllTime: 159847
+inferenceProviderMapping:
+  hf-inference:
+    status: live
+    providerId: sdadas/mmlw-retrieval-roberta-large-v2
+    task: sentence-similarity
+    isModelAuthor: false
 configJson:
   architectures:
   - RobertaModel
@@ -115,4 +121,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1739.9
 approxSizeMb: 1739.8
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

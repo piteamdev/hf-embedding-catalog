@@ -17,7 +17,7 @@ tags:
 - base_model:quantized:RinaChen/Guwen-nomic-embed-text-v1.5
 - endpoints_compatible
 - region:us
-downloads: 33
+downloads: 35
 likes: 0
 modelId: RinaChen/Guwen-nomic-embed-text-v1.5-Q4_K_M-GGUF
 author: RinaChen
@@ -99,6 +99,7 @@ gguf:
   architecture: nomic-bert
   context_length: 2048
   causal: false
+  pooling_type: 1
   totalFileSize: 90032608
 siblings:
 - rfilename: .gitattributes
@@ -107,10 +108,10 @@ siblings:
 spaces: []
 createdAt: '2024-08-08T01:17:49.000Z'
 usedStorage: 90032608
-downloadsAllTime: 212
+downloadsAllTime: 394
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

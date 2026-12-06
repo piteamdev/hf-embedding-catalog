@@ -9,7 +9,7 @@ tags:
 - bert
 - trimmed
 - sentence-similarity
-- cos
+- co
 - dataset:lbourdois/fineweb-2-trimming
 - arxiv:2402.05672
 - base_model:intfloat/multilingual-e5-small
@@ -18,15 +18,15 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 10
+downloads: 29
 likes: 0
 modelId: alphaedge-ai/multilingual-e5-small-cos-16384
 author: alphaedge-ai
-sha: 04ad4cd731861c9b0958b9aef962178639e3e0c5
-lastModified: '2026-05-20T12:39:45.000Z'
+sha: f7755341bb02ccfa359ea8d50ae3a68e58d37e2d
+lastModified: '2026-11-18T09:42:50.000Z'
 gated: false
 disabled: false
-mask_token: '[MASK]'
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -34,15 +34,15 @@ config:
   model_type: bert
   tokenizer_config:
     bos_token: <s>
-    cls_token: <s>
     eos_token: </s>
-    mask_token: <mask>
-    pad_token: <pad>
-    sep_token: </s>
     unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
+    mask_token: <mask>
 cardData:
   pipeline_tag: sentence-similarity
-  language: cos
+  language: co
   license: mit
   tags:
   - trimmed
@@ -69,7 +69,7 @@ safetensors:
     F32: 27931008
   total: 27931008
 usedStorage: 111746064
-downloadsAllTime: 16
+downloadsAllTime: 388
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -97,4 +97,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 111.7
 approxSizeMb: 111.7
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

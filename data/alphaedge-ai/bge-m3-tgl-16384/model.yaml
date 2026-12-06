@@ -9,7 +9,7 @@ tags:
 - xlm-roberta
 - trimmed
 - sentence-similarity
-- tgl
+- tl
 - dataset:lbourdois/fineweb-2-trimming
 - arxiv:2402.03216
 - base_model:BAAI/bge-m3
@@ -18,12 +18,12 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 11
+downloads: 21
 likes: 0
 modelId: alphaedge-ai/bge-m3-tgl-16384
 author: alphaedge-ai
-sha: 49cb73c3b9da4263c5b324446e60d331bec91505
-lastModified: '2026-05-20T09:54:20.000Z'
+sha: fb1c01d38cb64cabd0fc4bf1c7f65b300b6974e4
+lastModified: '2026-11-18T11:02:54.000Z'
 gated: false
 disabled: false
 mask_token: <mask>
@@ -34,15 +34,15 @@ config:
   model_type: xlm-roberta
   tokenizer_config:
     bos_token: <s>
-    cls_token: <s>
     eos_token: </s>
-    mask_token: <mask>
-    pad_token: <pad>
-    sep_token: </s>
     unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
+    mask_token: <mask>
 cardData:
   pipeline_tag: sentence-similarity
-  language: tgl
+  language: tl
   license: mit
   tags:
   - trimmed
@@ -68,7 +68,7 @@ safetensors:
     F32: 328529920
   total: 328529920
 usedStorage: 1314164504
-downloadsAllTime: 13
+downloadsAllTime: 376
 inferenceProviderMapping: {}
 configJson:
   add_cross_attention: false
@@ -102,4 +102,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1314.2
 approxSizeMb: 1314.1
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

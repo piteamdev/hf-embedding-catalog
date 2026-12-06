@@ -10,6 +10,7 @@ tags:
 - sentence-similarity
 - feature-extraction
 - ColBERT
+- multi-vector
 - PyLate
 - en
 - arxiv:2112.01488
@@ -20,12 +21,12 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 2896
-likes: 5
+downloads: 1794
+likes: 6
 modelId: lightonai/colbertv2.0
 author: lightonai
-sha: 29475aaab88a990378c0d04a63ed819d5c3ba830
-lastModified: '2025-02-10T08:52:13.000Z'
+sha: 0b9b1e380096a3b72b6b4877f68d59effb62e0f2
+lastModified: '2026-08-17T12:02:36.000Z'
 gated: false
 disabled: false
 mask_token: '[MASK]'
@@ -52,6 +53,7 @@ cardData:
   - sentence-similarity
   - feature-extraction
   - ColBERT
+  - multi-vector
   - PyLate
   widget: []
   license: mit
@@ -76,13 +78,8 @@ safetensors:
     F32: 109482240
   total: 109482240
 usedStorage: 873933408
-downloadsAllTime: 31852
-inferenceProviderMapping:
-  hf-inference:
-    status: error
-    providerId: lightonai/colbertv2.0
-    task: sentence-similarity
-    isModelAuthor: false
+downloadsAllTime: 77173
+inferenceProviderMapping: {}
 configJson:
   _name_or_path: colbert-ir/colbertv2.0
   architectures:
@@ -110,4 +107,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 438.3
 approxSizeMb: 437.9
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

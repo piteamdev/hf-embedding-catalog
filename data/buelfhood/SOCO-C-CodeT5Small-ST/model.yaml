@@ -19,7 +19,7 @@ tags:
 - base_model:finetune:Salesforce/codet5-small
 - endpoints_compatible
 - region:us
-downloads: 2
+downloads: 30
 likes: 0
 modelId: buelfhood/SOCO-C-CodeT5Small-ST
 author: buelfhood
@@ -27,6 +27,7 @@ sha: c8036f56127963edfe76c33cca94592a8e586af5
 lastModified: '2025-07-02T14:10:35.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 widgetData:
 - source_sentence: "\n\n#include <stdio.h>\n#include <string.h>\n#include <sys/time.h>\n\n#define OneBillion 1e9\n#define\
     \ false 0\n#define true 1\nint execPassword(char *, char *b) {\n\n\n    char [100]={'\\0'};\n    strcpy(,b);\n    \n \
@@ -667,7 +668,7 @@ safetensors:
     F32: 35316480
   total: 35316480
 usedStorage: 141271856
-downloadsAllTime: 5
+downloadsAllTime: 164
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -731,4 +732,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 141.3
 approxSizeMb: 141.3
-fetchedAt: '2026-06-09T06:55:53.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

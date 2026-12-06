@@ -17,8 +17,8 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 1320
-likes: 31
+downloads: 599
+likes: 32
 modelId: facebook/MEXMA
 author: facebook
 sha: c23e4c68ecc94a32c483fed8e947ccd0caaa3e58
@@ -39,12 +39,12 @@ config:
   model_type: xlm-roberta
   tokenizer_config:
     bos_token: <s>
-    cls_token: <s>
     eos_token: </s>
-    mask_token: <mask>
-    pad_token: <pad>
-    sep_token: </s>
     unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
+    mask_token: <mask>
 cardData:
   library_name: transformers
   tags:
@@ -76,15 +76,9 @@ safetensors:
   parameters:
     F32: 558840832
   total: 558840832
-inference: warm
 usedStorage: 2257560369
-downloadsAllTime: 35994
-inferenceProviderMapping:
-  hf-inference:
-    status: live
-    providerId: facebook/MEXMA
-    task: sentence-similarity
-    isModelAuthor: false
+downloadsAllTime: 44316
+inferenceProviderMapping: {}
 configJson:
   architectures:
   - XLMRobertaModel
@@ -113,4 +107,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 2235.4
 approxSizeMb: 2235.4
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

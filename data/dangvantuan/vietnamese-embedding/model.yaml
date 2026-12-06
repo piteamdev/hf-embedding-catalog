@@ -22,8 +22,8 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 23716
-likes: 53
+downloads: 710
+likes: 55
 modelId: dangvantuan/vietnamese-embedding
 author: dangvantuan
 sha: 4ab46e46ba5902328ba0742e489e75f787932f2b
@@ -38,12 +38,12 @@ config:
   model_type: roberta
   tokenizer_config:
     bos_token: <s>
-    cls_token: <s>
     eos_token: </s>
-    mask_token: <mask>
-    pad_token: <pad>
-    sep_token: </s>
     unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
+    mask_token: <mask>
 cardData:
   library_name: sentence-transformers
   pipeline_tag: sentence-similarity
@@ -89,29 +89,25 @@ siblings:
 - rfilename: tokenizer_config.json
 - rfilename: vocab.txt
 spaces:
+- quocbao747/embedding-model-benchmark
 - doanpham/dangvantuan-vietnamese-embedding
 - Artteiv/crop-diag-module
 - tta1301/medical-chatbot
-- futranbg/vietnamese-embedding
 - futranbg/multilang-embedding
 - Huyhuyj/Embedding
 - davidtran999/hue-portal-backend
 - davidtran999/hue-portal-backendDocker
 - davidtran999/hue-portal-backend-v2
+- moonbaek/vanfun_be
+- nguyentin05/dxos-vietnamese-embedding
 createdAt: '2024-04-20T14:31:07.000Z'
 safetensors:
   parameters:
     F32: 134998272
   total: 134998272
-inference: warm
 usedStorage: 1077989813
-downloadsAllTime: 1528241
-inferenceProviderMapping:
-  hf-inference:
-    status: live
-    providerId: dangvantuan/vietnamese-embedding
-    task: sentence-similarity
-    isModelAuthor: false
+downloadsAllTime: 1592100
+inferenceProviderMapping: {}
 configJson:
   _name_or_path: ./vietnamese-embedding/
   architectures:
@@ -143,4 +139,4 @@ onnxFiles:
   onnx/model.onnx: 538.0
 safetensorsSizeMb: 540.0
 approxSizeMb: 540.0
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

@@ -1,7 +1,7 @@
 _id: 6a0920294bc26dbddfde3f84
 id: AbteeXAILab/lumynax-embed-granite-278m-multilingual
 private: false
-pipeline_tag: feature-extraction
+pipeline_tag: sentence-similarity
 library_name: sentence-transformers
 tags:
 - sentence-transformers
@@ -19,22 +19,32 @@ tags:
 - new-zealand
 - retrieval
 - sovereign-ai
-- feature-extraction
+- legacy
+- outdated
+- sentence-similarity
 - en
 - mi
+- base_model:ibm-granite/granite-embedding-278m-multilingual
+- base_model:finetune:ibm-granite/granite-embedding-278m-multilingual
 - license:apache-2.0
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 116
+downloads: 35
 likes: 0
 modelId: AbteeXAILab/lumynax-embed-granite-278m-multilingual
 author: AbteeXAILab
-sha: 819b18a09395a345cf7a56f482667c4b827618dd
-lastModified: '2026-06-06T06:02:54.000Z'
+sha: 3b736fd3a3dea60e199129eacf2630c2648f7dda
+lastModified: '2026-09-03T02:31:39.000Z'
 gated: false
 disabled: false
 mask_token: <mask>
+widgetData:
+- source_sentence: That is a happy person
+  sentences:
+  - That is a happy dog
+  - That is a very happy person
+  - Today is a sunny day
 model-index: null
 config:
   architectures:
@@ -57,7 +67,7 @@ config:
 cardData:
   license: apache-2.0
   library_name: sentence-transformers
-  pipeline_tag: feature-extraction
+  pipeline_tag: sentence-similarity
   language:
   - en
   - mi
@@ -73,6 +83,9 @@ cardData:
   - new-zealand
   - retrieval
   - sovereign-ai
+  - legacy
+  - outdated
+  base_model: ibm-granite/granite-embedding-278m-multilingual
 siblings:
 - rfilename: .gitattributes
 - rfilename: 1_Pooling/config.json
@@ -82,10 +95,6 @@ siblings:
 - rfilename: VERSION.txt
 - rfilename: checksums.sha256
 - rfilename: config.json
-- rfilename: docs/lumynax-capability.svg
-- rfilename: docs/lumynax-overview.svg
-- rfilename: docs/lumynax-release-overview.svg
-- rfilename: docs/lumynax-runtime-flow.svg
 - rfilename: hf_space/README.md
 - rfilename: hf_space/app.py
 - rfilename: hf_space/requirements.txt
@@ -108,7 +117,7 @@ safetensors:
     BF16: 278043648
   total: 278043648
 usedStorage: 1673396814
-downloadsAllTime: 116
+downloadsAllTime: 590
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: granite-embedding-278m-multilingual
@@ -138,4 +147,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 556.1
 approxSizeMb: 556.1
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

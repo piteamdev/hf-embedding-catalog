@@ -12,7 +12,7 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 79956
+downloads: 1771
 likes: 33
 modelId: royokong/e5-v
 author: royokong
@@ -33,6 +33,8 @@ config:
   model_type: llava_next
   tokenizer_config:
     bos_token: <|begin_of_text|>
+    eos_token: <|eot_id|>
+    pad_token: <|eot_id|>
     chat_template: '{% set loop_messages = messages %}{% for message in loop_messages %}{% set content = ''<|start_header_id|>''
       + message[''role''] + ''<|end_header_id|>
 
@@ -42,8 +44,6 @@ config:
 
 
       '' }}{% endif %}'
-    eos_token: <|eot_id|>
-    pad_token: <|eot_id|>
   chat_template_jinja: '{%- for message in messages %}
 
     {%- if message[''role''] == ''system'' %}
@@ -128,23 +128,14 @@ siblings:
 - rfilename: special_tokens_map.json
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
-spaces:
-- mteb/leaderboard
-- maxpar1/leaderboard
-- kiedistv/leaderboard
-- malyvena/leaderboard
-- HuggingLLM/leaderboard
-- wangsh0111/leaderboard
-- kaotd/leaderboard
-- qiaosong88/leaderboard
-- ArtemBolgov/leaderboard
+spaces: []
 createdAt: '2024-07-14T17:26:05.000Z'
 safetensors:
   parameters:
     F16: 8355276800
   total: 8355276800
 usedStorage: 23504504296
-downloadsAllTime: 582258
+downloadsAllTime: 743672
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: merged-e5-v-8b
@@ -199,4 +190,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 16710.6
 approxSizeMb: 16710.6
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

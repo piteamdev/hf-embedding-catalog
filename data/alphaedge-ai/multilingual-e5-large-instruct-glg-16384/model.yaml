@@ -9,7 +9,7 @@ tags:
 - xlm-roberta
 - trimmed
 - sentence-similarity
-- glg
+- gl
 - dataset:lbourdois/fineweb-2-trimming
 - arxiv:2402.05672
 - base_model:intfloat/multilingual-e5-large-instruct
@@ -18,12 +18,12 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 11
+downloads: 23
 likes: 0
 modelId: alphaedge-ai/multilingual-e5-large-instruct-glg-16384
 author: alphaedge-ai
-sha: 3569324bdd58ac43fd10feae25ba07f5a62e0dcd
-lastModified: '2026-05-20T12:19:44.000Z'
+sha: 9c85393ea1ad25c57db0968bd9633e15f98733ad
+lastModified: '2026-11-18T10:12:46.000Z'
 gated: false
 disabled: false
 mask_token: <mask>
@@ -34,15 +34,15 @@ config:
   model_type: xlm-roberta
   tokenizer_config:
     bos_token: <s>
-    cls_token: <s>
     eos_token: </s>
-    mask_token: <mask>
-    pad_token: <pad>
-    sep_token: </s>
     unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
+    mask_token: <mask>
 cardData:
   pipeline_tag: sentence-similarity
-  language: glg
+  language: gl
   license: mit
   tags:
   - trimmed
@@ -67,7 +67,7 @@ safetensors:
     F16: 320665600
   total: 320665600
 usedStorage: 641375736
-downloadsAllTime: 16
+downloadsAllTime: 394
 inferenceProviderMapping: {}
 configJson:
   add_cross_attention: false
@@ -100,4 +100,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 641.4
 approxSizeMb: 641.3
-fetchedAt: '2026-06-09T06:55:53.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

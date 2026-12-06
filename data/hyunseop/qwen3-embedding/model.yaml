@@ -9,16 +9,20 @@ tags:
 - qwen3
 - korean
 - embedding
+- contrastive-learning
 - sentence-similarity
+- dataset:nvidia/Nemotron-Personas-Korea
+- base_model:Qwen/Qwen3-Embedding-4B
+- base_model:finetune:Qwen/Qwen3-Embedding-4B
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 10
+downloads: 25
 likes: 0
 modelId: hyunseop/qwen3-embedding
 author: hyunseop
-sha: 150fdb266078c5645a0fbe395993ee9dc3aec15d
-lastModified: '2026-05-15T08:16:37.000Z'
+sha: 0395ad51e16848c41909364e231d99016701daca
+lastModified: '2026-06-24T09:23:34.000Z'
 gated: false
 disabled: false
 widgetData:
@@ -62,10 +66,14 @@ config:
 cardData:
   library_name: sentence-transformers
   pipeline_tag: sentence-similarity
+  base_model: Qwen/Qwen3-Embedding-4B
+  datasets:
+  - nvidia/Nemotron-Personas-Korea
   tags:
   - sentence-transformers
   - korean
   - embedding
+  - contrastive-learning
 siblings:
 - rfilename: .gitattributes
 - rfilename: 1_Pooling/config.json
@@ -90,7 +98,7 @@ safetensors:
     BF16: 4021774336
   total: 4021774336
 usedStorage: 8055015377
-downloadsAllTime: 85
+downloadsAllTime: 547
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -162,4 +170,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 8043.6
 approxSizeMb: 8043.5
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

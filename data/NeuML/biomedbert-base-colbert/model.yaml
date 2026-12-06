@@ -7,6 +7,7 @@ tags:
 - PyLate
 - safetensors
 - bert
+- multi-vector
 - ColBERT
 - sentence-transformers
 - sentence-similarity
@@ -21,12 +22,12 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 135
-likes: 3
+downloads: 185
+likes: 4
 modelId: NeuML/biomedbert-base-colbert
 author: NeuML
-sha: 016e7d6da4d9e216127a1b27262003c40912df48
-lastModified: '2025-12-22T20:54:28.000Z'
+sha: ec9cac1bc506ff4f73c97826b72d1a39bb249910
+lastModified: '2026-08-17T16:59:07.000Z'
 gated: false
 disabled: false
 mask_token: '[MASK]'
@@ -49,6 +50,7 @@ config:
     unk_token: '[UNK]'
 cardData:
   tags:
+  - multi-vector
   - ColBERT
   - PyLate
   - sentence-transformers
@@ -83,7 +85,7 @@ safetensors:
     F32: 109483776
   total: 109483776
 usedStorage: 438350776
-downloadsAllTime: 640
+downloadsAllTime: 2413
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -110,4 +112,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 438.4
 approxSizeMb: 437.9
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

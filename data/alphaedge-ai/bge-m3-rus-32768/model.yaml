@@ -9,7 +9,7 @@ tags:
 - xlm-roberta
 - trimmed
 - sentence-similarity
-- rus
+- ru
 - dataset:lbourdois/fineweb-2-trimming
 - arxiv:2402.03216
 - base_model:BAAI/bge-m3
@@ -18,15 +18,21 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 11
+downloads: 23
 likes: 0
 modelId: alphaedge-ai/bge-m3-rus-32768
 author: alphaedge-ai
-sha: e64e4b1ee96c69059acbecbb4132c3d7cb5d8139
-lastModified: '2026-05-20T09:51:22.000Z'
+sha: 636fdb0d87fce9e3730cd3d2bcf4705e57c5974d
+lastModified: '2026-11-18T09:57:32.000Z'
 gated: false
 disabled: false
 mask_token: <mask>
+widgetData:
+- source_sentence: Это счастливый человек
+  sentences:
+  - Это счастливая собака
+  - Это очень счастливый человек
+  - Сегодня солнечный день
 model-index: null
 config:
   architectures:
@@ -34,15 +40,15 @@ config:
   model_type: xlm-roberta
   tokenizer_config:
     bos_token: <s>
-    cls_token: <s>
     eos_token: </s>
-    mask_token: <mask>
-    pad_token: <pad>
-    sep_token: </s>
     unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
+    mask_token: <mask>
 cardData:
   pipeline_tag: sentence-similarity
-  language: rus
+  language: ru
   license: mit
   tags:
   - trimmed
@@ -68,7 +74,7 @@ safetensors:
     F32: 345307136
   total: 345307136
 usedStorage: 1381273408
-downloadsAllTime: 14
+downloadsAllTime: 466
 inferenceProviderMapping: {}
 configJson:
   add_cross_attention: false
@@ -102,4 +108,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1381.3
 approxSizeMb: 1381.2
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

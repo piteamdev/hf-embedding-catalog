@@ -22,7 +22,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 7
+downloads: 30
 likes: 0
 modelId: rjnClarke/intfloat-multilingual-e5-small-fine-tuned
 author: rjnClarke
@@ -30,7 +30,7 @@ sha: 79709b20146a14a73364c7a1feaed6767f514d4f
 lastModified: '2024-08-06T13:12:39.000Z'
 gated: false
 disabled: false
-mask_token: '[MASK]'
+mask_token: <mask>
 widgetData:
 - source_sentence: Cleopatra reacts to the news of Antony's death with a mixture of sadness and resignation, contemplating
     her own mortality and the fickle nature of life.
@@ -742,7 +742,7 @@ safetensors:
     F32: 117653760
   total: 117653760
 usedStorage: 492789520
-downloadsAllTime: 38
+downloadsAllTime: 241
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: RAG_general/rerank/models/intfloat-multilingual-e5-small-ft
@@ -769,6 +769,6 @@ configJson:
   use_cache: true
   vocab_size: 250037
 onnxFiles: {}
-safetensorsSizeMb: 0.0
+safetensorsSizeMb: 470.6
 approxSizeMb: 470.6
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

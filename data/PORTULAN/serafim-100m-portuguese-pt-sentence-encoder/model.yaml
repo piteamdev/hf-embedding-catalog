@@ -17,8 +17,8 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 2752
-likes: 1
+downloads: 3080
+likes: 2
 modelId: PORTULAN/serafim-100m-portuguese-pt-sentence-encoder
 author: PORTULAN
 sha: e7a455266e3436f89d9509364ffb1a01fd9df999
@@ -71,15 +71,22 @@ siblings:
 - rfilename: tokenizer_config.json
 - rfilename: train-config.yaml
 - rfilename: vocab.txt
-spaces: []
+spaces:
+- MTEB-BR/leaderboard
 createdAt: '2024-07-04T14:15:25.000Z'
 safetensors:
   parameters:
     F32: 108923136
   total: 108923136
+inference: warm
 usedStorage: 435714904
-downloadsAllTime: 43385
-inferenceProviderMapping: {}
+downloadsAllTime: 67873
+inferenceProviderMapping:
+  hf-inference:
+    status: live
+    providerId: PORTULAN/serafim-100m-portuguese-pt-sentence-encoder
+    task: sentence-similarity
+    isModelAuthor: false
 configJson:
   _name_or_path: models/bertimbau-100m-europarl-eubookshop-ted2020-tatoeba-ct1-nli-gist10-v1
   architectures:
@@ -113,4 +120,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 435.7
 approxSizeMb: 435.7
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

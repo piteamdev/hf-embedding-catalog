@@ -15,7 +15,7 @@ tags:
 - base_model:finetune:atasoglu/turkish-tiny-bert-uncased-mean-nli-stsb-tr
 - license:mit
 - region:us
-downloads: 12
+downloads: 46
 likes: 3
 modelId: atasoglu/1mb-turkish-embeddings
 author: atasoglu
@@ -49,8 +49,12 @@ siblings:
 - rfilename: tokenizer.json
 spaces: []
 createdAt: '2025-04-18T18:11:47.000Z'
+safetensors:
+  parameters:
+    F32: 256000
+  total: 256000
 usedStorage: 1024088
-downloadsAllTime: 145
+downloadsAllTime: 337
 inferenceProviderMapping: {}
 configJson:
   model_type: model2vec
@@ -65,5 +69,5 @@ configJson:
   normalize: true
 onnxFiles: {}
 safetensorsSizeMb: 1.0
-approxSizeMb: 0.0
-fetchedAt: '2026-06-08T16:42:43.000Z'
+approxSizeMb: 1.0
+fetchedAt: '2026-12-06T11:41:02.000Z'

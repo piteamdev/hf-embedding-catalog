@@ -19,7 +19,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 698
+downloads: 6735
 likes: 4
 modelId: rufimelo/Legal-BERTimbau-sts-base
 author: rufimelo
@@ -132,9 +132,15 @@ safetensors:
     I64: 512
     F32: 108923136
   total: 108923648
+inference: warm
 usedStorage: 871481057
-downloadsAllTime: 8108
-inferenceProviderMapping: {}
+downloadsAllTime: 52680
+inferenceProviderMapping:
+  hf-inference:
+    status: live
+    providerId: rufimelo/Legal-BERTimbau-sts-base
+    task: sentence-similarity
+    isModelAuthor: false
 configJson:
   _name_or_path: rufimelo/Legal-BERTimbau-base
   architectures:
@@ -168,4 +174,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 435.7
 approxSizeMb: 435.7
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

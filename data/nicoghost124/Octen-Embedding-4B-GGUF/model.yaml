@@ -9,8 +9,8 @@ tags:
 - base_model:quantized:Octen/Octen-Embedding-4B
 - endpoints_compatible
 - region:us
-- conversational
-downloads: 43
+- feature-extraction
+downloads: 28
 likes: 3
 modelId: nicoghost124/Octen-Embedding-4B-GGUF
 author: nicoghost124
@@ -58,6 +58,7 @@ gguf:
     \ %}\n    {{- '<|im_start|>assistant\\n' }}\n{%- endif %}\n"
   bos_token: <|endoftext|>
   eos_token: <|endoftext|>
+  pooling_type: 3
   totalFileSize: 8049889952
 siblings:
 - rfilename: .gitattributes
@@ -67,10 +68,10 @@ siblings:
 spaces: []
 createdAt: '2026-02-18T19:16:29.000Z'
 usedStorage: 10546593856
-downloadsAllTime: 355
+downloadsAllTime: 496
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

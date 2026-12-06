@@ -7,24 +7,28 @@ tags:
 - sentence-transformers
 - safetensors
 - bert
+- feature-extraction
+- sentence-similarity
 - embeddings
 - portuguese
+- brazilian-portuguese
+- pt-br
 - bertimbau
-- mteb
-- sentence-similarity
+- mteb-br
 - pt
+- arxiv:2607.04581
 - base_model:neuralmind/bert-base-portuguese-cased
 - base_model:finetune:neuralmind/bert-base-portuguese-cased
 - license:mit
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 39
+downloads: 40
 likes: 0
 modelId: tardellirs/brazembed-pt-br-sts
 author: tardellirs
-sha: 7b77a925f7bfa9502eea6812bc745b28a0a3abbe
-lastModified: '2026-06-08T01:03:42.000Z'
+sha: acda92916e8251d025b8d00b17aa42aee618f244
+lastModified: '2026-11-22T19:56:47.000Z'
 gated: false
 disabled: false
 mask_token: '[MASK]'
@@ -34,11 +38,11 @@ config:
   - BertModel
   model_type: bert
   tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
     cls_token: '[CLS]'
     mask_token: '[MASK]'
-    pad_token: '[PAD]'
-    sep_token: '[SEP]'
-    unk_token: '[UNK]'
 cardData:
   license: mit
   language:
@@ -48,10 +52,14 @@ cardData:
   base_model: neuralmind/bert-base-portuguese-cased
   tags:
   - sentence-transformers
+  - feature-extraction
+  - sentence-similarity
   - embeddings
   - portuguese
+  - brazilian-portuguese
+  - pt-br
   - bertimbau
-  - mteb
+  - mteb-br
 siblings:
 - rfilename: .gitattributes
 - rfilename: 1_Pooling/config.json
@@ -70,7 +78,7 @@ safetensors:
     F32: 108923136
   total: 108923136
 usedStorage: 435714904
-downloadsAllTime: 39
+downloadsAllTime: 507
 inferenceProviderMapping: {}
 configJson:
   add_cross_attention: false
@@ -108,4 +116,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 435.7
 approxSizeMb: 435.7
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

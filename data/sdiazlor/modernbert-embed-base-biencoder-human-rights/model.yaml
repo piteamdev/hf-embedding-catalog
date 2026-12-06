@@ -6,6 +6,7 @@ library_name: sentence-transformers
 tags:
 - sentence-transformers
 - safetensors
+- modernbert
 - sentence-similarity
 - feature-extraction
 - generated_from_trainer
@@ -18,9 +19,10 @@ tags:
 - base_model:finetune:nomic-ai/modernbert-embed-base
 - license:apache-2.0
 - model-index
+- text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 16
+downloads: 48
 likes: 1
 modelId: sdiazlor/modernbert-embed-base-biencoder-human-rights
 author: sdiazlor
@@ -28,6 +30,7 @@ sha: a3f6b6def9785099e1298b269fa0c664917e1382
 lastModified: '2026-03-23T21:01:13.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: 'into (ETS No. 55), which entered
 
@@ -242,7 +245,16 @@ model-index:
       value: 0.9819277108433735
       name: Cosine Accuracy
       verified: false
-config: {}
+config:
+  architectures:
+  - ModernBertModel
+  model_type: modernbert
+  tokenizer_config:
+    cls_token: '[CLS]'
+    mask_token: '[MASK]'
+    pad_token: '[PAD]'
+    sep_token: '[SEP]'
+    unk_token: '[UNK]'
 cardData:
   base_model: nomic-ai/modernbert-embed-base
   language:
@@ -493,7 +505,7 @@ safetensors:
     F32: 149014272
   total: 149014272
 usedStorage: 596070136
-downloadsAllTime: 183
+downloadsAllTime: 587
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: nomic-ai/modernbert-embed-base
@@ -543,4 +555,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 596.1
 approxSizeMb: 596.1
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

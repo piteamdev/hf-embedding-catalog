@@ -18,8 +18,7 @@ tags:
 - license:apache-2.0
 - endpoints_compatible
 - region:us
-- conversational
-downloads: 18
+downloads: 20
 likes: 2
 modelId: wolframko/bge-code-v1-Q4_K_M-GGUF
 author: wolframko
@@ -81,6 +80,7 @@ gguf:
     n' }}\n{%- endif %}\n"
   bos_token: <|endoftext|>
   eos_token: <|endoftext|>
+  pooling_type: 3
   totalFileSize: 985703200
 siblings:
 - rfilename: .gitattributes
@@ -89,10 +89,10 @@ siblings:
 spaces: []
 createdAt: '2025-05-21T20:23:59.000Z'
 usedStorage: 985703200
-downloadsAllTime: 4906
+downloadsAllTime: 5064
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

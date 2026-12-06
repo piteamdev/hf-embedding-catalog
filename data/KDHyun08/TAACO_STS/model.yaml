@@ -15,7 +15,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 57
+downloads: 221593
 likes: 2
 modelId: KDHyun08/TAACO_STS
 author: KDHyun08
@@ -63,9 +63,15 @@ siblings:
 - rfilename: vocab.txt
 spaces: []
 createdAt: '2022-07-25T08:19:31.000Z'
+inference: warm
 usedStorage: 4425388319
-downloadsAllTime: 2166665
-inferenceProviderMapping: {}
+downloadsAllTime: 2404903
+inferenceProviderMapping:
+  hf-inference:
+    status: live
+    providerId: KDHyun08/TAACO_STS
+    task: sentence-similarity
+    isModelAuthor: false
 configJson:
   _name_or_path: KDHyun08/TAACO_STS
   architectures:
@@ -92,4 +98,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

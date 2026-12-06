@@ -16,7 +16,7 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 643
+downloads: 1363
 likes: 3
 modelId: nuvocare/WikiMedical_sent_biobert
 author: nuvocare
@@ -76,9 +76,15 @@ safetensors:
   parameters:
     F32: 108310272
   total: 108310272
+inference: warm
 usedStorage: 866571265
-downloadsAllTime: 9782
-inferenceProviderMapping: {}
+downloadsAllTime: 14315
+inferenceProviderMapping:
+  hf-inference:
+    status: live
+    providerId: nuvocare/WikiMedical_sent_biobert
+    task: sentence-similarity
+    isModelAuthor: false
 configJson:
   _name_or_path: dmis-lab/biobert-base-cased-v1.2
   architectures:
@@ -105,4 +111,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 433.3
 approxSizeMb: 433.2
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

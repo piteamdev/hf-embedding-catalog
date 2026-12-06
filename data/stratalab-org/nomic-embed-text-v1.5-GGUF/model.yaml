@@ -11,7 +11,7 @@ tags:
 - base_model:quantized:nomic-ai/nomic-embed-text-v1.5
 - license:apache-2.0
 - region:us
-downloads: 47
+downloads: 168
 likes: 0
 modelId: stratalab-org/nomic-embed-text-v1.5-GGUF
 author: stratalab-org
@@ -48,6 +48,7 @@ gguf:
   causal: false
   bos_token: '[CLS]'
   eos_token: '[SEP]'
+  pooling_type: 1
   totalFileSize: 274290560
 siblings:
 - rfilename: .gitattributes
@@ -69,10 +70,10 @@ siblings:
 spaces: []
 createdAt: '2026-03-15T03:25:50.000Z'
 usedStorage: 3716603687
-downloadsAllTime: 380
+downloadsAllTime: 1089
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

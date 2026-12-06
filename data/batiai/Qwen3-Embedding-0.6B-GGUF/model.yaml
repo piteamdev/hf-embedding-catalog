@@ -26,8 +26,8 @@ tags:
 - license:apache-2.0
 - endpoints_compatible
 - region:us
-- conversational
-downloads: 95
+- feature-extraction
+downloads: 237
 likes: 1
 modelId: batiai/Qwen3-Embedding-0.6B-GGUF
 author: batiai
@@ -107,6 +107,7 @@ gguf:
     \ is false %}\n        {{- '<think>\\n\\n</think>\\n\\n' }}\n    {%- endif %}\n{%- endif %}"
   bos_token: <|endoftext|>
   eos_token: <|endoftext|>
+  pooling_type: 3
   totalFileSize: 494877120
 siblings:
 - rfilename: .gitattributes
@@ -116,10 +117,10 @@ siblings:
 spaces: []
 createdAt: '2026-04-19T16:06:17.000Z'
 usedStorage: 1134027968
-downloadsAllTime: 546
+downloadsAllTime: 1709
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

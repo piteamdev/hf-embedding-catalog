@@ -1,17 +1,21 @@
 _id: 69c5ac3fd6e7024e0edb9e31
 id: omai-research/milco-650m
 private: false
-pipeline_tag: feature-extraction
+pipeline_tag: sentence-similarity
 library_name: transformers
 tags:
 - transformers
 - pytorch
 - milco
 - feature-extraction
+- sparse
+- sparse-encoder
+- sentence-transformers
 - sparse-retrieval
 - multilingual
 - learned-sparse
 - cross-lingual
+- sentence-similarity
 - custom_code
 - aa
 - en
@@ -73,14 +77,15 @@ tags:
 - zh
 - license:apache-2.0
 - region:us
-downloads: 720
-likes: 6
+downloads: 417
+likes: 12
 modelId: omai-research/milco-650m
 author: omai-research
-sha: 567aeb03a5756c1e42793b9113925b4945ed5767
-lastModified: '2026-04-16T21:33:55.000Z'
+sha: 2d18ffd72bb734aeddc143ae406ddf8efe97a91f
+lastModified: '2026-10-20T18:37:00.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -100,11 +105,15 @@ config:
 cardData:
   library_name: transformers
   tags:
+  - sparse
+  - sparse-encoder
+  - sentence-transformers
   - sparse-retrieval
   - multilingual
   - learned-sparse
   - cross-lingual
   license: apache-2.0
+  pipeline_tag: sentence-similarity
   language:
   - aa
   - en
@@ -172,8 +181,11 @@ siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
 - rfilename: config.json
+- rfilename: config_sentence_transformers.json
 - rfilename: milco.py
+- rfilename: modules.json
 - rfilename: pytorch_model.bin
+- rfilename: sentence_bert_config.json
 - rfilename: sentencepiece.bpe.model
 - rfilename: special_tokens_map.json
 - rfilename: tokenizer.json
@@ -181,7 +193,7 @@ siblings:
 spaces: []
 createdAt: '2026-03-26T21:59:27.000Z'
 usedStorage: 4763187573
-downloadsAllTime: 2089
+downloadsAllTime: 15017
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -362,14 +374,16 @@ configJson:
   only_distillation: true
   pooling: 2d
   projector_pretraining: false
+  projection_dim: 30522
   prompt_length: 0
   separate_mlp: true
   softmax_temperature: 1.0
   sparse_reg: l1
+  tie_word_embeddings: true
   transformers_version: 4.57.3
   use_2d_mlp: true
   use_cross_device_negatives: false
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

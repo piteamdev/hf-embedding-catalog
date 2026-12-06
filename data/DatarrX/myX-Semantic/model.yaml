@@ -22,15 +22,15 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 10
-likes: 1
+downloads: 24
+likes: 4
 modelId: DatarrX/myX-Semantic
 author: DatarrX
 sha: f11eff22648de51e309ae8ea3e781dfdbe350d18
 lastModified: '2026-05-01T08:06:32.000Z'
 gated: false
 disabled: false
-mask_token: '[MASK]'
+mask_token: <mask>
 widgetData:
 - source_sentence: ▁ထို အလုပ်ရုံ သည် ▁ကျနော် ၏ ▁ကိုယ်ရေး အချက်အလက် များကို ဖတ်ရှု ကာ ▁မေးခွန်းများ ▁မေး ကာ ▁ကျနော့်ကို ▁ဝယ်
     လိုက်ပါတော့သည်။
@@ -91,15 +91,14 @@ siblings:
 - rfilename: sentence_bert_config.json
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
-spaces: []
+spaces:
+- standinothegr8/decoding-parliament-api
 createdAt: '2026-02-21T15:35:13.000Z'
 safetensors:
   parameters:
     F32: 117653760
   total: 117653760
 usedStorage: 2230236509
-downloadsAllTime: 133
-inferenceProviderMapping: {}
 configJson:
   add_cross_attention: false
   architectures:
@@ -131,4 +130,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 471.8
 approxSizeMb: 470.6
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

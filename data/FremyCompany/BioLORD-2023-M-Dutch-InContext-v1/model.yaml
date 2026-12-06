@@ -17,7 +17,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 15383
+downloads: 17438
 likes: 4
 modelId: FremyCompany/BioLORD-2023-M-Dutch-InContext-v1
 author: FremyCompany
@@ -90,9 +90,15 @@ safetensors:
   parameters:
     F32: 278043648
   total: 278043648
+inference: warm
 usedStorage: 1151432046
-downloadsAllTime: 183971
-inferenceProviderMapping: {}
+downloadsAllTime: 285963
+inferenceProviderMapping:
+  hf-inference:
+    status: live
+    providerId: FremyCompany/BioLORD-2023-M-Dutch-InContext-v1
+    task: sentence-similarity
+    isModelAuthor: false
 configJson:
   _name_or_path: sentence-transformers/paraphrase-multilingual-mpnet-base-v2
   architectures:
@@ -123,4 +129,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1112.2
 approxSizeMb: 1112.2
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

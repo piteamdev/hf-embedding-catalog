@@ -9,18 +9,19 @@ tags:
 - bert
 - sentence-similarity
 - en
+- arxiv:2611.26398
 - base_model:BAAI/bge-small-en-v1.5
 - base_model:finetune:BAAI/bge-small-en-v1.5
 - license:cc
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 11
-likes: 4
+downloads: 43
+likes: 6
 modelId: Applied-Artificial-Intelligence-Eurecat/IMPETUS-Climate-bge-small
 author: Applied-Artificial-Intelligence-Eurecat
-sha: 8a9e90be44dc642bb288af46e8d79d7fb4a239b4
-lastModified: '2025-03-27T11:21:35.000Z'
+sha: 33ea114392b2ff6a9a42e285788745ca0af5ecdd
+lastModified: '2026-11-25T15:50:48.000Z'
 gated: false
 disabled: false
 mask_token: '[MASK]'
@@ -41,11 +42,11 @@ config:
   - BertModel
   model_type: bert
   tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
     cls_token: '[CLS]'
     mask_token: '[MASK]'
-    pad_token: '[PAD]'
-    sep_token: '[SEP]'
-    unk_token: '[UNK]'
 cardData:
   license: cc
   language:
@@ -86,7 +87,7 @@ safetensors:
     F32: 33360000
   total: 33360000
 usedStorage: 133462128
-downloadsAllTime: 25
+downloadsAllTime: 409
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: bge_small_8/checkpoint-820
@@ -118,4 +119,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 133.5
 approxSizeMb: 133.4
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

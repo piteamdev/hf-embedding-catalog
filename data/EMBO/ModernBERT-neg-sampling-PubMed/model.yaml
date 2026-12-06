@@ -19,10 +19,11 @@ tags:
 - arxiv:1705.00652
 - base_model:answerdotai/ModernBERT-base
 - base_model:finetune:answerdotai/ModernBERT-base
+- doi:10.57967/hf/9366
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 479
+downloads: 240
 likes: 0
 modelId: EMBO/ModernBERT-neg-sampling-PubMed
 author: EMBO
@@ -30,6 +31,7 @@ sha: 613f03d31ebe8bc692ccda19cde7b57692f4d430
 lastModified: '2025-11-10T13:48:46.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: '[Alkaloid Content of Thalictrum minus from the Slavjanka Mountains.].'
   sentences:
@@ -318,7 +320,7 @@ safetensors:
     F32: 149014272
   total: 149014272
 usedStorage: 8344999928
-downloadsAllTime: 2489
+downloadsAllTime: 7128
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: answerdotai/ModernBERT-base
@@ -368,4 +370,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 596.1
 approxSizeMb: 596.1
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

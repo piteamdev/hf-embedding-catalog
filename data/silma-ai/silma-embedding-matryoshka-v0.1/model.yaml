@@ -25,8 +25,8 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 579
-likes: 13
+downloads: 1354
+likes: 14
 modelId: silma-ai/silma-embedding-matryoshka-v0.1
 author: silma-ai
 sha: 011e3b07c9ae2e38f2312a237b489b3b0a640307
@@ -1512,24 +1512,21 @@ siblings:
 - rfilename: tokenizer_config.json
 - rfilename: vocab.txt
 spaces:
-- mteb/leaderboard
-- maxpar1/leaderboard
 - gitmonkey15/arEmbedizer
-- kiedistv/leaderboard
-- malyvena/leaderboard
-- HuggingLLM/leaderboard
-- wangsh0111/leaderboard
-- kaotd/leaderboard
-- qiaosong88/leaderboard
-- ArtemBolgov/leaderboard
 createdAt: '2024-10-12T17:31:40.000Z'
 safetensors:
   parameters:
     F32: 135193344
   total: 135193344
+inference: warm
 usedStorage: 540795752
-downloadsAllTime: 8591
-inferenceProviderMapping: {}
+downloadsAllTime: 14377
+inferenceProviderMapping:
+  hf-inference:
+    status: live
+    providerId: silma-ai/silma-embedding-matryoshka-v0.1
+    task: sentence-similarity
+    isModelAuthor: false
 configJson:
   _name_or_path: /workspace/v3-matryoshka_aubmindlab-bert-base-arabertv02-2024-10-12_13-55-06/checkpoint-26250
   architectures:
@@ -1556,4 +1553,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 540.8
 approxSizeMb: 540.8
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

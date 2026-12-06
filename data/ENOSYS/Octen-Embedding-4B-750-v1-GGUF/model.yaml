@@ -24,9 +24,8 @@ tags:
 - endpoints_compatible
 - region:us
 - imatrix
-- conversational
-downloads: 97
-likes: 1
+downloads: 112
+likes: 2
 modelId: ENOSYS/Octen-Embedding-4B-750-v1-GGUF
 author: ENOSYS
 sha: c57d36cf81ae5d1a8d697fd3424bd31fde874856
@@ -94,6 +93,7 @@ gguf:
     \ %}\n    {{- '<|im_start|>assistant\\n' }}\n{%- endif %}\n"
   bos_token: <|endoftext|>
   eos_token: <|endoftext|>
+  pooling_type: 3
   totalFileSize: 5031686272
 siblings:
 - rfilename: .gitattributes
@@ -202,10 +202,10 @@ siblings:
 spaces: []
 createdAt: '2026-04-09T17:26:31.000Z'
 usedStorage: 111682831136
-downloadsAllTime: 9634
+downloadsAllTime: 10900
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

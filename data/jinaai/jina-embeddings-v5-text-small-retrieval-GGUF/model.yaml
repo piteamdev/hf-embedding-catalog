@@ -17,9 +17,9 @@ tags:
 - base_model:quantized:jinaai/jina-embeddings-v5-text-small
 - license:cc-by-nc-4.0
 - region:eu
-- conversational
-downloads: 2723
-likes: 7
+- feature-extraction
+downloads: 2899
+likes: 15
 modelId: jinaai/jina-embeddings-v5-text-small-retrieval-GGUF
 author: jinaai
 sha: 78b0ebcb4c870fdfef409e578b65288b49a4fa90
@@ -85,6 +85,7 @@ gguf:
     \ is false %}\n        {{- '<think>\\n\\n</think>\\n\\n' }}\n    {%- endif %}\n{%- endif %}"
   bos_token: <|endoftext|>
   eos_token: <|im_end|>
+  pooling_type: 3
   totalFileSize: 1198182464
 siblings:
 - rfilename: .gitattributes
@@ -107,10 +108,10 @@ spaces:
 - dhammadassana/tipitaka
 createdAt: '2026-02-18T14:58:26.000Z'
 usedStorage: 13046821870
-downloadsAllTime: 12939
+downloadsAllTime: 24920
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

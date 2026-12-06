@@ -8,6 +8,7 @@ tags:
 - safetensors
 - modernbert
 - ColBERT
+- multi-vector
 - sentence-transformers
 - sentence-similarity
 - feature-extraction
@@ -20,14 +21,15 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 26
-likes: 16
+downloads: 64
+likes: 15
 modelId: yjoonjang/colbert-ko-v1
 author: yjoonjang
-sha: 7060142b90de964744b9f04d6da95eba5e24c8d5
-lastModified: '2025-11-28T14:24:17.000Z'
+sha: de14517efa38489a378a9648daf90bbd4a153909
+lastModified: '2026-08-19T09:19:18.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -44,6 +46,7 @@ config:
 cardData:
   tags:
   - ColBERT
+  - multi-vector
   - PyLate
   - sentence-transformers
   - sentence-similarity
@@ -76,7 +79,7 @@ safetensors:
     F32: 148733184
   total: 148733184
 usedStorage: 595339088
-downloadsAllTime: 438
+downloadsAllTime: 1045
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -124,4 +127,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 595.3
 approxSizeMb: 594.9
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

@@ -9,7 +9,7 @@ tags:
 - gemma3_text
 - trimmed
 - sentence-similarity
-- ita
+- it
 - dataset:lbourdois/fineweb-2-trimming
 - arxiv:2509.20354
 - base_model:google/embeddinggemma-300m
@@ -18,14 +18,20 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 11
+downloads: 22
 likes: 0
 modelId: alphaedge-ai/embeddinggemma-ita-32768
 author: alphaedge-ai
-sha: 903f494c4a33f66bcab376ce4330e0c4f6ed29f8
-lastModified: '2026-05-20T10:14:08.000Z'
+sha: 4a3a1614fa6347e57b74c66fad47c5fd4121ce34
+lastModified: '2026-11-18T09:51:27.000Z'
 gated: false
 disabled: false
+widgetData:
+- source_sentence: Questa è una persona felice
+  sentences:
+  - Questo è un cane felice
+  - Questa è una persona molto felice
+  - Oggi è una giornata di sole
 model-index: null
 config:
   architectures:
@@ -34,11 +40,11 @@ config:
   tokenizer_config:
     bos_token: <bos>
     eos_token: <eos>
-    pad_token: <pad>
     unk_token: <unk>
+    pad_token: <pad>
 cardData:
   pipeline_tag: sentence-similarity
-  language: ita
+  language: it
   license: gemma
   tags:
   - trimmed
@@ -71,7 +77,7 @@ safetensors:
     F32: 126702336
   total: 126702336
 usedStorage: 525717208
-downloadsAllTime: 13
+downloadsAllTime: 184
 inferenceProviderMapping: {}
 configJson:
   _sliding_window_pattern: 6
@@ -134,4 +140,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 525.7
 approxSizeMb: 506.8
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

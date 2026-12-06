@@ -1,17 +1,21 @@
 _id: 69c5b9e5b93b73668c3beb7f
 id: omai-research/milco-300m
 private: false
-pipeline_tag: feature-extraction
+pipeline_tag: sentence-similarity
 library_name: transformers
 tags:
 - transformers
 - pytorch
 - milco
 - feature-extraction
+- sparse
+- sparse-encoder
+- sentence-transformers
 - sparse-retrieval
 - multilingual
 - learned-sparse
 - cross-lingual
+- sentence-similarity
 - custom_code
 - aa
 - en
@@ -25,14 +29,15 @@ tags:
 - hi
 - license:apache-2.0
 - region:us
-downloads: 166
-likes: 3
+downloads: 778
+likes: 6
 modelId: omai-research/milco-300m
 author: omai-research
-sha: a52159066f8c0abc02fa1396d9b9c9b3463ee51a
-lastModified: '2026-04-11T12:58:12.000Z'
+sha: 5e469e9916698d1ab6bd5484645a80666e9068b6
+lastModified: '2026-10-20T18:35:52.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -52,11 +57,15 @@ config:
 cardData:
   library_name: transformers
   tags:
+  - sparse
+  - sparse-encoder
+  - sentence-transformers
   - sparse-retrieval
   - multilingual
   - learned-sparse
   - cross-lingual
   license: apache-2.0
+  pipeline_tag: sentence-similarity
   language:
   - aa
   - en
@@ -76,15 +85,18 @@ siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
 - rfilename: config.json
+- rfilename: config_sentence_transformers.json
 - rfilename: milco.py
+- rfilename: modules.json
 - rfilename: pytorch_model.bin
+- rfilename: sentence_bert_config.json
 - rfilename: special_tokens_map.json
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
 spaces: []
 createdAt: '2026-03-26T22:57:41.000Z'
-usedStorage: 1337226074
-downloadsAllTime: 249
+usedStorage: 2657335802
+downloadsAllTime: 4710
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -281,6 +293,7 @@ configJson:
   pooling: 2d
   projector_pretraining: false
   prompt_length: 0
+  projection_dim: 30522
   separate_mlp: true
   softmax_temperature: 1.0
   sparse_reg: l1
@@ -290,4 +303,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

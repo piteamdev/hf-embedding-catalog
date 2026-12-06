@@ -12,27 +12,32 @@ tags:
 - embeddings
 - semantic-search
 - pashto
-- afghanistan
-- zamai
 - multilingual
+- zamai
+- language:multilingual
+- language:ps
+- language:en
+- language:ar
+- language:fa
+- language:ur
+- region:us
+- text-embeddings-inference
 - ps
 - en
 - ar
 - fa
 - ur
 - license:apache-2.0
-- text-embeddings-inference
 - endpoints_compatible
-- region:us
-downloads: 185
+downloads: 29
 likes: 0
 modelId: tasal9/Multilingual-ZamAI-Embeddings
 author: tasal9
-sha: 00176973ec26f64b27e14ee84add9fa3b64369ca
-lastModified: '2025-10-22T19:21:13.000Z'
+sha: 930c8a23345d2009619cfa3539a192f8c612bba3
+lastModified: '2026-07-14T20:18:34.000Z'
 gated: false
 disabled: false
-mask_token: '[MASK]'
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -47,6 +52,9 @@ config:
     sep_token: </s>
     unk_token: <unk>
 cardData:
+  license: apache-2.0
+  pipeline_tag: sentence-similarity
+  library_name: sentence-transformers
   language:
   - multilingual
   - ps
@@ -54,7 +62,9 @@ cardData:
   - ar
   - fa
   - ur
-  license: apache-2.0
+  metrics:
+  - cosine_similarity
+  - spearman_correlation
   tags:
   - sentence-transformers
   - sentence-similarity
@@ -62,11 +72,16 @@ cardData:
   - embeddings
   - semantic-search
   - pashto
-  - afghanistan
-  - zamai
   - multilingual
-  library_name: sentence-transformers
-  pipeline_tag: sentence-similarity
+  - zamai
+  - language:multilingual
+  - language:ps
+  - language:en
+  - language:ar
+  - language:fa
+  - language:ur
+  - region:us
+  - text-embeddings-inference
 siblings:
 - rfilename: .gitattributes
 - rfilename: 1_Pooling/config.json
@@ -99,7 +114,7 @@ spaces:
 - ahmadmujtabaa/lawassist
 createdAt: '2025-06-21T11:55:14.000Z'
 usedStorage: 502484063
-downloadsAllTime: 734
+downloadsAllTime: 1095
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -127,4 +142,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

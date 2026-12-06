@@ -22,7 +22,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 2356
+downloads: 146
 likes: 2
 modelId: karsar/ModernBERT-base-hu_v3
 author: karsar
@@ -30,6 +30,7 @@ sha: 3d7b852653a61c222d5cb22a865f7095b8591349
 lastModified: '2025-01-20T18:26:48.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: a fara név azt jelenti
   sentences:
@@ -244,15 +245,9 @@ safetensors:
   parameters:
     F32: 149014272
   total: 149014272
-inference: warm
 usedStorage: 596070136
-downloadsAllTime: 12961
-inferenceProviderMapping:
-  hf-inference:
-    status: live
-    providerId: karsar/ModernBERT-base-hu_v3
-    task: sentence-similarity
-    isModelAuthor: false
+downloadsAllTime: 25953
+inferenceProviderMapping: {}
 configJson:
   _name_or_path: nomic-ai/modernbert-embed-base
   architectures:
@@ -301,4 +296,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 596.1
 approxSizeMb: 596.1
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

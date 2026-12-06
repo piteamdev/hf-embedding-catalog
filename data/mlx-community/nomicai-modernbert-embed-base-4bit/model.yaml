@@ -20,7 +20,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 2671
+downloads: 415
 likes: 0
 modelId: mlx-community/nomicai-modernbert-embed-base-4bit
 author: mlx-community
@@ -28,6 +28,7 @@ sha: 50ba8b0351a2a795299e15946e6c82e918bf38d5
 lastModified: '2025-04-02T15:59:08.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: That is a happy person
   sentences:
@@ -44506,8 +44507,13 @@ siblings:
 - rfilename: tokenizer_config.json
 spaces: []
 createdAt: '2025-04-02T13:59:42.000Z'
+safetensors:
+  parameters:
+    F16: 34560
+    U32: 148979712
+  total: 149014272
 usedStorage: 83901617
-downloadsAllTime: 10244
+downloadsAllTime: 13019
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -44556,6 +44562,6 @@ configJson:
   transformers_version: 4.48.0.dev0
   vocab_size: 50368
 onnxFiles: {}
-safetensorsSizeMb: 83.9
-approxSizeMb: 0.0
-fetchedAt: '2026-06-08T13:32:59.000Z'
+safetensorsSizeMb: 0.0
+approxSizeMb: 596.0
+fetchedAt: '2026-12-06T11:41:02.000Z'

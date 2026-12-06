@@ -18,7 +18,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 7
+downloads: 29
 likes: 1
 modelId: antoinelouis/french-mgte-base
 author: antoinelouis
@@ -26,6 +26,7 @@ sha: e50483efee95b9178631bc3d42b7a63ff7f75276
 lastModified: '2024-10-06T21:00:45.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 widgetData:
 - source_sentence: C'est une personne heureuse
   sentences:
@@ -75,15 +76,14 @@ siblings:
 - rfilename: special_tokens_map.json
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
-spaces:
-- eduagarcia/multilingual-tokenizer-leaderboard
+spaces: []
 createdAt: '2024-10-06T20:59:27.000Z'
 safetensors:
   parameters:
     F32: 141901056
   total: 141901056
 usedStorage: 567618688
-downloadsAllTime: 799
+downloadsAllTime: 986
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: Alibaba-NLP/gte-multilingual-base
@@ -132,4 +132,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 567.6
 approxSizeMb: 567.6
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

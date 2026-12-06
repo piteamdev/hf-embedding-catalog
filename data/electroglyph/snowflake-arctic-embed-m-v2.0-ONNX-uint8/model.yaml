@@ -91,7 +91,7 @@ tags:
 - license:apache-2.0
 - endpoints_compatible
 - region:us
-downloads: 9
+downloads: 36
 likes: 0
 modelId: electroglyph/snowflake-arctic-embed-m-v2.0-ONNX-uint8
 author: electroglyph
@@ -99,6 +99,7 @@ sha: 584a5998e858ffd6ac64b4eab14824c0d921a6a1
 lastModified: '2025-09-22T06:20:23.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -203,8 +204,8 @@ cardData:
   - zh
 transformersInfo:
   auto_model: AutoModel
-  custom_class: modeling_hf_alibaba_nlp_gte.GteModel
   pipeline_tag: feature-extraction
+  processor: AutoTokenizer
 siblings:
 - rfilename: .gitattributes
 - rfilename: 1_Pooling/config.json
@@ -223,8 +224,6 @@ siblings:
 spaces: []
 createdAt: '2025-09-20T07:14:25.000Z'
 usedStorage: 404110032
-downloadsAllTime: 94
-inferenceProviderMapping: {}
 configJson:
   architectures:
   - GteModel
@@ -263,4 +262,4 @@ onnxFiles:
   onnx/model.onnx: 384.6
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

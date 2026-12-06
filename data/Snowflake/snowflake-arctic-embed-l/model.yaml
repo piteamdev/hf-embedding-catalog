@@ -22,8 +22,8 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 88324
-likes: 102
+downloads: 281732
+likes: 105
 modelId: Snowflake/snowflake-arctic-embed-l
 author: Snowflake
 sha: d8fb21ca8d905d2832ee8b96c894d3298964346b
@@ -3888,11 +3888,11 @@ config:
   - BertModel
   model_type: bert
   tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
     cls_token: '[CLS]'
     mask_token: '[MASK]'
-    pad_token: '[PAD]'
-    sep_token: '[SEP]'
-    unk_token: '[UNK]'
 cardData:
   license: apache-2.0
   pipeline_tag: sentence-similarity
@@ -7776,40 +7776,20 @@ siblings:
 - rfilename: tokenizer_config.json
 - rfilename: vocab.txt
 spaces:
-- mteb/leaderboard
-- mteb/leaderboard_legacy
-- SmileXing/leaderboard
 - ipepe/nomic-embeddings
 - amryassin/embedding-bench
 - CoExperiences/aie4-final
 - mafzaal/lets_talk
-- maxpar1/leaderboard
 - jeevanions/ai-safety-chatty
 - jeevanions/SafeGuardAI
 - jaindivyansh/bioasq-1
 - ric9176/Chief-Joy-Officer
-- sq66/leaderboard_legacy
 - thomfoolery/AIE5-MidTerm
-- vanessaprzybylo/gridguide
 - tabesink92/Mg_Alloy_Knowledgebase_v2
-- don-unagi/cardinal1
+- vanessaprzybylo/gridguide
 - localsavageai/embijiji3
-- q275343119/leaderboard
+- don-unagi/cardinal1
 - shradharp/us_city_info_rag_tavily_agent
-- Chengyanci/11
-- yanciyuyu/1
-- n8n-1/8
-- reader-1/1
-- lake-synctv/leaderboard
-- shiwan7788/leaderboard-uni
-- hhyz/Leaderboard
-- kiedistv/leaderboard
-- malyvena/leaderboard
-- HuggingLLM/leaderboard
-- wangsh0111/leaderboard
-- kaotd/leaderboard
-- qiaosong88/leaderboard
-- ArtemBolgov/leaderboard
 createdAt: '2024-04-12T13:54:34.000Z'
 safetensors:
   parameters:
@@ -7817,7 +7797,7 @@ safetensors:
   total: 334092288
 inference: warm
 usedStorage: 4632511607
-downloadsAllTime: 1327320
+downloadsAllTime: 3449197
 inferenceProviderMapping:
   hf-inference:
     status: live
@@ -7857,4 +7837,4 @@ onnxFiles:
   onnx/model_uint8.onnx: 337.0
 safetensorsSizeMb: 1336.4
 approxSizeMb: 1336.4
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

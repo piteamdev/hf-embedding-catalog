@@ -14,14 +14,15 @@ tags:
 - base_model:finetune:cl-nagoya/ruri-v3-pt-130m
 - license:apache-2.0
 - region:us
-downloads: 38763
-likes: 6
+downloads: 79521
+likes: 9
 modelId: cl-nagoya/ruri-v3-130m
 author: cl-nagoya
 sha: e3114c6ee10dbab8b4b235fbc6dcf9dd4d5ac1a6
 lastModified: '2025-04-17T09:38:35.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 widgetData: []
 model-index: null
 config:
@@ -100,19 +101,19 @@ spaces:
 - mteb/leaderboard
 - maxpar1/leaderboard
 - kiedistv/leaderboard
+- qiaosong88/leaderboard
+- ArtemBolgov/leaderboard
 - malyvena/leaderboard
 - HuggingLLM/leaderboard
 - wangsh0111/leaderboard
 - kaotd/leaderboard
-- qiaosong88/leaderboard
-- ArtemBolgov/leaderboard
 createdAt: '2025-04-09T04:07:50.000Z'
 safetensors:
   parameters:
     F32: 132140544
   total: 132140544
 usedStorage: 530405351
-downloadsAllTime: 195422
+downloadsAllTime: 658760
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: outputs/ft/vanilla/cl-nagoya__ruri-v3-pt-130m/B512E1LR1e-05L8192Temp0.01/default14
@@ -162,4 +163,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 528.6
 approxSizeMb: 528.6
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

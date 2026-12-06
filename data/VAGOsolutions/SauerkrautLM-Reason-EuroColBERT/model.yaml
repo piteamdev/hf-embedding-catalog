@@ -8,6 +8,7 @@ tags:
 - safetensors
 - eurobert
 - ColBERT
+- multi-vector
 - sentence-transformers
 - sentence-similarity
 - feature-extraction
@@ -23,14 +24,15 @@ tags:
 - base_model:finetune:VAGOsolutions/SauerkrautLM-EuroColBERT
 - license:apache-2.0
 - region:us
-downloads: 958
+downloads: 7820
 likes: 12
 modelId: VAGOsolutions/SauerkrautLM-Reason-EuroColBERT
 author: VAGOsolutions
-sha: 2d257d369ff319858cc758e8bae0794ee827581d
-lastModified: '2025-08-03T00:12:46.000Z'
+sha: ae161bc0cb2a7c14a453ae9959a34f27ef0b9038
+lastModified: '2026-08-19T14:57:35.000Z'
 gated: false
 disabled: false
+mask_token: <|mask|>
 widgetData:
 - source_sentence: That is a happy person
   sentences:
@@ -57,6 +59,7 @@ config:
 cardData:
   tags:
   - ColBERT
+  - multi-vector
   - PyLate
   - sentence-transformers
   - sentence-similarity
@@ -92,7 +95,7 @@ safetensors:
     F32: 211767552
   total: 211767552
 usedStorage: 864685788
-downloadsAllTime: 7241
+downloadsAllTime: 39520
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -139,4 +142,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 847.5
 approxSizeMb: 847.1
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

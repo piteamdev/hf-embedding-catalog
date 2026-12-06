@@ -24,8 +24,8 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 72
-likes: 9
+downloads: 190
+likes: 8
 modelId: d0rj/e5-large-en-ru
 author: d0rj
 sha: e1a47931c18468ffcbe9fad242987cb26b603584
@@ -576,8 +576,11 @@ config:
   model_type: xlm-roberta
   tokenizer_config:
     bos_token: <s>
-    cls_token: <s>
     eos_token: </s>
+    unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
     mask_token:
       __type: AddedToken
       content: <mask>
@@ -585,9 +588,6 @@ config:
       normalized: true
       rstrip: false
       single_word: false
-    pad_token: <pad>
-    sep_token: </s>
-    unk_token: <unk>
 cardData:
   license: mit
   language:
@@ -1159,13 +1159,11 @@ siblings:
 - rfilename: tokenizer_config.json
 spaces:
 - mteb/leaderboard_legacy
-- eduagarcia/multilingual-tokenizer-leaderboard
 - SmileXing/leaderboard
 - abidlabs/mteb-leaderboard
 - sq66/leaderboard_legacy
-- q275343119/leaderboard
-- Chengyanci/11
 - yanciyuyu/1
+- Chengyanci/11
 - n8n-1/8
 - reader-1/1
 - lake-synctv/leaderboard
@@ -1178,7 +1176,7 @@ safetensors:
     F32: 365637632
   total: 365638146
 usedStorage: 7319697951
-downloadsAllTime: 26901
+downloadsAllTime: 28168
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: d0rj/e5-large-en-ru
@@ -1209,4 +1207,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1462.6
 approxSizeMb: 1462.6
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

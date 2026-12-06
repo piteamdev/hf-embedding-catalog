@@ -27,8 +27,8 @@ tags:
 - license:apache-2.0
 - endpoints_compatible
 - region:us
-- conversational
-downloads: 80
+- feature-extraction
+downloads: 111
 likes: 0
 modelId: batiai/Qwen3-Embedding-8B-GGUF
 author: batiai
@@ -96,6 +96,7 @@ gguf:
     \ %}\n    {{- '<|im_start|>assistant\\n' }}\n{%- endif %}\n"
   bos_token: <|endoftext|>
   eos_token: <|endoftext|>
+  pooling_type: 3
   totalFileSize: 6214476352
 siblings:
 - rfilename: .gitattributes
@@ -105,10 +106,10 @@ siblings:
 spaces: []
 createdAt: '2026-04-19T16:32:53.000Z'
 usedStorage: 14261582432
-downloadsAllTime: 493
+downloadsAllTime: 1440
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

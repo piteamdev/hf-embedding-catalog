@@ -9,7 +9,7 @@ tags:
 - xlm-roberta
 - trimmed
 - sentence-similarity
-- por
+- pt
 - dataset:lbourdois/fineweb-2-trimming
 - arxiv:2502.20204
 - base_model:ibm-granite/granite-embedding-107m-multilingual
@@ -18,12 +18,12 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 19
-likes: 0
+downloads: 47
+likes: 1
 modelId: alphaedge-ai/granite-embedding-107m-por-32768
 author: alphaedge-ai
-sha: 6d767b15d7b59b6ca0f1bcd6f5d9a671838d2af7
-lastModified: '2026-05-20T10:22:31.000Z'
+sha: 9c65f76f2f8721ee34eeeb4288c46b11d2743d45
+lastModified: '2026-11-18T10:20:48.000Z'
 gated: false
 disabled: false
 mask_token: <mask>
@@ -34,15 +34,15 @@ config:
   model_type: xlm-roberta
   tokenizer_config:
     bos_token: <s>
-    cls_token: <s>
     eos_token: </s>
-    mask_token: <mask>
-    pad_token: <pad>
-    sep_token: </s>
     unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
+    mask_token: <mask>
 cardData:
   pipeline_tag: sentence-similarity
-  language: por
+  language: pt
   license: apache-2.0
   tags:
   - trimmed
@@ -62,13 +62,16 @@ siblings:
 - rfilename: special_tokens_map.json
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
-spaces: []
+spaces:
+- MTEB-BR/leaderboard
 createdAt: '2026-02-23T18:32:33.000Z'
 safetensors:
   parameters:
     F32: 23576448
   total: 23576448
 usedStorage: 94317104
+downloadsAllTime: 424
+inferenceProviderMapping: {}
 configJson:
   add_cross_attention: false
   architectures:
@@ -99,4 +102,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 94.3
 approxSizeMb: 94.3
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

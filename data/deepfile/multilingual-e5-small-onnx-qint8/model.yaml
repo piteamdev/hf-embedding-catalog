@@ -110,7 +110,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 30
+downloads: 120
 likes: 1
 modelId: deepfile/multilingual-e5-small-onnx-qint8
 author: deepfile
@@ -118,7 +118,7 @@ sha: 953f3cbda2dea51e7e2845d697366e0f65925958
 lastModified: '2024-11-13T12:17:58.000Z'
 gated: false
 disabled: false
-mask_token: '[MASK]'
+mask_token: <mask>
 model-index:
 - name: multilingual-e5-small
   results:
@@ -14940,7 +14940,7 @@ safetensors:
     F32: 117653760
   total: 117653760
 usedStorage: 1199582899
-downloadsAllTime: 800
+downloadsAllTime: 1082
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: /Users/bayang/.cache/torch/sentence_transformers/intfloat_multilingual-e5-small/
@@ -14974,4 +14974,4 @@ onnxFiles:
   onnx/model_quint8_avx2.onnx: 118.4
 safetensorsSizeMb: 470.6
 approxSizeMb: 470.6
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

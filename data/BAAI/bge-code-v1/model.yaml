@@ -17,8 +17,8 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 5491
-likes: 52
+downloads: 3112
+likes: 56
 modelId: BAAI/bge-code-v1
 author: BAAI
 sha: bd67852057c5d7ddcc7b8234d9d6c410117ed851
@@ -38,6 +38,9 @@ config:
   model_type: qwen2
   tokenizer_config:
     bos_token: null
+    eos_token: <|endoftext|>
+    unk_token: null
+    pad_token: <|endoftext|>
     chat_template: "{%- if tools %}\n    {{- '<|im_start|>system\\n' }}\n    {%- if messages[0]['role'] == 'system' %}\n \
       \       {{- messages[0]['content'] }}\n    {%- else %}\n        {{- 'You are Qwen, created by Alibaba Cloud. You are\
       \ a helpful assistant.' }}\n    {%- endif %}\n    {{- \"\\n\\n# Tools\\n\\nYou may call one or more functions to assist\
@@ -61,9 +64,6 @@ config:
       \ }}\n        {{- '\\n</tool_response>' }}\n        {%- if loop.last or (messages[loop.index0 + 1].role != \"tool\"\
       ) %}\n            {{- '<|im_end|>\\n' }}\n        {%- endif %}\n    {%- endif %}\n{%- endfor %}\n{%- if add_generation_prompt\
       \ %}\n    {{- '<|im_start|>assistant\\n' }}\n{%- endif %}\n"
-    eos_token: <|endoftext|>
-    pad_token: <|endoftext|>
-    unk_token: null
 cardData:
   language:
   - zh
@@ -100,14 +100,21 @@ siblings:
 - rfilename: vocab.json
 spaces:
 - eduagarcia/multilingual-tokenizer-leaderboard
+- Hr1dye5h/RepoSage
 createdAt: '2025-05-15T14:12:46.000Z'
 safetensors:
   parameters:
     F32: 1543301120
   total: 1543301120
-usedStorage: 6184662925
-downloadsAllTime: 90810
-inferenceProviderMapping: {}
+inference: warm
+usedStorage: 6196085960
+downloadsAllTime: 177735
+inferenceProviderMapping:
+  hf-inference:
+    status: live
+    providerId: BAAI/bge-code-v1
+    task: sentence-similarity
+    isModelAuthor: false
 configJson:
   _name_or_path: bge-code-v1
   architectures:
@@ -138,4 +145,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 6173.2
 approxSizeMb: 6173.2
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

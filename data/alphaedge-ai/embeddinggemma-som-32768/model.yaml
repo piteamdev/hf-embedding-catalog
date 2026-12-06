@@ -9,7 +9,7 @@ tags:
 - gemma3_text
 - trimmed
 - sentence-similarity
-- som
+- so
 - dataset:lbourdois/fineweb-2-trimming
 - arxiv:2509.20354
 - base_model:google/embeddinggemma-300m
@@ -18,12 +18,12 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 3
+downloads: 24
 likes: 0
 modelId: alphaedge-ai/embeddinggemma-som-32768
 author: alphaedge-ai
-sha: 4afa4f0191d47b0ac6ebd165f64e306e75ef8dec
-lastModified: '2026-05-20T10:15:46.000Z'
+sha: ae961c45a68a6f036fc738da7187a0ec1de6319a
+lastModified: '2026-11-18T09:52:31.000Z'
 gated: false
 disabled: false
 model-index: null
@@ -34,11 +34,11 @@ config:
   tokenizer_config:
     bos_token: <bos>
     eos_token: <eos>
-    pad_token: <pad>
     unk_token: <unk>
+    pad_token: <pad>
 cardData:
   pipeline_tag: sentence-similarity
-  language: som
+  language: so
   license: gemma
   tags:
   - trimmed
@@ -71,7 +71,7 @@ safetensors:
     F32: 126702336
   total: 126702336
 usedStorage: 525717208
-downloadsAllTime: 5
+downloadsAllTime: 127
 inferenceProviderMapping: {}
 configJson:
   _sliding_window_pattern: 6
@@ -134,4 +134,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 525.7
 approxSizeMb: 506.8
-fetchedAt: '2026-06-09T06:55:53.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

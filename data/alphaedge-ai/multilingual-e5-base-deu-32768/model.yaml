@@ -9,7 +9,7 @@ tags:
 - xlm-roberta
 - trimmed
 - sentence-similarity
-- deu
+- de
 - dataset:lbourdois/fineweb-2-trimming
 - arxiv:2402.05672
 - base_model:intfloat/multilingual-e5-base
@@ -18,15 +18,21 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 6
+downloads: 26
 likes: 0
 modelId: alphaedge-ai/multilingual-e5-base-deu-32768
 author: alphaedge-ai
-sha: d82d01a5512c6c21be8adb7209bd2a43d71b1c82
-lastModified: '2026-05-20T12:36:48.000Z'
+sha: 5138c9c84462d7fad4eced5cd0f491f933424ae8
+lastModified: '2026-11-18T09:35:07.000Z'
 gated: false
 disabled: false
 mask_token: <mask>
+widgetData:
+- source_sentence: Das ist eine glückliche Person
+  sentences:
+  - Das ist ein glücklicher Hund
+  - Das ist eine sehr glückliche Person
+  - Heute ist ein sonniger Tag
 model-index: null
 config:
   architectures:
@@ -34,15 +40,15 @@ config:
   model_type: xlm-roberta
   tokenizer_config:
     bos_token: <s>
-    cls_token: <s>
     eos_token: </s>
-    mask_token: <mask>
-    pad_token: <pad>
-    sep_token: </s>
     unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
+    mask_token: <mask>
 cardData:
   pipeline_tag: sentence-similarity
-  language: deu
+  language: de
   license: mit
   tags:
   - trimmed
@@ -69,6 +75,8 @@ safetensors:
     F32: 111207936
   total: 111207936
 usedStorage: 444854120
+downloadsAllTime: 405
+inferenceProviderMapping: {}
 configJson:
   architectures:
   - XLMRobertaModel
@@ -97,4 +105,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 444.9
 approxSizeMb: 444.8
-fetchedAt: '2026-06-09T06:55:53.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

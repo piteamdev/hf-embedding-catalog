@@ -23,6 +23,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
+- feature-extraction
 downloads: 39
 likes: 0
 modelId: Kelnux/seo-embedding-uczciweseo
@@ -31,7 +32,7 @@ sha: bf8e5afa51e57a063c060b3a9d330664e642be57
 lastModified: '2026-02-05T06:35:19.000Z'
 gated: false
 disabled: false
-mask_token: '[MASK]'
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -66,6 +67,7 @@ gguf:
   total: 117653760
   architecture: bert
   context_length: 512
+  pooling_type: 1
   totalFileSize: 239987488
 siblings:
 - rfilename: .gitattributes
@@ -87,7 +89,7 @@ safetensors:
     F32: 117653760
   total: 117653760
 usedStorage: 1198345307
-downloadsAllTime: 479
+downloadsAllTime: 974
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -115,4 +117,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 470.6
 approxSizeMb: 470.6
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

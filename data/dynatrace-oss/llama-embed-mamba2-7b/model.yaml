@@ -10,20 +10,18 @@ tags:
 - sentence-similarity
 - feature-extraction
 - vertical-chunking
-- custom_code
 - dataset:jspringer/open-synthetic-embeddings
-- arxiv:2604.18199
 - base_model:mistralai/Mamba-Codestral-7B-v0.1
 - base_model:finetune:mistralai/Mamba-Codestral-7B-v0.1
 - license:apache-2.0
 - endpoints_compatible
 - region:us
-downloads: 41
+downloads: 27
 likes: 3
 modelId: dynatrace-oss/llama-embed-mamba2-7b
 author: dynatrace-oss
-sha: a5932f2edbbc0cfb9f3968f3c89e25ff458a952f
-lastModified: '2026-05-19T08:18:09.000Z'
+sha: df8e1f5ae3d0ff1114ebae630bc3b86a5e8c4d44
+lastModified: '2026-11-02T15:53:40.000Z'
 gated: false
 disabled: false
 widgetData:
@@ -35,17 +33,14 @@ widgetData:
 model-index: null
 config:
   architectures:
-  - ChunkableMamba2Model
-  auto_map:
-    AutoConfig: dynatrace-oss/chunkable-mamba2--configuration_chunkable_mamba2.ChunkableMamba2Config
-    AutoModel: dynatrace-oss/chunkable-mamba2--modeling_chunkable_mamba2.ChunkableMamba2Model
+  - Mamba2Model
   model_type: mamba2
   tokenizer_config:
+    use_default_system_prompt: false
     bos_token: <s>
     eos_token: </s>
-    pad_token: </s>
     unk_token: <unk>
-    use_default_system_prompt: false
+    pad_token: </s>
 cardData:
   base_model: mistralai/Mamba-Codestral-7B-v0.1
   datasets:
@@ -61,6 +56,7 @@ cardData:
   - vertical-chunking
 siblings:
 - rfilename: .gitattributes
+- rfilename: 1_Pooling/config.json
 - rfilename: LLAMA_LICENSE
 - rfilename: NOTICE
 - rfilename: README.md
@@ -68,6 +64,7 @@ siblings:
 - rfilename: config_sentence_transformers.json
 - rfilename: model.safetensors
 - rfilename: modules.json
+- rfilename: modules_chunked.json
 - rfilename: sentence_bert_config.json
 - rfilename: special_tokens_map.json
 - rfilename: tokenizer.json
@@ -79,14 +76,11 @@ safetensors:
     BF16: 7151185920
   total: 7151185920
 usedStorage: 14302430240
-downloadsAllTime: 103
+downloadsAllTime: 338
 inferenceProviderMapping: {}
 configJson:
   architectures:
-  - ChunkableMamba2Model
-  auto_map:
-    AutoConfig: dynatrace-oss/chunkable-mamba2--configuration_chunkable_mamba2.ChunkableMamba2Config
-    AutoModel: dynatrace-oss/chunkable-mamba2--modeling_chunkable_mamba2.ChunkableMamba2Model
+  - Mamba2Model
   bos_token_id: 0
   chunk_size: 256
   conv_kernel: 4
@@ -119,13 +113,12 @@ configJson:
   time_step_min: 0.001
   time_step_rank: 256
   time_step_scale: 1.0
-  transformers_version: 5.5.0
+  transformers_version: 5.21.0
   use_bias: false
   use_cache: false
   use_conv_bias: true
-  use_mem_eff_path: true
   vocab_size: 32768
 onnxFiles: {}
 safetensorsSizeMb: 14302.4
 approxSizeMb: 14302.4
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

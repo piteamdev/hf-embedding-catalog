@@ -22,7 +22,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 165
+downloads: 52
 likes: 4
 modelId: sujet-ai/Fin-ModernBERT-RAG-embed-base
 author: sujet-ai
@@ -30,6 +30,7 @@ sha: d14d2f9e738d8ac50a574eb0c48a1ac3245357c9
 lastModified: '2025-01-02T08:39:30.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: How can the company assess the financial viability of its gaming division in relation to its overall business
     strategy?
@@ -803,14 +804,13 @@ siblings:
 spaces:
 - nickmuchi/semantic-search-with-retrieve-and-rerank
 - parkerjj/BuckLakeAI
-- pro-bunny/semantic-search-with-retrieve-and-rerank
 createdAt: '2025-01-02T08:39:07.000Z'
 safetensors:
   parameters:
     F32: 149014272
   total: 149014272
 usedStorage: 596070136
-downloadsAllTime: 1561
+downloadsAllTime: 2382
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: nomic-ai/modernbert-embed-base
@@ -859,4 +859,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 596.1
 approxSizeMb: 596.1
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

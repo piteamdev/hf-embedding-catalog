@@ -9,7 +9,7 @@ tags:
 - qwen3
 - trimmed
 - sentence-similarity
-- fra
+- fr
 - dataset:lbourdois/fineweb-2-trimming
 - arxiv:2506.05176
 - base_model:Qwen/Qwen3-Embedding-0.6B
@@ -18,14 +18,20 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 6
+downloads: 25
 likes: 0
 modelId: alphaedge-ai/Qwen3-Embedding-fra-16384
 author: alphaedge-ai
-sha: 64e17dc92d5bfd81831e850cb2e0e8029547e023
-lastModified: '2026-05-20T13:02:29.000Z'
+sha: f8b5eea319d973e5727c9fb8cd693b85290ba134
+lastModified: '2026-11-18T09:56:02.000Z'
 gated: false
 disabled: false
+widgetData:
+- source_sentence: C'est une personne heureuse
+  sentences:
+  - C'est un chien heureux
+  - C'est une personne très heureuse
+  - Aujourd'hui est une journée ensoleillée
 model-index: null
 config:
   architectures:
@@ -36,7 +42,7 @@ config:
     pad_token: <|endoftext|>
 cardData:
   pipeline_tag: sentence-similarity
-  language: fra
+  language: fr
   license: apache-2.0
   tags:
   - trimmed
@@ -62,7 +68,7 @@ safetensors:
     BF16: 457244672
   total: 457244672
 usedStorage: 914522552
-downloadsAllTime: 6
+downloadsAllTime: 182
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -127,4 +133,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 914.5
 approxSizeMb: 914.5
-fetchedAt: '2026-06-09T06:55:53.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

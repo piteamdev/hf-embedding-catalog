@@ -69,34 +69,34 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 17
-likes: 1
+downloads: 32
+likes: 0
 modelId: chen25star/paraphrase-multilingual-MiniLM-L12-v2
 author: chen25star
 sha: 323e23b7bb5938e203fda88710a2754885ed283a
 lastModified: '2026-05-31T03:27:17.000Z'
 gated: false
 disabled: false
-mask_token: '[MASK]'
+mask_token: <mask>
 model-index: null
 config:
   architectures:
   - BertModel
   model_type: bert
   tokenizer_config:
+    bos_token: <s>
+    eos_token: </s>
     unk_token: <unk>
     sep_token: </s>
     pad_token: <pad>
     cls_token: <s>
     mask_token:
-      content: <mask>
-      single_word: false
-      lstrip: true
-      rstrip: false
-      normalized: true
       __type: AddedToken
-    bos_token: <s>
-    eos_token: </s>
+      content: <mask>
+      lstrip: true
+      normalized: true
+      rstrip: false
+      single_word: false
 cardData:
   language:
   - multilingual
@@ -203,7 +203,7 @@ safetensors:
     F32: 117653760
   total: 117654272
 usedStorage: 6650862358
-downloadsAllTime: 17
+downloadsAllTime: 381
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: old_models/paraphrase-multilingual-MiniLM-L12-v2/0_Transformer
@@ -239,4 +239,4 @@ onnxFiles:
   onnx/model_quint8_avx2.onnx: 118.5
 safetensorsSizeMb: 470.6
 approxSizeMb: 470.6
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

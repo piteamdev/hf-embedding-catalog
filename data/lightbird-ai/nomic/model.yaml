@@ -21,7 +21,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 27
+downloads: 36
 likes: 0
 modelId: lightbird-ai/nomic
 author: lightbird-ai
@@ -29,6 +29,7 @@ sha: 3cbb96072545118110a1f5acefd41494f7e5ddc4
 lastModified: '2024-04-25T19:30:50.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: That is a happy person
   sentences:
@@ -7248,25 +7249,14 @@ siblings:
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
 - rfilename: vocab.txt
-spaces:
-- mteb/leaderboard_legacy
-- SmileXing/leaderboard
-- sq66/leaderboard_legacy
-- q275343119/leaderboard
-- Chengyanci/11
-- yanciyuyu/1
-- n8n-1/8
-- reader-1/1
-- lake-synctv/leaderboard
-- shiwan7788/leaderboard-uni
-- hhyz/Leaderboard
+spaces: []
 createdAt: '2024-04-25T18:20:33.000Z'
 safetensors:
   parameters:
     F32: 136731648
   total: 136731648
 usedStorage: 1232964597
-downloadsAllTime: 747
+downloadsAllTime: 943
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: nomic-ai/nomic-embed-text-v1
@@ -7329,4 +7319,4 @@ onnxFiles:
   onnx/model_quantized.onnx: 138.4
 safetensorsSizeMb: 546.9
 approxSizeMb: 546.9
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

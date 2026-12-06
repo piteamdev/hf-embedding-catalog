@@ -22,15 +22,15 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 1855
-likes: 1
+downloads: 825
+likes: 2
 modelId: clips/e5-small-trm-nl
 author: clips
 sha: 0243664a6c5e12eef854b091eb283e51833c3e9f
 lastModified: '2025-10-13T10:13:21.000Z'
 gated: false
 disabled: false
-mask_token: '[MASK]'
+mask_token: <mask>
 model-index:
 - name: E5-small-trm-nl
   results: []
@@ -86,19 +86,19 @@ spaces:
 - mteb/leaderboard
 - maxpar1/leaderboard
 - kiedistv/leaderboard
+- qiaosong88/leaderboard
+- ArtemBolgov/leaderboard
 - malyvena/leaderboard
 - HuggingLLM/leaderboard
 - wangsh0111/leaderboard
 - kaotd/leaderboard
-- qiaosong88/leaderboard
-- ArtemBolgov/leaderboard
 createdAt: '2025-09-09T13:09:26.000Z'
 safetensors:
   parameters:
     BF16: 40840320
   total: 40840320
 usedStorage: 495269988
-downloadsAllTime: 18783
+downloadsAllTime: 29816
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -144,4 +144,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 81.7
 approxSizeMb: 81.7
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

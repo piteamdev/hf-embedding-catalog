@@ -20,7 +20,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 5208
+downloads: 2463
 likes: 4
 modelId: sentence-transformers/stsb-roberta-large
 author: sentence-transformers
@@ -147,9 +147,15 @@ safetensors:
     I64: 514
     F32: 355359744
   total: 355360258
+inference: warm
 usedStorage: 15975827615
-downloadsAllTime: 1947008
-inferenceProviderMapping: {}
+downloadsAllTime: 2167754
+inferenceProviderMapping:
+  hf-inference:
+    status: live
+    providerId: sentence-transformers/stsb-roberta-large
+    task: sentence-similarity
+    isModelAuthor: false
 configJson:
   _name_or_path: old_models/stsb-roberta-large/0_Transformer
   architectures:
@@ -186,4 +192,4 @@ onnxFiles:
   onnx/model_quint8_avx2.onnx: 357.6
 safetensorsSizeMb: 1421.5
 approxSizeMb: 1421.4
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

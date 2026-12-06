@@ -9,16 +9,20 @@ tags:
 - xlm-roberta
 - korean
 - embedding
+- contrastive-learning
 - sentence-similarity
+- dataset:nvidia/Nemotron-Personas-Korea
+- base_model:dragonkue/BGE-m3-ko
+- base_model:finetune:dragonkue/BGE-m3-ko
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 1728
+downloads: 32
 likes: 0
 modelId: hyunseop/bge-m3-ko
 author: hyunseop
-sha: dc465e294502a051eeb9a0c72484bbb521969d6e
-lastModified: '2026-05-15T08:16:31.000Z'
+sha: f2198fe6b4b656ce8ee58e9ea7448a69229f558c
+lastModified: '2026-06-24T09:23:32.000Z'
 gated: false
 disabled: false
 mask_token: <mask>
@@ -44,10 +48,14 @@ config:
 cardData:
   library_name: sentence-transformers
   pipeline_tag: sentence-similarity
+  base_model: dragonkue/BGE-m3-ko
+  datasets:
+  - nvidia/Nemotron-Personas-Korea
   tags:
   - sentence-transformers
   - korean
   - embedding
+  - contrastive-learning
 siblings:
 - rfilename: .gitattributes
 - rfilename: 1_Pooling/config.json
@@ -71,7 +79,7 @@ safetensors:
     BF16: 567754752
   total: 567754752
 usedStorage: 1152637723
-downloadsAllTime: 1814
+downloadsAllTime: 2418
 inferenceProviderMapping: {}
 configJson:
   add_cross_attention: false
@@ -102,6 +110,6 @@ configJson:
   use_cache: true
   vocab_size: 250002
 onnxFiles: {}
-safetensorsSizeMb: 0.0
+safetensorsSizeMb: 1135.6
 approxSizeMb: 1135.5
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

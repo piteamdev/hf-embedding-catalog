@@ -17,17 +17,19 @@ tags:
 - base_model:finetune:google/embeddinggemma-300m
 - license:apache-2.0
 - model-index
+- eval-results
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 37
+downloads: 31
 likes: 3
 modelId: Surpem/Supertron-embedding-300M
 author: Surpem
-sha: 8f6eaf6ffb7329accba9eca060b7bc005e634b16
-lastModified: '2026-04-24T18:50:25.000Z'
+sha: 3bec30d649247c422520e79b0a3f85c13c1449db
+lastModified: '2026-06-19T13:46:10.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 widgetData:
 - source_sentence: That is a happy person
   sentences:
@@ -215,6 +217,7 @@ transformersInfo:
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
+- rfilename: .eval_results/parseembed.yaml
 - rfilename: .gitattributes
 - rfilename: 1_Pooling/config.json
 - rfilename: 2_Dense/config.json
@@ -237,6 +240,8 @@ safetensors:
     BF16: 302863104
   total: 302863104
 usedStorage: 648582468
+downloadsAllTime: 787
+inferenceProviderMapping: {}
 configJson:
   _sliding_window_pattern: 6
   architectures:
@@ -302,4 +307,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 615.2
 approxSizeMb: 605.7
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

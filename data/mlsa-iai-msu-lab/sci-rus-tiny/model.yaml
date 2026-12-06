@@ -23,8 +23,8 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 2005
-likes: 14
+downloads: 1382
+likes: 15
 modelId: mlsa-iai-msu-lab/sci-rus-tiny
 author: mlsa-iai-msu-lab
 sha: e9abb75a33f9e069fccf992fc43cc5341fe54357
@@ -127,12 +127,16 @@ siblings:
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
 - rfilename: vocab.json
-spaces:
-- eduagarcia/multilingual-tokenizer-leaderboard
+spaces: []
 createdAt: '2023-12-17T14:48:16.000Z'
+safetensors:
+  parameters:
+    I64: 2050
+    F32: 23357736
+  total: 23359786
 inference: warm
 usedStorage: 186916941
-downloadsAllTime: 199743
+downloadsAllTime: 213545
 inferenceProviderMapping:
   hf-inference:
     status: live
@@ -166,5 +170,5 @@ configJson:
   vocab_size: 50265
 onnxFiles: {}
 safetensorsSizeMb: 93.5
-approxSizeMb: 0.0
-fetchedAt: '2026-06-08T13:32:59.000Z'
+approxSizeMb: 93.4
+fetchedAt: '2026-12-06T11:41:02.000Z'

@@ -9,6 +9,7 @@ tags:
 - modernbert
 - SMVE
 - ColBERT
+- multi-vector
 - PyLate
 - sentence-similarity
 - feature-extraction
@@ -20,14 +21,15 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 1668
-likes: 12
+downloads: 554
+likes: 17
 modelId: topk-io/Iso-ModernColBERT
 author: topk-io
-sha: a43b93e62b11ff205b7f935c1ce2207bfed2d283
-lastModified: '2026-05-29T13:16:26.000Z'
+sha: b95d9608ad424fdd7bfd045001576f59cbb89a98
+lastModified: '2026-08-17T15:18:51.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: That is a happy person
   sentences:
@@ -53,6 +55,7 @@ cardData:
   tags:
   - SMVE
   - ColBERT
+  - multi-vector
   - PyLate
   - sentence-transformers
   - sentence-similarity
@@ -80,13 +83,8 @@ safetensors:
     BF16: 149015808
   total: 149015808
 usedStorage: 298438072
-downloadsAllTime: 1668
-inferenceProviderMapping:
-  hf-inference:
-    status: error
-    providerId: topk-io/Iso-ModernColBERT
-    task: sentence-similarity
-    isModelAuthor: false
+downloadsAllTime: 7615
+inferenceProviderMapping: {}
 configJson:
   architectures:
   - ModernBertModel
@@ -160,6 +158,6 @@ configJson:
   transformers_version: 5.4.0
   vocab_size: 50370
 onnxFiles: {}
-safetensorsSizeMb: 0.0
+safetensorsSizeMb: 298.4
 approxSizeMb: 298.0
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

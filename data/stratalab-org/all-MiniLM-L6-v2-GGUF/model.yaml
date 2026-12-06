@@ -36,7 +36,7 @@ tags:
 - base_model:quantized:sentence-transformers/all-MiniLM-L6-v2
 - license:apache-2.0
 - region:us
-downloads: 94
+downloads: 358
 likes: 0
 modelId: stratalab-org/all-MiniLM-L6-v2-GGUF
 author: stratalab-org
@@ -106,6 +106,7 @@ gguf:
   causal: false
   bos_token: '[CLS]'
   eos_token: '[SEP]'
+  pooling_type: 1
   totalFileSize: 45949216
 siblings:
 - rfilename: .gitattributes
@@ -128,7 +129,7 @@ siblings:
 spaces: []
 createdAt: '2026-03-15T03:25:42.000Z'
 usedStorage: 390605120
-downloadsAllTime: 687
+downloadsAllTime: 2112
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -153,4 +154,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

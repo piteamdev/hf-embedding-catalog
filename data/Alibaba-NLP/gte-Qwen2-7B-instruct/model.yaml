@@ -18,9 +18,10 @@ tags:
 - model-index
 - text-embeddings-inference
 - endpoints_compatible
+- deploy:sagemaker
 - region:us
-downloads: 106626
-likes: 481
+downloads: 6876
+likes: 480
 modelId: Alibaba-NLP/gte-Qwen2-7B-instruct
 author: Alibaba-NLP
 sha: a8d08b36ada9cacfe34c4d6f80957772a025daf2
@@ -7606,6 +7607,9 @@ config:
   model_type: qwen2
   tokenizer_config:
     bos_token: null
+    eos_token: <|endoftext|>
+    unk_token: null
+    pad_token: <|endoftext|>
     chat_template: '{% for message in messages %}{{''<|im_start|>'' + message[''role''] + ''
 
       '' + message[''content''] + ''<|im_end|>'' + ''
@@ -7613,9 +7617,6 @@ config:
       ''}}{% endfor %}{% if add_generation_prompt %}{{ ''<|im_start|>assistant
 
       '' }}{% endif %}'
-    eos_token: <|endoftext|>
-    pad_token: <|endoftext|>
-    unk_token: null
 cardData:
   tags:
   - mteb
@@ -15219,6 +15220,7 @@ siblings:
 - rfilename: vocab.json
 spaces:
 - mteb/leaderboard
+- MTEB-BR/leaderboard
 - mteb/arena
 - KBaba7/Quant
 - mteb/leaderboard_legacy
@@ -15226,17 +15228,18 @@ spaces:
 - FallnAI/Quantize-HF-Models
 - openfree/LLM_Quantization
 - bhaskartripathi/LLM_Quantization
-- ruslanmv/convert_to_gguf
-- seawolf2357/LLM_Quantization
 - eduagarcia/multilingual-tokenizer-leaderboard
+- ruslanmv/convert_to_gguf
+- aquanode/gpu-vram-calculator
+- seawolf2357/LLM_Quantization
 - totolook/Quant
 - SmileXing/leaderboard
 - K00B404/LLM_Quantization
 - ipepe/nomic-embeddings
 - rishisim/aiotsmartlabs-assistant
-- Oss11/Quantize-HF-Models
 - Xlnk/Quantize-HF-Models
 - exploitz3r0bbd/Quantize-HF-Models
+- Oss11/Quantize-HF-Models
 - maxpar1/leaderboard
 - rishisim/aiotsmartlabs-assistant-quantized
 - pengfei95/Alibaba-NLP-gte-Qwen2-7B-instruct
@@ -15245,12 +15248,11 @@ spaces:
 - sq66/leaderboard_legacy
 - PabloTJ/palindroms
 - doyoudash/dddsearch
-- q275343119/leaderboard
 - Sabbah13/gte-Qwen2-7B-instruct-api
 - hoaidien/cv-processing
 - K00B404/convert_to_gguf
-- Chengyanci/11
 - yanciyuyu/1
+- Chengyanci/11
 - n8n-1/8
 - reader-1/1
 - lake-synctv/leaderboard
@@ -15258,25 +15260,24 @@ spaces:
 - GTOMA83/Quantize-HF-Models
 - ZedLow/Constrained-Financial-RAG
 - Guilherme34/convert_to_gguf
-- ApprikatAI/convert_to_gguf
 - ChakibKaci/ChakibKaci
 - wassim2433/RAG1
 - hhyz/Leaderboard
 - kiedistv/leaderboard
+- qiaosong88/leaderboard
+- ArtemBolgov/leaderboard
 - malyvena/leaderboard
 - HuggingLLM/leaderboard
 - wangsh0111/leaderboard
 - kaotd/leaderboard
-- R-Kentaren/LLM_Quantization
-- qiaosong88/leaderboard
-- ArtemBolgov/leaderboard
+- GTO83/LLM_Quantization
 createdAt: '2024-06-15T11:24:21.000Z'
 safetensors:
   parameters:
     F32: 7612620288
   total: 7612620288
 usedStorage: 58727042288
-downloadsAllTime: 3511718
+downloadsAllTime: 4011437
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -15311,4 +15312,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 30450.5
 approxSizeMb: 30450.5
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

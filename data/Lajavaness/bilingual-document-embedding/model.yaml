@@ -22,7 +22,7 @@ tags:
 - model-index
 - endpoints_compatible
 - region:us
-downloads: 167
+downloads: 112
 likes: 8
 modelId: Lajavaness/bilingual-document-embedding
 author: Lajavaness
@@ -30,6 +30,7 @@ sha: 97284a0924ea15e38cab021294e308ce6878df00
 lastModified: '2024-12-10T15:55:43.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 widgetData:
 - source_sentence: C'est une personne heureuse
   sentences:
@@ -4504,25 +4505,14 @@ siblings:
 - rfilename: special_tokens_map.json
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
-spaces:
-- mteb/leaderboard_legacy
-- SmileXing/leaderboard
-- sq66/leaderboard_legacy
-- q275343119/leaderboard
-- Chengyanci/11
-- yanciyuyu/1
-- n8n-1/8
-- reader-1/1
-- lake-synctv/leaderboard
-- shiwan7788/leaderboard-uni
-- hhyz/Leaderboard
+spaces: []
 createdAt: '2024-06-29T03:33:01.000Z'
 safetensors:
   parameters:
     F32: 567754752
   total: 567754752
 usedStorage: 4564281038
-downloadsAllTime: 38622
+downloadsAllTime: 39763
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: dangvantuan/bilingual_impl
@@ -4561,4 +4551,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 2271.1
 approxSizeMb: 2271.0
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

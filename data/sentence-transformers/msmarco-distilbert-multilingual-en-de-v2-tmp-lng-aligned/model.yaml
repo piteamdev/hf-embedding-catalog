@@ -19,7 +19,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 491
+downloads: 2550
 likes: 5
 modelId: sentence-transformers/msmarco-distilbert-multilingual-en-de-v2-tmp-lng-aligned
 author: sentence-transformers
@@ -92,9 +92,15 @@ safetensors:
   parameters:
     F32: 134734080
   total: 134734080
+inference: warm
 usedStorage: 4987813997
-downloadsAllTime: 379751
-inferenceProviderMapping: {}
+downloadsAllTime: 397736
+inferenceProviderMapping:
+  hf-inference:
+    status: live
+    providerId: sentence-transformers/msmarco-distilbert-multilingual-en-de-v2-tmp-lng-aligned
+    task: sentence-similarity
+    isModelAuthor: false
 configJson:
   _name_or_path: old_models/msmarco-distilbert-multilingual-en-de-v2-tmp-lng-aligned/0_Transformer
   activation: gelu
@@ -129,4 +135,4 @@ onnxFiles:
   onnx/model_quint8_avx2.onnx: 135.4
 safetensorsSizeMb: 538.9
 approxSizeMb: 538.9
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

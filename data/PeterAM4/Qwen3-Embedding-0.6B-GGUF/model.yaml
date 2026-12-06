@@ -33,9 +33,9 @@ tags:
 - license:apache-2.0
 - endpoints_compatible
 - region:us
-- conversational
-downloads: 3936
-likes: 2
+- feature-extraction
+downloads: 5627
+likes: 4
 modelId: PeterAM4/Qwen3-Embedding-0.6B-GGUF
 author: PeterAM4
 sha: bb661aeeeafa4ff7303b5f5e1e80255efd6a513c
@@ -124,6 +124,7 @@ gguf:
     \ is false %}\n        {{- '<think>\\n\\n</think>\\n\\n' }}\n    {%- endif %}\n{%- endif %}"
   bos_token: <|endoftext|>
   eos_token: <|endoftext|>
+  pooling_type: 3
   totalFileSize: 1197629184
 siblings:
 - rfilename: .gitattributes
@@ -162,10 +163,10 @@ siblings:
 spaces: []
 createdAt: '2026-02-07T00:18:15.000Z'
 usedStorage: 11183156128
-downloadsAllTime: 21685
+downloadsAllTime: 40274
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

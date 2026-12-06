@@ -6,15 +6,17 @@ library_name: sentence-transformers
 tags:
 - sentence-transformers
 - pytorch
+- bert
 - feature-extraction
 - sentence-similarity
 - mteb
 - zh
 - license:apache-2.0
 - model-index
+- text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 38
+downloads: 162
 likes: 45
 modelId: Amu/tao-8k
 author: Amu
@@ -22,6 +24,7 @@ sha: bc783a14a907aa520ebf978787d3d6513803de13
 lastModified: '2023-12-03T11:46:16.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: 那是 個快樂的人
   sentences:
@@ -1447,7 +1450,16 @@ model-index:
     - type: f1
       value: 85.5323306120456
       verified: false
-config: {}
+config:
+  architectures:
+  - BertModel
+  model_type: bert
+  tokenizer_config:
+    cls_token: '[CLS]'
+    mask_token: '[MASK]'
+    pad_token: '[PAD]'
+    sep_token: '[SEP]'
+    unk_token: '[UNK]'
 cardData:
   pipeline_tag: sentence-similarity
   tags:
@@ -2891,9 +2903,8 @@ spaces:
 - mteb/leaderboard_legacy
 - SmileXing/leaderboard
 - sq66/leaderboard_legacy
-- q275343119/leaderboard
-- Chengyanci/11
 - yanciyuyu/1
+- Chengyanci/11
 - n8n-1/8
 - reader-1/1
 - lake-synctv/leaderboard
@@ -2901,7 +2912,7 @@ spaces:
 - hhyz/Leaderboard
 createdAt: '2023-11-04T14:14:00.000Z'
 usedStorage: 2000760710
-downloadsAllTime: 22092
+downloadsAllTime: 23043
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: ''
@@ -2939,4 +2950,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

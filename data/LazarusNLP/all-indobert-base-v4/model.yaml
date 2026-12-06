@@ -27,8 +27,8 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 19
-likes: 2
+downloads: 189
+likes: 1
 modelId: LazarusNLP/all-indobert-base-v4
 author: LazarusNLP
 sha: 4f6903d922e5237c11f6ad88488baab2e96dd2e7
@@ -48,11 +48,11 @@ config:
   - BertModel
   model_type: bert
   tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
     cls_token: '[CLS]'
     mask_token: '[MASK]'
-    pad_token: '[PAD]'
-    sep_token: '[SEP]'
-    unk_token: '[UNK]'
 cardData:
   library_name: sentence-transformers
   pipeline_tag: sentence-similarity
@@ -102,7 +102,7 @@ safetensors:
     F32: 124441344
   total: 124441344
 usedStorage: 497787752
-downloadsAllTime: 7755
+downloadsAllTime: 9423
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: indobenchmark/indobert-base-p1
@@ -150,4 +150,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 497.8
 approxSizeMb: 497.8
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

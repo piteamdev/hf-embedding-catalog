@@ -30,7 +30,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 1536
+downloads: 994
 likes: 4
 modelId: newmindai/Mursit-Base-TR-Retrieval
 author: newmindai
@@ -38,6 +38,7 @@ sha: 517095c8570c10083793a70a1554dbc21733e2a3
 lastModified: '2026-01-23T12:04:54.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -101,15 +102,9 @@ safetensors:
   parameters:
     F32: 155649792
   total: 155649792
-inference: warm
 usedStorage: 1246131656
-downloadsAllTime: 5896
-inferenceProviderMapping:
-  hf-inference:
-    status: live
-    providerId: newmindai/Mursit-Base-TR-Retrieval
-    task: sentence-similarity
-    isModelAuthor: false
+downloadsAllTime: 31348
+inferenceProviderMapping: {}
 configJson:
   architectures:
   - ModernBertModel
@@ -157,4 +152,4 @@ onnxFiles:
   model.onnx: 623.2
 safetensorsSizeMb: 622.6
 approxSizeMb: 622.6
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

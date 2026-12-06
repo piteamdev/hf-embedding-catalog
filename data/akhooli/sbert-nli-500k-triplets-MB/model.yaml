@@ -25,7 +25,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 3
+downloads: 24
 likes: 0
 modelId: akhooli/sbert-nli-500k-triplets-MB
 author: akhooli
@@ -33,6 +33,7 @@ sha: 73ca7f35e544e6ff5ca1fd0d198266afc632720f
 lastModified: '2025-01-15T13:06:25.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: ماذا يعني اسم كريستين باللغة الإنجليزية
   sentences:
@@ -191,15 +192,14 @@ siblings:
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
 - rfilename: training_args.bin
-spaces:
-- eduagarcia/multilingual-tokenizer-leaderboard
+spaces: []
 createdAt: '2025-01-15T07:39:55.000Z'
 safetensors:
   parameters:
     F32: 149014272
   total: 149014272
 usedStorage: 1192192305
-downloadsAllTime: 26
+downloadsAllTime: 152
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: akhooli/ModernBERT-ar-base-tiny
@@ -246,4 +246,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 596.1
 approxSizeMb: 596.1
-fetchedAt: '2026-06-09T06:55:53.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

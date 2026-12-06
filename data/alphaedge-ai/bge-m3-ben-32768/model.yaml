@@ -9,7 +9,7 @@ tags:
 - xlm-roberta
 - trimmed
 - sentence-similarity
-- ben
+- bn
 - dataset:lbourdois/fineweb-2-trimming
 - arxiv:2402.03216
 - base_model:BAAI/bge-m3
@@ -18,15 +18,21 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 8
+downloads: 26
 likes: 0
 modelId: alphaedge-ai/bge-m3-ben-32768
 author: alphaedge-ai
-sha: e9ea58ffa1d6c2498db7ec19cf017d092106bb01
-lastModified: '2026-05-20T09:49:43.000Z'
+sha: 7006446f18b595766afd1beb9ebeae289bd45e3b
+lastModified: '2026-11-18T09:56:14.000Z'
 gated: false
 disabled: false
 mask_token: <mask>
+widgetData:
+- source_sentence: সে একজন সুখী ব্যক্তি
+  sentences:
+  - সে হ্যাপি কুকুর
+  - সে খুব সুখী মানুষ
+  - আজ একটি রৌদ্রোজ্জ্বল দিন
 model-index: null
 config:
   architectures:
@@ -34,15 +40,15 @@ config:
   model_type: xlm-roberta
   tokenizer_config:
     bos_token: <s>
-    cls_token: <s>
     eos_token: </s>
-    mask_token: <mask>
-    pad_token: <pad>
-    sep_token: </s>
     unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
+    mask_token: <mask>
 cardData:
   pipeline_tag: sentence-similarity
-  language: ben
+  language: bn
   license: mit
   tags:
   - trimmed
@@ -68,7 +74,7 @@ safetensors:
     F32: 345307136
   total: 345307136
 usedStorage: 1381273408
-downloadsAllTime: 12
+downloadsAllTime: 463
 inferenceProviderMapping: {}
 configJson:
   add_cross_attention: false
@@ -102,4 +108,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1381.3
 approxSizeMb: 1381.2
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

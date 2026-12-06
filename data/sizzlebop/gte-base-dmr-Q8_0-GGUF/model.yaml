@@ -15,7 +15,7 @@ tags:
 - base_model:quantized:McGill-NLP/gte-base-dmr
 - endpoints_compatible
 - region:us
-downloads: 5
+downloads: 21
 likes: 0
 modelId: sizzlebop/gte-base-dmr-Q8_0-GGUF
 author: sizzlebop
@@ -48,6 +48,7 @@ gguf:
   architecture: bert
   context_length: 512
   causal: false
+  pooling_type: 1
   totalFileSize: 117852448
 siblings:
 - rfilename: .gitattributes
@@ -56,10 +57,10 @@ siblings:
 spaces: []
 createdAt: '2025-06-16T10:14:17.000Z'
 usedStorage: 117852448
-downloadsAllTime: 12
+downloadsAllTime: 62
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-09T06:55:53.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

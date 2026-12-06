@@ -23,7 +23,7 @@ tags:
 - base_model:quantized:sergeyzh/rubert-mini-uncased
 - license:mit
 - region:us
-downloads: 47
+downloads: 98
 likes: 0
 modelId: sergeyzh/rubert-mini-uncased-GGUF
 author: sergeyzh
@@ -70,6 +70,7 @@ gguf:
   context_length: 512
   causal: false
   bos_token: '[CLS]'
+  pooling_type: 1
   totalFileSize: 76419808
 siblings:
 - rfilename: .gitattributes
@@ -80,10 +81,10 @@ siblings:
 spaces: []
 createdAt: '2025-03-25T12:56:37.000Z'
 usedStorage: 268336032
-downloadsAllTime: 932
+downloadsAllTime: 1238
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

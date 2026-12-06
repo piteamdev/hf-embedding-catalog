@@ -10,6 +10,7 @@ tags:
 - modernbert
 - feature-extraction
 - ColBERT
+- multi-vector
 - sentence-transformers
 - sentence-similarity
 - generated_from_trainer
@@ -22,14 +23,15 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 30901
-likes: 35
+downloads: 2512
+likes: 38
 modelId: mixedbread-ai/mxbai-edge-colbert-v0-17m
 author: mixedbread-ai
-sha: 21996dcf231e0b406c3342b374155e43d4960341
-lastModified: '2026-04-15T17:11:58.000Z'
+sha: 592c6417c1c6687572043408ed1ae5196bce16b1
+lastModified: '2026-08-19T02:14:01.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: That is a happy person
   sentences:
@@ -992,6 +994,7 @@ cardData:
   - en
   tags:
   - ColBERT
+  - multi-vector
   - PyLate
   - sentence-transformers
   - sentence-similarity
@@ -1982,29 +1985,15 @@ siblings:
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
 spaces:
-- mteb/leaderboard
 - hakari-bench/leaderboard
-- maxpar1/leaderboard
-- kiedistv/leaderboard
-- malyvena/leaderboard
-- HuggingLLM/leaderboard
-- wangsh0111/leaderboard
-- kaotd/leaderboard
-- qiaosong88/leaderboard
-- ArtemBolgov/leaderboard
 createdAt: '2025-10-13T08:54:04.000Z'
 safetensors:
   parameters:
     F32: 16797952
   total: 16797952
 usedStorage: 323802208
-downloadsAllTime: 2111183
-inferenceProviderMapping:
-  hf-inference:
-    status: error
-    providerId: mixedbread-ai/mxbai-edge-colbert-v0-17m
-    task: sentence-similarity
-    isModelAuthor: false
+downloadsAllTime: 2188144
+inferenceProviderMapping: {}
 configJson:
   architectures:
   - ModernBertModel
@@ -2055,4 +2044,4 @@ onnxFiles:
   model_int8.onnx: 17.2
 safetensorsSizeMb: 67.9
 approxSizeMb: 67.2
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

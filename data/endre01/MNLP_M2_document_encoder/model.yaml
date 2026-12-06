@@ -46,7 +46,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 2
+downloads: 25
 likes: 0
 modelId: endre01/MNLP_M2_document_encoder
 author: endre01
@@ -141,8 +141,13 @@ siblings:
 - rfilename: vocab.txt
 spaces: []
 createdAt: '2025-05-27T17:17:42.000Z'
+safetensors:
+  parameters:
+    I64: 512
+    F32: 22713216
+  total: 22713728
 usedStorage: 929553600
-downloadsAllTime: 18
+downloadsAllTime: 387
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: nreimers/MiniLM-L6-H384-uncased
@@ -177,5 +182,5 @@ onnxFiles:
   onnx/model_qint8_avx512_vnni.onnx: 23.0
   onnx/model_quint8_avx2.onnx: 23.0
 safetensorsSizeMb: 90.9
-approxSizeMb: 0.0
-fetchedAt: '2026-06-09T06:55:53.000Z'
+approxSizeMb: 90.9
+fetchedAt: '2026-12-06T11:41:02.000Z'

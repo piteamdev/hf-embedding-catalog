@@ -9,7 +9,7 @@ tags:
 - metaclip_2
 - trimmed
 - sentence-similarity
-- mon
+- mn
 - dataset:lbourdois/fineweb-2-trimming
 - arxiv:2507.22062
 - base_model:facebook/metaclip-2-worldwide-s16-384
@@ -17,14 +17,21 @@ tags:
 - license:cc-by-nc-4.0
 - endpoints_compatible
 - region:us
-downloads: 11
+downloads: 22
 likes: 0
 modelId: alphaedge-ai/metaclip-2-worldwide-s16-384-mon-16384
 author: alphaedge-ai
-sha: b69155d52ccfbdef2167183ed636e7c360d26cdf
-lastModified: '2026-05-20T11:32:59.000Z'
+sha: d0cd65ce9ddbadd5e7dc649e120afe8b0c75407c
+lastModified: '2026-11-18T10:38:56.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
+widgetData:
+- source_sentence: Энэ бол аз жаргалтай хүн юм
+  sentences:
+  - Энэ бол аз жаргалтай нохой юм
+  - Энэ бол маш их аз жаргалтай хүн юм
+  - Өнөөдөр нарлаг өдөр байна
 model-index: null
 config:
   architectures:
@@ -32,15 +39,15 @@ config:
   model_type: metaclip_2
   tokenizer_config:
     bos_token: <s>
-    cls_token: <s>
     eos_token: </s>
-    mask_token: <mask>
-    pad_token: <pad>
-    sep_token: </s>
     unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
+    mask_token: <mask>
 cardData:
   pipeline_tag: sentence-similarity
-  language: mon
+  language: mn
   license: cc-by-nc-4.0
   tags:
   - trimmed
@@ -65,7 +72,7 @@ safetensors:
     F32: 49722240
   total: 49722240
 usedStorage: 198936052
-downloadsAllTime: 13
+downloadsAllTime: 169
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -109,4 +116,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 198.9
 approxSizeMb: 198.9
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

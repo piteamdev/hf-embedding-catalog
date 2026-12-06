@@ -27,12 +27,12 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 239
+downloads: 43
 likes: 1
 modelId: keeeeenw/MicroLlama-text-embedding
 author: keeeeenw
-sha: 98f70f14cdf12d7ea217ed2fd4e808b0195f1e7e
-lastModified: '2024-11-11T02:15:01.000Z'
+sha: bfa97a2b6e127de77a8baf229ad1a148dce82898
+lastModified: '2026-10-06T05:23:11.000Z'
 gated: false
 disabled: false
 widgetData:
@@ -132,23 +132,15 @@ siblings:
 - rfilename: tokenizer.json
 - rfilename: tokenizer.model
 - rfilename: tokenizer_config.json
-spaces:
-- mteb/leaderboard
-- maxpar1/leaderboard
-- kiedistv/leaderboard
-- malyvena/leaderboard
-- HuggingLLM/leaderboard
-- wangsh0111/leaderboard
-- kaotd/leaderboard
-- qiaosong88/leaderboard
-- ArtemBolgov/leaderboard
+- rfilename: train.py
+spaces: []
 createdAt: '2024-11-11T02:14:04.000Z'
 safetensors:
   parameters:
     F32: 271869952
   total: 271869952
 usedStorage: 1087991259
-downloadsAllTime: 4107
+downloadsAllTime: 5354
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: microllama300m-base-all-nli-stsb-quora-nq-3-epoch
@@ -180,4 +172,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1087.5
 approxSizeMb: 1087.5
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

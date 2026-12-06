@@ -25,7 +25,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 2
+downloads: 32
 likes: 0
 modelId: TonyDo/modernbert-embed-base-legal-matryoshka-2-duy
 author: TonyDo
@@ -33,6 +33,7 @@ sha: 07ecdf694153a2859fd4d74a35265a1044269fc0
 lastModified: '2025-09-17T04:44:11.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: "Exemption 2 “are internal training documents containing the procedures and guidelines utilized \nby CIA\
     \ officers in processing FOIA and Privacy Act requests.”  Third Lutz Decl. ¶ 31.  The \nplaintiff concedes that “the withheld\
@@ -850,7 +851,7 @@ safetensors:
     F32: 149014272
   total: 149014272
 usedStorage: 596070136
-downloadsAllTime: 110
+downloadsAllTime: 439
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -898,4 +899,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 596.1
 approxSizeMb: 596.1
-fetchedAt: '2026-06-09T06:55:53.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

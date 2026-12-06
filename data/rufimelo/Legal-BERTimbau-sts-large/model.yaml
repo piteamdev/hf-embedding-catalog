@@ -20,8 +20,8 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 9115
-likes: 2
+downloads: 1504
+likes: 3
 modelId: rufimelo/Legal-BERTimbau-sts-large
 author: rufimelo
 sha: b7b28afd793a51e2bb2a93648d3123d52d58899f
@@ -125,16 +125,22 @@ siblings:
 - rfilename: tokenizer_config.json
 - rfilename: vocab.txt
 spaces:
-- mteb-pt/leaderboard
+- MTEB-BR/leaderboard
 createdAt: '2022-07-25T09:52:35.000Z'
 safetensors:
   parameters:
     I64: 512
     F32: 334396416
   total: 334396928
+inference: warm
 usedStorage: 2675353745
-downloadsAllTime: 22786
-inferenceProviderMapping: {}
+downloadsAllTime: 57456
+inferenceProviderMapping:
+  hf-inference:
+    status: live
+    providerId: rufimelo/Legal-BERTimbau-sts-large
+    task: sentence-similarity
+    isModelAuthor: false
 configJson:
   _name_or_path: Legal_SBERT/
   architectures:
@@ -168,4 +174,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1337.6
 approxSizeMb: 1337.6
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

@@ -20,7 +20,7 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 946
+downloads: 2438
 likes: 17
 modelId: valurank/MiniLM-L6-Keyword-Extraction
 author: valurank
@@ -77,9 +77,15 @@ spaces:
 - raghuram13/keyword_extraction
 - alexandresilva/script-to-storyboard
 createdAt: '2022-05-20T16:37:59.000Z'
+inference: warm
 usedStorage: 181757321
-downloadsAllTime: 207873
-inferenceProviderMapping: {}
+downloadsAllTime: 223531
+inferenceProviderMapping:
+  hf-inference:
+    status: live
+    providerId: valurank/MiniLM-L6-Keyword-Extraction
+    task: sentence-similarity
+    isModelAuthor: false
 configJson:
   _name_or_path: C:\Users\nikhi/.cache\torch\sentence_transformers\sentence-transformers_all-MiniLM-L6-v2\
   architectures:
@@ -107,4 +113,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

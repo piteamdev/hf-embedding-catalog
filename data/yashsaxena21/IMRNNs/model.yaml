@@ -11,14 +11,17 @@ tags:
 - beir
 - pytorch
 - sentence-similarity
-- license:mit
+- dataset:BeIR/scifact
+- base_model:sentence-transformers/all-MiniLM-L6-v2
+- base_model:finetune:sentence-transformers/all-MiniLM-L6-v2
+- license:cc-by-4.0
 - region:us
-downloads: 26
+downloads: 54
 likes: 2
 modelId: yashsaxena21/IMRNNs
 author: yashsaxena21
-sha: 4594bb0e1c5a916e248084f35e876ceab3ac1e00
-lastModified: '2026-03-27T21:35:02.000Z'
+sha: 97511f10f045c5739fce5df9bd9622067ec54b8a
+lastModified: '2026-12-05T01:41:40.000Z'
 gated: false
 disabled: false
 widgetData:
@@ -29,9 +32,9 @@ widgetData:
   - Today is a sunny day
 model-index: null
 config:
-  model_type: imrnns
   architectures:
   - IMRNN
+  model_type: imrnns
 cardData:
   library_name: imrnns
   tags:
@@ -41,23 +44,26 @@ cardData:
   - beir
   - pytorch
   pipeline_tag: sentence-similarity
-  license: mit
+  base_model: sentence-transformers/all-MiniLM-L6-v2
+  datasets:
+  - BeIR/scifact
+  license: cc-by-4.0
 siblings:
 - rfilename: .gitattributes
+- rfilename: ATTRIBUTION.md
+- rfilename: CITATION.cff
+- rfilename: CONTRIBUTING.md
+- rfilename: LICENSE
 - rfilename: README.md
-- rfilename: checkpoints/pretrained/e5/imrnns-e5-fiqa.pt
-- rfilename: checkpoints/pretrained/e5/imrnns-e5-hotpotqa.pt
-- rfilename: checkpoints/pretrained/e5/imrnns-e5-msmarco.pt
-- rfilename: checkpoints/pretrained/e5/imrnns-e5-nq.pt
-- rfilename: checkpoints/pretrained/e5/imrnns-e5-scifact.pt
-- rfilename: checkpoints/pretrained/e5/imrnns-e5-webis-touche2020.pt
-- rfilename: checkpoints/pretrained/minilm/imrnns-minilm-fiqa.pt
-- rfilename: checkpoints/pretrained/minilm/imrnns-minilm-hotpotqa.pt
-- rfilename: checkpoints/pretrained/minilm/imrnns-minilm-msmarco.pt
-- rfilename: checkpoints/pretrained/minilm/imrnns-minilm-nq.pt
-- rfilename: checkpoints/pretrained/minilm/imrnns-minilm-scifact.pt
-- rfilename: checkpoints/pretrained/minilm/imrnns-minilm-trec-covid.pt
-- rfilename: checkpoints/pretrained/minilm/imrnns-minilm-webis-touche2020.pt
+- rfilename: TRAINING_STUDY.md
+- rfilename: assets/brand/README.md
+- rfilename: assets/brand/eacl-2026-logo-card.png
+- rfilename: assets/brand/hugging-face-logo-card.svg
+- rfilename: assets/brand/imrnns-icon-card.png
+- rfilename: assets/brand/kai2-logo-card.jpg
+- rfilename: assets/brand/umbc-logo-card.png
+- rfilename: checkpoints/validated/minilm/imrnns-minilm-scifact.pt
+- rfilename: community/README.md
 - rfilename: config.json
 - rfilename: pyproject.toml
 - rfilename: requirements.txt
@@ -73,35 +79,63 @@ siblings:
 - rfilename: src/imrnns/checkpoints.py
 - rfilename: src/imrnns/cli.py
 - rfilename: src/imrnns/data.py
+- rfilename: src/imrnns/datasets/__init__.py
+- rfilename: src/imrnns/datasets/local.py
 - rfilename: src/imrnns/encoders.py
 - rfilename: src/imrnns/evaluation.py
+- rfilename: src/imrnns/explain.py
 - rfilename: src/imrnns/hub.py
 - rfilename: src/imrnns/model.py
+- rfilename: src/imrnns/sharing.py
 - rfilename: src/imrnns/training.py
 spaces: []
 createdAt: '2026-03-10T20:56:26.000Z'
-usedStorage: 8714652437
-downloadsAllTime: 189
+usedStorage: 8716260660
+downloadsAllTime: 643
 inferenceProviderMapping: {}
 configJson:
   model_type: imrnns
   architectures:
   - IMRNN
   library_name: imrnns
-  paper: https://arxiv.org/abs/2601.20084
+  license: cc-by-4.0
+  paper: https://aclanthology.org/2026.findings-eacl.333/
+  doi: 10.18653/v1/2026.findings-eacl.333
   github_repo: https://github.com/YashSaxena21/IMRNNs
+  checkpoint_format: imrnns-final-v1
+  available_checkpoints:
+  - checkpoints/validated/minilm/imrnns-minilm-scifact.pt
+  community:
+    directory: community
+    submission_command: imrnns upload <checkpoint>
+    requires_review: true
+    minimum_package_version: 0.3.0
+  training_recipe:
+    objective: improvement-margin
+    improvement_margin: 0.05
+    hard_negative_method: dense
+    hard_negatives: 63
+    hard_negative_pool: 100
+    projector_initialization: identity
+    hidden_dim: 128
+    dropout: 0.0
+    optimizer: adam
+    learning_rate: 0.0001
+    weight_decay: 1.0e-05
+    batch_size: 32
+    epochs: 30
+    patience: 7
+    seed: 42
   metrics:
   - MRR@10
   - Recall@10
   - NDCG@10
-  supported_encoders:
-    minilm:
-      base_model: sentence-transformers/all-MiniLM-L6-v2
-      embedding_dim: 384
-    e5:
-      base_model: intfloat/e5-large-v2
-      embedding_dim: 1024
+  encoder:
+    alias: minilm
+    base_model: sentence-transformers/all-MiniLM-L6-v2
+    embedding_dim: 384
+    revision: c9745ed1d9f207416be6d2e6f8de32d1f16199bf
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

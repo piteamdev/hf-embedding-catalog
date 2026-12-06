@@ -18,12 +18,12 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 8
+downloads: 196
 likes: 0
 modelId: anonymous-ed-benchmark/SKILLRET-Embedding-0.6B
 author: anonymous-ed-benchmark
-sha: a57ae5c48458260c15b04b900344ec9805fedb87
-lastModified: '2026-05-04T00:56:07.000Z'
+sha: 408aa6e2c1db2f89c791000000c70843154ed48b
+lastModified: '2026-09-25T15:16:11.000Z'
 gated: false
 disabled: false
 widgetData:
@@ -44,20 +44,16 @@ model-index:
       split: test
     metrics:
     - type: ndcg_at_5
-      value: 0.753
+      value: 0.7902
       name: NDCG@5
       verified: false
     - type: ndcg_at_10
-      value: 0.777
+      value: 0.8112
       name: NDCG@10
       verified: false
     - type: recall_at_10
-      value: 0.852
+      value: 0.8774
       name: Recall@10
-      verified: false
-    - type: mrr_at_10
-      value: 0.827
-      name: MRR@10
       verified: false
 config:
   architectures:
@@ -129,20 +125,16 @@ cardData:
         split: test
       metrics:
       - type: ndcg_at_5
-        value: 0.753
+        value: 0.7902
         name: NDCG@5
         verified: false
       - type: ndcg_at_10
-        value: 0.777
+        value: 0.8112
         name: NDCG@10
         verified: false
       - type: recall_at_10
-        value: 0.852
+        value: 0.8774
         name: Recall@10
-        verified: false
-      - type: mrr_at_10
-        value: 0.827
-        name: MRR@10
         verified: false
 siblings:
 - rfilename: .gitattributes
@@ -163,7 +155,7 @@ safetensors:
     BF16: 595776512
   total: 595776512
 usedStorage: 1203010384
-downloadsAllTime: 28
+downloadsAllTime: 679
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -227,4 +219,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1191.6
 approxSizeMb: 1191.6
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

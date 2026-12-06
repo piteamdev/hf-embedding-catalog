@@ -22,7 +22,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 33
+downloads: 23
 likes: 0
 modelId: mchambrec/embedding-model
 author: mchambrec
@@ -30,6 +30,7 @@ sha: cdda993e24750b814f382bfea62572b2dbb4cb7c
 lastModified: '2025-07-24T14:25:02.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: That is a happy person
   sentences:
@@ -7259,8 +7260,12 @@ siblings:
 - rfilename: vocab.txt
 spaces: []
 createdAt: '2025-07-24T14:24:30.000Z'
+safetensors:
+  parameters:
+    F32: 136731648
+  total: 136731648
 usedStorage: 2076925633
-downloadsAllTime: 246
+downloadsAllTime: 522
 inferenceProviderMapping: {}
 configJson:
   activation_function: swiglu
@@ -7326,5 +7331,5 @@ onnxFiles:
   onnx/model_quantized.onnx: 137.3
   onnx/model_uint8.onnx: 137.3
 safetensorsSizeMb: 546.9
-approxSizeMb: 0.0
-fetchedAt: '2026-06-08T16:42:43.000Z'
+approxSizeMb: 546.9
+fetchedAt: '2026-12-06T11:41:02.000Z'

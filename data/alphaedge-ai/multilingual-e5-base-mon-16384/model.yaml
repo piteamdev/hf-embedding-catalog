@@ -9,7 +9,7 @@ tags:
 - xlm-roberta
 - trimmed
 - sentence-similarity
-- mon
+- mn
 - dataset:lbourdois/fineweb-2-trimming
 - arxiv:2402.05672
 - base_model:intfloat/multilingual-e5-base
@@ -18,15 +18,21 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 11
+downloads: 22
 likes: 0
 modelId: alphaedge-ai/multilingual-e5-base-mon-16384
 author: alphaedge-ai
-sha: 95e74f9c964fcc211f01321e063ac5ded9974494
-lastModified: '2026-05-20T12:34:43.000Z'
+sha: d1c337c5b48b84339043ddc77c323854ff23e445
+lastModified: '2026-11-18T09:46:40.000Z'
 gated: false
 disabled: false
 mask_token: <mask>
+widgetData:
+- source_sentence: Энэ бол аз жаргалтай хүн юм
+  sentences:
+  - Энэ бол аз жаргалтай нохой юм
+  - Энэ бол маш их аз жаргалтай хүн юм
+  - Өнөөдөр нарлаг өдөр байна
 model-index: null
 config:
   architectures:
@@ -34,15 +40,15 @@ config:
   model_type: xlm-roberta
   tokenizer_config:
     bos_token: <s>
-    cls_token: <s>
     eos_token: </s>
-    mask_token: <mask>
-    pad_token: <pad>
-    sep_token: </s>
     unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
+    mask_token: <mask>
 cardData:
   pipeline_tag: sentence-similarity
-  language: mon
+  language: mn
   license: mit
   tags:
   - trimmed
@@ -69,7 +75,7 @@ safetensors:
     F32: 98625024
   total: 98625024
 usedStorage: 394522408
-downloadsAllTime: 16
+downloadsAllTime: 340
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -99,4 +105,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 394.5
 approxSizeMb: 394.5
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

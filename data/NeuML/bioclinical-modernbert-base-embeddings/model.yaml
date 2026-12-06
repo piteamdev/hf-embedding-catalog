@@ -17,7 +17,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 5734
+downloads: 763
 likes: 11
 modelId: NeuML/bioclinical-modernbert-base-embeddings
 author: NeuML
@@ -25,6 +25,7 @@ sha: 048ad4491de0fb4e2695bfe4705da67caf4804b8
 lastModified: '2025-08-06T15:50:23.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: That is a happy person
   sentences:
@@ -75,15 +76,9 @@ safetensors:
   parameters:
     F32: 149014272
   total: 149014272
-inference: warm
 usedStorage: 596070136
-downloadsAllTime: 132100
-inferenceProviderMapping:
-  hf-inference:
-    status: live
-    providerId: NeuML/bioclinical-modernbert-base-embeddings
-    task: sentence-similarity
-    isModelAuthor: false
+downloadsAllTime: 162601
+inferenceProviderMapping: {}
 configJson:
   architectures:
   - ModernBertModel
@@ -130,4 +125,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 596.1
 approxSizeMb: 596.1
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

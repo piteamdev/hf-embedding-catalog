@@ -15,7 +15,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 32
+downloads: 218
 likes: 6
 modelId: nomic-ai/nomic-embed-text-v2-moe-unsupervised
 author: nomic-ai
@@ -23,6 +23,7 @@ sha: aab39cbe5e7fdfd2b95f36430796b4b9ecac6f09
 lastModified: '2025-02-12T17:39:16.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 widgetData:
 - source_sentence: That is a happy person
   sentences:
@@ -42,6 +43,7 @@ config:
     AutoModelForSequenceClassification: nomic-ai/nomic-bert-2048--modeling_hf_nomic_bert.NomicBertForSequenceClassification
     AutoModelForTokenClassification: nomic-ai/nomic-bert-2048--modeling_hf_nomic_bert.NomicBertForTokenClassification
   model_type: nomic_bert
+  num_experts: 8
   tokenizer_config:
     bos_token: <s>
     cls_token: <s>
@@ -80,7 +82,7 @@ safetensors:
     F32: 475292928
   total: 475292928
 usedStorage: 5725714345
-downloadsAllTime: 2321
+downloadsAllTime: 3175
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: nomic-ai/nomic-xlm-2048
@@ -156,4 +158,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1901.2
 approxSizeMb: 1901.2
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

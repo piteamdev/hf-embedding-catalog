@@ -24,7 +24,7 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 311
+downloads: 5446
 likes: 6
 modelId: sergeyzh/rubert-mini-sts
 author: sergeyzh
@@ -90,9 +90,15 @@ safetensors:
   parameters:
     F32: 32445238
   total: 32445238
+inference: warm
 usedStorage: 129795584
-downloadsAllTime: 32441
-inferenceProviderMapping: {}
+downloadsAllTime: 55129
+inferenceProviderMapping:
+  hf-inference:
+    status: live
+    providerId: sergeyzh/rubert-mini-sts
+    task: sentence-similarity
+    isModelAuthor: false
 configJson:
   _name_or_path: sergeyzh/rubert-mini-sts
   architectures:
@@ -121,4 +127,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 129.8
 approxSizeMb: 129.8
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

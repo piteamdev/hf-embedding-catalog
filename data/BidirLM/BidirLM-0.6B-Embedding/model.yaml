@@ -108,14 +108,15 @@ tags:
 - license:apache-2.0
 - endpoints_compatible
 - region:us
-downloads: 231
-likes: 3
+downloads: 257
+likes: 4
 modelId: BidirLM/BidirLM-0.6B-Embedding
 author: BidirLM
 sha: f6279763d6bd59ff963897965f29fed0b447ed3c
 lastModified: '2026-06-08T09:41:42.000Z'
 gated: false
 disabled: false
+mask_token: <|mask|>
 model-index: null
 config:
   architectures:
@@ -258,21 +259,23 @@ siblings:
 - rfilename: vocab.json
 spaces:
 - mteb/leaderboard
+- MTEB-BR/leaderboard
+- hakari-bench/leaderboard
 - maxpar1/leaderboard
 - kiedistv/leaderboard
+- qiaosong88/leaderboard
+- ArtemBolgov/leaderboard
 - malyvena/leaderboard
 - HuggingLLM/leaderboard
 - wangsh0111/leaderboard
 - kaotd/leaderboard
-- qiaosong88/leaderboard
-- ArtemBolgov/leaderboard
 createdAt: '2026-04-07T17:54:05.000Z'
 safetensors:
   parameters:
     BF16: 596049920
   total: 596049920
 usedStorage: 1204293714
-downloadsAllTime: 936
+downloadsAllTime: 2994
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -311,4 +314,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1192.1
 approxSizeMb: 1192.1
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

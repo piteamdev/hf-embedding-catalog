@@ -14,20 +14,22 @@ tags:
 - generated_from_trainer
 - dataset_size:640000
 - loss:Distillation
+- multi-vector
 - en
 - dataset:lightonai/ms-marco-en-bge-gemma
 - model-index
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 303
+downloads: 31
 likes: 1
 modelId: robro612/ModernBERT-XTR
 author: robro612
-sha: b3a57ee13118a7efe1a527a63abdc9d69d38d71b
-lastModified: '2026-05-05T11:27:36.000Z'
+sha: 8c06fce0b8d2387be98183582eb9600af7bd1b8a
+lastModified: '2026-08-21T13:14:55.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: That is a happy person
   sentences:
@@ -997,6 +999,7 @@ cardData:
   - generated_from_trainer
   - dataset_size:640000
   - loss:Distillation
+  - multi-vector
   datasets:
   - lightonai/ms-marco-en-bge-gemma
   pipeline_tag: sentence-similarity
@@ -1978,7 +1981,7 @@ safetensors:
     F32: 149014272
   total: 149014272
 usedStorage: 596463440
-downloadsAllTime: 480
+downloadsAllTime: 1045
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -2026,4 +2029,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 596.5
 approxSizeMb: 596.1
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

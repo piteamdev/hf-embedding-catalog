@@ -23,7 +23,7 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 2551
+downloads: 51
 likes: 14
 modelId: tomaarsen/ModernBERT-base-gooaq
 author: tomaarsen
@@ -31,6 +31,7 @@ sha: 1440571273b7d86c97617aa98a4dc77c2a81dc37
 lastModified: '2024-12-19T21:11:37.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: how much is a car title transfer in minnesota?
   sentences:
@@ -595,15 +596,9 @@ safetensors:
   parameters:
     F32: 149014272
   total: 149014272
-inference: warm
 usedStorage: 2373232220
-downloadsAllTime: 53346
-inferenceProviderMapping:
-  hf-inference:
-    status: live
-    providerId: tomaarsen/ModernBERT-base-gooaq
-    task: sentence-similarity
-    isModelAuthor: false
+downloadsAllTime: 53846
+inferenceProviderMapping: {}
 configJson:
   _name_or_path: answerdotai/ModernBERT-base
   architectures:
@@ -652,4 +647,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 596.1
 approxSizeMb: 596.1
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

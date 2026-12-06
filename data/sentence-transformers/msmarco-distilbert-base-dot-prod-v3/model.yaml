@@ -18,8 +18,8 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 829
-likes: 3
+downloads: 1077
+likes: 4
 modelId: sentence-transformers/msmarco-distilbert-base-dot-prod-v3
 author: sentence-transformers
 sha: 76ce77c5ed084214fd7319d3c92d75500c7c5220
@@ -89,9 +89,15 @@ safetensors:
   parameters:
     F32: 66362880
   total: 66362880
+inference: warm
 usedStorage: 2727934250
-downloadsAllTime: 943415
-inferenceProviderMapping: {}
+downloadsAllTime: 965614
+inferenceProviderMapping:
+  hf-inference:
+    status: live
+    providerId: sentence-transformers/msmarco-distilbert-base-dot-prod-v3
+    task: sentence-similarity
+    isModelAuthor: false
 configJson:
   _name_or_path: old_models/msmarco-distilbert-base-dot-prod-v3/0_Transformer
   activation: gelu
@@ -125,4 +131,4 @@ onnxFiles:
   onnx/model_quint8_avx2.onnx: 67.0
 safetensorsSizeMb: 267.8
 approxSizeMb: 265.5
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

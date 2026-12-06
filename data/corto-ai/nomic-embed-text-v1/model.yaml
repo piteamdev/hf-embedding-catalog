@@ -22,7 +22,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 4811
+downloads: 4233
 likes: 3
 modelId: corto-ai/nomic-embed-text-v1
 author: corto-ai
@@ -30,6 +30,7 @@ sha: 1f4856f990823bcc5e3e607910b0deb73e4b6a21
 lastModified: '2024-05-06T05:18:56.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: That is a happy person
   sentences:
@@ -7258,9 +7259,8 @@ spaces:
 - mteb/leaderboard_legacy
 - SmileXing/leaderboard
 - sq66/leaderboard_legacy
-- q275343119/leaderboard
-- Chengyanci/11
 - yanciyuyu/1
+- Chengyanci/11
 - n8n-1/8
 - reader-1/1
 - lake-synctv/leaderboard
@@ -7272,7 +7272,7 @@ safetensors:
     F32: 136731648
   total: 136731648
 usedStorage: 1779808443
-downloadsAllTime: 312624
+downloadsAllTime: 464249
 inferenceProviderMapping: {}
 configJson:
   activation_function: swiglu
@@ -7332,4 +7332,4 @@ onnxFiles:
   onnx/model_quantized.onnx: 138.4
 safetensorsSizeMb: 546.9
 approxSizeMb: 546.9
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

@@ -24,7 +24,7 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 779
+downloads: 515
 likes: 5
 modelId: exp-models/dragonkue-KoEn-E5-Tiny
 author: exp-models
@@ -32,7 +32,7 @@ sha: 292c09c78c71a3f00ed56ee0d1ed9f0d39182fc9
 lastModified: '2025-05-13T23:56:50.000Z'
 gated: false
 disabled: false
-mask_token: '[MASK]'
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -68,6 +68,7 @@ gguf:
   causal: false
   bos_token: ▁<s>
   eos_token: ▁</s>
+  pooling_type: 1
   totalFileSize: 75926912
 siblings:
 - rfilename: .gitattributes
@@ -95,14 +96,15 @@ siblings:
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
 - rfilename: vocab_list.json
-spaces: []
+spaces:
+- mteb/leaderboard
 createdAt: '2025-05-13T09:43:32.000Z'
 safetensors:
   parameters:
     F32: 37517184
   total: 37517184
 usedStorage: 1302524476
-downloadsAllTime: 5665
+downloadsAllTime: 8564
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -133,4 +135,4 @@ onnxFiles:
   onnx/model_qint8_arm64.onnx: 38.3
 safetensorsSizeMb: 150.1
 approxSizeMb: 150.1
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

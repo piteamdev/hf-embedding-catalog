@@ -31,8 +31,8 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 58
-likes: 1
+downloads: 113
+likes: 3
 modelId: serhiiseletskyi/intelli-embed-v3
 author: serhiiseletskyi
 sha: 15a4bda21986641cc1de30002e7920b222ff5736
@@ -92,6 +92,7 @@ gguf:
   causal: false
   bos_token: <s>
   eos_token: </s>
+  pooling_type: 2
   totalFileSize: 1157672384
 siblings:
 - rfilename: .gitattributes
@@ -118,7 +119,7 @@ safetensors:
     F32: 567754752
   total: 567754752
 usedStorage: 6916173847
-downloadsAllTime: 198
+downloadsAllTime: 875
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -152,4 +153,4 @@ onnxFiles:
   onnx/model_quantized.onnx: 568.5
 safetensorsSizeMb: 2271.1
 approxSizeMb: 2271.0
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

@@ -17,14 +17,15 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:eu
-downloads: 1114
-likes: 8
+downloads: 628
+likes: 9
 modelId: lightonai/LateOn-unsupervised
 author: lightonai
 sha: 1047071849a708b9b3ee4dccdc60186c185224a7
 lastModified: '2026-05-21T09:29:16.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: That is a happy person
   sentences:
@@ -71,28 +72,15 @@ siblings:
 - rfilename: special_tokens_map.json
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
-spaces:
-- mteb/leaderboard
-- kiedistv/leaderboard
-- malyvena/leaderboard
-- HuggingLLM/leaderboard
-- wangsh0111/leaderboard
-- kaotd/leaderboard
-- qiaosong88/leaderboard
-- ArtemBolgov/leaderboard
+spaces: []
 createdAt: '2026-03-13T15:37:20.000Z'
 safetensors:
   parameters:
     F32: 149015808
   total: 149015808
 usedStorage: 615344304
-downloadsAllTime: 2208
-inferenceProviderMapping:
-  hf-inference:
-    status: error
-    providerId: lightonai/LateOn-unsupervised
-    task: sentence-similarity
-    isModelAuthor: false
+downloadsAllTime: 8261
+inferenceProviderMapping: {}
 configJson:
   architectures:
   - ModernBertModel
@@ -139,4 +127,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 615.3
 approxSizeMb: 596.1
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

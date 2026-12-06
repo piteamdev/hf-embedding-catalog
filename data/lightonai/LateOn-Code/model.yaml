@@ -9,6 +9,7 @@ tags:
 - safetensors
 - modernbert
 - ColBERT
+- multi-vector
 - sentence-transformers
 - sentence-similarity
 - feature-extraction
@@ -29,14 +30,15 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:eu
-downloads: 1383
-likes: 29
+downloads: 712
+likes: 38
 modelId: lightonai/LateOn-Code
 author: lightonai
-sha: 734b659a57935ef50562d79581c3ff1f8d825c93
-lastModified: '2026-02-12T13:39:30.000Z'
+sha: ace431824f35db231178fc602e33296784762a2e
+lastModified: '2026-08-17T11:45:20.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: That is a happy person
   sentences:
@@ -528,6 +530,7 @@ config:
 cardData:
   tags:
   - ColBERT
+  - multi-vector
   - PyLate
   - sentence-transformers
   - sentence-similarity
@@ -1051,29 +1054,15 @@ siblings:
 - rfilename: special_tokens_map.json
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
-spaces:
-- mteb/leaderboard
-- maxpar1/leaderboard
-- kiedistv/leaderboard
-- malyvena/leaderboard
-- HuggingLLM/leaderboard
-- wangsh0111/leaderboard
-- kaotd/leaderboard
-- qiaosong88/leaderboard
-- ArtemBolgov/leaderboard
+spaces: []
 createdAt: '2026-02-11T10:30:22.000Z'
 safetensors:
   parameters:
     F32: 149015808
   total: 149015808
 usedStorage: 1343403730
-downloadsAllTime: 2852
-inferenceProviderMapping:
-  hf-inference:
-    status: error
-    providerId: lightonai/LateOn-Code
-    task: sentence-similarity
-    isModelAuthor: false
+downloadsAllTime: 8541
+inferenceProviderMapping: {}
 configJson:
   architectures:
   - ModernBertModel
@@ -1122,4 +1111,4 @@ onnxFiles:
   model_int8.onnx: 150.0
 safetensorsSizeMb: 596.5
 approxSizeMb: 596.1
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

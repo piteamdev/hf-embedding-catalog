@@ -18,14 +18,15 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 38805
-likes: 56
+downloads: 267
+likes: 58
 modelId: shibing624/text2vec-base-chinese-sentence
 author: shibing624
 sha: 01d763c526daa5fc95b2b590c201a4b22c57f9dd
 lastModified: '2024-10-28T09:50:50.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: 那是 個快樂的人
   sentences:
@@ -80,24 +81,18 @@ siblings:
 spaces:
 - Zulelee/langchain-chatchat
 - Beuys/chatbot
+- gofeco/support
 - allinaigc/llm_knowledge_base
 - allinaigc/llm_text_generation
-- gofeco/support
 createdAt: '2023-06-16T03:37:02.000Z'
 safetensors:
   parameters:
     I64: 2048
     F32: 117944832
   total: 117946880
-inference: warm
 usedStorage: 1415544594
-downloadsAllTime: 154359
-inferenceProviderMapping:
-  hf-inference:
-    status: live
-    providerId: shibing624/text2vec-base-chinese-sentence
-    task: sentence-similarity
-    isModelAuthor: false
+downloadsAllTime: 167680
+inferenceProviderMapping: {}
 configJson:
   _name_or_path: nghuyong/ernie-3.0-base-zh
   architectures:
@@ -126,4 +121,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 471.8
 approxSizeMb: 471.8
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

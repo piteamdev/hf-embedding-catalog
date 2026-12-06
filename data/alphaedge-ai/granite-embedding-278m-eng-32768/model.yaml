@@ -9,7 +9,7 @@ tags:
 - xlm-roberta
 - trimmed
 - sentence-similarity
-- eng
+- en
 - dataset:lbourdois/fineweb-2-trimming
 - arxiv:2502.20204
 - base_model:ibm-granite/granite-embedding-278m-multilingual
@@ -18,15 +18,21 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 7
+downloads: 24
 likes: 0
 modelId: alphaedge-ai/granite-embedding-278m-eng-32768
 author: alphaedge-ai
-sha: 4b714e9781b50899d69d2ed5fa21bc9b7ab006d5
-lastModified: '2026-05-20T10:23:08.000Z'
+sha: 39c6481f9bdb5cd4096bfd6862b2e907ad806f58
+lastModified: '2026-11-18T10:21:13.000Z'
 gated: false
 disabled: false
 mask_token: <mask>
+widgetData:
+- source_sentence: That is a happy person
+  sentences:
+  - That is a happy dog
+  - That is a very happy person
+  - Today is a sunny day
 model-index: null
 config:
   architectures:
@@ -34,15 +40,15 @@ config:
   model_type: xlm-roberta
   tokenizer_config:
     bos_token: <s>
-    cls_token: <s>
     eos_token: </s>
-    mask_token: <mask>
-    pad_token: <pad>
-    sep_token: </s>
     unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
+    mask_token: <mask>
 cardData:
   pipeline_tag: sentence-similarity
-  language: eng
+  language: en
   license: apache-2.0
   tags:
   - trimmed
@@ -69,8 +75,6 @@ safetensors:
     F32: 111207936
   total: 111207936
 usedStorage: 444854096
-downloadsAllTime: 9
-inferenceProviderMapping: {}
 configJson:
   add_cross_attention: false
   architectures:
@@ -101,4 +105,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 444.9
 approxSizeMb: 444.8
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

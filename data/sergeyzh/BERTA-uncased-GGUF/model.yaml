@@ -23,7 +23,7 @@ tags:
 - base_model:quantized:sergeyzh/BERTA-uncased
 - license:mit
 - region:us
-downloads: 75
+downloads: 157
 likes: 1
 modelId: sergeyzh/BERTA-uncased-GGUF
 author: sergeyzh
@@ -70,6 +70,7 @@ gguf:
   context_length: 512
   causal: false
   bos_token: '[CLS]'
+  pooling_type: 1
   totalFileSize: 257776864
 siblings:
 - rfilename: .gitattributes
@@ -83,10 +84,10 @@ siblings:
 spaces: []
 createdAt: '2025-03-28T12:52:25.000Z'
 usedStorage: 1183384576
-downloadsAllTime: 1129
+downloadsAllTime: 1822
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

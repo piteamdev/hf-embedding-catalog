@@ -26,7 +26,7 @@ tags:
 - base_model:finetune:Qwen/Qwen2.5-VL-7B-Instruct
 - license:apache-2.0
 - region:us
-downloads: 44
+downloads: 191
 likes: 19
 modelId: Alibaba-NLP/GVE-7B
 author: Alibaba-NLP
@@ -137,14 +137,15 @@ siblings:
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
 - rfilename: vocab.json
-spaces: []
+spaces:
+- mteb/leaderboard
 createdAt: '2025-10-31T09:13:54.000Z'
 safetensors:
   parameters:
     BF16: 8292166656
   total: 8292166656
 usedStorage: 16596464148
-downloadsAllTime: 9023
+downloadsAllTime: 9847
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -210,4 +211,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 16584.4
 approxSizeMb: 16584.3
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

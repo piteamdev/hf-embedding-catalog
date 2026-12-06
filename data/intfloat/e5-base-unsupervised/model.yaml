@@ -19,8 +19,8 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 729
-likes: 2
+downloads: 2700
+likes: 3
 modelId: intfloat/e5-base-unsupervised
 author: intfloat
 sha: 6003a5b7ce770b0549203e41115b9fc683f16dad
@@ -73,9 +73,15 @@ safetensors:
     I64: 512
     F32: 109482240
   total: 109482752
+inference: warm
 usedStorage: 875963049
-downloadsAllTime: 87512
-inferenceProviderMapping: {}
+downloadsAllTime: 161011
+inferenceProviderMapping:
+  hf-inference:
+    status: live
+    providerId: intfloat/e5-base-unsupervised
+    task: sentence-similarity
+    isModelAuthor: false
 configJson:
   _name_or_path: ../pretrain-retrievers/amlt/1031_add_qd_prompt/pt_biencoder
   architectures:
@@ -103,4 +109,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 438.0
 approxSizeMb: 437.9
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

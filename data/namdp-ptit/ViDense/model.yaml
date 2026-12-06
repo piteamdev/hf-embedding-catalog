@@ -5,7 +5,7 @@ pipeline_tag: sentence-similarity
 library_name: transformers
 tags:
 - transformers
-- safetensors
+- pytorch
 - xlm-roberta
 - embedding
 - sentence-similarity
@@ -18,12 +18,12 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 14597
+downloads: 789
 likes: 5
 modelId: namdp-ptit/ViDense
 author: namdp-ptit
-sha: 1f5e5098b298e8a8eb17082dde5686142d425d72
-lastModified: '2025-08-24T02:39:27.000Z'
+sha: e98ede2e21974acb478885760830cf8a9788e09b
+lastModified: '2026-09-24T03:20:23.000Z'
 gated: false
 disabled: false
 mask_token: <mask>
@@ -41,12 +41,12 @@ config:
   model_type: xlm-roberta
   tokenizer_config:
     bos_token: <s>
-    cls_token: <s>
     eos_token: </s>
-    mask_token: <mask>
-    pad_token: <pad>
-    sep_token: </s>
     unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
+    mask_token: <mask>
 cardData:
   language:
   - vi
@@ -70,28 +70,29 @@ transformersInfo:
   processor: AutoTokenizer
 siblings:
 - rfilename: .gitattributes
+- rfilename: 1_Pooling/config.json
 - rfilename: README.md
+- rfilename: colbert_linear.pt
 - rfilename: config.json
-- rfilename: model.safetensors
+- rfilename: modules.json
+- rfilename: pytorch_model.bin
+- rfilename: sentence_bert_config.json
 - rfilename: sentencepiece.bpe.model
+- rfilename: sparse_linear.pt
 - rfilename: special_tokens_map.json
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
-- rfilename: training_args.bin
 spaces:
 - hoangchihien3011/Demo-RAG
 createdAt: '2025-06-18T04:03:14.000Z'
-safetensors:
-  parameters:
-    F32: 566705152
-  total: 566705152
-usedStorage: 2289022170
-downloadsAllTime: 195318
+usedStorage: 6833336646
+downloadsAllTime: 249606
 inferenceProviderMapping: {}
 configJson:
   architectures:
   - ViDense
   attention_probs_dropout_prob: 0.1
+  add_pooling_layer: false
   bos_token_id: 0
   classifier_dropout: null
   eos_token_id: 2
@@ -114,6 +115,6 @@ configJson:
   use_cache: true
   vocab_size: 250002
 onnxFiles: {}
-safetensorsSizeMb: 2266.9
-approxSizeMb: 2266.8
-fetchedAt: '2026-06-08T13:32:59.000Z'
+safetensorsSizeMb: 0.0
+approxSizeMb: 0.0
+fetchedAt: '2026-12-06T11:41:02.000Z'

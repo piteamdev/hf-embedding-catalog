@@ -20,15 +20,15 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 2915
-likes: 13
+downloads: 13926
+likes: 14
 modelId: ipipan/silver-retriever-base-v1
 author: ipipan
 sha: 1f23165c964452c7cd3a926c01a0fbbe242f8abb
 lastModified: '2024-05-24T15:34:43.000Z'
 gated: false
 disabled: false
-mask_token: '[MASK]'
+mask_token: <mask>
 widgetData:
 - source_sentence: 'Pytanie: W jakim mieście urodził się Zbigniew Herbert?'
   sentences:
@@ -92,18 +92,7 @@ siblings:
 - rfilename: tokenizer_config.json
 - rfilename: vocab.json
 spaces:
-- mteb/leaderboard_legacy
-- SmileXing/leaderboard
 - abidlabs/mteb-leaderboard
-- sq66/leaderboard_legacy
-- q275343119/leaderboard
-- Chengyanci/11
-- yanciyuyu/1
-- n8n-1/8
-- reader-1/1
-- lake-synctv/leaderboard
-- shiwan7788/leaderboard-uni
-- hhyz/Leaderboard
 createdAt: '2023-08-16T13:37:36.000Z'
 safetensors:
   parameters:
@@ -112,7 +101,7 @@ safetensors:
   total: 124443394
 inference: warm
 usedStorage: 1493480746
-downloadsAllTime: 88202
+downloadsAllTime: 165129
 inferenceProviderMapping:
   hf-inference:
     status: live
@@ -150,4 +139,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 497.8
 approxSizeMb: 497.8
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

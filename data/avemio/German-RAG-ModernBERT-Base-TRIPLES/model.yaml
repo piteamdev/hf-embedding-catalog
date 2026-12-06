@@ -26,7 +26,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 22
+downloads: 45
 likes: 3
 modelId: avemio/German-RAG-ModernBERT-Base-TRIPLES
 author: avemio
@@ -34,6 +34,7 @@ sha: 4269e9c89731f00e0b336d49d34a89b05e93af7b
 lastModified: '2025-02-07T10:54:05.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: Die Einwohner Haarens protestierten, da der Name ihrer Gemeinde bei der Eröffnung der Strecke von den Wegweisern
     entfernt und durch "Wünnenberg" ersetzt wurde.
@@ -428,7 +429,7 @@ safetensors:
     F32: 149014272
   total: 149014272
 usedStorage: 596070136
-downloadsAllTime: 1114
+downloadsAllTime: 1625
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: /content/ModernBERT-base-financial-matryoshka/checkpoint-2068
@@ -478,4 +479,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 596.1
 approxSizeMb: 596.1
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

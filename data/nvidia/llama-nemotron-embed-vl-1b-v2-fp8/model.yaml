@@ -28,12 +28,12 @@ tags:
 - endpoints_compatible
 - modelopt
 - region:us
-downloads: 91
-likes: 7
+downloads: 359
+likes: 15
 modelId: nvidia/llama-nemotron-embed-vl-1b-v2-fp8
 author: nvidia
-sha: adee286f4a1bf7b56dd40f46d1aefed0b70b6012
-lastModified: '2026-06-01T23:51:45.000Z'
+sha: b4751b329b7d797cb6abfe018e8bedf1051a80aa
+lastModified: '2026-06-11T07:48:28.000Z'
 gated: false
 disabled: false
 model-index: null
@@ -45,6 +45,16 @@ config:
     AutoModel: modeling_llama_nemotron_vl.LlamaNemotronVLModel
   model_type: llama_nemotron_vl
   quantization_config:
+    config_groups:
+      group_0:
+        weights:
+          num_bits: 8
+        targets:
+        - Linear
+    ignore:
+    - mlp1*
+    - vision_model*
+    - language_model.lm_head*
     quant_method: modelopt
   tokenizer_config:
     bos_token: <|begin_of_text|>
@@ -133,7 +143,7 @@ safetensors:
     F8_E4M3: 973078528
   total: 1678252480
 usedStorage: 2400743747
-downloadsAllTime: 91
+downloadsAllTime: 7886
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -242,6 +252,7 @@ configJson:
     ignore:
     - mlp1*
     - vision_model*
+    - language_model.lm_head*
     quant_algo: FP8
     producer:
       name: modelopt
@@ -250,4 +261,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 2383.5
 approxSizeMb: 5302.7
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

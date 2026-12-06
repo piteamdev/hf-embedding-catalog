@@ -16,8 +16,8 @@ tags:
 - license:apache-2.0
 - endpoints_compatible
 - region:us
-downloads: 6931
-likes: 4
+downloads: 4139
+likes: 7
 modelId: AITeamVN/Vietnamese_Reranker
 author: AITeamVN
 sha: f536976248403314225d7fdfdbc87f0e9516a54e
@@ -61,14 +61,22 @@ spaces:
 - caubetotbunggg/reranker
 - mentorme666/mentorme
 - jakenb/mentorme858
+- quockhanh41/vietnamese-legal-bot
+- TPPKN2000/legalRAG
 createdAt: '2025-04-30T07:03:36.000Z'
 safetensors:
   parameters:
     F32: 567755777
   total: 567755777
+inference: warm
 usedStorage: 2276140903
-downloadsAllTime: 140822
-inferenceProviderMapping: {}
+downloadsAllTime: 265428
+inferenceProviderMapping:
+  hf-inference:
+    status: live
+    providerId: AITeamVN/Vietnamese_Reranker
+    task: sentence-similarity
+    isModelAuthor: false
 configJson:
   architectures:
   - XLMRobertaForSequenceClassification
@@ -101,4 +109,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 2271.1
 approxSizeMb: 2271.0
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

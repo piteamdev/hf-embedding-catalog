@@ -22,14 +22,15 @@ tags:
 - license:cc-by-4.0
 - endpoints_compatible
 - region:us
-downloads: 4103
-likes: 2
+downloads: 2424
+likes: 4
 modelId: dicta-il/neodictabert-bilingual-embed
 author: dicta-il
 sha: 1da86250a8021a7f7c3e427defbd9604fdb16c25
 lastModified: '2026-02-02T23:27:32.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -80,14 +81,16 @@ siblings:
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
 - rfilename: vocab.txt
-spaces: []
+spaces:
+- shmulc/hebrew-codenames-copilot
+- danielrosehill/Hebrew-AI-Models
 createdAt: '2026-02-02T23:27:25.000Z'
 safetensors:
   parameters:
     BF16: 362588928
   total: 362588928
 usedStorage: 725196632
-downloadsAllTime: 9491
+downloadsAllTime: 29258
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -135,4 +138,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 725.2
 approxSizeMb: 725.2
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

@@ -8,6 +8,7 @@ tags:
 - safetensors
 - modernbert
 - ColBERT
+- multi-vector
 - sentence-transformers
 - sentence-similarity
 - embeddings
@@ -26,14 +27,15 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:eu
-downloads: 197
-likes: 2
+downloads: 163
+likes: 4
 modelId: lightonai/ColBERT-Zero-unsupervised
 author: lightonai
-sha: d5f1d1e4d7ddb9aa22ce0d8f57f0cd361f39ac77
-lastModified: '2026-02-23T11:38:31.000Z'
+sha: c00e7c8657de78ab6bc07fb23e8771296cb484c3
+lastModified: '2026-08-31T08:15:17.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: That is a happy person
   sentences:
@@ -995,6 +997,7 @@ cardData:
   tags:
   - ColBERT
   - PyLate
+  - multi-vector
   - sentence-transformers
   - sentence-similarity
   - embeddings
@@ -1978,23 +1981,14 @@ siblings:
 - rfilename: special_tokens_map.json
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
-spaces:
-- mteb/leaderboard
-- maxpar1/leaderboard
-- kiedistv/leaderboard
-- malyvena/leaderboard
-- HuggingLLM/leaderboard
-- wangsh0111/leaderboard
-- kaotd/leaderboard
-- qiaosong88/leaderboard
-- ArtemBolgov/leaderboard
+spaces: []
 createdAt: '2026-02-19T09:59:48.000Z'
 safetensors:
   parameters:
     F32: 149015808
   total: 149015808
 usedStorage: 596469584
-downloadsAllTime: 1790
+downloadsAllTime: 2658
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: /Users/antoine/Downloads/ColBERT-Zero_release/ColBERT-Zero-unsupervised
@@ -2044,4 +2038,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 596.5
 approxSizeMb: 596.1
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

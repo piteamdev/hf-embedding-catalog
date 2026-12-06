@@ -14,7 +14,7 @@ tags:
 - base_model:finetune:intfloat/e5-small-v2
 - license:mit
 - region:us
-downloads: 17
+downloads: 48
 likes: 0
 modelId: takara-ai/e5-small-v2-static-distilled
 author: takara-ai
@@ -49,8 +49,12 @@ siblings:
 - rfilename: tokenizer.json
 spaces: []
 createdAt: '2024-10-21T14:11:50.000Z'
+safetensors:
+  parameters:
+    F32: 7559168
+  total: 7559168
 usedStorage: 30236760
-downloadsAllTime: 339
+downloadsAllTime: 453
 inferenceProviderMapping: {}
 configJson:
   tokenizer_name: intfloat/e5-small-v2
@@ -61,5 +65,5 @@ configJson:
   normalize: false
 onnxFiles: {}
 safetensorsSizeMb: 30.2
-approxSizeMb: 0.0
-fetchedAt: '2026-06-08T16:42:43.000Z'
+approxSizeMb: 30.2
+fetchedAt: '2026-12-06T11:41:02.000Z'

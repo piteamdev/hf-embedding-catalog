@@ -10,6 +10,7 @@ tags:
 - liquid
 - edge
 - ColBERT
+- multi-vector
 - sentence-transformers
 - sentence-similarity
 - feature-extraction
@@ -25,12 +26,12 @@ tags:
 - license:other
 - model-index
 - region:us
-downloads: 71399
-likes: 133
+downloads: 2352
+likes: 153
 modelId: LiquidAI/LFM2-ColBERT-350M
 author: LiquidAI
-sha: 0c31032e995fe698f3ddd74f0ddb566cfd3d4d5a
-lastModified: '2026-05-05T07:24:21.000Z'
+sha: 9d727d7964d3e4fd093a0f01c7287ae814264e31
+lastModified: '2026-08-18T07:56:06.000Z'
 gated: false
 disabled: false
 widgetData:
@@ -1024,6 +1025,7 @@ cardData:
   - lfm2
   - edge
   - ColBERT
+  - multi-vector
   - PyLate
   - sentence-transformers
   - sentence-similarity
@@ -1049,6 +1051,7 @@ cardData:
   - MaxSim_ndcg@10
   - MaxSim_mrr@10
   - MaxSim_map@100
+  new_version: LiquidAI/LFM2.5-ColBERT-350M
   model-index:
   - name: PyLate
     results:
@@ -2014,7 +2017,7 @@ safetensors:
     F32: 353322752
   total: 353322752
 usedStorage: 1413830976
-downloadsAllTime: 235380
+downloadsAllTime: 390348
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -2073,4 +2076,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1413.8
 approxSizeMb: 1413.3
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

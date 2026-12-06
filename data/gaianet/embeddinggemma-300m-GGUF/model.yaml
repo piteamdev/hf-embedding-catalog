@@ -13,7 +13,8 @@ tags:
 - license:gemma
 - endpoints_compatible
 - region:us
-downloads: 158
+- feature-extraction
+downloads: 355
 likes: 0
 modelId: gaianet/embeddinggemma-300m-GGUF
 author: gaianet
@@ -46,6 +47,7 @@ gguf:
   context_length: 2048
   bos_token: <bos>
   eos_token: <eos>
+  pooling_type: 1
   totalFileSize: 612429792
 siblings:
 - rfilename: .gitattributes
@@ -67,7 +69,7 @@ siblings:
 spaces: []
 createdAt: '2025-09-06T08:33:58.000Z'
 usedStorage: 3512090208
-downloadsAllTime: 6209
+downloadsAllTime: 9968
 inferenceProviderMapping: {}
 configJson:
   _sliding_window_pattern: 6
@@ -129,4 +131,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

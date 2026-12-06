@@ -24,14 +24,15 @@ tags:
 - base_model:quantized:jinaai/jina-embeddings-v5-text-nano
 - license:cc-by-nc-4.0
 - region:eu
-downloads: 6183
-likes: 6
+downloads: 3604
+likes: 7
 modelId: jinaai/jina-embeddings-v5-text-nano-text-matching
 author: jinaai
 sha: a75863a1a1ada69eda80f20ae26b5f40b4a823bc
 lastModified: '2026-04-15T09:37:01.000Z'
 gated: false
 disabled: false
+mask_token: <|mask|>
 model-index: null
 config:
   architectures:
@@ -44,8 +45,8 @@ config:
   tokenizer_config:
     bos_token: <|begin_of_text|>
     eos_token: <|end_of_text|>
-    mask_token: <|mask|>
     pad_token: <|pad|>
+    mask_token: <|mask|>
 cardData:
   pipeline_tag: sentence-similarity
   tags:
@@ -72,6 +73,7 @@ gguf:
   causal: false
   bos_token: <|begin_of_text|>
   eos_token: <|end_of_text|>
+  pooling_type: 3
   totalFileSize: 431396128
 siblings:
 - rfilename: .gitattributes
@@ -116,7 +118,7 @@ safetensors:
     BF16: 211766016
   total: 211766016
 usedStorage: 6889886725
-downloadsAllTime: 29611
+downloadsAllTime: 53240
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -175,4 +177,4 @@ onnxFiles:
   onnx/model_quantized.onnx: 0.1
 safetensorsSizeMb: 423.5
 approxSizeMb: 423.5
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

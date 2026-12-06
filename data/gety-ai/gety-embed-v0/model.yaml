@@ -7,6 +7,7 @@ tags:
 - sentence-transformers
 - coreml
 - onnx
+- openvino
 - bert
 - sentence-similarity
 - multilingual
@@ -16,15 +17,15 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 2010
+downloads: 2763
 likes: 3
 modelId: gety-ai/gety-embed-v0
 author: gety-ai
-sha: 74497da1aa39882d8874305324b0daaf01698313
-lastModified: '2026-05-27T06:07:49.000Z'
+sha: 424f41cb36776481b7e2c9f619ca7ce5d5351fe0
+lastModified: '2026-07-14T14:27:52.000Z'
 gated: false
 disabled: false
-mask_token: '[MASK]'
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -49,6 +50,7 @@ cardData:
   - sentence-transformers
   - sentence-similarity
   - onnx
+  - openvino
   - bert
 siblings:
 - rfilename: .gitattributes
@@ -59,13 +61,15 @@ siblings:
 - rfilename: coreml/model_fp16.mlpackage/Manifest.json
 - rfilename: onnx/model_uint8.onnx
 - rfilename: onnx_cuda/model_fp16.onnx
+- rfilename: openvino/model.bin
+- rfilename: openvino/model.xml
 - rfilename: special_tokens_map.json
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
 spaces: []
 createdAt: '2026-02-01T14:58:49.000Z'
-usedStorage: 605595507
-downloadsAllTime: 8324
+usedStorage: 724168024
+downloadsAllTime: 24356
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -95,4 +99,4 @@ onnxFiles:
   onnx_cuda/model_fp16.onnx: 235.1
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

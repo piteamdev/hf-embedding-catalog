@@ -10,7 +10,8 @@ tags:
 - base_model:quantized:google/embeddinggemma-300m
 - endpoints_compatible
 - region:us
-downloads: 42
+- feature-extraction
+downloads: 221
 likes: 1
 modelId: s3dev-ai/embeddinggemma-300m-gguf
 author: s3dev-ai
@@ -43,6 +44,7 @@ gguf:
   context_length: 2048
   bos_token: <bos>
   eos_token: <eos>
+  pooling_type: 1
   totalFileSize: 612429792
 siblings:
 - rfilename: .gitattributes
@@ -67,10 +69,10 @@ siblings:
 spaces: []
 createdAt: '2025-11-01T17:33:52.000Z'
 usedStorage: 3727089408
-downloadsAllTime: 664
+downloadsAllTime: 1824
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

@@ -20,17 +20,17 @@ tags:
 - arxiv:1705.00652
 - base_model:BAAI/bge-base-en-v1.5
 - base_model:finetune:BAAI/bge-base-en-v1.5
-- license:mit
+- license:apache-2.0
 - model-index
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 6
+downloads: 51
 likes: 0
 modelId: CSI-lab/Washington-state-law-embedding-model-Base
 author: CSI-lab
-sha: 8870b7281b141fbfc1d0214523a5c84f22a40668
-lastModified: '2026-05-06T20:35:45.000Z'
+sha: 26e31834479288f01902f37ffef684d43b4ba30d
+lastModified: '2026-07-02T18:00:21.000Z'
 gated: false
 disabled: false
 mask_token: '[MASK]'
@@ -317,7 +317,7 @@ config:
     sep_token: '[SEP]'
     unk_token: '[UNK]'
 cardData:
-  license: mit
+  license: apache-2.0
   language:
   - en
   metrics:
@@ -633,7 +633,7 @@ safetensors:
     F32: 109482240
   total: 109482240
 usedStorage: 437951328
-downloadsAllTime: 59
+downloadsAllTime: 511
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -665,4 +665,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 438.0
 approxSizeMb: 437.9
-fetchedAt: '2026-06-09T06:55:53.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

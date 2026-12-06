@@ -9,7 +9,7 @@ tags:
 - metaclip_2
 - trimmed
 - sentence-similarity
-- spa
+- es
 - dataset:lbourdois/fineweb-2-trimming
 - arxiv:2507.22062
 - base_model:facebook/metaclip-2-worldwide-huge-378
@@ -17,14 +17,21 @@ tags:
 - license:cc-by-nc-4.0
 - endpoints_compatible
 - region:eu
-downloads: 11
+downloads: 26
 likes: 0
 modelId: alphaedge-ai/metaclip-2-worldwide-huge-378-spa-32768
 author: alphaedge-ai
-sha: 67ca0ae0e943fa8ba49849fda35b2c5db6e10c5c
-lastModified: '2026-05-20T12:04:46.000Z'
+sha: b358173122309ffdcc273f74f68ac0db4e776a1d
+lastModified: '2026-11-18T12:05:29.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
+widgetData:
+- source_sentence: Esa es una persona feliz
+  sentences:
+  - Ese es un perro feliz
+  - Esa es una persona muy feliz
+  - Hoy es un día soleado
 model-index: null
 config:
   architectures:
@@ -32,15 +39,15 @@ config:
   model_type: metaclip_2
   tokenizer_config:
     bos_token: <s>
-    cls_token: <s>
     eos_token: </s>
-    mask_token: <mask>
-    pad_token: <pad>
-    sep_token: </s>
     unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
+    mask_token: <mask>
 cardData:
   pipeline_tag: sentence-similarity
-  language: spa
+  language: es
   license: cc-by-nc-4.0
   tags:
   - trimmed
@@ -65,7 +72,7 @@ safetensors:
     F32: 969675520
   total: 969675520
 usedStorage: 3878813636
-downloadsAllTime: 11
+downloadsAllTime: 161
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -109,4 +116,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 3878.8
 approxSizeMb: 3878.7
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

@@ -14,12 +14,12 @@ tags:
 - license:gemma
 - endpoints_compatible
 - region:us
-downloads: 454
+downloads: 1578
 likes: 0
 modelId: FastFlowLM/Embedding-Gemma-300M-NPU2
 author: FastFlowLM
-sha: fdc425bf630d89390f48a2bdd48643d7f9e4dbf4
-lastModified: '2025-10-24T13:53:06.000Z'
+sha: 2b760c65cc3841ff54a027e21391994efb2314bc
+lastModified: '2026-12-01T17:49:59.000Z'
 gated: false
 disabled: false
 widgetData:
@@ -34,11 +34,11 @@ config:
   - Gemma3TextModel
   model_type: gemma3_text
   tokenizer_config:
+    use_default_system_prompt: false
     bos_token: <bos>
     eos_token: <eos>
-    pad_token: <pad>
     unk_token: <unk>
-    use_default_system_prompt: false
+    pad_token: <pad>
 cardData:
   license: gemma
   pipeline_tag: sentence-similarity
@@ -53,18 +53,14 @@ cardData:
 siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
-- rfilename: attn_full_mask.xclbin
 - rfilename: config.json
-- rfilename: mm.xclbin
 - rfilename: model.q4nx
-- rfilename: mv.xclbin
-- rfilename: sliding_attn.xclbin
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
 spaces: []
 createdAt: '2025-10-23T21:56:25.000Z'
 usedStorage: 649431036
-downloadsAllTime: 1675
+downloadsAllTime: 6872
 inferenceProviderMapping: {}
 configJson:
   _sliding_window_pattern: 6
@@ -127,4 +123,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

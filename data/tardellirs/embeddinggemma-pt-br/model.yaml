@@ -19,12 +19,12 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 103
-likes: 1
+downloads: 2411
+likes: 2
 modelId: tardellirs/embeddinggemma-pt-br
 author: tardellirs
-sha: 9a56baeaddfe93b2afe37e24137610cb59ec107c
-lastModified: '2026-06-08T01:05:27.000Z'
+sha: e7d1031ee97db28c3e6f87d309cca552e1481622
+lastModified: '2026-07-07T15:59:43.000Z'
 gated: false
 disabled: false
 model-index: null
@@ -75,9 +75,15 @@ safetensors:
   parameters:
     F32: 151868160
   total: 151868160
+inference: warm
 usedStorage: 630385002
-downloadsAllTime: 103
-inferenceProviderMapping: {}
+downloadsAllTime: 11825
+inferenceProviderMapping:
+  hf-inference:
+    status: live
+    providerId: tardellirs/embeddinggemma-pt-br
+    task: sentence-similarity
+    isModelAuthor: false
 configJson:
   _sliding_window_pattern: 6
   architectures:
@@ -138,4 +144,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 626.4
 approxSizeMb: 607.5
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

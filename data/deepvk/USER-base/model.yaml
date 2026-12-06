@@ -30,15 +30,15 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 33683
-likes: 25
+downloads: 30188
+likes: 27
 modelId: deepvk/USER-base
 author: deepvk
 sha: e8446472f6024df155a04b2f0911b6044cabc51f
 lastModified: '2024-11-25T14:28:55.000Z'
 gated: false
 disabled: false
-mask_token: '[MASK]'
+mask_token: <mask>
 widgetData:
 - source_sentence: Это счастливый человек
   sentences:
@@ -99,15 +99,14 @@ siblings:
 - rfilename: vocab.json
 spaces:
 - mteb/leaderboard
-- eduagarcia/multilingual-tokenizer-leaderboard
 - maxpar1/leaderboard
 - kiedistv/leaderboard
+- qiaosong88/leaderboard
+- ArtemBolgov/leaderboard
 - malyvena/leaderboard
 - HuggingLLM/leaderboard
 - wangsh0111/leaderboard
 - kaotd/leaderboard
-- qiaosong88/leaderboard
-- ArtemBolgov/leaderboard
 createdAt: '2024-06-10T14:09:06.000Z'
 safetensors:
   parameters:
@@ -115,7 +114,7 @@ safetensors:
   total: 124043520
 inference: warm
 usedStorage: 496192016
-downloadsAllTime: 253544
+downloadsAllTime: 585117
 inferenceProviderMapping:
   hf-inference:
     status: live
@@ -151,4 +150,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 496.2
 approxSizeMb: 496.2
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

@@ -116,7 +116,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 67
+downloads: 100
 likes: 0
 modelId: hajkis-glami/multilingual-e5-base-embeddings
 author: hajkis-glami
@@ -17334,7 +17334,7 @@ safetensors:
     F32: 278043648
   total: 278044162
 usedStorage: 5300106097
-downloadsAllTime: 284
+downloadsAllTime: 1192
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: tmp/
@@ -17362,7 +17362,10 @@ configJson:
   type_vocab_size: 1
   use_cache: true
   vocab_size: 250002
-onnxFiles: {}
-safetensorsSizeMb: 0.0
+onnxFiles:
+  onnx/model.onnx: 1110.1
+  onnx/model_O4.onnx: 554.9
+  onnx/model_qint8_avx512_vnni.onnx: 278.7
+safetensorsSizeMb: 1112.2
 approxSizeMb: 1112.2
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

@@ -22,12 +22,12 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 16625
-likes: 170
+downloads: 2794
+likes: 161
 modelId: Octen/Octen-Embedding-8B
 author: Octen
-sha: 5adcfa292e712091dfc30f0e97f0b2282e6cc66c
-lastModified: '2026-02-09T04:11:02.000Z'
+sha: 88695e4f8ed87b4ce08df2fea6ff25bfe0f9875b
+lastModified: '2026-10-10T06:46:47.000Z'
 gated: false
 disabled: false
 widgetData:
@@ -44,8 +44,8 @@ config:
   tokenizer_config:
     bos_token: null
     eos_token: <|im_end|>
-    pad_token: <|endoftext|>
     unk_token: null
+    pad_token: <|endoftext|>
   chat_template_jinja: "{%- if tools %}\n    {{- '<|im_start|>system\\n' }}\n    {%- if messages[0]['role'] == 'system' %}\n\
     \        {{- messages[0]['content'] }}\n    {%- else %}\n        {{- 'You are a helpful assistant.' }}\n    {%- endif\
     \ %}\n    {{- \"\\n\\n# Tools\\n\\nYou may call one or more functions to assist with the user query.\\n\\nYou are provided\
@@ -105,23 +105,16 @@ siblings:
 - rfilename: tokenizer_config.json
 - rfilename: vocab.json
 spaces:
-- mteb/leaderboard
-- mteb-pt/leaderboard
-- maxpar1/leaderboard
-- kiedistv/leaderboard
-- malyvena/leaderboard
-- HuggingLLM/leaderboard
-- wangsh0111/leaderboard
-- kaotd/leaderboard
-- qiaosong88/leaderboard
-- ArtemBolgov/leaderboard
+- MTEB-BR/leaderboard
+- hakari-bench/leaderboard
+- quocbao747/embedding-model-benchmark
 createdAt: '2025-12-23T08:14:22.000Z'
 safetensors:
   parameters:
     BF16: 7567295488
   total: 7567295488
 usedStorage: 30280692083
-downloadsAllTime: 96057
+downloadsAllTime: 1456320
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -191,4 +184,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 15134.6
 approxSizeMb: 15134.6
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

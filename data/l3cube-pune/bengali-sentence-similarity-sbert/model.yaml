@@ -18,7 +18,7 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 768
+downloads: 1079
 likes: 6
 modelId: l3cube-pune/bengali-sentence-similarity-sbert
 author: l3cube-pune
@@ -105,9 +105,15 @@ siblings:
 spaces:
 - himel06/BanglaRAG
 createdAt: '2023-02-25T12:48:15.000Z'
+inference: warm
 usedStorage: 1900544749
-downloadsAllTime: 394043
-inferenceProviderMapping: {}
+downloadsAllTime: 406291
+inferenceProviderMapping:
+  hf-inference:
+    status: live
+    providerId: l3cube-pune/bengali-sentence-similarity-sbert
+    task: sentence-similarity
+    isModelAuthor: false
 configJson:
   _name_or_path: l3cube-pune/bengali-sentence-similartiy-sbert/
   architectures:
@@ -135,4 +141,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

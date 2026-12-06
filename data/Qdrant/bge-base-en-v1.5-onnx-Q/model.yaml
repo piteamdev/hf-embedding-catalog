@@ -11,16 +11,16 @@ tags:
 - sentence-similarity
 - base_model:BAAI/bge-base-en-v1.5
 - base_model:quantized:BAAI/bge-base-en-v1.5
-- license:apache-2.0
+- license:mit
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 57274
+downloads: 138999
 likes: 1
 modelId: Qdrant/bge-base-en-v1.5-onnx-Q
 author: Qdrant
-sha: 738cad1c108e2f23649db9e44b2eab988626493b
-lastModified: '2024-09-12T18:12:31.000Z'
+sha: 199291fdd1aa89faf9c20b722dc72ad5e17aa0d0
+lastModified: '2026-09-24T09:15:08.000Z'
 gated: false
 disabled: false
 mask_token: '[MASK]'
@@ -42,7 +42,7 @@ config:
     sep_token: '[SEP]'
     unk_token: '[UNK]'
 cardData:
-  license: apache-2.0
+  license: mit
   pipeline_tag: sentence-similarity
   base_model:
   - BAAI/bge-base-en-v1.5
@@ -60,10 +60,11 @@ siblings:
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
 - rfilename: vocab.txt
-spaces: []
+spaces:
+- shivamr021/codebase-intelligence
 createdAt: '2024-01-16T07:59:44.000Z'
 usedStorage: 217824172
-downloadsAllTime: 1474209
+downloadsAllTime: 2099425
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: BAAI/bge-base-en-v1.5
@@ -97,4 +98,4 @@ onnxFiles:
   model_optimized.onnx: 217.8
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

@@ -15,14 +15,15 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 3312
-likes: 2
+downloads: 415
+likes: 3
 modelId: qihoo360/Zhinao-ChineseModernBert-Embedding
 author: qihoo360
 sha: a476584b3d44d0af3d998c948f38bfc6b97e40a7
 lastModified: '2026-03-18T12:03:41.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: 那是 個快樂的人
   sentences:
@@ -68,30 +69,15 @@ siblings:
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
 - rfilename: vocab.json
-spaces:
-- mteb/leaderboard
-- maxpar1/leaderboard
-- kiedistv/leaderboard
-- malyvena/leaderboard
-- HuggingLLM/leaderboard
-- wangsh0111/leaderboard
-- kaotd/leaderboard
-- qiaosong88/leaderboard
-- ArtemBolgov/leaderboard
+spaces: []
 createdAt: '2026-03-18T11:17:21.000Z'
 safetensors:
   parameters:
     F32: 227018496
   total: 227018496
-inference: warm
 usedStorage: 2300466869
-downloadsAllTime: 3388
-inferenceProviderMapping:
-  hf-inference:
-    status: live
-    providerId: qihoo360/Zhinao-ChineseModernBert-Embedding
-    task: sentence-similarity
-    isModelAuthor: false
+downloadsAllTime: 9392
+inferenceProviderMapping: {}
 configJson:
   architectures:
   - ModernBertModel
@@ -138,4 +124,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 908.1
 approxSizeMb: 908.1
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

@@ -6,6 +6,7 @@ library_name: sentence-transformers
 tags:
 - sentence-transformers
 - safetensors
+- modernbert
 - sentence-similarity
 - feature-extraction
 - dense
@@ -20,10 +21,11 @@ tags:
 - base_model:finetune:jhu-clsp/mmBERT-small
 - model-index
 - co2_eq_emissions
+- text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 15
-likes: 1
+downloads: 33
+likes: 2
 modelId: tomaarsen/mmBERT-small-msmarco
 author: tomaarsen
 sha: 2a94cc80bf450a69f79c7901578353107774f000
@@ -103,7 +105,17 @@ model-index:
       value: 0.9259999990463257
       name: Cosine Accuracy
       verified: false
-config: {}
+config:
+  architectures:
+  - ModernBertModel
+  model_type: modernbert
+  tokenizer_config:
+    bos_token: <bos>
+    cls_token: <bos>
+    eos_token: <eos>
+    pad_token: <pad>
+    sep_token: <eos>
+    unk_token: <unk>
 cardData:
   language:
   - en
@@ -225,7 +237,7 @@ safetensors:
     F32: 140493696
   total: 140493696
 usedStorage: 596351276
-downloadsAllTime: 286
+downloadsAllTime: 610
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -274,4 +286,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 562.0
 approxSizeMb: 562.0
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

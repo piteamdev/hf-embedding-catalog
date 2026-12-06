@@ -22,14 +22,15 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 1571
-likes: 2
+downloads: 585
+likes: 3
 modelId: freelawproject/modernbert-embed-base_finetune_8192
 author: freelawproject
 sha: 6473bf436ca3b6369b3af42250ef3fa79c6509e0
 lastModified: '2025-03-18T00:06:11.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: 'Rose, J. Appeal from a judgment of the Supreme Court ( Malone, Jr., J. ), entered June 13, 2001 in Albany
     County, which partially granted petitioner ’ s application, in a proceeding pursuant to CPLR article 78, to review a determination
@@ -925,15 +926,9 @@ safetensors:
   parameters:
     F32: 149014272
   total: 149014272
-inference: warm
 usedStorage: 1192542703
-downloadsAllTime: 45379
-inferenceProviderMapping:
-  hf-inference:
-    status: live
-    providerId: freelawproject/modernbert-embed-base_finetune_8192
-    task: sentence-similarity
-    isModelAuthor: false
+downloadsAllTime: 51057
+inferenceProviderMapping: {}
 configJson:
   _name_or_path: nomic-ai/modernbert-embed-base
   architectures:
@@ -982,4 +977,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 596.1
 approxSizeMb: 596.1
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

@@ -42,7 +42,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 29
+downloads: 48
 likes: 0
 modelId: volker-mauel/all-minilm-l6-v2-GGUF
 author: volker-mauel
@@ -109,6 +109,7 @@ gguf:
   architecture: bert
   context_length: 512
   causal: false
+  pooling_type: 1
   totalFileSize: 46223360
 siblings:
 - rfilename: .gitattributes
@@ -131,7 +132,7 @@ siblings:
 spaces: []
 createdAt: '2025-06-17T04:55:24.000Z'
 usedStorage: 253290835
-downloadsAllTime: 314
+downloadsAllTime: 460
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: nreimers/MiniLM-L6-H384-uncased
@@ -158,4 +159,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

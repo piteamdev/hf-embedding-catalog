@@ -93,7 +93,7 @@ tags:
 - license:apache-2.0
 - endpoints_compatible
 - region:us
-downloads: 11
+downloads: 46
 likes: 0
 modelId: electroglyph/snowflake2_m_uint8
 author: electroglyph
@@ -101,6 +101,7 @@ sha: aea19cf08e57e47f9eec86384e4af6a732185b29
 lastModified: '2025-09-20T07:39:23.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -207,8 +208,8 @@ cardData:
   - zh
 transformersInfo:
   auto_model: AutoModel
-  custom_class: modeling_hf_alibaba_nlp_gte.GteModel
   pipeline_tag: feature-extraction
+  processor: AutoTokenizer
 siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
@@ -228,7 +229,7 @@ siblings:
 spaces: []
 createdAt: '2025-05-01T21:41:03.000Z'
 usedStorage: 1260747769
-downloadsAllTime: 154
+downloadsAllTime: 292
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -268,4 +269,4 @@ onnxFiles:
   snowflake2_m_uint8.onnx: 310.9
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

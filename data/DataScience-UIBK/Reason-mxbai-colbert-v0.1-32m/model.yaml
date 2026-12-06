@@ -8,6 +8,7 @@ tags:
 - safetensors
 - modernbert
 - ColBERT
+- multi-vector
 - sentence-transformers
 - sentence-similarity
 - feature-extraction
@@ -25,14 +26,15 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 9
+downloads: 40
 likes: 2
 modelId: DataScience-UIBK/Reason-mxbai-colbert-v0.1-32m
 author: DataScience-UIBK
-sha: f2b6753ce7b9ec4d4ca0f59682b1664351e07ae6
-lastModified: '2026-04-25T00:14:44.000Z'
+sha: 1f76ec0a86275e7178bcda2968c318272a7312f7
+lastModified: '2026-08-21T13:40:54.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: That is a happy person
   sentences:
@@ -56,6 +58,7 @@ cardData:
   tags:
   - ColBERT
   - PyLate
+  - multi-vector
   - sentence-transformers
   - sentence-similarity
   - feature-extraction
@@ -119,7 +122,7 @@ safetensors:
     BF16: 31883904
   total: 31883904
 usedStorage: 71337707
-downloadsAllTime: 63
+downloadsAllTime: 494
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: /data/fs201059/aa17626/modernTransformer/repro_reason_moderncolbert/output_edge32m_d128_fixed/stage-vl/final
@@ -172,4 +175,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 65.7
 approxSizeMb: 63.8
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

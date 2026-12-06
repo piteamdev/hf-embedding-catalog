@@ -7,6 +7,7 @@ tags:
 - PyLate
 - safetensors
 - modernbert
+- multi-vector
 - ColBERT
 - sentence-transformers
 - sentence-similarity
@@ -23,14 +24,15 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 66110
-likes: 13
+downloads: 221
+likes: 15
 modelId: VAGOsolutions/SauerkrautLM-Multi-Reason-ModernColBERT
 author: VAGOsolutions
-sha: b0fe0ba741e6677fe2f610c692ddcc9b2efcabb6
-lastModified: '2025-08-03T00:11:52.000Z'
+sha: 472e2bfece78c5c6d3582fde773033f19b5e14ef
+lastModified: '2026-08-19T14:57:26.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: That is a happy person
   sentences:
@@ -50,6 +52,7 @@ config:
     unk_token: '[UNK]'
 cardData:
   tags:
+  - multi-vector
   - ColBERT
   - PyLate
   - sentence-transformers
@@ -85,13 +88,8 @@ safetensors:
     F32: 149015808
   total: 149015808
 usedStorage: 596469584
-downloadsAllTime: 79055
-inferenceProviderMapping:
-  hf-inference:
-    status: error
-    providerId: VAGOsolutions/SauerkrautLM-Multi-Reason-ModernColBERT
-    task: sentence-similarity
-    isModelAuthor: false
+downloadsAllTime: 81315
+inferenceProviderMapping: {}
 configJson:
   architectures:
   - ModernBertModel
@@ -138,4 +136,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 596.5
 approxSizeMb: 596.1
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

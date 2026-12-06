@@ -6,6 +6,7 @@ library_name: sentence-transformers
 tags:
 - sentence-transformers
 - pytorch
+- bert
 - feature-extraction
 - sentence-similarity
 - transformers
@@ -15,10 +16,11 @@ tags:
 - zh
 - license:apache-2.0
 - model-index
+- text-embeddings-inference
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 215
+downloads: 251
 likes: 6
 modelId: DMetaSoul/sbert-chinese-general-v1
 author: DMetaSoul
@@ -26,6 +28,7 @@ sha: bd27765956bcc2fcf682de0097819947ac10037e
 lastModified: '2024-01-26T09:08:08.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: 那是 個快樂的人
   sentences:
@@ -1499,7 +1502,16 @@ model-index:
     - type: f1
       value: 82.03549710974653
       verified: false
-config: {}
+config:
+  architectures:
+  - BertModel
+  model_type: bert
+  tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
+    cls_token: '[CLS]'
+    mask_token: '[MASK]'
 cardData:
   pipeline_tag: sentence-similarity
   tags:
@@ -2982,6 +2994,8 @@ cardData:
   - zh
 transformersInfo:
   auto_model: AutoModel
+  pipeline_tag: feature-extraction
+  processor: AutoTokenizer
 siblings:
 - rfilename: .gitattributes
 - rfilename: 1_Pooling/config.json
@@ -3002,29 +3016,28 @@ spaces:
 - mteb/leaderboard_legacy
 - SmileXing/leaderboard
 - maxpar1/leaderboard
-- pngwn/df_scroll_bug_fix-two
 - pngwn/df_scroll_bug_repo
 - pngwn/df_scroll_bug_fix
+- pngwn/df_scroll_bug_fix-two
 - abidlabs/df_scroll_bug_fix
 - sq66/leaderboard_legacy
-- q275343119/leaderboard
-- Chengyanci/11
 - yanciyuyu/1
+- Chengyanci/11
 - n8n-1/8
 - reader-1/1
 - lake-synctv/leaderboard
 - shiwan7788/leaderboard-uni
 - hhyz/Leaderboard
 - kiedistv/leaderboard
+- qiaosong88/leaderboard
+- ArtemBolgov/leaderboard
 - malyvena/leaderboard
 - HuggingLLM/leaderboard
 - wangsh0111/leaderboard
 - kaotd/leaderboard
-- qiaosong88/leaderboard
-- ArtemBolgov/leaderboard
 createdAt: '2022-03-25T08:49:55.000Z'
 usedStorage: 818246273
-downloadsAllTime: 73126
+downloadsAllTime: 74400
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: releases/sbert-chinese-general-v1/
@@ -3058,4 +3071,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

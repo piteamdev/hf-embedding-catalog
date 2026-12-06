@@ -205,22 +205,22 @@ tags:
 - zu
 - license:cc-by-nc-4.0
 - region:us
-downloads: 8
+downloads: 82
 likes: 0
 modelId: oist/multimodal_nli_model
 author: oist
-sha: 267ecb7e046f4493e28a4f20296f42de40222de4
-lastModified: '2026-03-12T14:37:58.000Z'
+sha: 023779ad5347b23c7f8c39ceb40e94d134fd32c8
+lastModified: '2026-11-23T15:36:46.000Z'
 gated: false
 disabled: false
 model-index: null
 config:
   architectures:
   - MMNLIModel
-  model_type: mmnli
   auto_map:
     AutoConfig: modeling_mmnli.MMNLIConfig
     AutoModel: modeling_mmnli.MMNLIModel
+  model_type: mmnli
 cardData:
   license: cc-by-nc-4.0
   language:
@@ -450,9 +450,7 @@ safetensors:
   parameters:
     F32: 17310723
   total: 17310723
-usedStorage: 276980432
-downloadsAllTime: 1067
-inferenceProviderMapping: {}
+usedStorage: 346223876
 configJson:
   activation: TANH
   architectures:
@@ -472,4 +470,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 69.2
 approxSizeMb: 69.2
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

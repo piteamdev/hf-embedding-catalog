@@ -23,7 +23,7 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 70
+downloads: 5160
 likes: 4
 modelId: omarelshehy/Arabic-STS-Matryoshka-V2
 author: omarelshehy
@@ -308,9 +308,9 @@ siblings:
 - rfilename: tokenizer_config.json
 - rfilename: vocab.txt
 spaces:
+- Abdulrahman1407/Qanon
 - hossam87/el-mal-el-halaal-arabic-podcast-searcher
 - faris1419124/Seerah_
-- Abdulrahman1407/Qanon
 - faris1419124/Seerah2
 - faris1419124/The_book
 - faris1419124/Alqanon
@@ -319,9 +319,15 @@ safetensors:
   parameters:
     F32: 135193344
   total: 135193344
+inference: warm
 usedStorage: 540795752
-downloadsAllTime: 18413
-inferenceProviderMapping: {}
+downloadsAllTime: 39105
+inferenceProviderMapping:
+  hf-inference:
+    status: live
+    providerId: omarelshehy/Arabic-STS-Matryoshka-V2
+    task: sentence-similarity
+    isModelAuthor: false
 configJson:
   _name_or_path: omarelshehy/Arabic-STS-Matryoshka-V2
   architectures:
@@ -348,4 +354,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 540.8
 approxSizeMb: 540.8
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

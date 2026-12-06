@@ -22,7 +22,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 8
+downloads: 25
 likes: 0
 modelId: karsar/ModernBERT-base-hu
 author: karsar
@@ -30,6 +30,7 @@ sha: f3655c7064288a54dcda23d75a5208de139afad1
 lastModified: '2024-12-24T06:59:31.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: Emberek várnak a lámpánál kerékpárral.
   sentences:
@@ -179,7 +180,7 @@ safetensors:
     F32: 149014272
   total: 149014272
 usedStorage: 596070136
-downloadsAllTime: 11
+downloadsAllTime: 404
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: tasksource/ModernBERT-base-nli
@@ -443,4 +444,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 596.1
 approxSizeMb: 596.1
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

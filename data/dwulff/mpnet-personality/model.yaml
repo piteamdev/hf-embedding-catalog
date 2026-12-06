@@ -16,14 +16,15 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 1289
-likes: 12
+downloads: 777
+likes: 17
 modelId: dwulff/mpnet-personality
 author: dwulff
 sha: da377389cdf92ed0e28ffbc608912bcbcd97d162
 lastModified: '2026-04-24T13:13:44.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 widgetData:
 - source_sentence: That is a happy person
   sentences:
@@ -74,15 +75,9 @@ safetensors:
   parameters:
     F32: 109486464
   total: 109486464
-inference: warm
 usedStorage: 437967672
-downloadsAllTime: 36286
-inferenceProviderMapping:
-  hf-inference:
-    status: live
-    providerId: dwulff/mpnet-personality
-    task: sentence-similarity
-    isModelAuthor: false
+downloadsAllTime: 41572
+inferenceProviderMapping: {}
 configJson:
   _name_or_path: sentence-transformers/all-mpnet-base-v2
   architectures:
@@ -108,4 +103,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 438.0
 approxSizeMb: 437.9
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

@@ -17,7 +17,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 198
+downloads: 259
 likes: 4
 modelId: nomic-ai/nomic-embed-text-v1-ablated
 author: nomic-ai
@@ -25,6 +25,7 @@ sha: 7d948905c5d5d3874fa55a925d68e49dbf411e5f
 lastModified: '2024-08-02T02:24:29.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: That is a happy person
   sentences:
@@ -3624,11 +3625,11 @@ config:
     AutoModel: modeling_hf_nomic_bert.NomicBertModel
   model_type: nomic_bert
   tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
     cls_token: '[CLS]'
     mask_token: '[MASK]'
-    pad_token: '[PAD]'
-    sep_token: '[SEP]'
-    unk_token: '[UNK]'
 cardData:
   library_name: sentence-transformers
   pipeline_tag: sentence-similarity
@@ -7240,33 +7241,13 @@ siblings:
 - rfilename: tokenizer_config.json
 - rfilename: vocab.txt
 spaces:
-- mteb/leaderboard
-- mteb/leaderboard_legacy
-- SmileXing/leaderboard
 - SagayaAbinesh/GymGpt
-- maxpar1/leaderboard
 - zastixx/VX1000
 - SagayaAbinesh/Gemini-GymGPT
-- sq66/leaderboard_legacy
 - zastixx/dr-himanshudas
-- q275343119/leaderboard
-- Chengyanci/11
-- yanciyuyu/1
-- n8n-1/8
-- reader-1/1
-- lake-synctv/leaderboard
-- shiwan7788/leaderboard-uni
-- hhyz/Leaderboard
-- kiedistv/leaderboard
-- malyvena/leaderboard
-- HuggingLLM/leaderboard
-- wangsh0111/leaderboard
-- kaotd/leaderboard
-- qiaosong88/leaderboard
-- ArtemBolgov/leaderboard
 createdAt: '2024-01-15T21:26:38.000Z'
-usedStorage: 2326794007
-downloadsAllTime: 43041
+usedStorage: 2873732175
+downloadsAllTime: 44281
 inferenceProviderMapping: {}
 configJson:
   activation_function: swiglu
@@ -7325,4 +7306,4 @@ onnxFiles:
   onnx/model_quantized.onnx: 138.4
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

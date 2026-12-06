@@ -20,7 +20,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 9
+downloads: 21
 likes: 0
 modelId: hyunkookim/klue-roberta-base-klue-sts
 author: hyunkookim
@@ -28,7 +28,7 @@ sha: 05bb69336b0c55ca0c9e0b35c9fae81e4dca6b6b
 lastModified: '2024-08-31T11:17:42.000Z'
 gated: false
 disabled: false
-mask_token: <mask>
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: 기업은 생존 문제에 직면하고, 자영업자와 소상공인의 고통은 이루 말할 수 없을 정도입니다.
   sentences:
@@ -327,7 +327,7 @@ safetensors:
     F32: 110618112
   total: 110618112
 usedStorage: 442494816
-downloadsAllTime: 70
+downloadsAllTime: 441
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: klue/roberta-base
@@ -359,4 +359,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 442.5
 approxSizeMb: 442.5
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

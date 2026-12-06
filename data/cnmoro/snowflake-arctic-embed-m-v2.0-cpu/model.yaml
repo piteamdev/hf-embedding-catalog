@@ -92,14 +92,15 @@ tags:
 - model-index
 - endpoints_compatible
 - region:us
-downloads: 536
-likes: 3
+downloads: 74
+likes: 4
 modelId: cnmoro/snowflake-arctic-embed-m-v2.0-cpu
 author: cnmoro
 sha: 47bf0e99c190fa7bda39dfc92eb7636f98693aa2
 lastModified: '2025-01-22T20:37:49.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index:
 - name: snowflake-arctic-embed-m-v2.0
   results:
@@ -26357,8 +26358,8 @@ cardData:
         type: PairClassification
 transformersInfo:
   auto_model: AutoModel
-  custom_class: modeling_hf_alibaba_nlp_gte.GteModel
   pipeline_tag: feature-extraction
+  processor: AutoTokenizer
 siblings:
 - rfilename: .gitattributes
 - rfilename: 1_Pooling/config.json
@@ -26373,16 +26374,16 @@ siblings:
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
 spaces:
-- CarlosRCDev/mtem-pruner-spanish
 - localsavageai/embiji
 - localsavageai/Local-Solution
+- CarlosRCDev/mtem-pruner-spanish
 createdAt: '2025-01-22T20:22:34.000Z'
 safetensors:
   parameters:
     F32: 305368320
   total: 305368320
 usedStorage: 1238570881
-downloadsAllTime: 11214
+downloadsAllTime: 12093
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -26419,4 +26420,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1221.5
 approxSizeMb: 1221.5
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

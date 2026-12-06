@@ -32,7 +32,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:eu
-downloads: 1539
+downloads: 48
 likes: 3
 modelId: lightonai/LateOn-Code-pretrain
 author: lightonai
@@ -40,6 +40,7 @@ sha: 71251a6ee61eee488de7e3ae29f5fb4c3c94699b
 lastModified: '2026-02-13T09:48:19.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: That is a happy person
   sentences:
@@ -1055,29 +1056,15 @@ siblings:
 - rfilename: special_tokens_map.json
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
-spaces:
-- mteb/leaderboard
-- maxpar1/leaderboard
-- kiedistv/leaderboard
-- malyvena/leaderboard
-- HuggingLLM/leaderboard
-- wangsh0111/leaderboard
-- kaotd/leaderboard
-- qiaosong88/leaderboard
-- ArtemBolgov/leaderboard
+spaces: []
 createdAt: '2026-01-12T11:17:16.000Z'
 safetensors:
   parameters:
     F32: 149015808
   total: 149015808
 usedStorage: 2140665742
-downloadsAllTime: 1681
-inferenceProviderMapping:
-  hf-inference:
-    status: error
-    providerId: lightonai/LateOn-Code-pretrain
-    task: sentence-similarity
-    isModelAuthor: false
+downloadsAllTime: 2503
+inferenceProviderMapping: {}
 configJson:
   _name_or_path: /opt/home/nohtow/pylate/examples/train/output/LateOn-v0/LateOn-v0-bs-128-lr-8e-06-doclen-2048-querylen-256-epoch-1/final
   architectures:
@@ -1129,4 +1116,4 @@ onnxFiles:
   model_int8.onnx: 150.0
 safetensorsSizeMb: 596.5
 approxSizeMb: 596.1
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

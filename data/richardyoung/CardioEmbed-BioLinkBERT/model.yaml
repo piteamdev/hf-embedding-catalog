@@ -14,18 +14,20 @@ tags:
 - sentence-transformers
 - sentence-similarity
 - en
+- arxiv:2511.19739
 - base_model:michiyasunaga/BioLinkBERT-large
 - base_model:adapter:michiyasunaga/BioLinkBERT-large
 - license:apache-2.0
 - region:us
-downloads: 5
+downloads: 35
 likes: 0
 modelId: richardyoung/CardioEmbed-BioLinkBERT
 author: richardyoung
-sha: bf89a2661ef705911d9485137550bbf32630d07e
-lastModified: '2025-11-24T22:12:47.000Z'
+sha: dc54625b732cb18373b4207416055696958cd938
+lastModified: '2026-11-25T16:07:37.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: That is a happy person
   sentences:
@@ -35,11 +37,11 @@ widgetData:
 model-index: null
 config:
   tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
     cls_token: '[CLS]'
     mask_token: '[MASK]'
-    pad_token: '[PAD]'
-    sep_token: '[SEP]'
-    unk_token: '[UNK]'
   peft:
     base_model_name_or_path: michiyasunaga/BioLinkBERT-large
     task_type: FEATURE_EXTRACTION
@@ -70,10 +72,10 @@ siblings:
 spaces: []
 createdAt: '2025-11-24T22:12:42.000Z'
 usedStorage: 9456904
-downloadsAllTime: 470
+downloadsAllTime: 603
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 9.5
 approxSizeMb: 0.0
-fetchedAt: '2026-06-09T06:55:53.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

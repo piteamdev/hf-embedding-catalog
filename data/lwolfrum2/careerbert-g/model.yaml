@@ -11,17 +11,18 @@ tags:
 - sentence-similarity
 - transformers
 - de
+- arxiv:2503.02056
 - base_model:deepset/gbert-base
 - base_model:finetune:deepset/gbert-base
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 235
-likes: 5
+downloads: 84
+likes: 6
 modelId: lwolfrum2/careerbert-g
 author: lwolfrum2
-sha: 07825ae6bd6167e16803fb588f0cd1fa0b2a6cdf
-lastModified: '2025-03-12T12:26:43.000Z'
+sha: 26b1668c28929d3d1ce6c8cfcd8dc74020f0c4dc
+lastModified: '2026-07-26T12:32:09.000Z'
 gated: false
 disabled: false
 mask_token: '[MASK]'
@@ -78,10 +79,10 @@ safetensors:
     F32: 109927680
   total: 109927680
 usedStorage: 439733088
-downloadsAllTime: 1743
+downloadsAllTime: 2902
 inferenceProviderMapping: {}
 configJson:
-  _name_or_path: C:\Users\Lukas\OneDrive\Dokumente\Uni\Master IIS\4. Semester\Masterarbeit_Docs\Masterarbeit_LWo\00_data\SBERT_Models\models\gbert_batch32_woTSDAE_2e-05_f10
+  _name_or_path: lwolfrum2/careerbert-g
   architectures:
   - BertModel
   attention_probs_dropout_prob: 0.1
@@ -106,4 +107,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 439.7
 approxSizeMb: 439.7
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

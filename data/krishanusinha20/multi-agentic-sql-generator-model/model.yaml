@@ -18,8 +18,8 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 2
-likes: 1
+downloads: 57
+likes: 4
 modelId: krishanusinha20/multi-agentic-sql-generator-model
 author: krishanusinha20
 sha: d316c57ddeefc98678088c8d563d1449ec9d177f
@@ -48,11 +48,11 @@ config:
   - BertModel
   model_type: bert
   tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
     cls_token: '[CLS]'
     mask_token: '[MASK]'
-    pad_token: '[PAD]'
-    sep_token: '[SEP]'
-    unk_token: '[UNK]'
 cardData:
   tags:
   - sentence-transformers
@@ -99,7 +99,7 @@ safetensors:
     F32: 22713216
   total: 22713216
 usedStorage: 90864192
-downloadsAllTime: 53
+downloadsAllTime: 488
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: sentence-transformers/all-MiniLM-L6-v2
@@ -128,4 +128,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 90.9
 approxSizeMb: 90.9
-fetchedAt: '2026-06-09T06:55:53.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

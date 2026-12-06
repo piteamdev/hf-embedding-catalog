@@ -10,33 +10,52 @@ tags:
 - quantized
 - int8
 - sentence-similarity
-- ru
-- en
+- semantic-search
 - multilingual
+- browser
+- en
+- ru
+- de
+- fr
+- es
+- pt
+- it
+- nl
+- pl
+- uk
+- tr
+- ar
+- fa
+- hi
+- zh
+- ja
+- ko
+- vi
+- id
 - base_model:minishlab/potion-multilingual-128M
 - base_model:finetune:minishlab/potion-multilingual-128M
 - license:mit
 - 8-bit
 - region:us
-downloads: 22
-likes: 1
+downloads: 128
+likes: 4
 modelId: 777Radik/potion-multilingual-128M-int8
 author: 777Radik
-sha: 6be0b858fc7b007d935ee474740639cb5f25635f
-lastModified: '2026-05-31T04:23:53.000Z'
+sha: 3aa93e489e1783c41d57c587e0bbd4327ef65c62
+lastModified: '2026-08-08T18:41:52.000Z'
 gated: false
 disabled: false
 widgetData:
-- source_sentence: Это счастливый человек
+- source_sentence: That is a happy person
   sentences:
-  - Это счастливая собака
-  - Это очень счастливый человек
-  - Сегодня солнечный день
+  - That is a happy dog
+  - That is a very happy person
+  - Today is a sunny day
 model-index: null
 config:
-  model_type: model2vec
   architectures:
   - StaticModel
+  model_type: model2vec
 cardData:
   license: mit
   base_model:
@@ -47,14 +66,36 @@ cardData:
   - model2vec
   - quantized
   - int8
+  - sentence-similarity
+  - semantic-search
+  - multilingual
+  - browser
   language:
-  - ru
   - en
+  - ru
+  - de
+  - fr
+  - es
+  - pt
+  - it
+  - nl
+  - pl
+  - uk
+  - tr
+  - ar
+  - fa
+  - hi
+  - zh
+  - ja
+  - ko
+  - vi
+  - id
   - multilingual
   pipeline_tag: sentence-similarity
 siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
+- rfilename: banner.jpg
 - rfilename: config.json
 - rfilename: model.safetensors
 - rfilename: modules.json
@@ -66,7 +107,7 @@ safetensors:
     I8: 64045184
   total: 64045184
 usedStorage: 82661403
-downloadsAllTime: 22
+downloadsAllTime: 519
 inferenceProviderMapping: {}
 configJson:
   model_type: model2vec
@@ -83,4 +124,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 64.0
 approxSizeMb: 64.0
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

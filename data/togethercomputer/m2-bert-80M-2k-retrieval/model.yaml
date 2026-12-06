@@ -14,7 +14,7 @@ tags:
 - arxiv:2310.12109
 - license:apache-2.0
 - region:us
-downloads: 276
+downloads: 890
 likes: 15
 modelId: togethercomputer/m2-bert-80M-2k-retrieval
 author: togethercomputer
@@ -22,6 +22,7 @@ sha: 0d5e23e332fc54a2dc445636fd4f0821c78fbeb1
 lastModified: '2024-01-12T21:47:38.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: That is a happy person
   sentences:
@@ -80,8 +81,8 @@ spaces:
 - Sharathhebbar24/Sentence-Similarity
 - stail00016/workman
 - dwf89044485/SillyTavern
-- ashishbangwal/RagaAI
 - liucy98/tavern
+- ashishbangwal/RagaAI
 - Haay/haasillytavern
 - TianTianr/sy
 - SCritter/st-mobile
@@ -91,9 +92,13 @@ spaces:
 - duzhong/intern-narrative-platform
 - duzhong/novel-narrative-engine
 - duzhong/sillytavern-intern-v3
+- xipinfan1/geminiweb2api
+- lilino/SillyTavern
+- Iushub/chatbot
+- victorisgee/Sllytvn
 createdAt: '2023-11-13T19:53:03.000Z'
 usedStorage: 1313605475
-downloadsAllTime: 46748
+downloadsAllTime: 51800
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: togethercomputer/m2-bert-80M-2k-retrieval
@@ -143,4 +148,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

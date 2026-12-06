@@ -9,7 +9,7 @@ tags:
 - qwen3
 - trimmed
 - sentence-similarity
-- eng
+- en
 - dataset:lbourdois/fineweb-2-trimming
 - arxiv:2506.05176
 - base_model:Qwen/Qwen3-Embedding-0.6B
@@ -18,20 +18,30 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 6
+downloads: 26
 likes: 0
 modelId: alphaedge-ai/Qwen3-Embedding-eng-32768
 author: alphaedge-ai
-sha: d606ee476547466a6acc75435b51922d0cfec6cf
-lastModified: '2026-05-20T13:00:02.000Z'
+sha: cf0c51ad14cbcd9692f046bdde58524d745a102f
+lastModified: '2026-11-18T10:00:09.000Z'
 gated: false
 disabled: false
+widgetData:
+- source_sentence: That is a happy person
+  sentences:
+  - That is a happy dog
+  - That is a very happy person
+  - Today is a sunny day
 model-index: null
 config:
   architectures:
   - Qwen3ForCausalLM
   model_type: qwen3
   tokenizer_config:
+    bos_token: null
+    eos_token: <|im_end|>
+    unk_token: null
+    pad_token: <|endoftext|>
     chat_template: "{%- if tools %}\n    {{- '<|im_start|>system\\n' }}\n    {%- if messages[0].role == 'system' %}\n    \
       \    {{- messages[0].content + '\\n\\n' }}\n    {%- endif %}\n    {{- \"# Tools\\n\\nYou may call one or more functions\
       \ to assist with the user query.\\n\\nYou are provided with function signatures within <tools></tools> XML tags:\\n<tools>\"\
@@ -68,13 +78,9 @@ config:
       \ + 1].role != \"tool\") %}\n            {{- '<|im_end|>\\n' }}\n        {%- endif %}\n    {%- endif %}\n{%- endfor\
       \ %}\n{%- if add_generation_prompt %}\n    {{- '<|im_start|>assistant\\n' }}\n    {%- if enable_thinking is defined\
       \ and enable_thinking is false %}\n        {{- '<think>\\n\\n</think>\\n\\n' }}\n    {%- endif %}\n{%- endif %}"
-    eos_token: <|im_end|>
-    pad_token: <|endoftext|>
-    bos_token: null
-    unk_token: null
 cardData:
   pipeline_tag: sentence-similarity
-  language: eng
+  language: en
   license: apache-2.0
   tags:
   - trimmed
@@ -103,7 +109,7 @@ safetensors:
     BF16: 474021888
   total: 474021888
 usedStorage: 948077008
-downloadsAllTime: 18
+downloadsAllTime: 349
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -136,4 +142,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 948.1
 approxSizeMb: 948.0
-fetchedAt: '2026-06-09T06:55:53.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

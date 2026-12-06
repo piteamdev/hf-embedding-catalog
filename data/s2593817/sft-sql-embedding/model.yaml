@@ -19,7 +19,7 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 19285
+downloads: 35580
 likes: 4
 modelId: s2593817/sft-sql-embedding
 author: s2593817
@@ -27,6 +27,7 @@ sha: c89964f560f060f20de7c731dc274b0bc77d785a
 lastModified: '2024-08-12T14:10:27.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 widgetData:
 - source_sentence: SELECT DISTINCT count(alias3.col1) , alias1.col2 FROM table1 AS alias1 JOIN table2 AS alias2 ON alias1.col2
     = alias2.col2 JOIN table3 AS alias3 ON alias1.col1 = alias3.col1 WHERE alias2.col3 = str AND alias3.year = num GROUP BY
@@ -147,7 +148,7 @@ safetensors:
   total: 109486464
 inference: warm
 usedStorage: 437967672
-downloadsAllTime: 147422
+downloadsAllTime: 360381
 inferenceProviderMapping:
   hf-inference:
     status: live
@@ -179,4 +180,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 438.0
 approxSizeMb: 437.9
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

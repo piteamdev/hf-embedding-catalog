@@ -9,7 +9,7 @@ tags:
 - xlm-roberta
 - trimmed
 - sentence-similarity
-- nep
+- ne
 - dataset:lbourdois/fineweb-2-trimming
 - arxiv:2402.05672
 - base_model:intfloat/multilingual-e5-large
@@ -18,12 +18,12 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 11
-likes: 0
+downloads: 181
+likes: 1
 modelId: alphaedge-ai/multilingual-e5-large-nep-16384
 author: alphaedge-ai
-sha: 0bdba7346fca89ca1a267c46aff6b8d9d16156d8
-lastModified: '2026-05-20T12:27:10.000Z'
+sha: 35a33b9cdb528ea313f9978ed888668c5ae1dd46
+lastModified: '2026-11-18T11:09:01.000Z'
 gated: false
 disabled: false
 mask_token: <mask>
@@ -34,15 +34,15 @@ config:
   model_type: xlm-roberta
   tokenizer_config:
     bos_token: <s>
-    cls_token: <s>
     eos_token: </s>
-    mask_token: <mask>
-    pad_token: <pad>
-    sep_token: </s>
     unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
+    mask_token: <mask>
 cardData:
   pipeline_tag: sentence-similarity
-  language: nep
+  language: ne
   license: mit
   tags:
   - trimmed
@@ -68,7 +68,7 @@ safetensors:
     F32: 320665600
   total: 320665600
 usedStorage: 1282707168
-downloadsAllTime: 13
+downloadsAllTime: 3204
 inferenceProviderMapping: {}
 configJson:
   add_cross_attention: false
@@ -99,6 +99,6 @@ configJson:
   use_cache: true
   vocab_size: 16384
 onnxFiles: {}
-safetensorsSizeMb: 1282.7
+safetensorsSizeMb: 0.0
 approxSizeMb: 1282.7
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

@@ -24,14 +24,15 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 2803
-likes: 24
+downloads: 795
+likes: 27
 modelId: lokeshch19/ModernPubMedBERT
 author: lokeshch19
 sha: 810bc50857d9c02923f6690d344d96d1e590a54b
 lastModified: '2025-08-03T11:02:33.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: That is a happy person
   sentences:
@@ -84,15 +85,9 @@ safetensors:
   parameters:
     F32: 149014272
   total: 149014272
-inference: warm
 usedStorage: 1432894085
-downloadsAllTime: 70525
-inferenceProviderMapping:
-  hf-inference:
-    status: live
-    providerId: lokeshch19/ModernPubMedBERT
-    task: sentence-similarity
-    isModelAuthor: false
+downloadsAllTime: 90557
+inferenceProviderMapping: {}
 configJson:
   architectures:
   - ModernBertModel
@@ -139,4 +134,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 596.1
 approxSizeMb: 596.1
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

@@ -39,8 +39,8 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 823
-likes: 36
+downloads: 1392
+likes: 35
 modelId: clips/mfaq
 author: clips
 sha: a49f0160e4d170a3d12e90ace3990fd6a50e35aa
@@ -121,9 +121,15 @@ siblings:
 spaces:
 - georad/sbsmapper
 createdAt: '2022-03-02T23:29:05.000Z'
+inference: warm
 usedStorage: 6704337705
-downloadsAllTime: 1335389
-inferenceProviderMapping: {}
+downloadsAllTime: 1341341
+inferenceProviderMapping:
+  hf-inference:
+    status: live
+    providerId: clips/mfaq
+    task: sentence-similarity
+    isModelAuthor: false
 configJson:
   _name_or_path: clips/mfaq
   architectures:
@@ -155,4 +161,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

@@ -9,8 +9,13 @@ tags:
 - bert
 - sentence-similarity
 - feature-extraction
+- nepali
+- semantic-textual-similarity
+- sts
+- text-embeddings
 - dataset_size:1K<n<10K
 - loss:CosineSimilarityLoss
+- ne
 - dataset:syubraj/stsb_nepali
 - arxiv:1908.10084
 - base_model:Rajan/NepaliBERT
@@ -20,12 +25,12 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 635
+downloads: 38
 likes: 4
 modelId: syubraj/sentence_similarity_nepali_v2
 author: syubraj
-sha: ceb51889f420180d39077ba6d2f6bc6f3aae0362
-lastModified: '2024-09-24T10:16:52.000Z'
+sha: 87663a8b5ef4a5c71ac8bf66d49cc5a51e043a5c
+lastModified: '2026-10-05T03:41:32.000Z'
 gated: false
 disabled: false
 mask_token: '[MASK]'
@@ -56,14 +61,14 @@ widgetData:
   - दुई कालो कुकुर हिउँमा हिंड्दै।
   - एउटी महिला मासु फ्राइरहेकी छिन्।
 model-index:
-- name: SentenceTransformer based on Rajan/NepaliBERT
+- name: sentence_similarity_nepali_v2
   results:
   - task:
       type: semantic-similarity
       name: Semantic Similarity
     dataset:
-      name: stsb dev nepali
-      type: stsb-dev-nepali
+      name: stsb-dev-nepali
+      type: syubraj/stsb_nepali
     metrics:
     - type: pearson_cosine
       value: 0.6971387543395983
@@ -97,14 +102,6 @@ model-index:
       value: 0.5306425402414711
       name: Spearman Dot
       verified: false
-    - type: pearson_max
-      value: 0.6971387543395983
-      name: Pearson Max
-      verified: false
-    - type: spearman_max
-      value: 0.6623150295431888
-      name: Spearman Max
-      verified: false
 config:
   architectures:
   - BertModel
@@ -116,14 +113,23 @@ config:
     sep_token: '[SEP]'
     unk_token: '[UNK]'
 cardData:
+  language:
+  - ne
   library_name: sentence-transformers
+  pipeline_tag: sentence-similarity
+  base_model: Rajan/NepaliBERT
+  datasets:
+  - syubraj/stsb_nepali
   tags:
   - sentence-transformers
   - sentence-similarity
   - feature-extraction
+  - nepali
+  - semantic-textual-similarity
+  - sts
+  - text-embeddings
   - dataset_size:1K<n<10K
   - loss:CosineSimilarityLoss
-  base_model: Rajan/NepaliBERT
   metrics:
   - pearson_cosine
   - spearman_cosine
@@ -133,8 +139,6 @@ cardData:
   - spearman_euclidean
   - pearson_dot
   - spearman_dot
-  - pearson_max
-  - spearman_max
   widget:
   - source_sentence: अघिल्लो वर्ष देखि।
     sentences:
@@ -161,16 +165,15 @@ cardData:
     - रातो डबल डेकर बस।
     - दुई कालो कुकुर हिउँमा हिंड्दै।
     - एउटी महिला मासु फ्राइरहेकी छिन्।
-  pipeline_tag: sentence-similarity
   model-index:
-  - name: SentenceTransformer based on Rajan/NepaliBERT
+  - name: sentence_similarity_nepali_v2
     results:
     - task:
         type: semantic-similarity
         name: Semantic Similarity
       dataset:
-        name: stsb dev nepali
-        type: stsb-dev-nepali
+        name: stsb-dev-nepali
+        type: syubraj/stsb_nepali
       metrics:
       - type: pearson_cosine
         value: 0.6971387543395983
@@ -204,16 +207,6 @@ cardData:
         value: 0.5306425402414711
         name: Spearman Dot
         verified: false
-      - type: pearson_max
-        value: 0.6971387543395983
-        name: Pearson Max
-        verified: false
-      - type: spearman_max
-        value: 0.6623150295431888
-        name: Spearman Max
-        verified: false
-  datasets:
-  - syubraj/stsb_nepali
 siblings:
 - rfilename: .gitattributes
 - rfilename: 1_Pooling/config.json
@@ -235,7 +228,7 @@ safetensors:
     F32: 81914112
   total: 81914112
 usedStorage: 327667976
-downloadsAllTime: 1479
+downloadsAllTime: 3049
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: Rajan/NepaliBERT
@@ -264,4 +257,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 327.7
 approxSizeMb: 327.7
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

@@ -6,6 +6,7 @@ library_name: sentence-transformers
 tags:
 - sentence-transformers
 - safetensors
+- bert
 - sentence-similarity
 - feature-extraction
 - dense
@@ -17,16 +18,18 @@ tags:
 - base_model:sentence-transformers/all-MiniLM-L6-v2
 - base_model:finetune:sentence-transformers/all-MiniLM-L6-v2
 - model-index
+- text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 1508
-likes: 3
+downloads: 22
+likes: 4
 modelId: Gaykar/all-MiniLM-L6-medical-rag
 author: Gaykar
 sha: 189743f410fa3ef1922f70f151f5e180ecd04f23
 lastModified: '2026-01-31T15:04:30.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: what research (or clinical trials) is being done for Cushing's Syndrome ?
   sentences:
@@ -283,7 +286,16 @@ model-index:
       value: 0.8707797766219965
       name: Cosine Map@100
       verified: false
-config: {}
+config:
+  architectures:
+  - BertModel
+  model_type: bert
+  tokenizer_config:
+    cls_token: '[CLS]'
+    mask_token: '[MASK]'
+    pad_token: '[PAD]'
+    sep_token: '[SEP]'
+    unk_token: '[UNK]'
 cardData:
   tags:
   - sentence-transformers
@@ -592,15 +604,9 @@ safetensors:
   parameters:
     F32: 22713216
   total: 22713216
-inference: warm
 usedStorage: 90870417
-downloadsAllTime: 1917
-inferenceProviderMapping:
-  hf-inference:
-    status: live
-    providerId: Gaykar/all-MiniLM-L6-medical-rag
-    task: sentence-similarity
-    isModelAuthor: false
+downloadsAllTime: 2538
+inferenceProviderMapping: {}
 configJson:
   architectures:
   - BertModel
@@ -627,4 +633,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 90.9
 approxSizeMb: 90.9
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

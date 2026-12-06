@@ -25,7 +25,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 40
+downloads: 152
 likes: 8
 modelId: AdamLucek/ModernBERT-embed-base-legal-MRL
 author: AdamLucek
@@ -33,6 +33,7 @@ sha: a19f3ef731d7224ae14812ee78958d888aac3155
 lastModified: '2025-01-20T20:20:31.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: "this information about the two documents withheld in part under the deliberative-process \n128 \n \nprivilege\
     \ in No. 11-444, see First Lutz Decl. Ex. DD at 17, 141, but the descriptions of the \ndecisionmaking authority are generic,\
@@ -844,14 +845,15 @@ siblings:
 - rfilename: special_tokens_map.json
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
-spaces: []
+spaces:
+- rishikeshbeliya/nyaya-mitra
 createdAt: '2025-01-20T15:27:57.000Z'
 safetensors:
   parameters:
     F32: 149014272
   total: 149014272
 usedStorage: 596070136
-downloadsAllTime: 6218
+downloadsAllTime: 7738
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: nomic-ai/modernbert-embed-base
@@ -901,4 +903,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 596.1
 approxSizeMb: 596.1
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

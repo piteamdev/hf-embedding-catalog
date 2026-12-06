@@ -18,7 +18,7 @@ tags:
 - base_model:finetune:Qwen/Qwen3-Embedding-4B
 - license:mit
 - region:us
-downloads: 29
+downloads: 33
 likes: 0
 modelId: ufca-llms/jua-4B-legal-only
 author: ufca-llms
@@ -88,14 +88,15 @@ siblings:
 - rfilename: modules.json
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
-spaces: []
+spaces:
+- MTEB-BR/leaderboard
 createdAt: '2026-04-20T17:40:41.000Z'
 safetensors:
   parameters:
     BF16: 4021774336
   total: 4021774336
 usedStorage: 8055017423
-downloadsAllTime: 77
+downloadsAllTime: 505
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -167,4 +168,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 8043.6
 approxSizeMb: 8043.5
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

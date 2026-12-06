@@ -5,6 +5,7 @@ pipeline_tag: sentence-similarity
 library_name: sentence-transformers
 tags:
 - sentence-transformers
+- onnx
 - safetensors
 - gguf
 - qwen3
@@ -13,21 +14,20 @@ tags:
 - graphql
 - retrieval
 - embeddings
+- text-embeddings-inference
 - en
 - dataset:xthor/Qwen3-Embedding-GraphQL-v1
 - base_model:Qwen/Qwen3-Embedding-0.6B
 - base_model:quantized:Qwen/Qwen3-Embedding-0.6B
 - license:apache-2.0
-- text-embeddings-inference
 - endpoints_compatible
 - region:us
-- conversational
-downloads: 689
-likes: 2
+downloads: 529
+likes: 6
 modelId: xthor/Qwen3-Embedding-0.6B-GraphQL
 author: xthor
-sha: 936a8aee1d937e0002ecf86e045a9b55c73696c2
-lastModified: '2026-05-11T16:15:25.000Z'
+sha: 728ac823c1c7736c00f0aff95fca2a421dacf6a9
+lastModified: '2026-07-16T17:11:49.000Z'
 gated: false
 disabled: false
 widgetData:
@@ -95,6 +95,8 @@ cardData:
   - graphql
   - retrieval
   - embeddings
+  - text-embeddings-inference
+  - qwen3
   - gguf
   language:
   - en
@@ -139,11 +141,13 @@ gguf:
     \ is false %}\n        {{- '<think>\\n\\n</think>\\n\\n' }}\n    {%- endif %}\n{%- endif %}"
   bos_token: <|endoftext|>
   eos_token: <|endoftext|>
+  pooling_type: 3
   totalFileSize: 1197629632
 siblings:
 - rfilename: .gitattributes
 - rfilename: 1_Pooling/config.json
 - rfilename: README.md
+- rfilename: added_tokens.json
 - rfilename: chat_template.jinja
 - rfilename: config.json
 - rfilename: config_sentence_transformers.json
@@ -155,22 +159,29 @@ siblings:
 - rfilename: images/recall_at_k.png
 - rfilename: images/sibling_cosines_room.png
 - rfilename: images/sibling_cosines_sla.png
+- rfilename: images/style_comparison.png
+- rfilename: merges.txt
 - rfilename: model-f16.gguf
 - rfilename: model-q4_k_m.gguf
 - rfilename: model-q8_0.gguf
 - rfilename: model.safetensors
 - rfilename: modules.json
+- rfilename: onnx/model.onnx
+- rfilename: onnx/model.onnx_data
+- rfilename: onnx/model_quantized.onnx
 - rfilename: sentence_bert_config.json
+- rfilename: special_tokens_map.json
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
+- rfilename: vocab.json
 spaces: []
 createdAt: '2026-04-20T19:03:31.000Z'
 safetensors:
   parameters:
     BF16: 595776512
   total: 595776512
-usedStorage: 3436666368
-downloadsAllTime: 2837
+usedStorage: 6421048755
+downloadsAllTime: 9479
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -180,6 +191,7 @@ configJson:
   bos_token_id: 151643
   dtype: bfloat16
   eos_token_id: 151643
+  export_model_type: transformer
   head_dim: 128
   hidden_act: silu
   hidden_size: 1024
@@ -220,18 +232,22 @@ configJson:
   num_attention_heads: 16
   num_hidden_layers: 28
   num_key_value_heads: 8
-  pad_token_id: null
   rms_norm_eps: 1.0e-06
   rope_parameters:
     rope_theta: 1000000
     rope_type: default
+  rope_scaling: null
+  rope_theta: 10000.0
   sliding_window: null
   tie_word_embeddings: true
-  transformers_version: 5.5.4
+  torch_dtype: float32
+  transformers_version: 4.52.4
   use_cache: true
   use_sliding_window: false
   vocab_size: 151669
-onnxFiles: {}
+onnxFiles:
+  onnx/model.onnx: 1.3
+  onnx/model_quantized.onnx: 599.9
 safetensorsSizeMb: 1191.6
 approxSizeMb: 1191.6
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

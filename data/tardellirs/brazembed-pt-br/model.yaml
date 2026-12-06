@@ -7,24 +7,29 @@ tags:
 - sentence-transformers
 - safetensors
 - bert
+- feature-extraction
+- sentence-similarity
 - embeddings
 - portuguese
+- brazilian-portuguese
+- pt-br
 - bertimbau
 - mteb
-- sentence-similarity
+- mteb-br
 - pt
+- arxiv:2607.04581
 - base_model:neuralmind/bert-base-portuguese-cased
 - base_model:finetune:neuralmind/bert-base-portuguese-cased
 - license:mit
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 45
-likes: 0
+downloads: 245
+likes: 3
 modelId: tardellirs/brazembed-pt-br
 author: tardellirs
-sha: 932ddc8ad31f4d1648b2fa41c5c33539d358f18b
-lastModified: '2026-06-08T01:03:35.000Z'
+sha: 136a9d69081cebfc10149ae21df631c96171d15f
+lastModified: '2026-11-22T19:56:43.000Z'
 gated: false
 disabled: false
 mask_token: '[MASK]'
@@ -34,11 +39,11 @@ config:
   - BertModel
   model_type: bert
   tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
     cls_token: '[CLS]'
     mask_token: '[MASK]'
-    pad_token: '[PAD]'
-    sep_token: '[SEP]'
-    unk_token: '[UNK]'
 cardData:
   license: mit
   language:
@@ -48,10 +53,15 @@ cardData:
   base_model: neuralmind/bert-base-portuguese-cased
   tags:
   - sentence-transformers
+  - feature-extraction
+  - sentence-similarity
   - embeddings
   - portuguese
+  - brazilian-portuguese
+  - pt-br
   - bertimbau
   - mteb
+  - mteb-br
 siblings:
 - rfilename: .gitattributes
 - rfilename: 1_Pooling/config.json
@@ -60,17 +70,19 @@ siblings:
 - rfilename: config_sentence_transformers.json
 - rfilename: model.safetensors
 - rfilename: modules.json
+- rfilename: mteb_br_pareto.png
 - rfilename: sentence_bert_config.json
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
-spaces: []
+spaces:
+- MTEB-BR/leaderboard
 createdAt: '2026-06-05T19:59:08.000Z'
 safetensors:
   parameters:
     F32: 108923136
   total: 108923136
 usedStorage: 435714904
-downloadsAllTime: 45
+downloadsAllTime: 1657
 inferenceProviderMapping: {}
 configJson:
   add_cross_attention: false
@@ -108,4 +120,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 435.7
 approxSizeMb: 435.7
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

@@ -19,8 +19,8 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 43130
-likes: 33
+downloads: 59095
+likes: 37
 modelId: KBLab/sentence-bert-swedish-cased
 author: KBLab
 sha: 6b5e83cd29c03729cfdc33d13b1423399b0efb5c
@@ -110,6 +110,7 @@ gguf:
   causal: false
   bos_token: '[CLS]'
   eos_token: '[SEP]'
+  pooling_type: 1
   totalFileSize: 250281056
 siblings:
 - rfilename: .gitattributes
@@ -131,35 +132,13 @@ siblings:
 - rfilename: tokenizer_config.json
 - rfilename: vocab.txt
 spaces:
-- mteb/leaderboard
-- mteb/leaderboard_legacy
-- eduagarcia/multilingual-tokenizer-leaderboard
-- SmileXing/leaderboard
 - Gabriel/Swe_summarizer
 - hassano94/1177_chatbot
 - abidlabs/mteb-leaderboard
-- helmfridsson/citrus
-- maxpar1/leaderboard
 - G1GenAI/LagRAG_demo
-- sq66/leaderboard_legacy
 - ChargeNodeEurope/Chatbot_4o_mini
-- q275343119/leaderboard
-- Chengyanci/11
-- yanciyuyu/1
-- n8n-1/8
-- reader-1/1
-- lake-synctv/leaderboard
-- shiwan7788/leaderboard-uni
 - linusedman/LLM-project
 - linusedman/pronny
-- hhyz/Leaderboard
-- kiedistv/leaderboard
-- malyvena/leaderboard
-- HuggingLLM/leaderboard
-- wangsh0111/leaderboard
-- kaotd/leaderboard
-- qiaosong88/leaderboard
-- ArtemBolgov/leaderboard
 createdAt: '2022-03-02T23:29:04.000Z'
 safetensors:
   parameters:
@@ -168,7 +147,7 @@ safetensors:
   total: 124691456
 inference: warm
 usedStorage: 2245586475
-downloadsAllTime: 637279
+downloadsAllTime: 1059658
 inferenceProviderMapping:
   hf-inference:
     status: live
@@ -203,4 +182,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 498.8
 approxSizeMb: 498.8
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

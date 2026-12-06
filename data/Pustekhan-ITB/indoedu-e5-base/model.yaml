@@ -22,7 +22,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 29
+downloads: 28
 likes: 0
 modelId: Pustekhan-ITB/indoedu-e5-base
 author: Pustekhan-ITB
@@ -134,6 +134,7 @@ gguf:
   causal: false
   bos_token: <s>
   eos_token: </s>
+  pooling_type: 1
   totalFileSize: 303138304
 siblings:
 - rfilename: .gitattributes
@@ -156,7 +157,7 @@ safetensors:
     F32: 278043648
   total: 278043648
 usedStorage: 1437487438
-downloadsAllTime: 2397
+downloadsAllTime: 2895
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: intfloat/multilingual-e5-base
@@ -187,4 +188,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1112.2
 approxSizeMb: 1112.2
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

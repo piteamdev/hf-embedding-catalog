@@ -23,8 +23,8 @@ tags:
 - model-index
 - endpoints_compatible
 - region:us
-downloads: 1738
-likes: 71
+downloads: 1385
+likes: 72
 modelId: Alibaba-NLP/gme-Qwen2-VL-7B-Instruct
 author: Alibaba-NLP
 sha: e54cb53a76dba4895a7a2f88fc8021f3679ed4f1
@@ -10104,7 +10104,7 @@ cardData:
         value: 89.63091922203914
         verified: false
 transformersInfo:
-  auto_model: AutoModelForImageTextToText
+  auto_model: AutoModelForMultimodalLM
   pipeline_tag: image-text-to-text
   processor: AutoProcessor
 siblings:
@@ -10140,19 +10140,19 @@ spaces:
 - mteb/leaderboard
 - maxpar1/leaderboard
 - kiedistv/leaderboard
+- qiaosong88/leaderboard
+- ArtemBolgov/leaderboard
 - malyvena/leaderboard
 - HuggingLLM/leaderboard
 - wangsh0111/leaderboard
 - kaotd/leaderboard
-- qiaosong88/leaderboard
-- ArtemBolgov/leaderboard
 createdAt: '2024-12-21T04:00:17.000Z'
 safetensors:
   parameters:
     F32: 8291375616
   total: 8291375616
 usedStorage: 33165581496
-downloadsAllTime: 62779
+downloadsAllTime: 74919
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: Alibaba-NLP/gme-Qwen2-VL-7B-Instruct
@@ -10202,4 +10202,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 33165.6
 approxSizeMb: 33165.5
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

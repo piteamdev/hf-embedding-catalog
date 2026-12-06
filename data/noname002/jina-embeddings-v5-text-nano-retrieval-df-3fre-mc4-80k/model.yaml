@@ -23,14 +23,15 @@ tags:
 - base_model:quantized:jinaai/jina-embeddings-v5-text-nano
 - license:cc-by-nc-4.0
 - region:us
-downloads: 975
-likes: 1
+downloads: 180
+likes: 0
 modelId: noname002/jina-embeddings-v5-text-nano-retrieval-df-3fre-mc4-80k
 author: noname002
 sha: 498ce5b8da630bcb082eb88cf5e6e12f2d780c01
 lastModified: '2026-05-11T11:48:37.000Z'
 gated: false
 disabled: false
+mask_token: <|mask|>
 model-index: null
 config:
   architectures:
@@ -43,8 +44,8 @@ config:
   tokenizer_config:
     bos_token: <|begin_of_text|>
     eos_token: <|end_of_text|>
-    mask_token: <|mask|>
     pad_token: <|pad|>
+    mask_token: <|mask|>
 cardData:
   pipeline_tag: sentence-similarity
   tags:
@@ -84,7 +85,7 @@ safetensors:
     BF16: 175000320
   total: 175000320
 usedStorage: 350012320
-downloadsAllTime: 975
+downloadsAllTime: 2801
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -159,4 +160,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 350.0
 approxSizeMb: 350.0
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

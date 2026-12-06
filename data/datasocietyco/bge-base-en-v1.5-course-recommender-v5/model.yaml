@@ -20,8 +20,8 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 26673
-likes: 1
+downloads: 3152
+likes: 4
 modelId: datasocietyco/bge-base-en-v1.5-course-recommender-v5
 author: datasocietyco
 sha: 2b069eed51ce7bc2beeaa7e3eea1a01c48ef3d29
@@ -41,11 +41,11 @@ config:
   - BertModel
   model_type: bert
   tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
     cls_token: '[CLS]'
     mask_token: '[MASK]'
-    pad_token: '[PAD]'
-    sep_token: '[SEP]'
-    unk_token: '[UNK]'
 cardData:
   tags:
   - sentence-transformers
@@ -70,15 +70,22 @@ siblings:
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
 - rfilename: vocab.txt
-spaces: []
+spaces:
+- emanforhelp/model-pulse
 createdAt: '2025-01-09T11:01:33.000Z'
 safetensors:
   parameters:
     F32: 109482240
   total: 109482240
+inference: warm
 usedStorage: 437951328
-downloadsAllTime: 4486199
-inferenceProviderMapping: {}
+downloadsAllTime: 19108391
+inferenceProviderMapping:
+  hf-inference:
+    status: live
+    providerId: datasocietyco/bge-base-en-v1.5-course-recommender-v5
+    task: sentence-similarity
+    isModelAuthor: false
 configJson:
   _name_or_path: BAAI/bge-base-en-v1.5
   architectures:
@@ -110,4 +117,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 438.0
 approxSizeMb: 437.9
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

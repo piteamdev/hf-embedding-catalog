@@ -20,7 +20,8 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 145
+- feature-extraction
+downloads: 166
 likes: 0
 modelId: rizkysulaeman/Embedding-Gemma-300m-Healthcare
 author: rizkysulaeman
@@ -66,6 +67,7 @@ gguf:
   context_length: 2048
   bos_token: <bos>
   eos_token: <eos>
+  pooling_type: 1
   totalFileSize: 612430048
 siblings:
 - rfilename: .gitattributes
@@ -98,7 +100,7 @@ safetensors:
     F32: 302863104
   total: 302863104
 usedStorage: 2716541055
-downloadsAllTime: 736
+downloadsAllTime: 1713
 inferenceProviderMapping: {}
 configJson:
   _sliding_window_pattern: 6
@@ -161,4 +163,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1254.4
 approxSizeMb: 1211.5
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

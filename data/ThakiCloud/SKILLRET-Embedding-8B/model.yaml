@@ -13,6 +13,7 @@ tags:
 - contrastive-learning
 - sentence-similarity
 - en
+- dataset:ThakiCloud/SKILLRET
 - arxiv:2605.05726
 - base_model:Qwen/Qwen3-Embedding-8B
 - base_model:finetune:Qwen/Qwen3-Embedding-8B
@@ -20,12 +21,12 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 124
+downloads: 104
 likes: 4
 modelId: ThakiCloud/SKILLRET-Embedding-8B
 author: ThakiCloud
-sha: 63289bfcc8131bf5975119a31b16b64d3b99c648
-lastModified: '2026-05-08T05:27:11.000Z'
+sha: 2d4e641bd6c59076c190c6197db55f250f30807f
+lastModified: '2026-09-25T15:16:18.000Z'
 gated: false
 disabled: false
 widgetData:
@@ -79,6 +80,9 @@ cardData:
   - contrastive-learning
   base_model: Qwen/Qwen3-Embedding-8B
   pipeline_tag: sentence-similarity
+  base_model_relation: finetune
+  datasets:
+  - ThakiCloud/SKILLRET
 siblings:
 - rfilename: .gitattributes
 - rfilename: 1_Pooling/config.json
@@ -102,7 +106,7 @@ safetensors:
     BF16: 7567295488
   total: 7567295488
 usedStorage: 15146057754
-downloadsAllTime: 156
+downloadsAllTime: 1339
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -175,4 +179,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 15134.6
 approxSizeMb: 15134.6
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

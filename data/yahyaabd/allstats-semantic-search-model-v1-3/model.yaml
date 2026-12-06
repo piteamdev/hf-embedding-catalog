@@ -20,8 +20,8 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 3
-likes: 1
+downloads: 28
+likes: 2
 modelId: yahyaabd/allstats-semantic-search-model-v1-3
 author: yahyaabd
 sha: 95962a39ae1eb75471e0591668bd62f1d90f2a6d
@@ -97,12 +97,12 @@ config:
   model_type: xlm-roberta
   tokenizer_config:
     bos_token: <s>
-    cls_token: <s>
     eos_token: </s>
-    mask_token: <mask>
-    pad_token: <pad>
-    sep_token: </s>
     unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
+    mask_token: <mask>
 cardData:
   tags:
   - sentence-transformers
@@ -200,7 +200,7 @@ safetensors:
     F32: 278043648
   total: 278043648
 usedStorage: 1129280083
-downloadsAllTime: 24
+downloadsAllTime: 483
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: sentence-transformers/paraphrase-multilingual-mpnet-base-v2
@@ -232,4 +232,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1112.2
 approxSizeMb: 1112.2
-fetchedAt: '2026-06-09T06:55:53.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

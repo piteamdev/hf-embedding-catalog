@@ -22,15 +22,15 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 8244
-likes: 10
+downloads: 6425
+likes: 11
 modelId: dragonkue/multilingual-e5-small-ko
 author: dragonkue
 sha: bba4cb8e3299d445c04f62bf62e2b26461d03715
 lastModified: '2025-10-16T10:06:35.000Z'
 gated: false
 disabled: false
-mask_token: '[MASK]'
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -69,7 +69,9 @@ siblings:
 - rfilename: special_tokens_map.json
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
-spaces: []
+spaces:
+- mteb/leaderboard
+- joonhan-kim/obsidian-network-graph
 createdAt: '2025-05-11T08:46:01.000Z'
 safetensors:
   parameters:
@@ -77,7 +79,7 @@ safetensors:
   total: 117653760
 inference: warm
 usedStorage: 958357885
-downloadsAllTime: 59564
+downloadsAllTime: 101354
 inferenceProviderMapping:
   hf-inference:
     status: live
@@ -110,4 +112,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 470.6
 approxSizeMb: 470.6
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

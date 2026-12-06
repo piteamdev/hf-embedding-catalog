@@ -13,8 +13,8 @@ tags:
 - license:mit
 - endpoints_compatible
 - region:us
-- conversational
-downloads: 18
+- feature-extraction
+downloads: 44
 likes: 0
 modelId: ReDiX/Legal-Embedding-ita-0.6B-GGUF
 author: ReDiX
@@ -81,6 +81,7 @@ gguf:
     \ is false %}\n        {{- '<think>\\n\\n</think>\\n\\n' }}\n    {%- endif %}\n{%- endif %}"
   bos_token: <|endoftext|>
   eos_token: <|endoftext|>
+  pooling_type: 3
   totalFileSize: 1197629984
 siblings:
 - rfilename: .gitattributes
@@ -89,10 +90,10 @@ siblings:
 spaces: []
 createdAt: '2026-04-24T15:46:29.000Z'
 usedStorage: 1197629984
-downloadsAllTime: 418
+downloadsAllTime: 542
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

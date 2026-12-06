@@ -16,8 +16,8 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 823
-likes: 6
+downloads: 1848
+likes: 8
 modelId: Seznam/retromae-small-cs
 author: Seznam
 sha: c9696feffb314a7f104b4be71e46dc197c193232
@@ -55,12 +55,17 @@ siblings:
 - rfilename: tokenizer_config.json
 - rfilename: vocab.txt
 spaces:
-- eduagarcia/multilingual-tokenizer-leaderboard
 - Teapack1/RAG-Retrieve-Ingest-cz-eng
 createdAt: '2023-11-02T09:30:41.000Z'
+inference: warm
 usedStorage: 194685318
-downloadsAllTime: 659049
-inferenceProviderMapping: {}
+downloadsAllTime: 672772
+inferenceProviderMapping:
+  hf-inference:
+    status: live
+    providerId: Seznam/retromae-small-cs
+    task: sentence-similarity
+    isModelAuthor: false
 configJson:
   architectures:
   - BertModel
@@ -86,4 +91,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

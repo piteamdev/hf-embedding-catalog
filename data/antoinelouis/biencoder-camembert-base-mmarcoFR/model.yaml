@@ -19,7 +19,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 590
+downloads: 1056
 likes: 9
 modelId: antoinelouis/biencoder-camembert-base-mmarcoFR
 author: antoinelouis
@@ -159,9 +159,15 @@ safetensors:
     I64: 514
     F32: 110621952
   total: 110622466
+inference: warm
 usedStorage: 885884309
-downloadsAllTime: 48998
-inferenceProviderMapping: {}
+downloadsAllTime: 77323
+inferenceProviderMapping:
+  hf-inference:
+    status: live
+    providerId: antoinelouis/biencoder-camembert-base-mmarcoFR
+    task: sentence-similarity
+    isModelAuthor: false
 configJson:
   _name_or_path: camembert-base
   architectures:
@@ -191,4 +197,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 442.5
 approxSizeMb: 442.5
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

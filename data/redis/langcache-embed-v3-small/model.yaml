@@ -27,8 +27,9 @@ tags:
 - model-index
 - text-embeddings-inference
 - endpoints_compatible
+- deploy:sagemaker
 - region:us
-downloads: 1260
+downloads: 600
 likes: 11
 modelId: redis/langcache-embed-v3-small
 author: redis
@@ -233,15 +234,9 @@ safetensors:
   parameters:
     BF16: 22565376
   total: 22565376
-inference: warm
 usedStorage: 993149220
-downloadsAllTime: 6975
-inferenceProviderMapping:
-  hf-inference:
-    status: live
-    providerId: redis/langcache-embed-v3-small
-    task: sentence-similarity
-    isModelAuthor: false
+downloadsAllTime: 11473
+inferenceProviderMapping: {}
 configJson:
   architectures:
   - BertModel
@@ -268,4 +263,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 45.1
 approxSizeMb: 45.1
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

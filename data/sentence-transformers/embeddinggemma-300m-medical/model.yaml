@@ -23,9 +23,10 @@ tags:
 - license:apache-2.0
 - model-index
 - endpoints_compatible
+- deploy:azure
 - region:us
-downloads: 21547
-likes: 48
+downloads: 2760
+likes: 52
 modelId: sentence-transformers/embeddinggemma-300m-medical
 author: sentence-transformers
 sha: ffb7eedc5047b2e26bcbccbf09c435ae4a80a08d
@@ -1672,10 +1673,21 @@ spaces:
 - EmmaScharfmannBerkeley/MedicalSearchModel
 - vladimirrotariu/cdi-assistant-backend
 - Nothing12Man/Meta
+- legolasyiu/RAG-Medical-Reasoning-chat-Demo
 createdAt: '2025-09-02T16:06:40.000Z'
+safetensors:
+  parameters:
+    F32: 302863104
+  total: 302863104
+inference: warm
 usedStorage: 1268434952
-downloadsAllTime: 127089
-inferenceProviderMapping: {}
+downloadsAllTime: 172269
+inferenceProviderMapping:
+  hf-inference:
+    status: live
+    providerId: sentence-transformers/embeddinggemma-300m-medical
+    task: sentence-similarity
+    isModelAuthor: false
 configJson:
   _sliding_window_pattern: 6
   architectures:
@@ -1735,5 +1747,5 @@ configJson:
   vocab_size: 262144
 onnxFiles: {}
 safetensorsSizeMb: 1230.4
-approxSizeMb: 0.0
-fetchedAt: '2026-06-08T13:32:59.000Z'
+approxSizeMb: 1211.5
+fetchedAt: '2026-12-06T11:41:02.000Z'

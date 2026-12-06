@@ -14,18 +14,20 @@ tags:
 - sentence-transformers
 - sentence-similarity
 - en
+- arxiv:2511.19739
 - base_model:jinaai/jina-embeddings-v2-base-en
 - base_model:adapter:jinaai/jina-embeddings-v2-base-en
 - license:apache-2.0
 - region:us
-downloads: 4
+downloads: 21
 likes: 0
 modelId: richardyoung/CardioEmbed-Jina-v2
 author: richardyoung
-sha: fa517bb478d2b52b4f49319b963dce408d311c88
-lastModified: '2025-11-24T22:32:38.000Z'
+sha: cfb0fc57831e5ea1dba44daede136e3e7018b9da
+lastModified: '2026-11-25T16:07:43.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: That is a happy person
   sentences:
@@ -35,11 +37,11 @@ widgetData:
 model-index: null
 config:
   tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
     cls_token: '[CLS]'
     mask_token: '[MASK]'
-    pad_token: '[PAD]'
-    sep_token: '[SEP]'
-    unk_token: '[UNK]'
   peft:
     base_model_name_or_path: jinaai/jina-embeddings-v2-base-en
     task_type: FEATURE_EXTRACTION
@@ -70,10 +72,10 @@ siblings:
 spaces: []
 createdAt: '2025-11-24T22:32:35.000Z'
 usedStorage: 3548696
-downloadsAllTime: 9
+downloadsAllTime: 82
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 3.5
 approxSizeMb: 0.0
-fetchedAt: '2026-06-09T06:55:53.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

@@ -16,7 +16,7 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 1977
+downloads: 998
 likes: 36
 modelId: oshizo/sbert-jsnli-luke-japanese-base-lite
 author: oshizo
@@ -24,6 +24,7 @@ sha: 8b5628784fb6ea5f7d2f80e1881dba36cd14f656
 lastModified: '2023-01-10T12:36:12.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -74,20 +75,13 @@ siblings:
 - rfilename: special_tokens_map.json
 - rfilename: tokenizer_config.json
 spaces:
-- eduagarcia/multilingual-tokenizer-leaderboard
-- yosuke123456/chatappdemo01
-- cawacci/chatwithdocuments
 - cawacci/chatwithdocuments2
+- cawacci/chatwithdocuments
+- yosuke123456/chatappdemo01
 createdAt: '2023-01-10T11:53:15.000Z'
-inference: warm
 usedStorage: 1065503050
-downloadsAllTime: 317309
-inferenceProviderMapping:
-  hf-inference:
-    status: live
-    providerId: oshizo/sbert-jsnli-luke-japanese-base-lite
-    task: sentence-similarity
-    isModelAuthor: false
+downloadsAllTime: 329378
+inferenceProviderMapping: {}
 configJson:
   _name_or_path: studio-ousia/luke-japanese-base-lite
   architectures:
@@ -121,4 +115,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

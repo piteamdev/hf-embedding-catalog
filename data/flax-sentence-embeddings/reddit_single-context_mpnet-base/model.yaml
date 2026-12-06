@@ -15,7 +15,7 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 3365
+downloads: 241
 likes: 4
 modelId: flax-sentence-embeddings/reddit_single-context_mpnet-base
 author: flax-sentence-embeddings
@@ -23,6 +23,7 @@ sha: 33651e090d1a29fc0e66e87603716ff5e15bb759
 lastModified: '2021-07-26T01:36:18.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 widgetData:
 - source_sentence: That is a happy person
   sentences:
@@ -66,15 +67,9 @@ siblings:
 - rfilename: vocab.txt
 spaces: []
 createdAt: '2022-03-02T23:29:05.000Z'
-inference: warm
 usedStorage: 875983825
-downloadsAllTime: 77714
-inferenceProviderMapping:
-  hf-inference:
-    status: live
-    providerId: flax-sentence-embeddings/reddit_single-context_mpnet-base
-    task: sentence-similarity
-    isModelAuthor: false
+downloadsAllTime: 78780
+inferenceProviderMapping: {}
 configJson:
   _name_or_path: microsoft/mpnet-base
   architectures:
@@ -99,4 +94,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-06T11:41:02.000Z'

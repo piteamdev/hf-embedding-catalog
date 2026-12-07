@@ -6,13 +6,14 @@ library_name: sentence-transformers
 tags:
 - sentence-transformers
 - safetensors
+- biogpt
 - sentence-similarity
 - medical
 - arxiv:2308.09892
 - license:mit
 - endpoints_compatible
 - region:us
-downloads: 0
+downloads: 18
 likes: 0
 modelId: bcwarner/biogpt-sts-combined
 author: bcwarner
@@ -27,7 +28,16 @@ widgetData:
   - That is a very happy person
   - Today is a sunny day
 model-index: null
-config: {}
+config:
+  architectures:
+  - BioGptModel
+  model_type: biogpt
+  tokenizer_config:
+    bos_token: <s>
+    eos_token: </s>
+    pad_token: <pad>
+    sep_token: </s>
+    unk_token: <unk>
 cardData:
   license: mit
   pipeline_tag: sentence-similarity
@@ -56,7 +66,7 @@ safetensors:
     F32: 346763264
   total: 346763264
 usedStorage: 1387092864
-downloadsAllTime: 36
+downloadsAllTime: 142
 inferenceProviderMapping: {}
 configJson:
   activation_dropout: 0.0
@@ -85,4 +95,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1387.1
 approxSizeMb: 1387.1
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

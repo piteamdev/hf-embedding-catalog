@@ -13,7 +13,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 2
+downloads: 5
 likes: 0
 modelId: Shinhyeok99/klue-roberta-base-klue-sts-study
 author: Shinhyeok99
@@ -21,7 +21,7 @@ sha: 29bd610c5d50b633dd94b004ad12380f30071bc0
 lastModified: '2025-12-19T07:23:34.000Z'
 gated: false
 disabled: false
-mask_token: <mask>
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: That is a happy person
   sentences:
@@ -50,7 +50,7 @@ cardData:
   - sentence-similarity
   - transformers
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -74,7 +74,7 @@ safetensors:
     F32: 110618112
   total: 110618112
 usedStorage: 442494816
-downloadsAllTime: 7
+downloadsAllTime: 122
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: klue/roberta-base
@@ -106,4 +106,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 442.5
 approxSizeMb: 442.5
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

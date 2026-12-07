@@ -12,19 +12,19 @@ tags:
 - generated_from_trainer
 - Embedding
 - RAG
-- Logical_Embedding
+- Logical-Embedding
 - base_model:sentence-transformers/all-distilroberta-v1
 - base_model:finetune:sentence-transformers/all-distilroberta-v1
 - license:apache-2.0
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 0
+downloads: 6
 likes: 0
 modelId: realAABeigi/ZAT-E1
 author: realAABeigi
-sha: 4b41f45b50d98db1f7eebc2c23cfa2f9f4657089
-lastModified: '2026-06-09T15:39:49.000Z'
+sha: be07ae70b8c3be870d1845738767eeca75d92ef5
+lastModified: '2026-06-10T19:50:43.000Z'
 gated: false
 disabled: false
 mask_token: <mask>
@@ -33,10 +33,6 @@ widgetData:
   sentences:
   - If you go out on the lake, you will likely fall through and get hurt.
   - The sign says the ice is not thin and skating is not strictly forbidden.
-- source_sentence: The tenant is not responsible for any internal damages to the property.
-  sentences:
-  - The person renting the house must pay for the broken window inside.
-  - The tenant is not responsible for any internal damages to the property.
 - source_sentence: The patient has a severe peanut allergy and accidentally ate a granola bar.
   sentences:
   - The patient does not have a severe peanut allergy and ate a granola bar.
@@ -67,17 +63,13 @@ cardData:
   - generated_from_trainer
   - Embedding
   - RAG
-  - Logical_Embedding
+  - Logical-Embedding
   base_model: sentence-transformers/all-distilroberta-v1
   widget:
   - source_sentence: The sign says the ice is very thin and skating is strictly forbidden.
     sentences:
     - If you go out on the lake, you will likely fall through and get hurt.
     - The sign says the ice is not thin and skating is not strictly forbidden.
-  - source_sentence: The tenant is not responsible for any internal damages to the property.
-    sentences:
-    - The person renting the house must pay for the broken window inside.
-    - The tenant is not responsible for any internal damages to the property.
   - source_sentence: The patient has a severe peanut allergy and accidentally ate a granola bar.
     sentences:
     - The patient does not have a severe peanut allergy and ate a granola bar.
@@ -106,7 +98,7 @@ safetensors:
     F32: 82118400
   total: 82118400
 usedStorage: 328485128
-downloadsAllTime: 0
+downloadsAllTime: 773
 inferenceProviderMapping: {}
 configJson:
   add_cross_attention: false
@@ -139,4 +131,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 328.5
 approxSizeMb: 328.5
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

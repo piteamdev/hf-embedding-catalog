@@ -21,7 +21,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 1
+downloads: 7
 likes: 0
 modelId: kiarashmo/chembberta-77m-sBERT-finetuned-on-clintox-with-sBERTMultipleNegativesLoss
 author: kiarashmo
@@ -29,7 +29,7 @@ sha: 158125a1947b7fe4f00baa4bc620861dab782182
 lastModified: '2025-07-30T20:09:10.000Z'
 gated: false
 disabled: false
-mask_token: <mask>
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: COC(=O)NC(C(=O)NC(Cc1ccccc1)C(O)CN(Cc1ccc(-c2ccccn2)cc1)NC(=O)C(NC(=O)OC)C(C)(C)C)C(C)(C)C
   sentences:
@@ -240,7 +240,7 @@ safetensors:
     F32: 3427440
   total: 3427440
 usedStorage: 40018278
-downloadsAllTime: 26
+downloadsAllTime: 118
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -271,4 +271,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 27.4
 approxSizeMb: 13.7
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

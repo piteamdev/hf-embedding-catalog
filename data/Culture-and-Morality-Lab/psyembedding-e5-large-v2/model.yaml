@@ -18,12 +18,12 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 0
+downloads: 7
 likes: 0
 modelId: Culture-and-Morality-Lab/psyembedding-e5-large-v2
 author: Culture-and-Morality-Lab
-sha: fbaa37fe0432bf7620fd1baa20ed4f100b771f3b
-lastModified: '2025-12-17T08:28:36.000Z'
+sha: db086e2ad2cf01bb651844a24d6138b5660a1c15
+lastModified: '2026-08-22T18:10:47.000Z'
 gated: false
 disabled: false
 mask_token: '[MASK]'
@@ -383,6 +383,7 @@ cardData:
         verified: false
 siblings:
 - rfilename: .gitattributes
+- rfilename: 1_Pooling/config.json
 - rfilename: README.md
 - rfilename: config.json
 - rfilename: config_sentence_transformers.json
@@ -393,14 +394,16 @@ siblings:
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
 - rfilename: vocab.txt
-spaces: []
+spaces:
+- devaanand/ccr-platform
+- Culture-and-Morality-Lab/ccr-platform
 createdAt: '2025-12-17T08:24:52.000Z'
 safetensors:
   parameters:
     F32: 335141888
   total: 335141888
 usedStorage: 1340612432
-downloadsAllTime: 2
+downloadsAllTime: 283
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -427,4 +430,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1340.6
 approxSizeMb: 1340.6
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

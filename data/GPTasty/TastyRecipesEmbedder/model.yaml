@@ -19,7 +19,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 2
+downloads: 5
 likes: 0
 modelId: GPTasty/TastyRecipesEmbedder
 author: GPTasty
@@ -27,6 +27,7 @@ sha: 7e1d01f39b7cd159ae19437e33d40d20e62743d6
 lastModified: '2025-03-28T17:34:01.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 widgetData:
 - source_sentence: "NAME: Baked Beans\n\nCATEGORY: Beans\n\nKEYWORDS: < 60 Mins, Easy, Inexpensive\n\nTOOLS: pan\n\nINGREDIENTS:\
     \ ground beef, bell pepper, onion, brown sugar, lemon juice, ketchup, barbecue sauce\n\nINSTRUCTIONS: \nCook you bell\
@@ -839,7 +840,7 @@ safetensors:
     F32: 109486464
   total: 109486464
 usedStorage: 437967672
-downloadsAllTime: 282
+downloadsAllTime: 656
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -865,4 +866,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 438.0
 approxSizeMb: 437.9
-fetchedAt: '2026-06-09T06:55:53.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

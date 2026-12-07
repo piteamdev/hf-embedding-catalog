@@ -19,7 +19,7 @@ tags:
 - license:apache-2.0
 - endpoints_compatible
 - region:us
-downloads: 5
+downloads: 15
 likes: 1
 modelId: Y-J-Ju/SaHa-Qwen2-VL-2B-Instruct
 author: Y-J-Ju
@@ -97,7 +97,7 @@ cardData:
   - qwen2-vl
   - MMEB
 transformersInfo:
-  auto_model: AutoModelForImageTextToText
+  auto_model: AutoModelForMultimodalLM
   pipeline_tag: image-text-to-text
   processor: AutoProcessor
 siblings:
@@ -118,6 +118,8 @@ siblings:
 spaces: []
 createdAt: '2025-08-05T01:46:56.000Z'
 usedStorage: 30520911
+downloadsAllTime: 187
+inferenceProviderMapping: {}
 configJson:
   _attn_implementation_autoset: true
   _name_or_path: Qwen/Qwen2-VL-2B-Instruct
@@ -167,4 +169,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-09T06:55:53.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

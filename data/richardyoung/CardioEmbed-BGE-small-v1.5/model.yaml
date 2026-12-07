@@ -14,18 +14,20 @@ tags:
 - sentence-transformers
 - sentence-similarity
 - en
+- arxiv:2511.19739
 - base_model:BAAI/bge-small-en-v1.5
 - base_model:adapter:BAAI/bge-small-en-v1.5
 - license:apache-2.0
 - region:us
-downloads: 1
+downloads: 24
 likes: 0
 modelId: richardyoung/CardioEmbed-BGE-small-v1.5
 author: richardyoung
-sha: f1a63d0802f130968a153686a6cfc06ec3deb70f
-lastModified: '2025-11-24T22:32:07.000Z'
+sha: 03174063af0b25331cdfb85876dfe6aea0043ff1
+lastModified: '2026-11-25T16:07:36.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: That is a happy person
   sentences:
@@ -35,11 +37,11 @@ widgetData:
 model-index: null
 config:
   tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
     cls_token: '[CLS]'
     mask_token: '[MASK]'
-    pad_token: '[PAD]'
-    sep_token: '[SEP]'
-    unk_token: '[UNK]'
   peft:
     base_model_name_or_path: BAAI/bge-small-en-v1.5
     task_type: FEATURE_EXTRACTION
@@ -70,10 +72,10 @@ siblings:
 spaces: []
 createdAt: '2025-11-24T22:32:04.000Z'
 usedStorage: 1779176
-downloadsAllTime: 9
+downloadsAllTime: 106
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 1.8
 approxSizeMb: 0.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

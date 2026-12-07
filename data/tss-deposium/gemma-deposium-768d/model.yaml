@@ -16,7 +16,7 @@ tags:
 - base_model:finetune:google/embeddinggemma-300m
 - license:mit
 - region:us
-downloads: 17
+downloads: 10
 likes: 0
 modelId: tss-deposium/gemma-deposium-768d
 author: tss-deposium
@@ -53,8 +53,12 @@ siblings:
 - rfilename: tokenizer.json
 spaces: []
 createdAt: '2025-10-12T23:01:39.000Z'
+safetensors:
+  parameters:
+    F16: 196402176
+  total: 196402176
 usedStorage: 392804440
-downloadsAllTime: 601
+downloadsAllTime: 797
 inferenceProviderMapping: {}
 configJson:
   model_type: model2vec
@@ -69,5 +73,5 @@ configJson:
   normalize: true
 onnxFiles: {}
 safetensorsSizeMb: 392.8
-approxSizeMb: 0.0
-fetchedAt: '2026-06-08T16:42:43.000Z'
+approxSizeMb: 392.8
+fetchedAt: '2026-12-07T13:01:41.000Z'

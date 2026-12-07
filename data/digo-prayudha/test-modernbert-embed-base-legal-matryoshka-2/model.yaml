@@ -25,7 +25,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 12
+downloads: 14
 likes: 0
 modelId: digo-prayudha/test-modernbert-embed-base-legal-matryoshka-2
 author: digo-prayudha
@@ -33,6 +33,7 @@ sha: 81561927bb39297ae9989e02006fff3a0bf9f51b
 lastModified: '2025-09-15T15:05:31.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: "L.5.2.2, the Offeror will receive additional points if the Project is a task order awarded against a \n\
     Federal Government multiple-award contract . . . .”  AR at 1099, 2138, 2630.  Thus, each project \nsubmitted can earn\
@@ -852,7 +853,7 @@ safetensors:
     F32: 149014272
   total: 149014272
 usedStorage: 596070136
-downloadsAllTime: 17
+downloadsAllTime: 373
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -900,4 +901,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 596.1
 approxSizeMb: 596.1
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

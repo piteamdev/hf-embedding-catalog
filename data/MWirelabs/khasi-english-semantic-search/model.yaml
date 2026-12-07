@@ -6,6 +6,7 @@ library_name: sentence-transformers
 tags:
 - sentence-transformers
 - safetensors
+- bert
 - khasi
 - semantic-search
 - northeast-india
@@ -14,9 +15,10 @@ tags:
 - en
 - kha
 - license:cc0-1.0
+- text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 3
+downloads: 7
 likes: 0
 modelId: MWirelabs/khasi-english-semantic-search
 author: MWirelabs
@@ -24,6 +26,7 @@ sha: 4c4abbed8afcf842e603620b872b34fc5a5a15fd
 lastModified: '2025-08-24T19:08:24.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: That is a happy person
   sentences:
@@ -31,7 +34,16 @@ widgetData:
   - That is a very happy person
   - Today is a sunny day
 model-index: null
-config: {}
+config:
+  architectures:
+  - BertModel
+  model_type: bert
+  tokenizer_config:
+    cls_token: '[CLS]'
+    mask_token: '[MASK]'
+    pad_token: '[PAD]'
+    sep_token: '[SEP]'
+    unk_token: '[UNK]'
 cardData:
   language:
   - en
@@ -65,7 +77,7 @@ safetensors:
     F32: 22713216
   total: 22713216
 usedStorage: 90864192
-downloadsAllTime: 88
+downloadsAllTime: 398
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -93,4 +105,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 90.9
 approxSizeMb: 90.9
-fetchedAt: '2026-06-09T06:55:53.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

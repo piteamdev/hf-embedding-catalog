@@ -23,14 +23,15 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 259
-likes: 2
+downloads: 15
+likes: 4
 modelId: asmud/nomic-embed-indonesian
 author: asmud
 sha: 913b6d9acdf638215e6aa531564068b85c68634e
 lastModified: '2025-08-25T18:06:54.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: 'search_query: [''Ketua'', ''Umum'', ''organisasi'', ''apakah'', ''Syamsurizal'', ''?'']'
   sentences:
@@ -261,7 +262,7 @@ safetensors:
     F32: 136731648
   total: 136731648
 usedStorage: 684783005
-downloadsAllTime: 2400
+downloadsAllTime: 8348
 inferenceProviderMapping: {}
 configJson:
   activation_function: swiglu
@@ -325,4 +326,4 @@ onnxFiles:
   onnx/model_q8.onnx: 137.8
 safetensorsSizeMb: 546.9
 approxSizeMb: 546.9
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

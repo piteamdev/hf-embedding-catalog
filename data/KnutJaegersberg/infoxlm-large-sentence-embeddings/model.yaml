@@ -6,6 +6,7 @@ library_name: sentence-transformers
 tags:
 - sentence-transformers
 - pytorch
+- safetensors
 - xlm-roberta
 - feature-extraction
 - sentence-similarity
@@ -13,12 +14,12 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 6
+downloads: 15
 likes: 0
 modelId: KnutJaegersberg/infoxlm-large-sentence-embeddings
 author: KnutJaegersberg
-sha: a0acc20698c42aaec5d012d83523874bd0e6f1e0
-lastModified: '2023-08-02T17:17:10.000Z'
+sha: 4032a882c7bda67ba324d14129ce5dce8ef8cdb2
+lastModified: '2026-07-30T12:42:17.000Z'
 gated: false
 disabled: false
 mask_token: <mask>
@@ -64,6 +65,7 @@ siblings:
 - rfilename: README.md
 - rfilename: config.json
 - rfilename: config_sentence_transformers.json
+- rfilename: model.safetensors
 - rfilename: modules.json
 - rfilename: pytorch_model.bin
 - rfilename: sentence_bert_config.json
@@ -73,8 +75,12 @@ siblings:
 - rfilename: tokenizer_config.json
 spaces: []
 createdAt: '2023-08-02T16:48:11.000Z'
-usedStorage: 2261845508
-downloadsAllTime: 158
+safetensors:
+  parameters:
+    F32: 559890432
+  total: 559890432
+usedStorage: 4501452684
+downloadsAllTime: 623
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: microsoft/infoxlm-large
@@ -103,6 +109,6 @@ configJson:
   use_cache: true
   vocab_size: 250002
 onnxFiles: {}
-safetensorsSizeMb: 0.0
-approxSizeMb: 0.0
-fetchedAt: '2026-06-08T16:42:43.000Z'
+safetensorsSizeMb: 2239.6
+approxSizeMb: 2239.6
+fetchedAt: '2026-12-07T13:01:41.000Z'

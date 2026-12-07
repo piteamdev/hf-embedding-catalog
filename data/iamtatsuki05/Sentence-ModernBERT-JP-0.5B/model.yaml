@@ -16,35 +16,37 @@ tags:
 - retrieval
 - sentence-similarity
 - ja
-- dataset:cl-nagoya/ruri-dataset-v2-pt
+- dataset:cl-nagoya/ruri-v3-dataset-ft
+- arxiv:2611.41554
 - base_model:iamtatsuki05/Sentence-ModernBERT-JP-0.5B-PT
 - base_model:finetune:iamtatsuki05/Sentence-ModernBERT-JP-0.5B-PT
 - license:mit
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 8
+downloads: 90
 likes: 0
 modelId: iamtatsuki05/Sentence-ModernBERT-JP-0.5B
 author: iamtatsuki05
-sha: e37ef994c490791ce0ef8edacd4d981342c6108c
-lastModified: '2025-12-19T05:43:23.000Z'
+sha: 24bb104b6fcb75f40945496e66f086322de5b5da
+lastModified: '2026-12-03T17:04:50.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
   - ModernBertModel
   model_type: modernbert
   tokenizer_config:
-    bos_token: <s>
-    cls_token: <cls>
-    eos_token: </s>
-    mask_token: <mask>
-    pad_token: <pad>
-    sep_token: <sep>
-    unk_token: <unk>
     use_default_system_prompt: false
+    bos_token: <s>
+    eos_token: </s>
+    unk_token: <unk>
+    sep_token: <sep>
+    pad_token: <pad>
+    cls_token: <cls>
+    mask_token: <mask>
 cardData:
   language:
   - ja
@@ -62,9 +64,9 @@ cardData:
   - retrieval
   base_model: iamtatsuki05/Sentence-ModernBERT-JP-0.5B-PT
   datasets:
-  - cl-nagoya/ruri-dataset-v2-pt
+  - cl-nagoya/ruri-v3-dataset-ft
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -88,8 +90,8 @@ safetensors:
   parameters:
     F32: 677538560
   total: 677538560
-usedStorage: 2712569668
-downloadsAllTime: 34
+usedStorage: 2712327789
+downloadsAllTime: 574
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -137,4 +139,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 2710.2
 approxSizeMb: 2710.2
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

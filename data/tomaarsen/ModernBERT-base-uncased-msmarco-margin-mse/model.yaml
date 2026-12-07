@@ -22,7 +22,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 3
+downloads: 8
 likes: 0
 modelId: tomaarsen/ModernBERT-base-uncased-msmarco-margin-mse
 author: tomaarsen
@@ -30,6 +30,7 @@ sha: 877391dfd6d954897dd39a0cf4e5534ac8c36763
 lastModified: '2025-07-18T17:04:47.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: driving distance miami to fort lauderdale
   sentences:
@@ -1071,6 +1072,8 @@ safetensors:
     F32: 136922112
   total: 136922112
 usedStorage: 547701496
+downloadsAllTime: 69
+inferenceProviderMapping: {}
 configJson:
   architectures:
   - ModernBertModel
@@ -1117,4 +1120,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 547.7
 approxSizeMb: 547.7
-fetchedAt: '2026-06-09T06:55:53.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

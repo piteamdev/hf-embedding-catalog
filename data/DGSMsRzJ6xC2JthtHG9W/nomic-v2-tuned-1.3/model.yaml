@@ -24,7 +24,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 1
+downloads: 9
 likes: 0
 modelId: DGSMsRzJ6xC2JthtHG9W/nomic-v2-tuned-1.3
 author: DGSMsRzJ6xC2JthtHG9W
@@ -32,6 +32,7 @@ sha: 7d93295f248fd3c47c4bd4b178ff880130393378
 lastModified: '2025-03-16T12:14:05.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 widgetData:
 - source_sentence: Хозяйственное товарищество желает реорганизоваться в некоммерческий фонд.  Возможно ли преобразование хозяйственного
     товарищества в некоммерческую организацию согласно представленному тексту статьи закона?
@@ -525,6 +526,7 @@ config:
     AutoModelForSequenceClassification: nomic-ai/nomic-bert-2048--modeling_hf_nomic_bert.NomicBertForSequenceClassification
     AutoModelForTokenClassification: nomic-ai/nomic-bert-2048--modeling_hf_nomic_bert.NomicBertForTokenClassification
   model_type: nomic_bert
+  num_experts: 8
   tokenizer_config:
     bos_token: <s>
     cls_token: <s>
@@ -1068,7 +1070,7 @@ safetensors:
     F32: 475292928
   total: 475292928
 usedStorage: 1923339270
-downloadsAllTime: 6
+downloadsAllTime: 124
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: nomic-ai/nomic-embed-text-v2-moe
@@ -1144,4 +1146,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1901.2
 approxSizeMb: 1901.2
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

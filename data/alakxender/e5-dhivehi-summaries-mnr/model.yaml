@@ -6,6 +6,7 @@ library_name: sentence-transformers
 tags:
 - sentence-transformers
 - safetensors
+- xlm-roberta
 - sentence-similarity
 - feature-extraction
 - dense
@@ -21,9 +22,10 @@ tags:
 - base_model:alakxender/e5-dhivehi-articles-mnr
 - base_model:finetune:alakxender/e5-dhivehi-articles-mnr
 - license:mit
+- text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 2
+downloads: 5
 likes: 0
 modelId: alakxender/e5-dhivehi-summaries-mnr
 author: alakxender
@@ -31,6 +33,7 @@ sha: 02215ab8eb04cbe19b5f3ec704d5f272cfa67bc5
 lastModified: '2025-07-21T21:03:03.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 widgetData:
 - source_sentence: 'query: މި ކާޑުތައް ބޭނުންކޮށްގެން ކޮށްފައިވާ މުއާމަލާތްތަކުގެ އަގު އުޅެނީ އެއްލައްކަ ފަސްސަތޭކަ ހާސް ރުފިޔާ
     އާއި ދެމެދުގެ އަދަދުތަކުގަ އެވެ. އަދި ވަގަށް ނެގިތަކެތީގައި އިލެކްޓްރޯނިކް ސާމާނުތަކާއި، ގަހަނާއާއި އެހެންވެސް މާލީ ގޮތުން
@@ -369,7 +372,18 @@ widgetData:
     "އަށެންޕުތަ" ނަމަކަށް ކިޔާ އެ ބޯޓު އަތުލައިގަތް އިރު، ބޯޓުގައި ތިބީ 5 ފަޅުވެރިން ކަމަށާއި އެ އެންމެންނަކީ ވެސް ސްރީލަންކާގެ
     ފިރިހެނުން ކަމަށް ފުލުހުން ބުނެފައިވެއެވެ.'
 model-index: null
-config: {}
+config:
+  architectures:
+  - XLMRobertaModel
+  model_type: xlm-roberta
+  tokenizer_config:
+    bos_token: <s>
+    cls_token: <s>
+    eos_token: </s>
+    mask_token: <mask>
+    pad_token: <pad>
+    sep_token: </s>
+    unk_token: <unk>
 cardData:
   tags:
   - sentence-transformers
@@ -749,7 +763,7 @@ safetensors:
     F32: 284187648
   total: 284187648
 usedStorage: 1155414683
-downloadsAllTime: 58
+downloadsAllTime: 344
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -780,4 +794,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1136.8
 approxSizeMb: 1136.8
-fetchedAt: '2026-06-09T06:55:53.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

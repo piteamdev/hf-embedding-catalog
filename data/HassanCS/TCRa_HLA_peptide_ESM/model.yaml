@@ -18,7 +18,7 @@ tags:
 - model-index
 - endpoints_compatible
 - region:us
-downloads: 1
+downloads: 12
 likes: 0
 modelId: HassanCS/TCRa_HLA_peptide_ESM
 author: HassanCS
@@ -26,6 +26,7 @@ sha: 7a2a4b950f3848ab396071988d3f477b45822ec9
 lastModified: '2025-03-18T01:47:49.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 widgetData:
 - source_sentence: A Q T V T Q S Q P E M S V Q E A E T V T L S C T Y D T S E S D Y Y L F W Y K Q P P S R Q M I L V I R Q E
     A Y K Q Q N A T E N R F S V N F Q K A A K S F S L K I S D S Q L G D A A M Y F C C A Y R S M S N Y Q L I W W G A G T K
@@ -220,8 +221,6 @@ safetensors:
     F32: 7840169
   total: 7840169
 usedStorage: 31372596
-downloadsAllTime: 7073
-inferenceProviderMapping: {}
 configJson:
   _name_or_path: /kaggle/working/TCRa-HLA-peptide-final
   architectures:
@@ -253,4 +252,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 31.4
 approxSizeMb: 31.4
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

@@ -21,7 +21,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 1
+downloads: 5
 likes: 0
 modelId: albertus-sussex/veriscrape-sbert-restaurant-reference_4_to_verify_6-fold-8
 author: albertus-sussex
@@ -29,6 +29,7 @@ sha: 4467981dadcd44005434556fe2d13158d91b91be
 lastModified: '2025-03-31T22:04:22.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: (Tremont St.)
   sentences:
@@ -226,7 +227,7 @@ safetensors:
     F32: 136776192
   total: 136776192
 usedStorage: 547119128
-downloadsAllTime: 3
+downloadsAllTime: 80
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: Alibaba-NLP/gte-base-en-v1.5
@@ -269,6 +270,6 @@ configJson:
   use_memory_efficient_attention: false
   vocab_size: 30528
 onnxFiles: {}
-safetensorsSizeMb: 547.1
+safetensorsSizeMb: 0.0
 approxSizeMb: 547.1
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

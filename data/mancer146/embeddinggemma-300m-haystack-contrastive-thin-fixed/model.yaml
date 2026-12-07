@@ -6,6 +6,7 @@ library_name: sentence-transformers
 tags:
 - sentence-transformers
 - safetensors
+- gemma3_text
 - sentence-similarity
 - feature-extraction
 - dense
@@ -18,9 +19,10 @@ tags:
 - base_model:finetune:google/embeddinggemma-300m
 - license:apache-2.0
 - model-index
+- text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 1
+downloads: 6
 likes: 0
 modelId: mancer146/embeddinggemma-300m-haystack-contrastive-thin-fixed
 author: mancer146
@@ -721,7 +723,16 @@ model-index:
       value: 0.920736884379251
       name: Cosine Mcc
       verified: false
-config: {}
+config:
+  architectures:
+  - Gemma3TextModel
+  model_type: gemma3_text
+  tokenizer_config:
+    bos_token: <bos>
+    eos_token: <eos>
+    pad_token: <pad>
+    unk_token: <unk>
+    use_default_system_prompt: false
 cardData:
   language:
   - en
@@ -1464,7 +1475,7 @@ safetensors:
     F32: 302863104
   total: 302863104
 usedStorage: 1268434952
-downloadsAllTime: 77
+downloadsAllTime: 393
 inferenceProviderMapping: {}
 configJson:
   _sliding_window_pattern: 6
@@ -1526,4 +1537,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1230.4
 approxSizeMb: 1211.5
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

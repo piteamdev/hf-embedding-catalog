@@ -22,7 +22,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 6
+downloads: 10
 likes: 1
 modelId: makiart/modernbert-large-ft-all-nli
 author: makiart
@@ -30,6 +30,7 @@ sha: cf7f8aca0132ae31e07b1fbd946c3f53d01e2b8b
 lastModified: '2024-12-21T14:40:29.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: A man is jumping unto his filthy bed.
   sentences:
@@ -157,7 +158,7 @@ safetensors:
     F32: 394781696
   total: 394781696
 usedStorage: 1579143688
-downloadsAllTime: 403
+downloadsAllTime: 819
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: outputs/models/answerdotai/ModernBERT-large/final
@@ -206,4 +207,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1579.1
 approxSizeMb: 1579.1
-fetchedAt: '2026-06-09T06:55:53.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

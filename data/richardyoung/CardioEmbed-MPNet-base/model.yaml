@@ -14,18 +14,20 @@ tags:
 - sentence-transformers
 - sentence-similarity
 - en
+- arxiv:2511.19739
 - base_model:sentence-transformers/all-mpnet-base-v2
 - base_model:adapter:sentence-transformers/all-mpnet-base-v2
 - license:apache-2.0
 - region:us
-downloads: 1
+downloads: 30
 likes: 0
 modelId: richardyoung/CardioEmbed-MPNet-base
 author: richardyoung
-sha: c2f37c1008b7bf080769a9b8e79ac940bd1e4442
-lastModified: '2025-11-24T22:29:07.000Z'
+sha: e8217db94a7c9fd720a460eee2c1c6259cb3ac8f
+lastModified: '2026-11-25T16:07:45.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 widgetData:
 - source_sentence: That is a happy person
   sentences:
@@ -36,12 +38,12 @@ model-index: null
 config:
   tokenizer_config:
     bos_token: <s>
-    cls_token: <s>
     eos_token: </s>
-    mask_token: <mask>
-    pad_token: <pad>
-    sep_token: </s>
     unk_token: '[UNK]'
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
+    mask_token: <mask>
   peft:
     base_model_name_or_path: sentence-transformers/all-mpnet-base-v2
     task_type: FEATURE_EXTRACTION
@@ -72,10 +74,10 @@ siblings:
 spaces: []
 createdAt: '2025-11-24T22:29:04.000Z'
 usedStorage: 3548456
-downloadsAllTime: 8
+downloadsAllTime: 92
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 3.5
 approxSizeMb: 0.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

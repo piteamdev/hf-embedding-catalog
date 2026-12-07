@@ -13,19 +13,22 @@ tags:
 - generated_from_trainer
 - dataset_size:800640
 - loss:MultipleNegativesRankingLoss
+- en
 - base_model:Shuu12121/Owl-ph2-base-len2048
 - base_model:finetune:Shuu12121/Owl-ph2-base-len2048
+- license:apache-2.0
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 19
+downloads: 12
 likes: 1
 modelId: Shuu12121/Owl-ph2-len2048
 author: Shuu12121
-sha: ecbdebb3d911d3da6d649b62a0e3d42656782cc7
-lastModified: '2026-03-11T12:11:21.000Z'
+sha: 2e731eac58f9c65178744e4e3ff93c0c38ed5a5a
+lastModified: '2026-06-26T06:15:23.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: That is a happy person
   sentences:
@@ -55,6 +58,9 @@ cardData:
   base_model: Shuu12121/Owl-ph2-base-len2048
   pipeline_tag: sentence-similarity
   library_name: sentence-transformers
+  license: apache-2.0
+  language:
+  - en
 siblings:
 - rfilename: .gitattributes
 - rfilename: 1_Pooling/config.json
@@ -74,6 +80,8 @@ safetensors:
     F32: 149014272
   total: 149014272
 usedStorage: 596070136
+downloadsAllTime: 3313
+inferenceProviderMapping: {}
 configJson:
   architectures:
   - ModernBertModel
@@ -122,4 +130,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 596.1
 approxSizeMb: 596.1
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

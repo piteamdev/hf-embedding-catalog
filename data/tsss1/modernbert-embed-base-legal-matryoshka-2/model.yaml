@@ -25,7 +25,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 4
+downloads: 19
 likes: 0
 modelId: tsss1/modernbert-embed-base-legal-matryoshka-2
 author: tsss1
@@ -33,6 +33,7 @@ sha: c9df61a651d897704a021c98df9e833be811842f
 lastModified: '2025-02-26T07:24:55.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 widgetData:
 - source_sentence: "the Polaris Solicitations as currently drafted do not comply with Section 3306(c)(3).  In its request\
     \ \nto apply Section 3306(c)(3) to the Polaris Solicitations, GSA stated that \n \n \n  \nSupplement 2, AR at 2907–08.\
@@ -424,6 +425,7 @@ config:
     AutoModelForSequenceClassification: nomic-ai/nomic-bert-2048--modeling_hf_nomic_bert.NomicBertForSequenceClassification
     AutoModelForTokenClassification: nomic-ai/nomic-bert-2048--modeling_hf_nomic_bert.NomicBertForTokenClassification
   model_type: nomic_bert
+  num_experts: 8
   tokenizer_config:
     bos_token: <s>
     cls_token: <s>
@@ -862,7 +864,7 @@ safetensors:
     F32: 475292928
   total: 475292928
 usedStorage: 1923339270
-downloadsAllTime: 117
+downloadsAllTime: 275
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: nomic-ai/nomic-embed-text-v2-moe
@@ -938,4 +940,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1901.2
 approxSizeMb: 1901.2
-fetchedAt: '2026-06-09T06:55:53.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

@@ -6,13 +6,14 @@ library_name: sentence-transformers
 tags:
 - sentence-transformers
 - safetensors
+- megatron-bert
 - sentence-similarity
 - medical
 - arxiv:2308.09892
 - license:mit
 - endpoints_compatible
 - region:us
-downloads: 3
+downloads: 16
 likes: 0
 modelId: bcwarner/gatortron-base-sts-combined
 author: bcwarner
@@ -20,6 +21,7 @@ sha: a37f1248ebb81bb75eed2e8dea32e9b13e2873c7
 lastModified: '2025-07-26T14:13:32.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: That is a happy person
   sentences:
@@ -27,7 +29,16 @@ widgetData:
   - That is a very happy person
   - Today is a sunny day
 model-index: null
-config: {}
+config:
+  architectures:
+  - MegatronBertModel
+  model_type: megatron-bert
+  tokenizer_config:
+    cls_token: '[CLS]'
+    mask_token: '[MASK]'
+    pad_token: '[PAD]'
+    sep_token: '[SEP]'
+    unk_token: '[UNK]'
 cardData:
   license: mit
   pipeline_tag: sentence-similarity
@@ -56,7 +67,7 @@ safetensors:
     F32: 355267584
   total: 355267584
 usedStorage: 1421113928
-downloadsAllTime: 39
+downloadsAllTime: 132
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -83,4 +94,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1421.1
 approxSizeMb: 1421.1
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

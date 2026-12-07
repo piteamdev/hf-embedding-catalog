@@ -17,7 +17,7 @@ tags:
 - base_model:finetune:jxm/cde-small-v2
 - endpoints_compatible
 - region:us
-downloads: 3
+downloads: 7
 likes: 0
 modelId: jebish7/cde-v2-obliqa-2
 author: jebish7
@@ -25,6 +25,7 @@ sha: d5e623c6fe9d0d8a86688e9d133f4843fd8e8d15
 lastModified: '2025-03-05T17:40:43.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: In the context of the risk-based assessment of customers and business relationships, how should the overlap
     between customer risk assessment and CDD be managed to ensure both are completed effectively and in compliance with ADGM
@@ -305,7 +306,7 @@ safetensors:
     F32: 305706240
   total: 305706240
 usedStorage: 1222859872
-downloadsAllTime: 56
+downloadsAllTime: 144
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: jxm/cde-small-v2
@@ -343,4 +344,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1222.9
 approxSizeMb: 1222.8
-fetchedAt: '2026-06-09T06:55:53.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

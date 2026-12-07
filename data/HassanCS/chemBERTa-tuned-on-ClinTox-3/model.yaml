@@ -19,7 +19,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 2
+downloads: 5
 likes: 0
 modelId: HassanCS/chemBERTa-tuned-on-ClinTox-3
 author: HassanCS
@@ -27,7 +27,7 @@ sha: 23bc246aad4227345bb0ec678e6657def41e2de6
 lastModified: '2025-02-02T18:38:16.000Z'
 gated: false
 disabled: false
-mask_token: <mask>
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: CC(C)N=c1cc2n(-c3ccc(Cl)cc3)c3ccccc3nc-2cc1Nc1ccc(Cl)cc1
   sentences:
@@ -209,7 +209,7 @@ safetensors:
     F32: 3427440
   total: 3427440
 usedStorage: 13715688
-downloadsAllTime: 91
+downloadsAllTime: 192
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: DeepChem/ChemBERTa-77M-MLM
@@ -241,4 +241,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 13.7
 approxSizeMb: 13.7
-fetchedAt: '2026-06-09T06:55:53.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

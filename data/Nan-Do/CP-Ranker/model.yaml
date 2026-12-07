@@ -21,7 +21,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 70
+downloads: 7
 likes: 0
 modelId: Nan-Do/CP-Ranker
 author: Nan-Do
@@ -29,6 +29,7 @@ sha: 277d2eedfe69976a7ddefd542867b3856bb9cfd1
 lastModified: '2025-10-30T22:55:47.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: "Swaps in a String\nYou are given a string $S$ that contains of the characters $A$, $B$ or $C$ only.\n\n\
     In one operation, you can do either of the following:\n\n- Choose an occurrence of $\\text{AB}$ in the string, convert\
@@ -467,7 +468,7 @@ safetensors:
     F32: 434139136
   total: 434139136
 usedStorage: 1736585680
-downloadsAllTime: 74
+downloadsAllTime: 190
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -511,4 +512,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1736.6
 approxSizeMb: 1736.6
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

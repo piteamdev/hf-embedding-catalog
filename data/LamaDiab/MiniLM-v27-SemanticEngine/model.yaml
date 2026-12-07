@@ -20,7 +20,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 2
+downloads: 5
 likes: 0
 modelId: LamaDiab/MiniLM-v27-SemanticEngine
 author: LamaDiab
@@ -226,10 +226,32 @@ safetensors:
     F32: 22713216
   total: 22713216
 usedStorage: 814470430
-downloadsAllTime: 5
+downloadsAllTime: 86
 inferenceProviderMapping: {}
-configJson: null
+configJson:
+  architectures:
+  - BertModel
+  attention_probs_dropout_prob: 0.1
+  classifier_dropout: null
+  gradient_checkpointing: false
+  hidden_act: gelu
+  hidden_dropout_prob: 0.1
+  hidden_size: 384
+  initializer_range: 0.02
+  intermediate_size: 1536
+  layer_norm_eps: 1.0e-12
+  max_position_embeddings: 512
+  model_type: bert
+  num_attention_heads: 12
+  num_hidden_layers: 6
+  pad_token_id: 0
+  position_embedding_type: absolute
+  torch_dtype: float32
+  transformers_version: 4.53.3
+  type_vocab_size: 2
+  use_cache: true
+  vocab_size: 30522
 onnxFiles: {}
-safetensorsSizeMb: 0.0
+safetensorsSizeMb: 363.5
 approxSizeMb: 90.9
-fetchedAt: '2026-06-09T06:55:53.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

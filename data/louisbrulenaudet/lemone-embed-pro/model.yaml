@@ -35,7 +35,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 73
+downloads: 133
 likes: 2
 modelId: louisbrulenaudet/lemone-embed-pro
 author: louisbrulenaudet
@@ -43,6 +43,7 @@ sha: fbb13516fd5d854a3fb981d41e1d0ca2be485352
 lastModified: '2025-06-22T16:08:12.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 widgetData:
 - source_sentence: Élucider la signification de 'navire de plaisance' d'après l'article 217 undecies du Code général des impôts
     et détailler les différents types d'investissements concernés.
@@ -613,8 +614,12 @@ siblings:
 spaces:
 - louisbrulenaudet/lemone-embed
 createdAt: '2024-09-29T23:29:08.000Z'
+safetensors:
+  parameters:
+    F32: 305368320
+  total: 305368320
 usedStorage: 2494090190
-downloadsAllTime: 9116
+downloadsAllTime: 10126
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -662,5 +667,5 @@ configJson:
 onnxFiles:
   onnx/model.onnx: 1255.5
 safetensorsSizeMb: 1221.5
-approxSizeMb: 0.0
-fetchedAt: '2026-06-08T16:42:43.000Z'
+approxSizeMb: 1221.5
+fetchedAt: '2026-12-07T13:01:41.000Z'

@@ -6,6 +6,7 @@ library_name: sentence-transformers
 tags:
 - sentence-transformers
 - safetensors
+- xlm-roberta
 - sentence-similarity
 - feature-extraction
 - dense
@@ -20,9 +21,10 @@ tags:
 - base_model:finetune:alakxender/e5-dhivehi-paws-mnr
 - license:mit
 - model-index
+- text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 2
+downloads: 7
 likes: 0
 modelId: alakxender/e5-dhivehi-paws-cos
 author: alakxender
@@ -30,6 +32,7 @@ sha: 8eb09ea4f47e1a6398708aee581f2bf0328b6d32
 lastModified: '2025-07-21T20:57:58.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 widgetData:
 - source_sentence: 'query: އަދި އެހެނިހެން ދިރާސާތައް ވެސް ވަނީ ކޮންގްރެސް އާއި ނިއުޔޯކްގެ ޕަވަރ އޮތޯރިޓީން ފެޑެރަލް ޕަވަރ
     ކޮމިޝަނަށް ހުށަހަޅާފައެވެ .'
@@ -89,7 +92,18 @@ model-index:
       value: 0.44186020822910954
       name: Spearman Cosine
       verified: false
-config: {}
+config:
+  architectures:
+  - XLMRobertaModel
+  model_type: xlm-roberta
+  tokenizer_config:
+    bos_token: <s>
+    cls_token: <s>
+    eos_token: </s>
+    mask_token: <mask>
+    pad_token: <pad>
+    sep_token: </s>
+    unk_token: <unk>
 cardData:
   tags:
   - sentence-transformers
@@ -190,7 +204,7 @@ safetensors:
     F32: 284187648
   total: 284187648
 usedStorage: 1155414683
-downloadsAllTime: 33
+downloadsAllTime: 312
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -221,4 +235,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1136.8
 approxSizeMb: 1136.8
-fetchedAt: '2026-06-09T06:55:53.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

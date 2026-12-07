@@ -24,7 +24,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 0
+downloads: 17
 likes: 0
 modelId: onnx-community/mxbai-edge-colbert-v0-17m-ONNX
 author: onnx-community
@@ -32,6 +32,7 @@ sha: 2d30d3089d514fcb3ca548b66a4a8f1c6ba28b81
 lastModified: '2026-06-09T16:59:16.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: That is a happy person
   sentences:
@@ -1963,7 +1964,7 @@ cardData:
   base_model:
   - mixedbread-ai/mxbai-edge-colbert-v0-17m
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -1984,7 +1985,7 @@ siblings:
 spaces: []
 createdAt: '2026-06-09T16:59:11.000Z'
 usedStorage: 217533454
-downloadsAllTime: 0
+downloadsAllTime: 101
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -2042,4 +2043,4 @@ onnxFiles:
   onnx/model_uint8.onnx: 17.0
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

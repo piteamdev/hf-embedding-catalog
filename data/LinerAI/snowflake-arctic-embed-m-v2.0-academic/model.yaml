@@ -24,8 +24,9 @@ tags:
 - base_model:Snowflake/snowflake-arctic-embed-m-v2.0
 - base_model:finetune:Snowflake/snowflake-arctic-embed-m-v2.0
 - license:apache-2.0
+- endpoints_compatible
 - region:us
-downloads: 24
+downloads: 15
 likes: 0
 modelId: LinerAI/snowflake-arctic-embed-m-v2.0-academic
 author: LinerAI
@@ -33,6 +34,7 @@ sha: 114e5b58ecb77b887ca83c39591587c9aedfcaa7
 lastModified: '2025-11-28T03:46:17.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 widgetData:
 - source_sentence: That is a happy person
   sentences:
@@ -79,8 +81,8 @@ cardData:
   - ms_marco
 transformersInfo:
   auto_model: AutoModel
-  custom_class: modeling_hf_alibaba_nlp_gte.GteModel
   pipeline_tag: feature-extraction
+  processor: AutoTokenizer
 siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
@@ -126,7 +128,7 @@ safetensors:
     F16: 305368320
   total: 305368320
 usedStorage: 4294051839
-downloadsAllTime: 281
+downloadsAllTime: 439
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -165,4 +167,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 610.8
 approxSizeMb: 610.7
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

@@ -6,6 +6,7 @@ library_name: sentence-transformers
 tags:
 - sentence-transformers
 - safetensors
+- gemma3_text
 - sentence-similarity
 - feature-extraction
 - text-embeddings-inference
@@ -17,7 +18,7 @@ tags:
 - license:gemma
 - endpoints_compatible
 - region:us
-downloads: 31
+downloads: 11
 likes: 0
 modelId: headwAI/embeddinggemma-300m
 author: headwAI
@@ -32,7 +33,16 @@ widgetData:
   - That is a very happy person
   - Today is a sunny day
 model-index: null
-config: {}
+config:
+  architectures:
+  - Gemma3TextModel
+  model_type: gemma3_text
+  tokenizer_config:
+    bos_token: <bos>
+    eos_token: <eos>
+    pad_token: <pad>
+    unk_token: <unk>
+    use_default_system_prompt: false
 cardData:
   license: gemma
   pipeline_tag: sentence-similarity
@@ -73,7 +83,7 @@ safetensors:
     F32: 302863104
   total: 302863104
 usedStorage: 1268434698
-downloadsAllTime: 272
+downloadsAllTime: 968
 inferenceProviderMapping: {}
 configJson:
   _sliding_window_pattern: 6
@@ -135,4 +145,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1230.4
 approxSizeMb: 1211.5
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

@@ -19,7 +19,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 1
+downloads: 6
 likes: 0
 modelId: Fulcrum-AI/Ryze-Embed-4
 author: Fulcrum-AI
@@ -66,7 +66,7 @@ cardData:
   - en
   pipeline_tag: sentence-similarity
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModelForCausalLM
   pipeline_tag: text-generation
   processor: AutoTokenizer
 siblings:
@@ -93,7 +93,7 @@ safetensors:
     BF16: 5145640448
   total: 5145640448
 usedStorage: 16090179840
-downloadsAllTime: 161
+downloadsAllTime: 536
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: Fulcrum-AI/Ryze-Embed-3
@@ -128,4 +128,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 16090.2
 approxSizeMb: 10291.3
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

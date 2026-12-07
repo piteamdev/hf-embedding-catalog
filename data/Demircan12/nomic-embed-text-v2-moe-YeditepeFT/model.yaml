@@ -20,7 +20,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 8
+downloads: 11
 likes: 0
 modelId: Demircan12/nomic-embed-text-v2-moe-YeditepeFT
 author: Demircan12
@@ -28,6 +28,7 @@ sha: 6c7090b3c5cd2daa1934a74fba5221e2d8db9670
 lastModified: '2025-05-18T12:42:22.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 widgetData:
 - source_sentence: İhale Yönetmeliği Madde 19'a göre doğrudan temin için mal/hizmet/tarife/seyahat alımlarının bedel sınırı
     nedir?
@@ -84,6 +85,7 @@ config:
     AutoModelForSequenceClassification: nomic-ai/nomic-bert-2048--modeling_hf_nomic_bert.NomicBertForSequenceClassification
     AutoModelForTokenClassification: nomic-ai/nomic-bert-2048--modeling_hf_nomic_bert.NomicBertForTokenClassification
   model_type: nomic_bert
+  num_experts: 8
   tokenizer_config:
     bos_token: <s>
     cls_token: <s>
@@ -167,7 +169,7 @@ safetensors:
     F32: 475292928
   total: 475292928
 usedStorage: 1923339270
-downloadsAllTime: 34
+downloadsAllTime: 193
 inferenceProviderMapping: {}
 configJson:
   activation_function: gelu
@@ -242,4 +244,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1901.2
 approxSizeMb: 1901.2
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

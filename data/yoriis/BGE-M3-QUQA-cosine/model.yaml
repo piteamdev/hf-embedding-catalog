@@ -6,6 +6,7 @@ library_name: sentence-transformers
 tags:
 - sentence-transformers
 - safetensors
+- bert
 - sentence-similarity
 - feature-extraction
 - generated_from_trainer
@@ -16,9 +17,10 @@ tags:
 - arxiv:1908.10084
 - base_model:omarelshehy/Arabic-Retrieval-v1.0
 - base_model:finetune:omarelshehy/Arabic-Retrieval-v1.0
+- text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 0
+downloads: 7
 likes: 0
 modelId: yoriis/BGE-M3-QUQA-cosine
 author: yoriis
@@ -26,6 +28,7 @@ sha: 271169ee0c0c41f24fc0208f834ef4114623f5a6
 lastModified: '2025-08-04T19:35:09.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: متى تم اغتيال شكري بالعيد؟
   sentences:
@@ -102,7 +105,16 @@ widgetData:
     وقد حرص عليه والده منذ نعومة أظفاره وكان والده عبد الله صاحب زراعة وفلاحة فتعلم الشعيبي منه مع فقده لبصره الزراعة والسقي
     وغيرها.
 model-index: null
-config: {}
+config:
+  architectures:
+  - BertModel
+  model_type: bert
+  tokenizer_config:
+    cls_token: '[CLS]'
+    mask_token: '[MASK]'
+    pad_token: '[PAD]'
+    sep_token: '[SEP]'
+    unk_token: '[UNK]'
 cardData:
   tags:
   - sentence-transformers
@@ -213,7 +225,7 @@ safetensors:
     F32: 135194880
   total: 135194880
 usedStorage: 540801896
-downloadsAllTime: 1
+downloadsAllTime: 283
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -240,4 +252,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 540.8
 approxSizeMb: 540.8
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

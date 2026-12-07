@@ -6,6 +6,7 @@ library_name: sentence-transformers
 tags:
 - sentence-transformers
 - safetensors
+- gemma3_text
 - sentence-similarity
 - feature-extraction
 - dense
@@ -20,9 +21,10 @@ tags:
 - base_model:finetune:google/embeddinggemma-300m
 - license:apache-2.0
 - model-index
+- text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 2
+downloads: 6
 likes: 0
 modelId: ktcapraz/embeddinggemma-300m-german-search-categories
 author: ktcapraz
@@ -253,7 +255,16 @@ model-index:
       value: 0.8681065101342011
       name: Cosine Map@100
       verified: false
-config: {}
+config:
+  architectures:
+  - Gemma3TextModel
+  model_type: gemma3_text
+  tokenizer_config:
+    bos_token: <bos>
+    eos_token: <eos>
+    pad_token: <pad>
+    unk_token: <unk>
+    use_default_system_prompt: false
 cardData:
   language:
   - de
@@ -533,7 +544,7 @@ safetensors:
     F32: 302863104
   total: 302863104
 usedStorage: 1263745878
-downloadsAllTime: 85
+downloadsAllTime: 369
 inferenceProviderMapping: {}
 configJson:
   _sliding_window_pattern: 6
@@ -595,4 +606,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1230.4
 approxSizeMb: 1211.5
-fetchedAt: '2026-06-09T06:55:53.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

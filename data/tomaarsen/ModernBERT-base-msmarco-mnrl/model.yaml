@@ -22,7 +22,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 9
+downloads: 19
 likes: 0
 modelId: tomaarsen/ModernBERT-base-msmarco-mnrl
 author: tomaarsen
@@ -30,6 +30,7 @@ sha: 5c39b348d524c26172e8d0b0461b52832f2d6c52
 lastModified: '2026-05-08T11:57:04.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: That is a happy person
   sentences:
@@ -636,7 +637,7 @@ safetensors:
     BF16: 149014272
   total: 149014272
 usedStorage: 298041696
-downloadsAllTime: 24
+downloadsAllTime: 498
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -712,4 +713,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 298.0
 approxSizeMb: 298.0
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

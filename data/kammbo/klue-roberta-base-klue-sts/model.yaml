@@ -19,7 +19,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 3
+downloads: 8
 likes: 0
 modelId: kammbo/klue-roberta-base-klue-sts
 author: kammbo
@@ -27,7 +27,7 @@ sha: 303a94efb59926c95ff32c26b68fee0801489f0e
 lastModified: '2025-04-29T01:37:15.000Z'
 gated: false
 disabled: false
-mask_token: <mask>
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: 유럽발(發) 입국자 검역 강화조치가 시행된 첫 날인 22일 유증상자 152명이 공항 격리시설에서 격리 및 진단검사를 받았다.
   sentences:
@@ -179,7 +179,7 @@ safetensors:
     F32: 110618112
   total: 110618112
 usedStorage: 442494816
-downloadsAllTime: 9
+downloadsAllTime: 153
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -210,4 +210,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 442.5
 approxSizeMb: 442.5
-fetchedAt: '2026-06-09T06:55:53.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

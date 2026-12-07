@@ -18,8 +18,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-- conversational
-downloads: 8
+downloads: 14
 likes: 0
 modelId: BIaoo/lca-qwen3-ft
 author: BIaoo
@@ -132,6 +131,7 @@ gguf:
     \ is false %}\n        {{- '<think>\\n\\n</think>\\n\\n' }}\n    {%- endif %}\n{%- endif %}"
   bos_token: <|endoftext|>
   eos_token: <|endoftext|>
+  pooling_type: 3
   totalFileSize: 1197629376
 siblings:
 - rfilename: .gitattributes
@@ -155,7 +155,7 @@ safetensors:
     BF16: 595776512
   total: 595776512
 usedStorage: 2400639764
-downloadsAllTime: 143
+downloadsAllTime: 362
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -189,4 +189,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1191.6
 approxSizeMb: 1191.6
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

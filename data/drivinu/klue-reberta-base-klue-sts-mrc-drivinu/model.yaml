@@ -21,7 +21,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 1
+downloads: 13
 likes: 0
 modelId: drivinu/klue-reberta-base-klue-sts-mrc-drivinu
 author: drivinu
@@ -29,7 +29,7 @@ sha: 72da4d4bad3a6792f371b3639dfbcafa19c52d87
 lastModified: '2025-08-13T14:49:48.000Z'
 gated: false
 disabled: false
-mask_token: <mask>
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: 미치 매코널의 정당이 제일 우선적으로 다루고 있는 법안 목록에 대한 정보를 알린 곳은?
   sentences:
@@ -428,8 +428,12 @@ siblings:
 - rfilename: vocab.txt
 spaces: []
 createdAt: '2025-08-13T14:49:28.000Z'
+safetensors:
+  parameters:
+    F32: 110618112
+  total: 110618112
 usedStorage: 442494816
-downloadsAllTime: 5
+downloadsAllTime: 305
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -459,5 +463,5 @@ configJson:
   vocab_size: 32000
 onnxFiles: {}
 safetensorsSizeMb: 442.5
-approxSizeMb: 0.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+approxSizeMb: 442.5
+fetchedAt: '2026-12-07T13:01:41.000Z'

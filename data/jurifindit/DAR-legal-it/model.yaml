@@ -22,7 +22,7 @@ tags:
 - base_model:finetune:Snowflake/snowflake-arctic-embed-m-v2.0
 - endpoints_compatible
 - region:us
-downloads: 140
+downloads: 15
 likes: 0
 modelId: jurifindit/DAR-legal-it
 author: jurifindit
@@ -30,6 +30,7 @@ sha: de7867e4d6b14a7da6e5fb4aee59cc543b9fa04a
 lastModified: '2025-10-08T10:32:22.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 widgetData:
 - source_sentence: 'query: Una SIM che offre servizi di consulenza in materia di investimenti organizza seminari saltuari
     di due ore per il proprio personale, sostenendo che l’assenza di contatti diretti con il denaro riduce il rischio di riciclaggio
@@ -2921,7 +2922,7 @@ safetensors:
     F32: 305368320
   total: 305368320
 usedStorage: 1238570860
-downloadsAllTime: 1606
+downloadsAllTime: 16241
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -2960,4 +2961,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1221.5
 approxSizeMb: 1221.5
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

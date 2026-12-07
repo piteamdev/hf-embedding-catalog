@@ -6,6 +6,7 @@ library_name: sentence-transformers
 tags:
 - sentence-transformers
 - safetensors
+- xlm-roberta
 - sentence-similarity
 - feature-extraction
 - generated_from_trainer
@@ -18,9 +19,10 @@ tags:
 - base_model:truro7/vn-law-embedding
 - base_model:finetune:truro7/vn-law-embedding
 - model-index
+- text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 0
+downloads: 7
 likes: 1
 modelId: truro7/hcmus_handbook
 author: truro7
@@ -28,6 +30,7 @@ sha: 36fa5a24bf003d22bb88fae8a54c8541559092ef
 lastModified: '2025-08-08T10:02:12.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 widgetData:
 - source_sentence: tôi ko đủ điều kiện tốt nghiệp nhưng đã hoàn tất chương trình sẽ được xử lý thế nào ?
   sentences:
@@ -337,7 +340,18 @@ model-index:
       value: 0.9335488888888889
       name: Cosine Map@100
       verified: false
-config: {}
+config:
+  architectures:
+  - XLMRobertaModel
+  model_type: xlm-roberta
+  tokenizer_config:
+    bos_token: <s>
+    cls_token: <s>
+    eos_token: </s>
+    mask_token: <mask>
+    pad_token: <pad>
+    sep_token: </s>
+    unk_token: <unk>
 cardData:
   tags:
   - sentence-transformers
@@ -701,7 +715,7 @@ safetensors:
     F32: 278043648
   total: 278043648
 usedStorage: 8914953455
-downloadsAllTime: 320
+downloadsAllTime: 620
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -731,4 +745,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1112.2
 approxSizeMb: 1112.2
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

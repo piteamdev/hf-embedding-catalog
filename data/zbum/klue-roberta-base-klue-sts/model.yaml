@@ -20,7 +20,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 3
+downloads: 7
 likes: 0
 modelId: zbum/klue-roberta-base-klue-sts
 author: zbum
@@ -28,7 +28,7 @@ sha: 03f3bd7ee29d61dec9c86d9fdf965cfd6627d701
 lastModified: '2025-07-20T06:40:24.000Z'
 gated: false
 disabled: false
-mask_token: <mask>
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: 노르웨이는 2025년, 덴마크와 네덜란드 2030년, 영국 2035년, 프랑스 2040년 등 이미 해외 각국에서는 내연차 판매·등록금지를 선언한 바 있다.
   sentences:
@@ -181,6 +181,8 @@ safetensors:
     F32: 110618112
   total: 110618112
 usedStorage: 442494816
+downloadsAllTime: 105
+inferenceProviderMapping: {}
 configJson:
   architectures:
   - RobertaModel
@@ -210,4 +212,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 442.5
 approxSizeMb: 442.5
-fetchedAt: '2026-06-09T06:55:53.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

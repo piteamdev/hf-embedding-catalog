@@ -9,7 +9,7 @@ tags:
 - metaclip_2
 - trimmed
 - sentence-similarity
-- zho
+- zh
 - dataset:lbourdois/fineweb-2-trimming
 - arxiv:2507.22062
 - base_model:facebook/metaclip-2-worldwide-huge-378
@@ -17,14 +17,21 @@ tags:
 - license:cc-by-nc-4.0
 - endpoints_compatible
 - region:eu
-downloads: 11
+downloads: 21
 likes: 0
 modelId: alphaedge-ai/metaclip-2-worldwide-huge-378-zho-32768
 author: alphaedge-ai
-sha: 378c7cc0941e76490da6165841a8a2555b5cd185
-lastModified: '2026-05-20T12:05:56.000Z'
+sha: 8f4424b6c3917f8d0f55f83082c99e10557ce073
+lastModified: '2026-11-18T12:06:24.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
+widgetData:
+- source_sentence: 那是 個快樂的人
+  sentences:
+  - 那是 條快樂的狗
+  - 那是 個非常幸福的人
+  - 今天是晴天
 model-index: null
 config:
   architectures:
@@ -32,15 +39,15 @@ config:
   model_type: metaclip_2
   tokenizer_config:
     bos_token: <s>
-    cls_token: <s>
     eos_token: </s>
-    mask_token: <mask>
-    pad_token: <pad>
-    sep_token: </s>
     unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
+    mask_token: <mask>
 cardData:
   pipeline_tag: sentence-similarity
-  language: zho
+  language: zh
   license: cc-by-nc-4.0
   tags:
   - trimmed
@@ -65,7 +72,7 @@ safetensors:
     F32: 969675520
   total: 969675520
 usedStorage: 3878813636
-downloadsAllTime: 11
+downloadsAllTime: 154
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -109,4 +116,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 3878.8
 approxSizeMb: 3878.7
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

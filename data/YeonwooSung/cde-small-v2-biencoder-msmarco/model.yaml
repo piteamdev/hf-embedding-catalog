@@ -18,7 +18,7 @@ tags:
 - base_model:finetune:jxm/cde-small-v2
 - endpoints_compatible
 - region:us
-downloads: 10
+downloads: 12
 likes: 1
 modelId: YeonwooSung/cde-small-v2-biencoder-msmarco
 author: YeonwooSung
@@ -26,6 +26,7 @@ sha: 771b80fee5c28da723ec966cd1569c19621de557
 lastModified: '2025-04-14T05:47:52.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: Heterozygous Advantage Definition
   sentences:
@@ -196,7 +197,7 @@ safetensors:
     F32: 305706240
   total: 305706240
 usedStorage: 1222859872
-downloadsAllTime: 72
+downloadsAllTime: 197
 inferenceProviderMapping: {}
 configJson:
   architecture: transductive
@@ -233,4 +234,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1222.9
 approxSizeMb: 1222.8
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

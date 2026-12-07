@@ -18,7 +18,7 @@ tags:
 - model-index
 - endpoints_compatible
 - region:us
-downloads: 1
+downloads: 6
 likes: 0
 modelId: HassanCS/TCRb_HLA_peptide_esm2_t6_8M_UR50D_best
 author: HassanCS
@@ -26,6 +26,7 @@ sha: 77f00d530f38df4b0ce244ad86d00500faf66da3
 lastModified: '2025-11-13T15:37:22.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 widgetData:
 - source_sentence: N A G V T Q T P K F Q V L K T G Q S M T L Q C A Q D M N H E Y M S W Y R Q D P G M G L R L I H Y S V G A
     G I T D Q G E V P N G Y N V S R S T T E D F P L R L L S A A P S Q T S V Y F C A S R P G L A G G R P E Q Y F G P G T R
@@ -213,6 +214,8 @@ safetensors:
     F32: 7511849
   total: 7511849
 usedStorage: 30059156
+downloadsAllTime: 153
+inferenceProviderMapping: {}
 configJson:
   architectures:
   - EsmModel
@@ -243,4 +246,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 30.1
 approxSizeMb: 30.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

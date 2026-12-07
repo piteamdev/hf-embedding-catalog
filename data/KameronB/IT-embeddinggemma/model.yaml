@@ -6,6 +6,7 @@ library_name: sentence-transformers
 tags:
 - sentence-transformers
 - safetensors
+- gemma3_text
 - sentence-similarity
 - feature-extraction
 - dense
@@ -16,9 +17,10 @@ tags:
 - arxiv:1705.00652
 - base_model:google/embeddinggemma-300m
 - base_model:finetune:google/embeddinggemma-300m
+- text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 5
+downloads: 9
 likes: 0
 modelId: KameronB/IT-embeddinggemma
 author: KameronB
@@ -55,7 +57,16 @@ widgetData:
   - By using ServiceNow, companies reduce manual work through automation.
   - The system administrator troubleshoots network latency issues affecting server performance.
 model-index: null
-config: {}
+config:
+  architectures:
+  - Gemma3TextModel
+  model_type: gemma3_text
+  tokenizer_config:
+    bos_token: <bos>
+    eos_token: <eos>
+    pad_token: <pad>
+    unk_token: <unk>
+    use_default_system_prompt: false
 cardData:
   tags:
   - sentence-transformers
@@ -121,7 +132,7 @@ safetensors:
     F32: 302863104
   total: 302863104
 usedStorage: 1268434952
-downloadsAllTime: 9
+downloadsAllTime: 335
 inferenceProviderMapping: {}
 configJson:
   _sliding_window_pattern: 6
@@ -183,4 +194,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1230.4
 approxSizeMb: 1211.5
-fetchedAt: '2026-06-09T06:55:53.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

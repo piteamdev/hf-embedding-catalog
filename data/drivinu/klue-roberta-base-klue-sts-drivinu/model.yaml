@@ -20,7 +20,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 0
+downloads: 8
 likes: 0
 modelId: drivinu/klue-roberta-base-klue-sts-drivinu
 author: drivinu
@@ -28,7 +28,7 @@ sha: e553eda83a5a996088cab29fb3a7b1daba5d9eb5
 lastModified: '2025-08-13T10:21:47.000Z'
 gated: false
 disabled: false
-mask_token: <mask>
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: 주요 관광지 신주쿠,시부야,긴자,롯본기,아사쿠사,도쿄역,우에노,닌쿄초 등 40분거리 안에 있습니다.
   sentences:
@@ -176,8 +176,12 @@ siblings:
 - rfilename: vocab.txt
 spaces: []
 createdAt: '2025-08-13T10:21:26.000Z'
+safetensors:
+  parameters:
+    F32: 110618112
+  total: 110618112
 usedStorage: 442494816
-downloadsAllTime: 8
+downloadsAllTime: 132
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -207,5 +211,5 @@ configJson:
   vocab_size: 32000
 onnxFiles: {}
 safetensorsSizeMb: 442.5
-approxSizeMb: 0.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+approxSizeMb: 442.5
+fetchedAt: '2026-12-07T13:01:41.000Z'

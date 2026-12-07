@@ -25,7 +25,7 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 41
+downloads: 19
 likes: 6
 modelId: estrogen/ModernBERT-base-nli-v3
 author: estrogen
@@ -33,6 +33,7 @@ sha: d4b6633411a80a7642ac72f803a7979665d34a94
 lastModified: '2024-12-20T03:09:31.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: A construction worker is standing on a crane placing a large arm on top of a stature in progress.
   sentences:
@@ -199,7 +200,7 @@ safetensors:
     F32: 149014272
   total: 149014272
 usedStorage: 596070136
-downloadsAllTime: 4714
+downloadsAllTime: 5151
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: estrogen/ModernBERT-base-sbert-initialized
@@ -248,4 +249,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 596.1
 approxSizeMb: 596.1
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

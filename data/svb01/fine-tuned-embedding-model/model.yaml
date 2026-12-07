@@ -26,7 +26,7 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 8
+downloads: 7
 likes: 1
 modelId: svb01/fine-tuned-embedding-model
 author: svb01
@@ -34,6 +34,7 @@ sha: 3fea557d06edfeb4802ad2f7114428af36b26b39
 lastModified: '2024-09-23T06:03:35.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: What does this text say about unclassified?
   sentences:
@@ -352,7 +353,7 @@ safetensors:
     F32: 22713216
   total: 22713216
 usedStorage: 90864192
-downloadsAllTime: 259
+downloadsAllTime: 419
 inferenceProviderMapping: {}
 configJson:
   word_embedding_dimension: 384
@@ -366,4 +367,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 90.9
 approxSizeMb: 90.9
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

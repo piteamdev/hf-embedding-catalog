@@ -13,7 +13,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 1
+downloads: 68
 likes: 0
 modelId: ingeol/q2d_re_5
 author: ingeol
@@ -21,6 +21,7 @@ sha: bc1cd6b8cf86915a8572f014421c76a2a9c8e4f4
 lastModified: '2024-03-13T18:55:36.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 widgetData:
 - source_sentence: That is a happy person
   sentences:
@@ -49,7 +50,7 @@ cardData:
   - sentence-similarity
   - transformers
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -72,8 +73,6 @@ safetensors:
     F32: 109486464
   total: 109486464
 usedStorage: 437967672
-downloadsAllTime: 3
-inferenceProviderMapping: {}
 configJson:
   _name_or_path: sentence-transformers/all-mpnet-base-v2
   architectures:
@@ -99,4 +98,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 438.0
 approxSizeMb: 437.9
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

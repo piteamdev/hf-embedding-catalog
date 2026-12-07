@@ -6,6 +6,7 @@ library_name: PyLate
 tags:
 - PyLate
 - safetensors
+- gemma3_text
 - ColBERT
 - sentence-transformers
 - sentence-similarity
@@ -43,8 +44,10 @@ tags:
 - base_model:google/embeddinggemma-300m
 - base_model:finetune:google/embeddinggemma-300m
 - model-index
+- text-embeddings-inference
+- endpoints_compatible
 - region:us
-downloads: 4
+downloads: 9
 likes: 1
 modelId: bowang0911/colgemma-300m-64
 author: bowang0911
@@ -999,7 +1002,16 @@ model-index:
       value: 0.5390450434040072
       name: Maxsim Map@100
       verified: false
-config: {}
+config:
+  architectures:
+  - Gemma3TextModel
+  model_type: gemma3_text
+  tokenizer_config:
+    bos_token: <bos>
+    eos_token: <eos>
+    pad_token: <eos>
+    unk_token: <unk>
+    use_default_system_prompt: false
 cardData:
   tags:
   - ColBERT
@@ -2021,7 +2033,7 @@ safetensors:
     F32: 302865408
   total: 302865408
 usedStorage: 1263952151
-downloadsAllTime: 43
+downloadsAllTime: 159
 inferenceProviderMapping: {}
 configJson:
   _sliding_window_pattern: 6
@@ -2083,4 +2095,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1230.6
 approxSizeMb: 1211.5
-fetchedAt: '2026-06-09T06:55:53.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

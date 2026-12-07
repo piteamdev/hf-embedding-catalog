@@ -6,6 +6,7 @@ library_name: sentence-transformers
 tags:
 - sentence-transformers
 - safetensors
+- modernbert
 - sentence-similarity
 - feature-extraction
 - dense
@@ -18,9 +19,10 @@ tags:
 - arxiv:1705.00652
 - base_model:thebajajra/RexBERT-base
 - base_model:finetune:thebajajra/RexBERT-base
+- text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 2
+downloads: 5
 likes: 0
 modelId: thebajajra/RexBERT-base-embed-pf-v0.1
 author: thebajajra
@@ -28,6 +30,7 @@ sha: 746392bc6da626395a290ae1cbebb7842f98fcad
 lastModified: '2025-10-27T02:02:06.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: Can I bring Katana (Samurai Sword) from Japan to Malaysia?
   sentences:
@@ -193,7 +196,16 @@ widgetData:
     em and maybe some parliament menthols if the FDA goes through with this. Should be able to throw em up on craigslist or
     ebay a week or two later and it'll be like steaks in a piranha pond
 model-index: null
-config: {}
+config:
+  architectures:
+  - ModernBertModel
+  model_type: modernbert
+  tokenizer_config:
+    cls_token: '[CLS]'
+    mask_token: '[MASK]'
+    pad_token: '[PAD]'
+    sep_token: '[SEP]'
+    unk_token: '[UNK]'
 cardData:
   language:
   - en
@@ -393,7 +405,7 @@ safetensors:
     F32: 149014272
   total: 149014272
 usedStorage: 894111832
-downloadsAllTime: 157
+downloadsAllTime: 446
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -442,4 +454,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 596.1
 approxSizeMb: 596.1
-fetchedAt: '2026-06-09T06:55:53.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

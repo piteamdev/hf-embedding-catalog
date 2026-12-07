@@ -29,7 +29,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 8
+downloads: 15
 likes: 2
 modelId: Lorg0n/hikka-forge-paraphrase-multilingual-MiniLM-L12-v2
 author: Lorg0n
@@ -37,7 +37,7 @@ sha: 8a336d2732307b16d95afde64fe0091914077318
 lastModified: '2025-09-07T01:42:23.000Z'
 gated: false
 disabled: false
-mask_token: '[MASK]'
+mask_token: <mask>
 widgetData:
 - source_sentence: аніме про меланхолійну подорож після перемоги над королем демонів
   sentences:
@@ -207,6 +207,8 @@ safetensors:
     F32: 117653760
   total: 117653760
 usedStorage: 6616478404
+downloadsAllTime: 1027
+inferenceProviderMapping: {}
 configJson:
   architectures:
   - BertModel
@@ -234,4 +236,4 @@ onnxFiles:
   onnx/model.onnx: 470.4
 safetensorsSizeMb: 2823.8
 approxSizeMb: 470.6
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

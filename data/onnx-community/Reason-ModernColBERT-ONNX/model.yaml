@@ -25,14 +25,15 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 0
-likes: 0
+downloads: 6
+likes: 1
 modelId: onnx-community/Reason-ModernColBERT-ONNX
 author: onnx-community
 sha: eae1158fe44b3b4234ef8f911d98fa46308e94d0
 lastModified: '2026-06-09T17:17:58.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: That is a happy person
   sentences:
@@ -70,7 +71,7 @@ cardData:
   library_name: transformers.js
   license: cc-by-nc-4.0
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -91,7 +92,7 @@ siblings:
 spaces: []
 createdAt: '2026-06-09T17:17:47.000Z'
 usedStorage: 1559423637
-downloadsAllTime: 0
+downloadsAllTime: 70
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -147,4 +148,4 @@ onnxFiles:
   onnx/model_uint8.onnx: 149.9
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

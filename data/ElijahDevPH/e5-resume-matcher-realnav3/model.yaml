@@ -19,8 +19,8 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 7
-likes: 2
+downloads: 6
+likes: 1
 modelId: ElijahDevPH/e5-resume-matcher-realnav3
 author: ElijahDevPH
 sha: c726d01adb6ab951bcf06b65f989e65c3af17519
@@ -66,11 +66,11 @@ config:
   - BertModel
   model_type: bert
   tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
     cls_token: '[CLS]'
     mask_token: '[MASK]'
-    pad_token: '[PAD]'
-    sep_token: '[SEP]'
-    unk_token: '[UNK]'
 cardData:
   tags:
   - sentence-transformers
@@ -134,7 +134,7 @@ safetensors:
     F32: 109482240
   total: 109482240
 usedStorage: 437951328
-downloadsAllTime: 87
+downloadsAllTime: 400
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -162,4 +162,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 438.0
 approxSizeMb: 437.9
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

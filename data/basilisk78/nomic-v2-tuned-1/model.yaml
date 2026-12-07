@@ -25,7 +25,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 7
+downloads: 10
 likes: 1
 modelId: basilisk78/nomic-v2-tuned-1
 author: basilisk78
@@ -33,6 +33,7 @@ sha: 5471d549ddeb258b2ae06b331e2c5922f7468699
 lastModified: '2025-03-07T16:50:19.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 widgetData:
 - source_sentence: ООО "Сибирские ягоды" зарегистрировало географическое указание на свою продукцию.  В связи с реорганизацией
     общества, оно изменило свое наименование на АО "Ягодный край". Какие действия необходимо предпринять АО "Ягодный край"
@@ -555,6 +556,7 @@ config:
     AutoModelForSequenceClassification: nomic-ai/nomic-bert-2048--modeling_hf_nomic_bert.NomicBertForSequenceClassification
     AutoModelForTokenClassification: nomic-ai/nomic-bert-2048--modeling_hf_nomic_bert.NomicBertForTokenClassification
   model_type: nomic_bert
+  num_experts: 8
   tokenizer_config:
     bos_token: <s>
     cls_token: <s>
@@ -1176,8 +1178,12 @@ siblings:
 - rfilename: training_args.bin
 spaces: []
 createdAt: '2025-03-07T16:28:42.000Z'
+safetensors:
+  parameters:
+    F32: 475292928
+  total: 475292928
 usedStorage: 17133173264
-downloadsAllTime: 167819
+downloadsAllTime: 167989
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: nomic-ai/nomic-embed-text-v2-moe
@@ -1252,5 +1258,5 @@ configJson:
   vocab_size: 250048
 onnxFiles: {}
 safetensorsSizeMb: 7604.7
-approxSizeMb: 0.0
-fetchedAt: '2026-06-08T16:42:43.000Z'
+approxSizeMb: 1901.2
+fetchedAt: '2026-12-07T13:01:41.000Z'

@@ -21,7 +21,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 9
+downloads: 14
 likes: 0
 modelId: Abdelkareem/khatib-v0.1
 author: Abdelkareem
@@ -29,6 +29,7 @@ sha: 0fd30b69e0becca9b73c015d15bd0f58ecde3e76
 lastModified: '2025-06-09T23:35:28.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 widgetData:
 - source_sentence: That is a happy person
   sentences:
@@ -48,6 +49,7 @@ config:
     AutoModelForSequenceClassification: nomic-ai/nomic-bert-2048--modeling_hf_nomic_bert.NomicBertForSequenceClassification
     AutoModelForTokenClassification: nomic-ai/nomic-bert-2048--modeling_hf_nomic_bert.NomicBertForTokenClassification
   model_type: nomic_bert
+  num_experts: 8
   tokenizer_config:
     bos_token: <s>
     cls_token: <s>
@@ -90,7 +92,7 @@ safetensors:
     F32: 475292928
   total: 475292928
 usedStorage: 1918663539
-downloadsAllTime: 70
+downloadsAllTime: 232
 inferenceProviderMapping: {}
 configJson:
   activation_function: gelu
@@ -165,4 +167,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1901.6
 approxSizeMb: 1901.2
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

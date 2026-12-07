@@ -18,7 +18,7 @@ tags:
 - base_model:finetune:uclanlp/plbart-java-cs
 - endpoints_compatible
 - region:us
-downloads: 1
+downloads: 29
 likes: 0
 modelId: buelfhood/SOCO-Java-PLBART-ST
 author: buelfhood
@@ -26,6 +26,7 @@ sha: 308b3c5e4b9efabefcae6294f14d47dd27237815
 lastModified: '2025-06-11T16:00:41.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 widgetData:
 - source_sentence: "\nimport java.io.*;\nimport java.net.*;\n\npublic class Copier\n{\n   private URL target;\n\n   public\
     \ Copier( String fileName)\n   {\n      try\n      {\n         String line;\n         BufferedReader ;\n\t BufferedWriter\
@@ -1430,7 +1431,7 @@ safetensors:
     F32: 139220736
   total: 139220736
 usedStorage: 557897033
-downloadsAllTime: 19
+downloadsAllTime: 168
 inferenceProviderMapping: {}
 configJson:
   activation_dropout: 0.0
@@ -1466,4 +1467,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 556.9
 approxSizeMb: 556.9
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

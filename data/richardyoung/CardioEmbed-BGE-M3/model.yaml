@@ -14,18 +14,20 @@ tags:
 - sentence-transformers
 - sentence-similarity
 - en
+- arxiv:2511.19739
 - base_model:BAAI/bge-m3
 - base_model:adapter:BAAI/bge-m3
 - license:apache-2.0
 - region:us
-downloads: 1
+downloads: 21
 likes: 0
 modelId: richardyoung/CardioEmbed-BGE-M3
 author: richardyoung
-sha: 196fb7afd0421373871e18a0b576c8e738e77d5d
-lastModified: '2025-11-24T22:32:30.000Z'
+sha: 3e1105e661a1dcff9d4be349eabefb3c2bbd8755
+lastModified: '2026-11-25T16:07:32.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 widgetData:
 - source_sentence: That is a happy person
   sentences:
@@ -36,12 +38,12 @@ model-index: null
 config:
   tokenizer_config:
     bos_token: <s>
-    cls_token: <s>
     eos_token: </s>
-    mask_token: <mask>
-    pad_token: <pad>
-    sep_token: </s>
     unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
+    mask_token: <mask>
   peft:
     base_model_name_or_path: BAAI/bge-m3
     task_type: FEATURE_EXTRACTION
@@ -71,10 +73,10 @@ siblings:
 spaces: []
 createdAt: '2025-11-24T22:32:26.000Z'
 usedStorage: 26539956
-downloadsAllTime: 6
+downloadsAllTime: 66
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 9.5
 approxSizeMb: 0.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

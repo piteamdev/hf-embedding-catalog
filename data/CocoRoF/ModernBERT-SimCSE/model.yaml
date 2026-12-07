@@ -19,7 +19,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 10
+downloads: 5
 likes: 0
 modelId: CocoRoF/ModernBERT-SimCSE
 author: CocoRoF
@@ -27,6 +27,7 @@ sha: 55de05a503087fb7e8934a8cdf3937b50748ac8d
 lastModified: '2025-01-21T07:28:00.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: 우리는 움직이는 동행 우주 정지 좌표계에 비례하여 이동하고 있습니다 ... 약 371km / s에서 별자리 leo 쪽으로. "
   sentences:
@@ -232,7 +233,7 @@ safetensors:
     F32: 183800832
   total: 183800832
 usedStorage: 737578904
-downloadsAllTime: 95
+downloadsAllTime: 439
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: /workspace/result/modern_bert_simcse/checkpoint-4268
@@ -282,4 +283,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 737.6
 approxSizeMb: 735.2
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

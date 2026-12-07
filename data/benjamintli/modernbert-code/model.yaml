@@ -22,7 +22,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 9
+downloads: 14
 likes: 0
 modelId: benjamintli/modernbert-code
 author: benjamintli
@@ -30,6 +30,7 @@ sha: 335bb1dbda0157114745c2560aa158bc5f0cf5ae
 lastModified: '2026-03-19T21:10:46.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: "@Override\n    public void encode(final OtpOutputStream buf) {\n        final int arity = elems.length;\n\
     \n        buf.write_tuple_head(arity);\n\n        for (int i = 0; i < arity; i++) {\n            buf.write_any(elems[i]);\n\
@@ -412,7 +413,7 @@ safetensors:
     F32: 149014272
   total: 149014272
 usedStorage: 11325338169
-downloadsAllTime: 207
+downloadsAllTime: 629
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -488,4 +489,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 596.1
 approxSizeMb: 596.1
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

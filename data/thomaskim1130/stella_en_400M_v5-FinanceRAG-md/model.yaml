@@ -21,7 +21,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 3
+downloads: 8
 likes: 1
 modelId: thomaskim1130/stella_en_400M_v5-FinanceRAG-md
 author: thomaskim1130
@@ -29,6 +29,7 @@ sha: ab2b9052168df5ebb544eccc5dcdf68b56bdeee1
 lastModified: '2024-11-29T17:46:23.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: "Instruct: Given a web search query, retrieve relevant passages that answer the query.\nQuery: Title: \n\
     Text: | _id | q616790e6 |\n| title |  |\n| text | what was the percentage decline in the operating loss from 2007 to 2008\n\
@@ -2095,7 +2096,7 @@ safetensors:
     F32: 434139136
   total: 434139136
 usedStorage: 1740784240
-downloadsAllTime: 143
+downloadsAllTime: 257
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: thomaskim1130/stella_en_400M_v5-FinanceRAG-v2
@@ -2135,4 +2136,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1740.8
 approxSizeMb: 1736.6
-fetchedAt: '2026-06-09T06:55:53.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

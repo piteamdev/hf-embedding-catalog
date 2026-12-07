@@ -7,7 +7,6 @@ tags:
 - sentence-transformers
 - safetensors
 - Vietnamese
-- image-feature-extraction
 - feature-extraction
 - sentence-similarity
 - transformers
@@ -23,7 +22,7 @@ tags:
 - license:apache-2.0
 - endpoints_compatible
 - region:us
-downloads: 1
+downloads: 10
 likes: 0
 modelId: Chow05/fine-tune-embedding-v5
 author: Chow05
@@ -31,6 +30,7 @@ sha: c4c875096cb54658028ad6585abbddeeb8d3a232
 lastModified: '2025-03-31T08:12:47.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -72,7 +72,7 @@ cardData:
 transformersInfo:
   auto_model: AutoModel
   custom_class: dangvantuan/Vietnamese_impl--modeling.VietnameseModel
-  pipeline_tag: image-feature-extraction
+  pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitattributes
 - rfilename: 1_Pooling/config.json
@@ -92,7 +92,7 @@ safetensors:
     F32: 305368320
   total: 305368320
 usedStorage: 1238570860
-downloadsAllTime: 88
+downloadsAllTime: 192
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: Chow05/fine-tune-embedding-v3
@@ -141,4 +141,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1221.5
 approxSizeMb: 1221.5
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

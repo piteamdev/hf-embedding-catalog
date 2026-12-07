@@ -18,7 +18,8 @@ tags:
 - model-index
 - endpoints_compatible
 - region:us
-downloads: 8
+- conversational
+downloads: 17
 likes: 1
 modelId: barnowak/gte-Qwen2-7B-instruct-Q4_K_M-GGUF
 author: barnowak
@@ -7559,6 +7560,7 @@ model-index:
     - type: recall_at_5
       value: 1.173
       verified: false
+config: {}
 cardData:
   base_model: Alibaba-NLP/gte-Qwen2-7B-instruct
   license: apache-2.0
@@ -15099,6 +15101,20 @@ cardData:
         verified: false
 transformersInfo:
   auto_model: AutoModel
+gguf:
+  total: 7612620288
+  architecture: qwen2
+  context_length: 131072
+  chat_template: '{% for message in messages %}{{''<|im_start|>'' + message[''role''] + ''
+
+    '' + message[''content''] + ''<|im_end|>'' + ''
+
+    ''}}{% endfor %}{% if add_generation_prompt %}{{ ''<|im_start|>assistant
+
+    '' }}{% endif %}'
+  bos_token: <|endoftext|>
+  eos_token: <|endoftext|>
+  totalFileSize: 4680990080
 siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
@@ -15106,10 +15122,10 @@ siblings:
 spaces: []
 createdAt: '2024-08-05T12:22:43.000Z'
 usedStorage: 4680990080
-downloadsAllTime: 206
+downloadsAllTime: 286
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

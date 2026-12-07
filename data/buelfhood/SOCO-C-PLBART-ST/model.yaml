@@ -19,7 +19,7 @@ tags:
 - base_model:finetune:uclanlp/plbart-java-cs
 - endpoints_compatible
 - region:us
-downloads: 1
+downloads: 9
 likes: 0
 modelId: buelfhood/SOCO-C-PLBART-ST
 author: buelfhood
@@ -27,6 +27,7 @@ sha: 52e0df430a07e802d3c0c16882809aeef4ca7114
 lastModified: '2025-07-02T14:41:55.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 widgetData:
 - source_sentence: "\n\n\n\n#include <stdio.h>\n#include <stdlib.h>\n#include  <time.h>\n\nint ()  \n{\n  int i,j,k,cntr=0;\n\
     \  char  pass[3];\n  char password[3];\n  char get[96];\n  char username[]=\"\";\n  int R_VALUE;\n  double time_used;\n\
@@ -863,7 +864,7 @@ safetensors:
     F32: 139220736
   total: 139220736
 usedStorage: 557897033
-downloadsAllTime: 3
+downloadsAllTime: 113
 inferenceProviderMapping: {}
 configJson:
   activation_dropout: 0.0
@@ -899,4 +900,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 556.9
 approxSizeMb: 556.9
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

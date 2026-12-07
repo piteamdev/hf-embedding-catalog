@@ -19,7 +19,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 1
+downloads: 8
 likes: 0
 modelId: cahya/last-sts
 author: cahya
@@ -27,6 +27,7 @@ sha: 6661359e50b02e7a929f930a1b7af0889035502c
 lastModified: '2025-03-01T04:01:06.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: A chef is preparing some food.
   sentences:
@@ -192,7 +193,7 @@ safetensors:
     F32: 160333824
   total: 160333824
 usedStorage: 641348344
-downloadsAllTime: 70
+downloadsAllTime: 440
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: ./output/last
@@ -239,4 +240,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 641.3
 approxSizeMb: 641.3
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

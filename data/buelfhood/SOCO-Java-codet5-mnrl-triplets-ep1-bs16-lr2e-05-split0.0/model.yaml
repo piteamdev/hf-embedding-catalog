@@ -20,7 +20,7 @@ tags:
 - base_model:finetune:Salesforce/codet5-small
 - endpoints_compatible
 - region:us
-downloads: 1
+downloads: 52
 likes: 0
 modelId: buelfhood/SOCO-Java-codet5-mnrl-triplets-ep1-bs16-lr2e-05-split0.0
 author: buelfhood
@@ -28,6 +28,7 @@ sha: 69f3919c77c879a03816e598c0861f25a95790d5
 lastModified: '2025-10-08T12:35:22.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 widgetData:
 - source_sentence: "import java.net.*;\nimport java.io.*;\nimport java.*;\n\n public class Dictionary {\n\n   URLConnection\
     \ conn = null;\n   private static boolean status = false;\n\n   public static void main (String args[]){\n     Dictionary\
@@ -1601,7 +1602,7 @@ safetensors:
     F32: 35316480
   total: 35316480
 usedStorage: 141271856
-downloadsAllTime: 4
+downloadsAllTime: 249
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -1665,4 +1666,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 141.3
 approxSizeMb: 141.3
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

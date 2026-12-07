@@ -23,7 +23,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 1
+downloads: 5
 likes: 0
 modelId: Saideepthi55/sentencetransformer-ft
 author: Saideepthi55
@@ -31,6 +31,7 @@ sha: 9d19b6370550bf1846231bb98dcac15ab73444d3
 lastModified: '2024-09-14T15:38:19.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 widgetData:
 - source_sentence: Help me make the molecule CC(=O)OC[C@H](OC(C)=O)C(=O)N1CCCC[C@H]1C1CCN(C(=O)c2cc3ccccc3n2C)CC1 with the
     same hydrogen bond donors. The output molecule should be similar to the input molecule. Please inform me of the number
@@ -255,7 +256,7 @@ safetensors:
     F32: 109486464
   total: 109486464
 usedStorage: 437967672
-downloadsAllTime: 24
+downloadsAllTime: 169
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: microsoft/mpnet-base
@@ -282,4 +283,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 438.0
 approxSizeMb: 437.9
-fetchedAt: '2026-06-09T06:55:53.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

@@ -19,7 +19,7 @@ tags:
 - license:apache-2.0
 - endpoints_compatible
 - region:us
-downloads: 33
+downloads: 8
 likes: 1
 modelId: gubernac/Qwen3-VL-Embedding-8B
 author: gubernac
@@ -104,7 +104,7 @@ cardData:
   - qwen
   - embedding
 transformersInfo:
-  auto_model: AutoModelForImageTextToText
+  auto_model: AutoModelForMultimodalLM
   pipeline_tag: image-text-to-text
   processor: AutoProcessor
 siblings:
@@ -137,7 +137,7 @@ safetensors:
     BF16: 8144793840
   total: 8144793840
 usedStorage: 16301103329
-downloadsAllTime: 33
+downloadsAllTime: 232
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -200,4 +200,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 16289.7
 approxSizeMb: 16289.6
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

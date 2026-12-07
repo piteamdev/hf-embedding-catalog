@@ -19,7 +19,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 20
+downloads: 10
 likes: 0
 modelId: lochhonest/finetuned_mbert
 author: lochhonest
@@ -27,6 +27,7 @@ sha: fa4b2bb84c90cd9e9dba6d2618c64b2aae13b270
 lastModified: '2025-02-27T09:02:00.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: What is the purpose of the analysis steps outlined in the document?
   sentences:
@@ -738,7 +739,7 @@ safetensors:
     F32: 149014272
   total: 149014272
 usedStorage: 596075696
-downloadsAllTime: 359
+downloadsAllTime: 833
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: nomic-ai/modernbert-embed-base
@@ -788,4 +789,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 596.1
 approxSizeMb: 596.1
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

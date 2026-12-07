@@ -6,6 +6,7 @@ library_name: sentence-transformers
 tags:
 - sentence-transformers
 - safetensors
+- t5
 - sentence-similarity
 - feature-extraction
 - generated_from_trainer
@@ -22,7 +23,7 @@ tags:
 - model-index
 - endpoints_compatible
 - region:us
-downloads: 5
+downloads: 8
 likes: 0
 modelId: sobamchan/t5-large-no-mrl
 author: sobamchan
@@ -74,7 +75,14 @@ model-index:
       value: 0.695672026427163
       name: Spearman Cosine
       verified: false
-config: {}
+config:
+  architectures:
+  - T5EncoderModel
+  model_type: t5
+  tokenizer_config:
+    eos_token: </s>
+    pad_token: <pad>
+    unk_token: <unk>
 cardData:
   language:
   - en
@@ -163,7 +171,7 @@ safetensors:
     F32: 334939648
   total: 334939648
 usedStorage: 4019488978
-downloadsAllTime: 28
+downloadsAllTime: 135
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -221,4 +229,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1339.8
 approxSizeMb: 1339.8
-fetchedAt: '2026-06-09T06:55:53.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

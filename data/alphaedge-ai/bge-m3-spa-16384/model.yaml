@@ -9,7 +9,7 @@ tags:
 - xlm-roberta
 - trimmed
 - sentence-similarity
-- spa
+- es
 - dataset:lbourdois/fineweb-2-trimming
 - arxiv:2402.03216
 - base_model:BAAI/bge-m3
@@ -18,15 +18,21 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 3
+downloads: 15
 likes: 0
 modelId: alphaedge-ai/bge-m3-spa-16384
 author: alphaedge-ai
-sha: 21a1c74bebe88e98fdfea70d9f0684f6e85a728f
-lastModified: '2026-05-20T09:54:09.000Z'
+sha: a9db3a912623321edca0d8c5e581a3c951551fe6
+lastModified: '2026-11-18T09:59:30.000Z'
 gated: false
 disabled: false
 mask_token: <mask>
+widgetData:
+- source_sentence: Esa es una persona feliz
+  sentences:
+  - Ese es un perro feliz
+  - Esa es una persona muy feliz
+  - Hoy es un día soleado
 model-index: null
 config:
   architectures:
@@ -34,15 +40,15 @@ config:
   model_type: xlm-roberta
   tokenizer_config:
     bos_token: <s>
-    cls_token: <s>
     eos_token: </s>
-    mask_token: <mask>
-    pad_token: <pad>
-    sep_token: </s>
     unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
+    mask_token: <mask>
 cardData:
   pipeline_tag: sentence-similarity
-  language: spa
+  language: es
   license: mit
   tags:
   - trimmed
@@ -68,7 +74,7 @@ safetensors:
     F32: 328529920
   total: 328529920
 usedStorage: 1314164504
-downloadsAllTime: 3
+downloadsAllTime: 312
 inferenceProviderMapping: {}
 configJson:
   add_cross_attention: false
@@ -102,4 +108,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1314.2
 approxSizeMb: 1314.1
-fetchedAt: '2026-06-09T06:55:53.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

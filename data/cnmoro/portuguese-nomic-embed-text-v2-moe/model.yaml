@@ -18,14 +18,15 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 7
-likes: 0
+downloads: 14
+likes: 1
 modelId: cnmoro/portuguese-nomic-embed-text-v2-moe
 author: cnmoro
 sha: 6f85a5867be3667c610537e2d157819b384a7784
 lastModified: '2025-07-28T15:29:45.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -39,6 +40,7 @@ config:
     AutoModelForSequenceClassification: nomic-ai/nomic-bert-2048--modeling_hf_nomic_bert.NomicBertForSequenceClassification
     AutoModelForTokenClassification: nomic-ai/nomic-bert-2048--modeling_hf_nomic_bert.NomicBertForTokenClassification
   model_type: nomic_bert
+  num_experts: 8
   tokenizer_config:
     bos_token: <s>
     cls_token: <s>
@@ -74,7 +76,7 @@ safetensors:
     F32: 311409408
   total: 311409408
 usedStorage: 1245653008
-downloadsAllTime: 99
+downloadsAllTime: 304
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: nomic-ai/nomic-embed-text-v2-moe
@@ -150,4 +152,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1245.7
 approxSizeMb: 1245.6
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

@@ -13,7 +13,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 4
+downloads: 146
 likes: 0
 modelId: Bhuvana/test-setfit-model
 author: Bhuvana
@@ -21,6 +21,7 @@ sha: 4273b9828cbdfbd2d0a6d60c77b417773d17edd2
 lastModified: '2022-11-14T10:26:58.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 widgetData:
 - source_sentence: That is a happy person
   sentences:
@@ -90,7 +91,7 @@ cardData:
   - sentence-similarity
   - transformers
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -109,8 +110,8 @@ siblings:
 - rfilename: vocab.txt
 spaces: []
 createdAt: '2022-11-14T10:26:26.000Z'
-usedStorage: 438020620
-downloadsAllTime: 21
+usedStorage: 875992492
+downloadsAllTime: 572
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: C:\Users\Bhuvana.Kundumani/.cache\torch\sentence_transformers\sentence-transformers_paraphrase-mpnet-base-v2\
@@ -137,4 +138,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

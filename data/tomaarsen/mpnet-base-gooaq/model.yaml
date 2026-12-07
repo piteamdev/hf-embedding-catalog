@@ -23,7 +23,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 11
+downloads: 13
 likes: 0
 modelId: tomaarsen/mpnet-base-gooaq
 author: tomaarsen
@@ -31,6 +31,7 @@ sha: d1c74c93cd3919b833a7ff78942ea9917f24aa36
 lastModified: '2024-10-17T09:35:44.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 widgetData:
 - source_sentence: 11 is what of 8?
   sentences:
@@ -433,7 +434,7 @@ safetensors:
     F32: 109486464
   total: 109486464
 usedStorage: 437967672
-downloadsAllTime: 21
+downloadsAllTime: 425
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: microsoft/mpnet-base
@@ -460,4 +461,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 438.0
 approxSizeMb: 437.9
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

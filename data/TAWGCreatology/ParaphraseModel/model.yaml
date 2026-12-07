@@ -16,7 +16,7 @@ tags:
 - license:cc-by-sa-4.0
 - endpoints_compatible
 - region:us
-downloads: 1
+downloads: 6
 likes: 0
 modelId: TAWGCreatology/ParaphraseModel
 author: TAWGCreatology
@@ -52,7 +52,7 @@ cardData:
   - transformers
   pipeline_tag: sentence-similarity
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModelForSeq2SeqLM
   pipeline_tag: text2text-generation
   processor: AutoTokenizer
 siblings:
@@ -78,7 +78,7 @@ safetensors:
     F32: 222903552
   total: 222903552
 usedStorage: 892436368
-downloadsAllTime: 6
+downloadsAllTime: 98
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: humarin/chatgpt_paraphraser_on_T5_base
@@ -145,4 +145,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 891.6
 approxSizeMb: 891.6
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

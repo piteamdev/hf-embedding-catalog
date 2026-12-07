@@ -20,7 +20,7 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 483
+downloads: 234
 likes: 12
 modelId: ipipan/silver-retriever-base-v1.1
 author: ipipan
@@ -28,7 +28,7 @@ sha: cf95273d495896fdff7b4f5a77ea4d1bdeaa4dda
 lastModified: '2024-10-26T15:55:49.000Z'
 gated: false
 disabled: false
-mask_token: '[MASK]'
+mask_token: <mask>
 widgetData:
 - source_sentence: 'Pytanie: W jakim mieście urodził się Zbigniew Herbert?'
   sentences:
@@ -101,7 +101,7 @@ safetensors:
     F32: 124442880
   total: 124443394
 usedStorage: 995641274
-downloadsAllTime: 37108
+downloadsAllTime: 43456
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: ../../../sellaservice/rt/model_all_filter5p_bs256_lr2e5_40k/
@@ -134,4 +134,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 497.8
 approxSizeMb: 497.8
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

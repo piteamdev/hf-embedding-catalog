@@ -12,7 +12,7 @@ tags:
 - transformers
 - endpoints_compatible
 - region:us
-downloads: 1
+downloads: 79
 likes: 0
 modelId: danielsaggau/setfit_bregman_mimic_less_training
 author: danielsaggau
@@ -20,7 +20,7 @@ sha: 0bdd2f369ed406c3db6fd891a406938c8fd67c7a
 lastModified: '2023-01-19T13:50:15.000Z'
 gated: false
 disabled: false
-mask_token: <mask>
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: That is a happy person
   sentences:
@@ -46,7 +46,7 @@ cardData:
   - sentence-similarity
   - transformers
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -66,7 +66,7 @@ siblings:
 spaces: []
 createdAt: '2023-01-19T13:50:02.000Z'
 usedStorage: 534206237
-downloadsAllTime: 176
+downloadsAllTime: 355
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: /content/drive/MyDrive/bregman_mimic_biobert_long/40000/
@@ -116,4 +116,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

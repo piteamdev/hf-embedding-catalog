@@ -24,8 +24,8 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 77
-likes: 1
+downloads: 13
+likes: 2
 modelId: 0xnbk/nbk-ats-domain-v1-en
 author: 0xnbk
 sha: 4b4536cfcd05d6bb836ff7fffaef4cd5e49da3ae
@@ -50,11 +50,11 @@ config:
     AutoModelForSequenceClassification: jinaai/jina-bert-implementation--modeling_bert.JinaBertForSequenceClassification
   model_type: bert
   tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
     cls_token: '[CLS]'
     mask_token: '[MASK]'
-    pad_token: '[PAD]'
-    sep_token: '[SEP]'
-    unk_token: '[UNK]'
 cardData:
   language:
   - en
@@ -93,7 +93,7 @@ safetensors:
     F32: 32698880
   total: 32698880
 usedStorage: 273745705
-downloadsAllTime: 200
+downloadsAllTime: 636
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: ./model_hf/nbk-ats-jina-v1_20251010_132154
@@ -132,4 +132,4 @@ onnxFiles:
   onnx/model_quantized.onnx: 28.8
 safetensorsSizeMb: 130.8
 approxSizeMb: 130.8
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

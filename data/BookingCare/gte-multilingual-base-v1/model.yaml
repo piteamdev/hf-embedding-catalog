@@ -23,7 +23,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 12
+downloads: 14
 likes: 1
 modelId: BookingCare/gte-multilingual-base-v1
 author: BookingCare
@@ -31,6 +31,7 @@ sha: 97bc8e2a656c6416b4de362908b328375f7ab269
 lastModified: '2024-09-17T09:32:18.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 widgetData:
 - source_sentence: Hàng ngày, tôi uống thuốc huyết áp hỗ trợ điều trị viêm gan do gan nhiễm mỡ thì có thể tiêm vaccine Covid-19
     được không? Nếu tiêm vaccine có phải ngưng uống thuốc gì không?
@@ -774,7 +775,7 @@ safetensors:
     F32: 305368320
   total: 305368320
 usedStorage: 1238570860
-downloadsAllTime: 777
+downloadsAllTime: 923
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: nampham1106/gte-multilingual-base-finetuned
@@ -823,4 +824,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1221.5
 approxSizeMb: 1221.5
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

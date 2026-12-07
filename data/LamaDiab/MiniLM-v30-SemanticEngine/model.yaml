@@ -6,6 +6,7 @@ library_name: sentence-transformers
 tags:
 - sentence-transformers
 - safetensors
+- bert
 - sentence-similarity
 - feature-extraction
 - dense
@@ -16,9 +17,10 @@ tags:
 - base_model:sentence-transformers/all-MiniLM-L6-v2
 - base_model:finetune:sentence-transformers/all-MiniLM-L6-v2
 - model-index
+- text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 1
+downloads: 7
 likes: 0
 modelId: LamaDiab/MiniLM-v30-SemanticEngine
 author: LamaDiab
@@ -26,6 +28,7 @@ sha: 4ab118f0d579b749cbdd5188977cb04d5cf9776a
 lastModified: '2025-12-01T23:51:01.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: gerber organic apple spinach with kale
   sentences:
@@ -66,7 +69,16 @@ model-index:
       value: 0.9763388633728027
       name: Cosine Accuracy
       verified: false
-config: {}
+config:
+  architectures:
+  - BertModel
+  model_type: bert
+  tokenizer_config:
+    cls_token: '[CLS]'
+    mask_token: '[MASK]'
+    pad_token: '[PAD]'
+    sep_token: '[SEP]'
+    unk_token: '[UNK]'
 cardData:
   tags:
   - sentence-transformers
@@ -194,7 +206,7 @@ safetensors:
     F32: 22713216
   total: 22713216
 usedStorage: 814470430
-downloadsAllTime: 2
+downloadsAllTime: 303
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -222,4 +234,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 363.5
 approxSizeMb: 90.9
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

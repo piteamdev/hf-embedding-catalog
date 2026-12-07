@@ -18,12 +18,12 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 8
+downloads: 12
 likes: 0
 modelId: anonymous-ed-benchmark/SKILLRET-Embedding-8B
 author: anonymous-ed-benchmark
-sha: aad40002598870ed76c9827a4ccefb4dc4e827b2
-lastModified: '2026-05-04T03:33:28.000Z'
+sha: 72d066b1455ff0035abdf6539bce7bff225cd1ed
+lastModified: '2026-09-25T15:16:13.000Z'
 gated: false
 disabled: false
 widgetData:
@@ -44,15 +44,15 @@ model-index:
       split: test
     metrics:
     - type: ndcg_at_5
-      value: 0.8123
+      value: 0.8458
       name: NDCG@5
       verified: false
     - type: ndcg_at_10
-      value: 0.8345
+      value: 0.8644
       name: NDCG@10
       verified: false
     - type: recall_at_10
-      value: 0.9123
+      value: 0.9325
       name: Recall@10
       verified: false
 config:
@@ -112,15 +112,15 @@ cardData:
         split: test
       metrics:
       - type: ndcg_at_5
-        value: 0.8123
+        value: 0.8458
         name: NDCG@5
         verified: false
       - type: ndcg_at_10
-        value: 0.8345
+        value: 0.8644
         name: NDCG@10
         verified: false
       - type: recall_at_10
-        value: 0.9123
+        value: 0.9325
         name: Recall@10
         verified: false
 siblings:
@@ -146,7 +146,7 @@ safetensors:
     BF16: 7567295488
   total: 7567295488
 usedStorage: 15146057754
-downloadsAllTime: 28
+downloadsAllTime: 229
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -219,4 +219,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 15134.6
 approxSizeMb: 15134.6
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

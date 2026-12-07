@@ -33,7 +33,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 9
+downloads: 14
 likes: 1
 modelId: louisbrulenaudet/lemone-embed-s
 author: louisbrulenaudet
@@ -41,7 +41,7 @@ sha: 54e0740eb78f697683819e1ee940a5cbb17084a1
 lastModified: '2024-10-02T21:52:49.000Z'
 gated: false
 disabled: false
-mask_token: '[MASK]'
+mask_token: <mask>
 widgetData:
 - source_sentence: 'query: Commentez les dispositions de l''article L. 643-9 et de l''article L. 643-13 du Code de commerce,
     telles que modifiées par l''ordonnance n° 2014-326 du 12 mars 2014.'
@@ -622,7 +622,7 @@ safetensors:
     F32: 117653760
   total: 117653760
 usedStorage: 963162968
-downloadsAllTime: 204
+downloadsAllTime: 625
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: intfloat/multilingual-e5-small
@@ -651,4 +651,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 470.6
 approxSizeMb: 470.6
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

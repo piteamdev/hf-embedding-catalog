@@ -18,15 +18,15 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 66
-likes: 0
+downloads: 13
+likes: 1
 modelId: hreyulog/multilingual-e5-small-arkts
 author: hreyulog
 sha: 772d6f34ec7491a8c7630357bc3a3b67e47b8c5a
 lastModified: '2026-05-14T05:58:29.000Z'
 gated: false
 disabled: false
-mask_token: '[MASK]'
+mask_token: <mask>
 widgetData:
 - source_sentence: "query: 获取mock数据的json名称 \n功能描述: 本示例介绍了@ohos.multimedia.media组件和@ohos.window接口以及使用触摸热区实现视频横竖屏切换及进度条热区拖动的功能\n\
     \n推荐场景: 横竖屏视频等媒体播放场景\n\n核心组件:\n1. AVPlayer\n\n实现步骤:\n1. 初始化@ohos.multimedia.media的AVPlayer。\n2. 当AVPlayer初始化完毕进入initialized状态时，将XComponent和AVPlayer通过surfaceId绑定。\n\
@@ -295,6 +295,8 @@ safetensors:
     F32: 117653760
   total: 117653760
 usedStorage: 487720445
+downloadsAllTime: 436
+inferenceProviderMapping: {}
 configJson:
   add_cross_attention: false
   architectures:
@@ -326,4 +328,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 470.6
 approxSizeMb: 470.6
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

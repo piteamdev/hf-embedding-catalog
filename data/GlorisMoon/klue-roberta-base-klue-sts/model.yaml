@@ -13,7 +13,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 1
+downloads: 5
 likes: 0
 modelId: GlorisMoon/klue-roberta-base-klue-sts
 author: GlorisMoon
@@ -21,7 +21,7 @@ sha: 8897dcd3da0b53cf11c058b7ed2de696311bd74e
 lastModified: '2025-12-03T00:50:10.000Z'
 gated: false
 disabled: false
-mask_token: <mask>
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: That is a happy person
   sentences:
@@ -50,7 +50,7 @@ cardData:
   - sentence-similarity
   - transformers
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -74,7 +74,7 @@ safetensors:
     F32: 110618112
   total: 110618112
 usedStorage: 442494816
-downloadsAllTime: 20
+downloadsAllTime: 102
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: klue/roberta-base
@@ -106,4 +106,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 442.5
 approxSizeMb: 442.5
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

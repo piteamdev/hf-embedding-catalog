@@ -1,7 +1,7 @@
 _id: 6a09202158f837f18969177b
 id: AbteeXAILab/lumynax-embed-nomic-v2-moe
 private: false
-pipeline_tag: feature-extraction
+pipeline_tag: sentence-similarity
 library_name: sentence-transformers
 tags:
 - sentence-transformers
@@ -18,22 +18,33 @@ tags:
 - nomic
 - retrieval
 - sovereign-ai
-- feature-extraction
+- legacy
+- outdated
+- sentence-similarity
 - custom_code
 - en
 - mi
+- base_model:nomic-ai/nomic-embed-text-v2-moe
+- base_model:finetune:nomic-ai/nomic-embed-text-v2-moe
 - license:apache-2.0
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 103
+downloads: 20
 likes: 0
 modelId: AbteeXAILab/lumynax-embed-nomic-v2-moe
 author: AbteeXAILab
-sha: 2d88869d4da8972041d40670eef37c5868622466
-lastModified: '2026-06-06T06:02:58.000Z'
+sha: e990353a2edd1419302eab337e1bae969cf569f3
+lastModified: '2026-09-03T02:31:39.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
+widgetData:
+- source_sentence: That is a happy person
+  sentences:
+  - That is a happy dog
+  - That is a very happy person
+  - Today is a sunny day
 model-index: null
 config:
   architectures:
@@ -59,7 +70,7 @@ config:
 cardData:
   license: apache-2.0
   library_name: sentence-transformers
-  pipeline_tag: feature-extraction
+  pipeline_tag: sentence-similarity
   language:
   - en
   - mi
@@ -75,6 +86,9 @@ cardData:
   - nomic
   - retrieval
   - sovereign-ai
+  - legacy
+  - outdated
+  base_model: nomic-ai/nomic-embed-text-v2-moe
 siblings:
 - rfilename: .gitattributes
 - rfilename: 1_Pooling/config.json
@@ -84,10 +98,6 @@ siblings:
 - rfilename: VERSION.txt
 - rfilename: checksums.sha256
 - rfilename: config.json
-- rfilename: docs/lumynax-capability.svg
-- rfilename: docs/lumynax-overview.svg
-- rfilename: docs/lumynax-release-overview.svg
-- rfilename: docs/lumynax-runtime-flow.svg
 - rfilename: hf_space/README.md
 - rfilename: hf_space/app.py
 - rfilename: hf_space/requirements.txt
@@ -109,7 +119,7 @@ safetensors:
     F32: 475292928
   total: 475292928
 usedStorage: 1923339017
-downloadsAllTime: 103
+downloadsAllTime: 368
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: nomic-ai/nomic-xlm-2048
@@ -185,4 +195,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1901.2
 approxSizeMb: 1901.2
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

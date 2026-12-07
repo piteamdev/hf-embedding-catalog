@@ -12,19 +12,17 @@ tags:
 - generated_from_trainer
 - dataset_size:527
 - loss:MultipleNegativesRankingLoss
-- arxiv:1908.10084
-- arxiv:1705.00652
 - base_model:sentence-transformers/all-MiniLM-L6-v2
 - base_model:finetune:sentence-transformers/all-MiniLM-L6-v2
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 2
+downloads: 9
 likes: 0
 modelId: GbrlOl/fine-tune_utilizando_la_MNRL
 author: GbrlOl
-sha: d8e6369d1b63cb24083c5c16623de74a240e6211
-lastModified: '2025-05-24T19:57:53.000Z'
+sha: ee87a34ab26386511d6fb45c8e54c7abb61fc538
+lastModified: '2026-09-05T23:32:59.000Z'
 gated: false
 disabled: false
 mask_token: '[MASK]'
@@ -429,7 +427,7 @@ safetensors:
     F32: 22713216
   total: 22713216
 usedStorage: 90864192
-downloadsAllTime: 4
+downloadsAllTime: 322
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -457,4 +455,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 90.9
 approxSizeMb: 90.9
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

@@ -6,6 +6,7 @@ library_name: sentence-transformers
 tags:
 - sentence-transformers
 - safetensors
+- modernbert
 - sentence-similarity
 - feature-extraction
 - dense
@@ -18,9 +19,10 @@ tags:
 - arxiv:1705.00652
 - base_model:thebajajra/RexBERT-base
 - base_model:finetune:thebajajra/RexBERT-base
+- text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 0
+downloads: 9
 likes: 0
 modelId: thebajajra/RexBERT-base-embed-pf-v0.2
 author: thebajajra
@@ -28,6 +30,7 @@ sha: 29e288a2c1f32a4de9604882b486f837d7e15a38
 lastModified: '2025-11-01T02:31:43.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: I found out that this novel was based on real ...
   sentences:
@@ -309,7 +312,16 @@ widgetData:
     \ my first layer printing at 30% speed with 150% layer width with the print cooling fan off as well. Printing PLA at 200C\
     \ tool temp, 60C bed."
 model-index: null
-config: {}
+config:
+  architectures:
+  - ModernBertModel
+  model_type: modernbert
+  tokenizer_config:
+    cls_token: '[CLS]'
+    mask_token: '[MASK]'
+    pad_token: '[PAD]'
+    sep_token: '[SEP]'
+    unk_token: '[UNK]'
 cardData:
   language:
   - en
@@ -630,7 +642,7 @@ safetensors:
     F32: 149014272
   total: 149014272
 usedStorage: 894111832
-downloadsAllTime: 163
+downloadsAllTime: 510
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -678,4 +690,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 596.1
 approxSizeMb: 596.1
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

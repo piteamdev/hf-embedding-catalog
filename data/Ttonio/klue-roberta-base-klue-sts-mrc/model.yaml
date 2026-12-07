@@ -6,6 +6,7 @@ library_name: sentence-transformers
 tags:
 - sentence-transformers
 - safetensors
+- roberta
 - sentence-similarity
 - feature-extraction
 - dense
@@ -17,9 +18,10 @@ tags:
 - base_model:Ttonio/klue-roberta-base-klue-sts
 - base_model:finetune:Ttonio/klue-roberta-base-klue-sts
 - model-index
+- text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 3
+downloads: 17
 likes: 0
 modelId: Ttonio/klue-roberta-base-klue-sts-mrc
 author: Ttonio
@@ -27,6 +29,7 @@ sha: 164ea3bfe1d0c549059e606c9cf094e8c7cc58e2
 lastModified: '2025-10-09T07:39:44.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: 미국에서 두 번째로 많은 유학생 국적은?
   sentences:
@@ -186,7 +189,18 @@ model-index:
       value: 0.8376302409837622
       name: Spearman Cosine
       verified: false
-config: {}
+config:
+  architectures:
+  - RobertaModel
+  model_type: roberta
+  tokenizer_config:
+    bos_token: '[CLS]'
+    cls_token: '[CLS]'
+    eos_token: '[SEP]'
+    mask_token: '[MASK]'
+    pad_token: '[PAD]'
+    sep_token: '[SEP]'
+    unk_token: '[UNK]'
 cardData:
   tags:
   - sentence-transformers
@@ -382,7 +396,7 @@ safetensors:
     F32: 110618112
   total: 110618112
 usedStorage: 442494816
-downloadsAllTime: 11
+downloadsAllTime: 301
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -413,4 +427,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 442.5
 approxSizeMb: 442.5
-fetchedAt: '2026-06-09T06:55:53.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

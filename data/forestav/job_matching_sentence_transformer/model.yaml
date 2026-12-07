@@ -18,15 +18,15 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 2
-likes: 0
+downloads: 16
+likes: 1
 modelId: forestav/job_matching_sentence_transformer
 author: forestav
 sha: 36c1bf84d2c86f33a45f96d679455252e5b04cc3
 lastModified: '2025-01-19T08:58:02.000Z'
 gated: false
 disabled: false
-mask_token: '[MASK]'
+mask_token: <mask>
 widgetData:
 - source_sentence: "Kolumbus Lindh \n\nDate of birth: January 1999, Norra Stationsgatan 99, Stockholm, 113 64, Sweden\n\n\
     + 46 (0)731 01 30 90 | kolumbuslindh@gmail.com\n\n\n\neducation\n\n\n\n\tKTH ROYAL INSTITUTE OF TECHNOLOGY\tStockholm,\
@@ -1162,7 +1162,7 @@ safetensors:
     F32: 117653760
   total: 117653760
 usedStorage: 1443758495
-downloadsAllTime: 7
+downloadsAllTime: 218
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2
@@ -1191,4 +1191,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 470.6
 approxSizeMb: 470.6
-fetchedAt: '2026-06-09T06:55:53.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

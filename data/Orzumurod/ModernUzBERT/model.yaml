@@ -20,13 +20,14 @@ tags:
 - endpoints_compatible
 - region:us
 downloads: 18
-likes: 3
+likes: 2
 modelId: Orzumurod/ModernUzBERT
 author: Orzumurod
 sha: dc58bc74896e4b3ee49a9f5fbe2c32cbf64e73c0
 lastModified: '2026-04-03T06:54:28.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 widgetData:
 - source_sentence: Yuridik shaxsning taʼsis hujjatlarida qanday maʼlumotlar aks ettirilishi zarur bo'yicha qanday yechim mavjud?
   sentences:
@@ -49,12 +50,12 @@ config:
   model_type: modernbert
   tokenizer_config:
     bos_token: <s>
-    cls_token: <s>
     eos_token: </s>
-    mask_token: <mask>
-    pad_token: <pad>
-    sep_token: </s>
     unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
+    mask_token: <mask>
 cardData:
   language: uz
   license: apache-2.0
@@ -104,7 +105,7 @@ safetensors:
     F32: 150267648
   total: 150267648
 usedStorage: 601083640
-downloadsAllTime: 187
+downloadsAllTime: 846
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -176,4 +177,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 601.1
 approxSizeMb: 601.1
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

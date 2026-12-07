@@ -7,7 +7,6 @@ tags:
 - sentence-transformers
 - safetensors
 - gte
-- image-feature-extraction
 - feature-extraction
 - sentence-similarity
 - transformers
@@ -23,7 +22,7 @@ tags:
 - license:apache-2.0
 - endpoints_compatible
 - region:us
-downloads: 1
+downloads: 12
 likes: 0
 modelId: longsteel/embedding
 author: longsteel
@@ -31,6 +30,7 @@ sha: b32aa586120682bc693a509614a6e3448d0f102e
 lastModified: '2025-10-20T10:19:53.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -72,7 +72,8 @@ cardData:
 transformersInfo:
   auto_model: AutoModel
   custom_class: dangvantuan/Vietnamese_impl--modeling.VietnameseModel
-  pipeline_tag: image-feature-extraction
+  pipeline_tag: feature-extraction
+  processor: AutoTokenizer
 siblings:
 - rfilename: .gitattributes
 - rfilename: 1_Pooling/config.json
@@ -94,7 +95,7 @@ safetensors:
     F32: 305368320
   total: 305368320
 usedStorage: 1238570860
-downloadsAllTime: 62
+downloadsAllTime: 173
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: dangvantuan/Vietnamese_impl
@@ -143,4 +144,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1221.5
 approxSizeMb: 1221.5
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

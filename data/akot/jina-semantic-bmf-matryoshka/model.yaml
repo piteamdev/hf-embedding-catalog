@@ -23,7 +23,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 6
+downloads: 13
 likes: 0
 modelId: akot/jina-semantic-bmf-matryoshka
 author: akot
@@ -31,7 +31,7 @@ sha: cedac8434b5fb10ca5c0142458582c79b0011160
 lastModified: '2024-08-14T11:34:17.000Z'
 gated: false
 disabled: false
-mask_token: '[MASK]'
+mask_token: <mask>
 widgetData:
 - source_sentence: 312 Aus steuerlicher Sicht ist es möglich, mehrere Versorgungszusagen nebeneinander, also neben einer Altzusage
     auch eine Neuzusage zu erteilen (z. B. „alte“ Direktversicherung und „neuer“ Pensionsfonds).
@@ -851,7 +851,7 @@ safetensors:
     F32: 160813824
   total: 160813824
 usedStorage: 643276000
-downloadsAllTime: 295
+downloadsAllTime: 613
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: jinaai/jina-embeddings-v2-base-de
@@ -889,4 +889,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 643.3
 approxSizeMb: 643.3
-fetchedAt: '2026-06-09T06:55:53.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

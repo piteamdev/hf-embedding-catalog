@@ -13,7 +13,7 @@ tags:
 - base_model:quantized:sinequa/vectorizer.vanilla
 - endpoints_compatible
 - region:us
-downloads: 4
+downloads: 11
 likes: 0
 modelId: dankiselev/vectorizer.vanilla-Q4_K_M-GGUF
 author: dankiselev
@@ -44,6 +44,7 @@ gguf:
   architecture: bert
   context_length: 512
   causal: false
+  pooling_type: 1
   totalFileSize: 21270336
 siblings:
 - rfilename: .gitattributes
@@ -52,10 +53,10 @@ siblings:
 spaces: []
 createdAt: '2026-03-17T18:39:08.000Z'
 usedStorage: 21270336
-downloadsAllTime: 34
+downloadsAllTime: 66
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-09T06:55:53.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

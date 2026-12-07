@@ -6,21 +6,24 @@ library_name: sentence-transformers
 tags:
 - sentence-transformers
 - safetensors
+- new
 - sentence-similarity
 - feature-extraction
 - dense
 - generated_from_trainer
 - dataset_size:89129
 - loss:MultipleNegativesRankingLoss
+- custom_code
 - dataset:Sampath1987/offshore_energy
 - arxiv:1908.10084
 - arxiv:1705.00652
 - base_model:Alibaba-NLP/gte-multilingual-base
 - base_model:finetune:Alibaba-NLP/gte-multilingual-base
 - model-index
+- text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 1
+downloads: 8
 likes: 0
 modelId: Sampath1987/gte-multilingual-base-offshore-energy
 author: Sampath1987
@@ -28,6 +31,7 @@ sha: 5fc189e3c0743899b74b3c066d818b432ec36f1e
 lastModified: '2025-09-12T00:47:33.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 widgetData:
 - source_sentence: How does vendor-specific data acquisition affect DTS profile interpretation?
   sentences:
@@ -378,7 +382,26 @@ model-index:
       value: 0.7216587662696838
       name: Cosine Accuracy
       verified: false
-config: {}
+config:
+  architectures:
+  - NewModel
+  auto_map:
+    AutoConfig: configuration.NewConfig
+    AutoModel: modeling.NewModel
+    AutoModelForMaskedLM: Alibaba-NLP/new-impl--modeling.NewForMaskedLM
+    AutoModelForMultipleChoice: Alibaba-NLP/new-impl--modeling.NewForMultipleChoice
+    AutoModelForQuestionAnswering: Alibaba-NLP/new-impl--modeling.NewForQuestionAnswering
+    AutoModelForSequenceClassification: Alibaba-NLP/new-impl--modeling.NewForSequenceClassification
+    AutoModelForTokenClassification: Alibaba-NLP/new-impl--modeling.NewForTokenClassification
+  model_type: new
+  tokenizer_config:
+    bos_token: <s>
+    cls_token: <s>
+    eos_token: </s>
+    mask_token: <mask>
+    pad_token: <pad>
+    sep_token: </s>
+    unk_token: <unk>
 cardData:
   tags:
   - sentence-transformers
@@ -774,7 +797,7 @@ safetensors:
     F32: 305368320
   total: 305368320
 usedStorage: 1238570860
-downloadsAllTime: 133
+downloadsAllTime: 222
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -822,4 +845,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1221.5
 approxSizeMb: 1221.5
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

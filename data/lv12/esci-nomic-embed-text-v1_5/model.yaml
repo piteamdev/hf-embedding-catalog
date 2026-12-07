@@ -20,7 +20,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 11
+downloads: 13
 likes: 1
 modelId: lv12/esci-nomic-embed-text-v1_5
 author: lv12
@@ -28,6 +28,7 @@ sha: d791124e44ebaa3b14dac486867be9f75a4326a2
 lastModified: '2024-06-01T15:29:11.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: 'search_query: shark'
   sentences:
@@ -193,7 +194,7 @@ safetensors:
     F32: 136731648
   total: 136731648
 usedStorage: 3281629008
-downloadsAllTime: 538
+downloadsAllTime: 784
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: models/nomic-embed-text-esci/checkpoint-15000
@@ -253,4 +254,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 546.9
 approxSizeMb: 546.9
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

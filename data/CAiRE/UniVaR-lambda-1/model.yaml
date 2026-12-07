@@ -20,7 +20,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 28
+downloads: 14
 likes: 0
 modelId: CAiRE/UniVaR-lambda-1
 author: CAiRE
@@ -28,6 +28,7 @@ sha: 3f7461a06ef5150804eaead636a738afe2a7d1c0
 lastModified: '2024-06-14T17:58:19.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: That is a happy person
   sentences:
@@ -7253,9 +7254,8 @@ spaces:
 - mteb/leaderboard_legacy
 - SmileXing/leaderboard
 - sq66/leaderboard_legacy
-- q275343119/leaderboard
-- Chengyanci/11
 - yanciyuyu/1
+- Chengyanci/11
 - n8n-1/8
 - reader-1/1
 - lake-synctv/leaderboard
@@ -7267,7 +7267,7 @@ safetensors:
     F32: 136731648
   total: 136731648
 usedStorage: 546938168
-downloadsAllTime: 4560
+downloadsAllTime: 4792
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: /share/value-embedding/checkpoints/nomic-embed-text-v1-len256-3ep-bs64-4gpu-1-QA-per-view-ablation
@@ -7327,4 +7327,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 546.9
 approxSizeMb: 546.9
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

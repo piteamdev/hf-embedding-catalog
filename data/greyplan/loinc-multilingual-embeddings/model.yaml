@@ -6,6 +6,7 @@ library_name: sentence-transformers
 tags:
 - sentence-transformers
 - safetensors
+- gemma3_text
 - sentence-similarity
 - feature-extraction
 - dense
@@ -16,9 +17,10 @@ tags:
 - arxiv:1705.00652
 - base_model:sentence-transformers/embeddinggemma-300m-medical
 - base_model:finetune:sentence-transformers/embeddinggemma-300m-medical
+- text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 4
+downloads: 10
 likes: 2
 modelId: greyplan/loinc-multilingual-embeddings
 author: greyplan
@@ -53,7 +55,16 @@ widgetData:
   - 顺序型 存在情况
   - Sonogram
 model-index: null
-config: {}
+config:
+  architectures:
+  - Gemma3TextModel
+  model_type: gemma3_text
+  tokenizer_config:
+    bos_token: <bos>
+    eos_token: <eos>
+    pad_token: <pad>
+    unk_token: <unk>
+    use_default_system_prompt: false
 cardData:
   tags:
   - sentence-transformers
@@ -116,7 +127,7 @@ safetensors:
     F32: 302863104
   total: 302863104
 usedStorage: 1263745877
-downloadsAllTime: 112
+downloadsAllTime: 240
 inferenceProviderMapping: {}
 configJson:
   _sliding_window_pattern: 6
@@ -178,4 +189,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1230.4
 approxSizeMb: 1211.5
-fetchedAt: '2026-06-09T06:55:53.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

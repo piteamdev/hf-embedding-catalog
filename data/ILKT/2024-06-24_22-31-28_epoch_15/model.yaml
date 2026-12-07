@@ -16,7 +16,7 @@ tags:
 - model-index
 - endpoints_compatible
 - region:us
-downloads: 19
+downloads: 9
 likes: 0
 modelId: ILKT/2024-06-24_22-31-28_epoch_15
 author: ILKT
@@ -24,6 +24,7 @@ sha: a14619124fb41d3b60fda3c34e50a32db302e651
 lastModified: '2024-06-28T09:40:03.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: That is a happy person
   sentences:
@@ -574,25 +575,14 @@ siblings:
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
 - rfilename: vocab.txt
-spaces:
-- mteb/leaderboard_legacy
-- SmileXing/leaderboard
-- sq66/leaderboard_legacy
-- q275343119/leaderboard
-- Chengyanci/11
-- yanciyuyu/1
-- n8n-1/8
-- reader-1/1
-- lake-synctv/leaderboard
-- shiwan7788/leaderboard-uni
-- hhyz/Leaderboard
+spaces: []
 createdAt: '2024-06-25T01:18:43.000Z'
 safetensors:
   parameters:
     F32: 273351687
   total: 273351687
 usedStorage: 1093435820
-downloadsAllTime: 319
+downloadsAllTime: 467
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -638,4 +628,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1093.4
 approxSizeMb: 1093.4
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

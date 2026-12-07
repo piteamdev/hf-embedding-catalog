@@ -22,7 +22,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 2
+downloads: 11
 likes: 0
 modelId: mssongit/embedding1
 author: mssongit
@@ -30,6 +30,7 @@ sha: 2a0974892dec494dab5351ec5d5a8be38bf16a5d
 lastModified: '2024-11-15T04:22:22.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 widgetData:
 - source_sentence: 공공부문 채용의 경우 안전·건강 등 국민생활과 밀접한 서비스 중심으로 국가공무원을 1만 6000명 증원하고, 공공기관 필수인력 확충을 추진한다.
   sentences:
@@ -177,7 +178,7 @@ safetensors:
     F32: 305368320
   total: 305368320
 usedStorage: 1238570860
-downloadsAllTime: 20
+downloadsAllTime: 148
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: Alibaba-NLP/gte-multilingual-base
@@ -226,4 +227,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1221.5
 approxSizeMb: 1221.5
-fetchedAt: '2026-06-09T06:55:53.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

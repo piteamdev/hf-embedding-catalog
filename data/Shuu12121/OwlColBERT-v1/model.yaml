@@ -28,14 +28,15 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 9
-likes: 3
+downloads: 13
+likes: 2
 modelId: Shuu12121/OwlColBERT-v1
 author: Shuu12121
 sha: 52a75b1a075f2b88bdea87d77e620235ee796c96
 lastModified: '2026-05-01T08:05:57.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: That is a happy person
   sentences:
@@ -48,11 +49,11 @@ config:
   - ModernBertModel
   model_type: modernbert
   tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[MASK]'
     cls_token: '[CLS]'
     mask_token: '[MASK]'
-    pad_token: '[MASK]'
-    sep_token: '[SEP]'
-    unk_token: '[UNK]'
 cardData:
   tags:
   - ColBERT
@@ -109,7 +110,7 @@ safetensors:
     F32: 150780672
   total: 150780672
 usedStorage: 603920496
-downloadsAllTime: 87
+downloadsAllTime: 243
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -159,4 +160,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 603.9
 approxSizeMb: 603.1
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

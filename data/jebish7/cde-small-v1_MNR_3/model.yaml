@@ -18,7 +18,7 @@ tags:
 - base_model:finetune:jxm/cde-small-v1
 - endpoints_compatible
 - region:us
-downloads: 3
+downloads: 10
 likes: 0
 modelId: jebish7/cde-small-v1_MNR_3
 author: jebish7
@@ -26,6 +26,7 @@ sha: 0ee120c52327ebbf12f2997ec862b54181c3f06e
 lastModified: '2024-11-25T09:06:55.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: In terms of audited accounts submission for an Applicant, could you clarify the scenarios in which the
     Regulator might agree that a reviewed pro forma statement of financial position is not needed, and what factors would
@@ -322,7 +323,7 @@ safetensors:
     F32: 281140992
   total: 281140992
 usedStorage: 1124594680
-downloadsAllTime: 14
+downloadsAllTime: 136
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: jxm/cde-small-v1
@@ -356,4 +357,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1124.6
 approxSizeMb: 1124.6
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

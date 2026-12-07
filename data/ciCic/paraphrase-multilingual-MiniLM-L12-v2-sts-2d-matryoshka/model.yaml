@@ -15,7 +15,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 5
+downloads: 17
 likes: 1
 modelId: ciCic/paraphrase-multilingual-MiniLM-L12-v2-sts-2d-matryoshka
 author: ciCic
@@ -23,7 +23,7 @@ sha: 23b1aa1a8a9e729009872c5c4f3b4f01f26ba3ab
 lastModified: '2024-10-12T22:37:26.000Z'
 gated: false
 disabled: false
-mask_token: '[MASK]'
+mask_token: <mask>
 widgetData:
 - source_sentence: That is a happy person
   sentences:
@@ -77,7 +77,7 @@ safetensors:
     F32: 117653760
   total: 117653760
 usedStorage: 502483685
-downloadsAllTime: 1049
+downloadsAllTime: 1453
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: ../models/matryoshka_sts_paraphrase-multilingual-MiniLM-L12-v2
@@ -104,6 +104,6 @@ configJson:
   use_cache: true
   vocab_size: 250037
 onnxFiles: {}
-safetensorsSizeMb: 0.0
+safetensorsSizeMb: 470.6
 approxSizeMb: 470.6
-fetchedAt: '2026-06-09T06:55:53.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

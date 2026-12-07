@@ -20,7 +20,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 2
+downloads: 5
 likes: 1
 modelId: GPTasty/TastyRecipesEmbedderV2
 author: GPTasty
@@ -28,6 +28,7 @@ sha: 03233d4a8630defcdf3dcd6514aa537e1aedb1a1
 lastModified: '2025-05-16T19:22:29.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 widgetData:
 - source_sentence: "NAME: Zucchini, Peppers, and Tomatoes\n\nCATEGORY: Lunch/Snacks\n\nKEYWORDS: Peppers, Vegetable, Low Protein,\
     \ Low Cholesterol, < 60 Mins, Inexpensive, Lunch/Snacks\n\nTOOLS: pan\n\nINGREDIENTS: zucchini, butter, olive oil, onion,\
@@ -352,7 +353,7 @@ safetensors:
     F32: 109486464
   total: 109486464
 usedStorage: 437967672
-downloadsAllTime: 27
+downloadsAllTime: 335
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -378,4 +379,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 438.0
 approxSizeMb: 437.9
-fetchedAt: '2026-06-09T06:55:53.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

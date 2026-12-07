@@ -65,15 +65,15 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 84
+downloads: 16
 likes: 0
 modelId: Youmnaaaa/Semantic-model
 author: Youmnaaaa
-sha: 501633c64c2145a5e348ad5058679bdc0ff2e563
-lastModified: '2026-05-25T00:55:42.000Z'
+sha: 9291a42e706f995ef08218515846a14bd9f48d2d
+lastModified: '2026-06-12T15:29:04.000Z'
 gated: false
 disabled: false
-mask_token: '[MASK]'
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -162,6 +162,8 @@ siblings:
 - rfilename: README.md
 - rfilename: config.json
 - rfilename: config_sentence_transformers.json
+- rfilename: corpus_df.pkl
+- rfilename: corpus_embeddings.pkl
 - rfilename: model.safetensors
 - rfilename: model/1_Pooling/config.json
 - rfilename: model/README.md
@@ -174,7 +176,11 @@ siblings:
 - rfilename: model/tokenizer_config.json
 - rfilename: modules.json
 - rfilename: places_clean.csv
+- rfilename: semantic_config.json
 - rfilename: semantic_data.pkl
+- rfilename: semantic_embeddings.pkl
+- rfilename: semantic_queries_clean.pkl
+- rfilename: semantic_query_data.pkl
 - rfilename: sentence_bert_config.json
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
@@ -184,8 +190,8 @@ safetensors:
   parameters:
     F32: 117653760
   total: 117653760
-usedStorage: 488057270
-downloadsAllTime: 238
+usedStorage: 961278564
+downloadsAllTime: 672
 inferenceProviderMapping: {}
 configJson:
   add_cross_attention: false
@@ -218,4 +224,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 941.3
 approxSizeMb: 470.6
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-07T13:01:41.000Z'

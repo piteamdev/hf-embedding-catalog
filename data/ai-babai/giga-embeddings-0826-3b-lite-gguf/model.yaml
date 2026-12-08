@@ -1,0 +1,91 @@
+_id: 6b17ad1dcda49cdc77f5ec3c
+id: ai-babai/giga-embeddings-0826-3b-lite-gguf
+private: false
+pipeline_tag: sentence-similarity
+library_name: gguf
+tags:
+- gguf
+- text-embeddings
+- russian-embeddings
+- semantic-search
+- retrieval
+- quantized
+- ptq1_0
+- prism-llama-cpp
+- bonsai
+- prismml
+- sentence-similarity
+- ru
+- en
+- arxiv:2608.23806
+- base_model:ai-sage/Giga-Embeddings-instruct-3B-0826
+- base_model:quantized:ai-sage/Giga-Embeddings-instruct-3B-0826
+- license:mit
+- endpoints_compatible
+- region:us
+- feature-extraction
+downloads: 0
+likes: 0
+modelId: ai-babai/giga-embeddings-0826-3b-lite-gguf
+author: ai-babai
+sha: daf595c9917b9fe9d80576974c1303750d21becb
+lastModified: '2026-12-08T12:29:53.000Z'
+gated: false
+disabled: false
+widgetData:
+- source_sentence: Это счастливый человек
+  sentences:
+  - Это счастливая собака
+  - Это очень счастливый человек
+  - Сегодня солнечный день
+model-index: null
+config: {}
+cardData:
+  license: mit
+  language:
+  - ru
+  - en
+  pipeline_tag: sentence-similarity
+  library_name: gguf
+  base_model: ai-sage/Giga-Embeddings-instruct-3B-0826
+  base_model_relation: quantized
+  quantized_by: ai-babai
+  tags:
+  - text-embeddings
+  - russian-embeddings
+  - semantic-search
+  - retrieval
+  - quantized
+  - gguf
+  - ptq1_0
+  - prism-llama-cpp
+  - bonsai
+  - prismml
+gguf:
+  total: 3150605312
+  architecture: qwen3
+  context_length: 8192
+  causal: false
+  bos_token: <s>
+  eos_token: </s>
+  pooling_type: 1
+  totalFileSize: 695937824
+siblings:
+- rfilename: .gitattributes
+- rfilename: LICENSE
+- rfilename: README.md
+- rfilename: README.ru.md
+- rfilename: SHA256SUMS
+- rfilename: THIRD_PARTY_NOTICES.md
+- rfilename: giga-embeddings-0826-3b-lite-ptq1_0.gguf
+- rfilename: manifest.json
+spaces: []
+createdAt: '2026-12-08T07:09:17.000Z'
+usedStorage: 695937824
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson: null
+onnxFiles: {}
+safetensorsSizeMb: 0.0
+approxSizeMb: 0.0
+fetchedAt: '2026-12-08T14:10:25.000Z'

@@ -6,6 +6,7 @@ library_name: sentence-transformers
 tags:
 - sentence-transformers
 - safetensors
+- xlm-roberta
 - sentence-similarity
 - feature-extraction
 - generated_from_trainer
@@ -18,9 +19,10 @@ tags:
 - base_model:contextboxai/halong_embedding
 - base_model:finetune:contextboxai/halong_embedding
 - model-index
+- text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 0
+downloads: 2
 likes: 0
 modelId: HoangVuSnape/halong-finetuned-univ15
 author: HoangVuSnape
@@ -28,6 +30,7 @@ sha: 84374376d4993d5ed57b9b1d85156a94843710df
 lastModified: '2025-07-27T08:23:58.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 widgetData:
 - source_sentence: Những điểm đặc biệt của chương trình học là gì?
   sentences:
@@ -1156,7 +1159,18 @@ model-index:
       value: 0.49361814757226663
       name: Cosine Map@100
       verified: false
-config: {}
+config:
+  architectures:
+  - XLMRobertaModel
+  model_type: xlm-roberta
+  tokenizer_config:
+    bos_token: <s>
+    cls_token: <s>
+    eos_token: </s>
+    mask_token: <mask>
+    pad_token: <pad>
+    sep_token: </s>
+    unk_token: <unk>
 cardData:
   tags:
   - sentence-transformers
@@ -2334,7 +2348,7 @@ safetensors:
     F32: 278043648
   total: 278043648
 usedStorage: 1129280083
-downloadsAllTime: 2
+downloadsAllTime: 294
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -2364,4 +2378,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1112.2
 approxSizeMb: 1112.2
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

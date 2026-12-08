@@ -18,7 +18,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 0
+downloads: 1
 likes: 0
 modelId: mmarkusmalone/album_moods_embedding_stage2
 author: mmarkusmalone
@@ -26,6 +26,7 @@ sha: 5bed1ccc3815d4f5834c6e1f18aba5f56d047b93
 lastModified: '2025-12-02T14:57:47.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 widgetData:
 - source_sentence: metal christmas violin
   sentences:
@@ -272,8 +273,12 @@ siblings:
 - rfilename: vocab.txt
 spaces: []
 createdAt: '2025-12-02T14:21:42.000Z'
+safetensors:
+  parameters:
+    F32: 109486464
+  total: 109486464
 usedStorage: 437967672
-downloadsAllTime: 162
+downloadsAllTime: 277
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -298,5 +303,5 @@ configJson:
   vocab_size: 30527
 onnxFiles: {}
 safetensorsSizeMb: 438.0
-approxSizeMb: 0.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+approxSizeMb: 437.9
+fetchedAt: '2026-12-08T14:10:25.000Z'

@@ -23,15 +23,15 @@ tags:
 - model-index
 - text-embeddings-inference
 - region:us
-downloads: 25821
-likes: 246
+downloads: 14279
+likes: 247
 modelId: jinaai/jina-embeddings-v2-base-zh
 author: jinaai
 sha: c1ff9086a89a1123d7b5eff58055a665db4fb4b9
 lastModified: '2025-01-06T16:25:19.000Z'
 gated: false
 disabled: false
-mask_token: '[MASK]'
+mask_token: <mask>
 model-index:
 - name: jina-embeddings-v2-base-zh
   results:
@@ -2926,36 +2926,25 @@ siblings:
 - rfilename: tokenizer_config.json
 - rfilename: vocab.json
 spaces:
-- mteb/leaderboard_legacy
-- eduagarcia/multilingual-tokenizer-leaderboard
 - jclian91/Chinese_Late_Chunking
-- SmileXing/leaderboard
 - Hansimov/embed-api
 - gehnew/resume_demo
 - ThornRugal/ChinesePrivacyPolicyMark
-- sq66/leaderboard_legacy
 - way911010/jinaai-jina-embeddings-v2-base-zh
-- linth2005/jinaai-jina-embeddings-v2-base-zh
 - bytedancerneat/NLL_Interface
-- q275343119/leaderboard
+- linth2005/jinaai-jina-embeddings-v2-base-zh
 - audioer/LLM_demo_docker
-- Chengyanci/11
-- yanciyuyu/1
-- n8n-1/8
-- reader-1/1
-- lake-synctv/leaderboard
-- shiwan7788/leaderboard-uni
-- lautaroifantastic0101/chinese_late_chunking
 - KID1412-myc/resume-matcher
+- lautaroifantastic0101/chinese_late_chunking
 - YogPandya/personal-rag-backend
-- hhyz/Leaderboard
+- shatau/chatbox
 createdAt: '2024-01-10T03:39:40.000Z'
 safetensors:
   parameters:
     F16: 160813824
   total: 160813824
 usedStorage: 3692512682
-downloadsAllTime: 1890931
+downloadsAllTime: 2007181
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: jinaai/jina-bert-implementation
@@ -2998,4 +2987,4 @@ onnxFiles:
   onnx/model_quantized.onnx: 161.6
 safetensorsSizeMb: 321.6
 approxSizeMb: 321.6
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

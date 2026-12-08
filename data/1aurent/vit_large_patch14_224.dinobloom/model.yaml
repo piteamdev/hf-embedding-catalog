@@ -11,12 +11,12 @@ tags:
 - arxiv:2404.05022
 - license:apache-2.0
 - region:us
-downloads: 303
+downloads: 392
 likes: 0
 modelId: 1aurent/vit_large_patch14_224.dinobloom
 author: 1aurent
-sha: bf39e9d8e178d74ca778082868b737a25cd4a290
-lastModified: '2024-05-20T19:18:36.000Z'
+sha: b17196f7e8506210aa2a8ecb225e9c0441acdb18
+lastModified: '2026-11-23T08:51:38.000Z'
 gated: false
 disabled: false
 model-index: null
@@ -28,6 +28,7 @@ cardData:
   - image-classification
   library_name: timm
   license: apache-2.0
+  new_version: MarrLab/DinoBloom
 siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
@@ -40,24 +41,26 @@ safetensors:
     F32: 303227904
   total: 303227904
 usedStorage: 1212943904
-downloadsAllTime: 1167
+downloadsAllTime: 2319
 inferenceProviderMapping: {}
 configJson:
   architecture: vit_large_patch14_dinov2
   num_classes: 0
   num_features: 1024
   global_pool: token
+  model_args:
+    img_size: 224
   pretrained_cfg:
     tag: lvd142m
     custom_load: false
     input_size:
     - 3
-    - 518
-    - 518
+    - 224
+    - 224
     fixed_input_size: true
-    interpolation: bicubic
+    interpolation: bilinear
     crop_pct: 1.0
-    crop_mode: center
+    crop_mode: squash
     mean:
     - 0.485
     - 0.456
@@ -74,4 +77,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1212.9
 approxSizeMb: 1212.9
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

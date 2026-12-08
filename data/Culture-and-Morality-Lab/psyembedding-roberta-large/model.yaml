@@ -18,12 +18,12 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 1
+downloads: 10
 likes: 0
 modelId: Culture-and-Morality-Lab/psyembedding-roberta-large
 author: Culture-and-Morality-Lab
-sha: b50e9378e31661260958b3f6e1d086cde57ee292
-lastModified: '2025-12-17T07:14:21.000Z'
+sha: e8b53c3587aa64e14e87c3d58ce95de9193cd091
+lastModified: '2026-08-22T18:10:51.000Z'
 gated: false
 disabled: false
 mask_token: <mask>
@@ -230,6 +230,7 @@ cardData:
         verified: false
 siblings:
 - rfilename: .gitattributes
+- rfilename: 1_Pooling/config.json
 - rfilename: README.md
 - rfilename: config.json
 - rfilename: config_sentence_transformers.json
@@ -241,14 +242,16 @@ siblings:
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
 - rfilename: vocab.json
-spaces: []
+spaces:
+- devaanand/ccr-platform
+- Culture-and-Morality-Lab/ccr-platform
 createdAt: '2025-12-17T07:10:02.000Z'
 safetensors:
   parameters:
     F32: 355359744
   total: 355359744
 usedStorage: 1421483904
-downloadsAllTime: 2
+downloadsAllTime: 296
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -277,4 +280,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1421.5
 approxSizeMb: 1421.4
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

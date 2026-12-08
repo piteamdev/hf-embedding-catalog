@@ -13,8 +13,8 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 32
-likes: 1
+downloads: 5
+likes: 0
 modelId: xdawang/edel_po
 author: xdawang
 sha: 995bef6ff21bfda6da7a27bf36ecddf267d3ee06
@@ -34,11 +34,11 @@ config:
   - BertModel
   model_type: bert
   tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
     cls_token: '[CLS]'
     mask_token: '[MASK]'
-    pad_token: '[PAD]'
-    sep_token: '[SEP]'
-    unk_token: '[UNK]'
 cardData:
   pipeline_tag: sentence-similarity
   tags:
@@ -70,7 +70,7 @@ safetensors:
     F32: 108232704
   total: 108232704
 usedStorage: 432953168
-downloadsAllTime: 32
+downloadsAllTime: 396
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: michiyasunaga/BioLinkBERT-base
@@ -99,4 +99,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 433.0
 approxSizeMb: 432.9
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

@@ -107,6 +107,7 @@ sha: f7cb4e41890018375637e5ec9dcb734d265628b0
 lastModified: '2025-08-06T08:35:22.000Z'
 gated: manual
 disabled: false
+mask_token: <mask>
 model-index:
 - name: gte-multilingual-base (dense)
   results:
@@ -10153,6 +10154,10 @@ siblings:
 - rfilename: tokenizer_config.json
 spaces: []
 createdAt: '2025-08-06T08:11:27.000Z'
+safetensors:
+  parameters:
+    F16: 305369089
+  total: 305369089
 usedStorage: 1885004185
 downloadsAllTime: 0
 inferenceProviderMapping: {}
@@ -10160,5 +10165,5 @@ configJson: null
 onnxFiles:
   onnx/model.onnx: 1255.5
 safetensorsSizeMb: 610.8
-approxSizeMb: 0.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+approxSizeMb: 610.7
+fetchedAt: '2026-12-08T14:10:25.000Z'

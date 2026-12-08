@@ -7,17 +7,20 @@ tags:
 - roberta
 - feature-extraction
 - en
+- arxiv:2606.10099
+- arxiv:2606.31741
+- arxiv:2401.06712
 - base_model:FacebookAI/roberta-base
 - base_model:finetune:FacebookAI/roberta-base
 - license:mit
 - region:us
-downloads: 110
-likes: 0
+downloads: 3531
+likes: 1
 modelId: rrivera1849/LUSR
 author: rrivera1849
-sha: ea768f3319beeda3574901cf198bf963842e6833
-lastModified: '2025-10-08T15:09:43.000Z'
-gated: manual
+sha: ab7852825ad1be40112bbfdaf1f9e2315a1727b7
+lastModified: '2026-08-07T16:44:30.000Z'
+gated: false
 disabled: false
 mask_token: <mask>
 model-index: null
@@ -40,6 +43,7 @@ cardData:
   base_model:
   - FacebookAI/roberta-base
   pipeline_tag: feature-extraction
+  paper: arxiv:2606.10099
 siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
@@ -57,10 +61,33 @@ safetensors:
     F32: 124645632
   total: 124645632
 usedStorage: 498604904
-downloadsAllTime: 3772
+downloadsAllTime: 14222
 inferenceProviderMapping: {}
-configJson: null
+configJson:
+  architectures:
+  - RobertaModel
+  attention_probs_dropout_prob: 0.1
+  bos_token_id: 0
+  classifier_dropout: null
+  eos_token_id: 2
+  hidden_act: gelu
+  hidden_dropout_prob: 0.1
+  hidden_size: 768
+  initializer_range: 0.02
+  intermediate_size: 3072
+  layer_norm_eps: 1.0e-05
+  max_position_embeddings: 514
+  model_type: roberta
+  num_attention_heads: 12
+  num_hidden_layers: 12
+  pad_token_id: 1
+  position_embedding_type: absolute
+  torch_dtype: float32
+  transformers_version: 4.52.4
+  type_vocab_size: 1
+  use_cache: true
+  vocab_size: 50265
 onnxFiles: {}
 safetensorsSizeMb: 498.6
 approxSizeMb: 498.6
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

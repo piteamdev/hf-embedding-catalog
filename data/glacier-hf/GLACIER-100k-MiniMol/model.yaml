@@ -2,24 +2,23 @@ _id: 6a27c6b7889c146c29e85ee9
 id: glacier-hf/GLACIER-100k-MiniMol
 private: false
 pipeline_tag: feature-extraction
-library_name: transformers
 tags:
-- transformers
 - pytorch
 - chemistry
 - multimodal
 - feature-extraction
-- license:cc-by-4.0
-- endpoints_compatible
+- arxiv:2606.11382
+- license:mit
 - region:us
-downloads: 7
+downloads: 109
 likes: 0
 modelId: glacier-hf/GLACIER-100k-MiniMol
 author: glacier-hf
-sha: f5ceb2981a363fb7f8871a63800131674cd4fec2
-lastModified: '2026-06-09T10:49:26.000Z'
+sha: 8bf9191e68c8b15f632a8bd4bd7210eba9f04066
+lastModified: '2026-08-04T02:33:01.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   tokenizer_config:
@@ -29,14 +28,11 @@ config:
     sep_token: '[SEP]'
     unk_token: '[UNK]'
 cardData:
-  license: cc-by-4.0
-  library_name: transformers
+  license: mit
   pipeline_tag: feature-extraction
   tags:
   - chemistry
   - multimodal
-transformersInfo:
-  auto_model: AutoModel
 siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
@@ -57,7 +53,7 @@ siblings:
 spaces: []
 createdAt: '2026-06-09T07:54:31.000Z'
 usedStorage: 25064522
-downloadsAllTime: 7
+downloadsAllTime: 3527
 inferenceProviderMapping: {}
 configJson:
   fusion_dim: 512
@@ -74,4 +70,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

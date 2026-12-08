@@ -20,8 +20,8 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 997
-likes: 4
+downloads: 4999
+likes: 8
 modelId: Metric-AI/armenian-text-embeddings-2-large
 author: Metric-AI
 sha: 49cbcc0eca0e8c1b452f8d44c47b9d12ac892ebe
@@ -78,9 +78,15 @@ safetensors:
   parameters:
     F32: 559890432
   total: 559890432
+inference: warm
 usedStorage: 2261758961
-downloadsAllTime: 6429
-inferenceProviderMapping: {}
+downloadsAllTime: 17734
+inferenceProviderMapping:
+  hf-inference:
+    status: live
+    providerId: Metric-AI/armenian-text-embeddings-2-large
+    task: feature-extraction
+    isModelAuthor: false
 configJson:
   architectures:
   - XLMRobertaModel
@@ -109,4 +115,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 2239.6
 approxSizeMb: 2239.6
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

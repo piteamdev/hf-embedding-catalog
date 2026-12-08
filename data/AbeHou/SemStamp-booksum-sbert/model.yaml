@@ -11,7 +11,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 13
+downloads: 192
 likes: 0
 modelId: AbeHou/SemStamp-booksum-sbert
 author: AbeHou
@@ -19,6 +19,7 @@ sha: e7569f31e4b249b18c043fdaeedbfdccd2028289
 lastModified: '2024-05-19T04:22:19.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 config:
   architectures:
   - MPNetModel
@@ -32,7 +33,7 @@ config:
     sep_token: </s>
     unk_token: '[UNK]'
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -47,7 +48,7 @@ siblings:
 spaces: []
 createdAt: '2024-05-17T23:06:11.000Z'
 usedStorage: 875991497
-downloadsAllTime: 612
+downloadsAllTime: 1387
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: sentence-transformers/all-mpnet-base-v1
@@ -74,4 +75,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

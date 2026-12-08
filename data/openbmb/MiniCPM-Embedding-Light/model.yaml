@@ -14,7 +14,7 @@ tags:
 - arxiv:2202.08904
 - model-index
 - region:us
-downloads: 2611
+downloads: 2360
 likes: 17
 modelId: openbmb/MiniCPM-Embedding-Light
 author: openbmb
@@ -17451,7 +17451,11 @@ config:
     AutoModelForSequenceClassification: modeling_minicpm.MiniCPMForSequenceClassification
   model_type: minicpm
   tokenizer_config:
+    use_default_system_prompt: false
     bos_token: <s>
+    eos_token: <|im_end|>
+    unk_token: <unk>
+    pad_token: <unk>
     chat_template: '{% for message in messages %}{{''<|im_start|>'' + message[''role''] + ''
 
       '' + message[''content''] + ''<|im_end|>'' + ''
@@ -17459,10 +17463,6 @@ config:
       ''}}{% endfor %}{% if add_generation_prompt %}{{ ''<|im_start|>assistant
 
       '' }}{% endif %}'
-    eos_token: <|im_end|>
-    pad_token: <unk>
-    unk_token: <unk>
-    use_default_system_prompt: false
 cardData:
   model-index:
   - name: no_model_name_available
@@ -34922,7 +34922,7 @@ safetensors:
     BF16: 433874944
   total: 433874944
 usedStorage: 868954676
-downloadsAllTime: 61602
+downloadsAllTime: 104265
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: openbmb/MiniCPM-Embedding-Light
@@ -35031,4 +35031,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 867.8
 approxSizeMb: 867.7
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

@@ -6,6 +6,7 @@ library_name: sentence-transformers
 tags:
 - sentence-transformers
 - safetensors
+- bert
 - sentence-similarity
 - feature-extraction
 - generated_from_trainer
@@ -14,9 +15,10 @@ tags:
 - arxiv:1908.10084
 - base_model:sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2
 - base_model:finetune:sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2
+- text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 59
+downloads: 4
 likes: 0
 modelId: fajayi/nomi-name-encoder
 author: fajayi
@@ -24,6 +26,7 @@ sha: 0a9a0174f4c2c21d6d686ab9e2a5ee72a56a9526
 lastModified: '2025-07-22T21:01:17.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 widgetData:
 - source_sentence: Igbo name meaning 'Counsel is good'
   sentences:
@@ -51,7 +54,18 @@ widgetData:
   - Busa
   - Ogunrotimi
 model-index: null
-config: {}
+config:
+  architectures:
+  - BertModel
+  model_type: bert
+  tokenizer_config:
+    bos_token: <s>
+    cls_token: <s>
+    eos_token: </s>
+    mask_token: <mask>
+    pad_token: <pad>
+    sep_token: </s>
+    unk_token: <unk>
 cardData:
   tags:
   - sentence-transformers
@@ -110,7 +124,7 @@ safetensors:
     F32: 117653760
   total: 117653760
 usedStorage: 502483663
-downloadsAllTime: 317
+downloadsAllTime: 427
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -138,4 +152,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 470.6
 approxSizeMb: 470.6
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

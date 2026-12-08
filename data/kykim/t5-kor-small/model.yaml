@@ -12,7 +12,7 @@ tags:
 - feature-extraction
 - endpoints_compatible
 - region:us
-downloads: 3
+downloads: 128
 likes: 0
 modelId: kykim/t5-kor-small
 author: kykim
@@ -20,6 +20,7 @@ sha: 29fbf536a797fdcb63c4af4b71b70df615e18d53
 lastModified: '2021-06-23T12:31:25.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 config:
   architectures:
   - T5Model
@@ -31,7 +32,7 @@ config:
     cls_token: '[CLS]'
     mask_token: '[MASK]'
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -46,7 +47,7 @@ siblings:
 spaces: []
 createdAt: '2022-03-02T23:29:05.000Z'
 usedStorage: 1311603393
-downloadsAllTime: 1022
+downloadsAllTime: 1205
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -72,4 +73,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

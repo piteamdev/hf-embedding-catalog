@@ -26,14 +26,15 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 1118
-likes: 16
+downloads: 491
+likes: 17
 modelId: yjoonjang/splade-ko-v1
 author: yjoonjang
 sha: 2cb705944f55093475b3aaaca68e2cc31aaab65c
 lastModified: '2026-01-17T09:45:26.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -84,13 +85,8 @@ safetensors:
     F32: 149372240
   total: 149372240
 usedStorage: 597503064
-downloadsAllTime: 16312
-inferenceProviderMapping:
-  hf-inference:
-    status: error
-    providerId: yjoonjang/splade-ko-v1
-    task: feature-extraction
-    isModelAuthor: false
+downloadsAllTime: 25438
+inferenceProviderMapping: {}
 configJson:
   architectures:
   - ModernBertForMaskedLM
@@ -138,4 +134,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 597.5
 approxSizeMb: 597.5
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

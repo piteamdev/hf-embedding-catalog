@@ -15,7 +15,7 @@ tags:
 - license:mit
 - endpoints_compatible
 - region:us
-downloads: 1786
+downloads: 502
 likes: 5
 modelId: deepset/gbert-base-germandpr-question_encoder
 author: deepset
@@ -23,6 +23,7 @@ sha: c5b8d88c45320a0f8ba714c286ff3bc0af4d72fa
 lastModified: '2024-09-26T10:59:45.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -62,15 +63,9 @@ safetensors:
     I64: 512
     F32: 109927680
   total: 109928192
-inference: warm
 usedStorage: 1319363154
-downloadsAllTime: 471157
-inferenceProviderMapping:
-  hf-inference:
-    status: live
-    providerId: deepset/gbert-base-germandpr-question_encoder
-    task: feature-extraction
-    isModelAuthor: false
+downloadsAllTime: 488657
+inferenceProviderMapping: {}
 configJson:
   _name_or_path: ../../gbert-base-germandpr/lm1/language_model.bin
   architectures:
@@ -99,4 +94,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 439.7
 approxSizeMb: 439.7
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

@@ -11,7 +11,6 @@ tags:
 - kl3m
 - legal
 - financial
-- roberta
 - long-context
 - feature-extraction
 - en
@@ -21,14 +20,15 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 4
+downloads: 122
 likes: 0
 modelId: alea-institute/kl3m-doc-nano-long-002
 author: alea-institute
-sha: 45ba23b476667b4734f7aa77d26114b568a18f80
-lastModified: '2025-04-11T01:27:23.000Z'
+sha: 7173c91c00f43874debe6a4090878ad7c4031233
+lastModified: '2026-09-28T02:18:24.000Z'
 gated: false
 disabled: false
+mask_token: <|mask|>
 widgetData:
 - text: <|cls|> This Credit Agreement is made and entered into as of January 1, 2025, by and between Acme Corporation, a Delaware
     <|mask|>, and First National Bank, as lender. <|sep|>
@@ -56,7 +56,7 @@ cardData:
   - kl3m
   - legal
   - financial
-  - roberta
+  - modernbert
   - long-context
   pipeline_tag: feature-extraction
   tags_extended:
@@ -86,7 +86,7 @@ safetensors:
     F32: 88482816
   total: 88482816
 usedStorage: 365656339
-downloadsAllTime: 128
+downloadsAllTime: 382
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: models/kl3m-doc-nano-long-003/
@@ -136,4 +136,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 353.9
 approxSizeMb: 353.9
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

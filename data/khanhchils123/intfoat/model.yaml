@@ -16,7 +16,7 @@ tags:
 - base_model:finetune:intfloat/multilingual-e5-base
 - endpoints_compatible
 - region:us
-downloads: 3
+downloads: 1
 likes: 0
 modelId: khanhchils123/intfoat
 author: khanhchils123
@@ -24,6 +24,7 @@ sha: a730e6bb19eb10ef6bff9cdbabe51a5b43ae7119
 lastModified: '2025-07-13T04:25:04.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 widgetData:
 - source_sentence: 'query: Phương thức đào tạo theo tín chỉ hoạt động như thế nào?'
   sentences:
@@ -349,7 +350,15 @@ widgetData:
     Xét tuyển thẳng, ưu tiên xét tuyển (học sinh giỏi quốc gia, quốc tế, tỉnh/thành phố, ...) theo quy định của Bộ GD&ĐT và
     ĐHQGHN.'
 model-index: null
-config: {}
+config:
+  tokenizer_config:
+    bos_token: <s>
+    cls_token: <s>
+    eos_token: </s>
+    mask_token: <mask>
+    pad_token: <pad>
+    sep_token: </s>
+    unk_token: <unk>
 cardData:
   tags:
   - sentence-transformers
@@ -710,7 +719,7 @@ safetensors:
     F32: 278043648
   total: 278043648
 usedStorage: 1134349134
-downloadsAllTime: 11
+downloadsAllTime: 92
 inferenceProviderMapping: {}
 configJson:
   word_embedding_dimension: 768
@@ -724,4 +733,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1112.2
 approxSizeMb: 1112.2
-fetchedAt: '2026-06-09T06:55:53.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

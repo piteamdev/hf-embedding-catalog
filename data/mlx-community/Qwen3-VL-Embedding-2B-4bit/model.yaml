@@ -18,8 +18,8 @@ tags:
 - license:apache-2.0
 - endpoints_compatible
 - region:us
-downloads: 170
-likes: 0
+downloads: 294
+likes: 2
 modelId: mlx-community/Qwen3-VL-Embedding-2B-4bit
 author: mlx-community
 sha: c713a965783416b9467b419f2d14ca6445847455
@@ -97,7 +97,7 @@ cardData:
   - embedding
   - mlx
 transformersInfo:
-  auto_model: AutoModelForImageTextToText
+  auto_model: AutoModelForMultimodalLM
   pipeline_tag: image-text-to-text
   processor: AutoProcessor
 siblings:
@@ -118,11 +118,11 @@ spaces: []
 createdAt: '2026-03-13T23:46:08.000Z'
 safetensors:
   parameters:
-    F16: 460845056
-    U32: 215056384
-  total: 675901440
+    U32: 1720451072
+    F16: 407080960
+  total: 2127532032
 usedStorage: 1793463856
-downloadsAllTime: 753
+downloadsAllTime: 3878
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -190,5 +190,5 @@ configJson:
   vision_start_token_id: 151652
 onnxFiles: {}
 safetensorsSizeMb: 1782.0
-approxSizeMb: 1781.9
-fetchedAt: '2026-06-08T16:42:43.000Z'
+approxSizeMb: 7696.0
+fetchedAt: '2026-12-08T14:10:25.000Z'

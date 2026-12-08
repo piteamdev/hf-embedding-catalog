@@ -21,7 +21,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 2
+downloads: 3
 likes: 0
 modelId: albertus-sussex/veriscrape-sbert-job-reference_5_to_verify_5-fold-5
 author: albertus-sussex
@@ -29,6 +29,7 @@ sha: 18d68a09872adbc9f05a6d9b48a67c27f3a4f23d
 lastModified: '2025-03-30T14:56:43.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: San Rafael, CA • South San Francisco, CA
   sentences:
@@ -226,8 +227,6 @@ safetensors:
     F32: 136776192
   total: 136776192
 usedStorage: 547119128
-downloadsAllTime: 5
-inferenceProviderMapping: {}
 configJson:
   _name_or_path: Alibaba-NLP/gte-base-en-v1.5
   architectures:
@@ -271,4 +270,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 547.1
 approxSizeMb: 547.1
-fetchedAt: '2026-06-09T06:55:53.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

@@ -8,10 +8,11 @@ tags:
 - safetensors
 - bert
 - feature-extraction
-- transformers.js
 - transformers
 - sentence-similarity
-- dataset_size:75000
+- semantic-search
+- information-retrieval
+- matryoshka
 - loss:MatryoshkaLoss
 - loss:MultipleNegativesRankingLoss
 - mteb
@@ -24,12 +25,12 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 6854
-likes: 24
+downloads: 1924
+likes: 30
 modelId: Omartificial-Intelligence-Space/Arabic-Triplet-Matryoshka-V2
 author: Omartificial-Intelligence-Space
-sha: 408d483803e83aaea0aceec550deac66e5f8dc11
-lastModified: '2025-09-07T07:48:42.000Z'
+sha: 17b87422aa4bfb3b478369299e701070b308314f
+lastModified: '2026-10-29T07:38:50.000Z'
 gated: false
 disabled: false
 mask_token: '[MASK]'
@@ -55,11 +56,12 @@ cardData:
   pipeline_tag: feature-extraction
   tags:
   - sentence-transformers
-  - transformers.js
   - transformers
   - sentence-similarity
   - feature-extraction
-  - dataset_size:75000
+  - semantic-search
+  - information-retrieval
+  - matryoshka
   - loss:MatryoshkaLoss
   - loss:MultipleNegativesRankingLoss
   - mteb
@@ -81,22 +83,14 @@ siblings:
 - rfilename: tokenizer_config.json
 - rfilename: vocab.txt
 spaces:
-- mteb/leaderboard
-- eduagarcia/multilingual-tokenizer-leaderboard
-- maxpar1/leaderboard
 - Mojo3/Mayyar-RAG
-- Mazenbs/emmdtageedx1
 - ziadabdullah/diwan-backend
-- kiedistv/leaderboard
-- malyvena/leaderboard
-- HuggingLLM/leaderboard
-- wangsh0111/leaderboard
-- kaotd/leaderboard
-- qiaosong88/leaderboard
 - Mazenbs/tageedemmd
-- ArtemBolgov/leaderboard
 - gibranmakyanie/kataba
 - shahdAI/Semantic-Search
+- Ashabk/arabic-rag-chatbot
+- YOYO-26/Mahrous-agent
+- MustafaHussein/Saudi_Law_Vision
 createdAt: '2024-07-28T06:13:19.000Z'
 safetensors:
   parameters:
@@ -104,7 +98,7 @@ safetensors:
   total: 135193344
 inference: warm
 usedStorage: 540795752
-downloadsAllTime: 140470
+downloadsAllTime: 181048
 inferenceProviderMapping:
   hf-inference:
     status: live
@@ -137,4 +131,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 540.8
 approxSizeMb: 540.8
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

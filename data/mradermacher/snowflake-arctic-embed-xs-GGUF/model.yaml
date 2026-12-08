@@ -18,7 +18,7 @@ tags:
 - base_model:quantized:Snowflake/snowflake-arctic-embed-xs
 - endpoints_compatible
 - region:us
-downloads: 117
+downloads: 194
 likes: 0
 modelId: mradermacher/snowflake-arctic-embed-xs-GGUF
 author: mradermacher
@@ -51,6 +51,7 @@ gguf:
   architecture: bert
   context_length: 512
   causal: false
+  pooling_type: 2
   totalFileSize: 46221024
 siblings:
 - rfilename: .gitattributes
@@ -70,10 +71,10 @@ siblings:
 spaces: []
 createdAt: '2025-06-07T21:08:55.000Z'
 usedStorage: 281638400
-downloadsAllTime: 1170
+downloadsAllTime: 2228
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

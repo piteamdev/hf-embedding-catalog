@@ -13,7 +13,7 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 254
+downloads: 3372
 likes: 7
 modelId: AIDA-UPM/star
 author: AIDA-UPM
@@ -52,9 +52,15 @@ siblings:
 - rfilename: vocab.json
 spaces: []
 createdAt: '2023-10-05T15:49:56.000Z'
+inference: warm
 usedStorage: 2843063381
-downloadsAllTime: 1358247
-inferenceProviderMapping: {}
+downloadsAllTime: 1369787
+inferenceProviderMapping:
+  hf-inference:
+    status: live
+    providerId: AIDA-UPM/star
+    task: feature-extraction
+    isModelAuthor: false
 configJson:
   _name_or_path: roberta-large
   architectures:
@@ -83,4 +89,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

@@ -7,7 +7,7 @@ tags:
 - transformers
 - safetensors
 - llama
-- image-feature-extraction
+- feature-extraction
 - text-embeddings
 - sentence-transformers
 - llm2vec
@@ -15,7 +15,6 @@ tags:
 - chest-xray
 - radiology
 - clinical-nlp
-- feature-extraction
 - custom_code
 - en
 - arxiv:2509.15234
@@ -25,7 +24,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 17
+downloads: 93
 likes: 12
 modelId: lukeingawesome/llm2vec4cxr
 author: lukeingawesome
@@ -97,7 +96,7 @@ cardData:
 transformersInfo:
   auto_model: AutoModel
   custom_class: modeling_llm2vec4cxr.LLM2Vec4CXRModel
-  pipeline_tag: image-feature-extraction
+  pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
 - rfilename: .gitattributes
@@ -122,7 +121,7 @@ safetensors:
     BF16: 1262041088
   total: 1262041088
 usedStorage: 12568077662
-downloadsAllTime: 2520
+downloadsAllTime: 3276
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: lukeingawesome/llm2vec4cxr
@@ -170,4 +169,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 2524.1
 approxSizeMb: 2524.1
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

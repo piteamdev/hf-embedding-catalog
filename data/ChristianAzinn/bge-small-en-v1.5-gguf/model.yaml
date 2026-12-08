@@ -16,7 +16,7 @@ tags:
 - base_model:quantized:BAAI/bge-small-en-v1.5
 - license:mit
 - region:us
-downloads: 1357
+downloads: 2676
 likes: 2
 modelId: ChristianAzinn/bge-small-en-v1.5-gguf
 author: ChristianAzinn
@@ -55,6 +55,7 @@ gguf:
   causal: false
   bos_token: '[CLS]'
   eos_token: '[SEP]'
+  pooling_type: 2
   totalFileSize: 67308128
 siblings:
 - rfilename: .gitattributes
@@ -77,9 +78,8 @@ spaces:
 - mteb/leaderboard_legacy
 - SmileXing/leaderboard
 - sq66/leaderboard_legacy
-- q275343119/leaderboard
-- Chengyanci/11
 - yanciyuyu/1
+- Chengyanci/11
 - n8n-1/8
 - reader-1/1
 - lake-synctv/leaderboard
@@ -87,10 +87,10 @@ spaces:
 - hhyz/Leaderboard
 createdAt: '2024-04-07T20:17:55.000Z'
 usedStorage: 550441024
-downloadsAllTime: 75243
+downloadsAllTime: 85465
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

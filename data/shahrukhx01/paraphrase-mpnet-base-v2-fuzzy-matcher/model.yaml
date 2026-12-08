@@ -17,7 +17,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 43
+downloads: 120
 likes: 12
 modelId: shahrukhx01/paraphrase-mpnet-base-v2-fuzzy-matcher
 author: shahrukhx01
@@ -25,6 +25,7 @@ sha: 9fd452b979d96a5b0e244eaccf9821783a16e4b6
 lastModified: '2023-03-23T13:38:20.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -88,7 +89,7 @@ cardData:
   - record-linking
   - structured-data-search
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -113,7 +114,7 @@ safetensors:
     F32: 109486464
   total: 109486978
 usedStorage: 875994771
-downloadsAllTime: 1004070
+downloadsAllTime: 1005283
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: shahrukhx01/paraphrase-mpnet-base-v2-fuzzy-matcher
@@ -139,4 +140,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 438.0
 approxSizeMb: 437.9
-fetchedAt: '2026-06-09T22:07:05.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

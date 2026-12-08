@@ -13,7 +13,7 @@ tags:
 - base_model:facebook/mms-300m
 - base_model:quantized:facebook/mms-300m
 - region:us
-downloads: 16
+downloads: 104
 likes: 0
 modelId: Xenova/mms-300m
 author: Xenova
@@ -33,7 +33,7 @@ cardData:
   - mms
   - feature-extraction
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModelForPreTraining
   pipeline_tag: pretraining
   processor: AutoProcessor
 siblings:
@@ -48,7 +48,7 @@ siblings:
 spaces: []
 createdAt: '2023-07-26T17:45:58.000Z'
 usedStorage: 2212270302
-downloadsAllTime: 433
+downloadsAllTime: 1210
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: facebook/mms-300m
@@ -156,4 +156,4 @@ onnxFiles:
   onnx/model_quantized.onnx: 318.4
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

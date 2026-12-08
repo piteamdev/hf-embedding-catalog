@@ -14,12 +14,12 @@ tags:
 - base_model:quantized:sentence-transformers-testing/stsb-bert-tiny-safetensors
 - endpoints_compatible
 - region:us
-downloads: 36
+downloads: 238
 likes: 0
 modelId: mradermacher/stsb-bert-tiny-safetensors-GGUF
 author: mradermacher
-sha: 2281570e194a7e3440121c6f533c228b387d454b
-lastModified: '2025-07-31T05:51:34.000Z'
+sha: acfaa318c1b0592fd9737a1f8146f697ca96e8d6
+lastModified: '2026-10-19T02:41:22.000Z'
 gated: false
 disabled: false
 model-index: null
@@ -44,6 +44,7 @@ gguf:
   architecture: bert
   context_length: 512
   causal: false
+  pooling_type: 1
   totalFileSize: 9508032
 siblings:
 - rfilename: .gitattributes
@@ -63,10 +64,10 @@ siblings:
 spaces: []
 createdAt: '2025-04-25T10:10:22.000Z'
 usedStorage: 68186784
-downloadsAllTime: 1032
+downloadsAllTime: 1657
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-09T22:07:05.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

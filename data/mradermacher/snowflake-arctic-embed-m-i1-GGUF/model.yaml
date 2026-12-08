@@ -21,7 +21,7 @@ tags:
 - deploy:azure
 - region:us
 - imatrix
-downloads: 245
+downloads: 395
 likes: 1
 modelId: mradermacher/snowflake-arctic-embed-m-i1-GGUF
 author: mradermacher
@@ -56,6 +56,7 @@ gguf:
   context_length: 512
   causal: false
   quantize_imatrix_file: snowflake-arctic-embed-m-i1-GGUF/imatrix.dat
+  pooling_type: 2
   totalFileSize: 38707968
 siblings:
 - rfilename: .gitattributes
@@ -88,10 +89,10 @@ siblings:
 spaces: []
 createdAt: '2025-05-06T14:43:56.000Z'
 usedStorage: 1458699355
-downloadsAllTime: 3054
+downloadsAllTime: 5278
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

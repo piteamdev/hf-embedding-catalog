@@ -13,9 +13,8 @@ tags:
 - license:apache-2.0
 - endpoints_compatible
 - region:us
-- conversational
-downloads: 199
-likes: 1
+downloads: 198
+likes: 3
 modelId: n24q02m/Qwen3-Embedding-0.6B-GGUF
 author: n24q02m
 sha: 5a84a8a118e1655d06e607a73f6e831e49311f4e
@@ -82,6 +81,7 @@ gguf:
     \ is false %}\n        {{- '<think>\\n\\n</think>\\n\\n' }}\n    {%- endif %}\n{%- endif %}"
   bos_token: <|endoftext|>
   eos_token: <|endoftext|>
+  pooling_type: 3
   totalFileSize: 396474496
 siblings:
 - rfilename: .gitattributes
@@ -93,7 +93,7 @@ siblings:
 spaces: []
 createdAt: '2026-02-14T07:30:01.000Z'
 usedStorage: 407898197
-downloadsAllTime: 1579
+downloadsAllTime: 2644
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -157,4 +157,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

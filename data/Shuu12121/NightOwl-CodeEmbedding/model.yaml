@@ -5,6 +5,7 @@ pipeline_tag: feature-extraction
 library_name: sentence-transformers
 tags:
 - sentence-transformers
+- onnx
 - safetensors
 - modernbert
 - feature-extraction
@@ -12,20 +13,24 @@ tags:
 - code-embedding
 - retrieval
 - dense
+- dataset:Shuu12121/coir_hard_negative_datasets_v3_kd
+- dataset:Shuu12121/owl_code_search_hard_negative_datasets_V2_kd
+- dataset:Shuu12121/codeedit_hard_negative_datasets_kd
 - base_model:Shuu12121/NightOwl
-- base_model:finetune:Shuu12121/NightOwl
+- base_model:quantized:Shuu12121/NightOwl
 - license:apache-2.0
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 17
-likes: 0
+downloads: 126
+likes: 1
 modelId: Shuu12121/NightOwl-CodeEmbedding
 author: Shuu12121
-sha: c6d9d28d231fbcde20e982ada5f13b744042865e
-lastModified: '2026-06-09T04:46:26.000Z'
+sha: cfc3c6d172a93c79826db380ce82b6fee377ae1c
+lastModified: '2026-09-07T16:37:43.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -50,6 +55,10 @@ cardData:
   pipeline_tag: feature-extraction
   library_name: sentence-transformers
   license: apache-2.0
+  datasets:
+  - Shuu12121/coir_hard_negative_datasets_v3_kd
+  - Shuu12121/owl_code_search_hard_negative_datasets_V2_kd
+  - Shuu12121/codeedit_hard_negative_datasets_kd
 siblings:
 - rfilename: .gitattributes
 - rfilename: 1_Pooling/config.json
@@ -58,19 +67,22 @@ siblings:
 - rfilename: config_sentence_transformers.json
 - rfilename: model.safetensors
 - rfilename: modules.json
+- rfilename: onnx/README.md
+- rfilename: onnx/manifest.json
+- rfilename: onnx/model.onnx
+- rfilename: onnx/model_quantized.onnx
 - rfilename: sentence_bert_config.json
 - rfilename: special_tokens_map.json
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
-spaces:
-- mteb/leaderboard
+spaces: []
 createdAt: '2026-06-08T21:44:04.000Z'
 safetensors:
   parameters:
     F32: 150779136
   total: 150779136
-usedStorage: 603127832
-downloadsAllTime: 17
+usedStorage: 1962027329
+downloadsAllTime: 1683
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -117,7 +129,9 @@ configJson:
   transformers_version: 4.56.2
   type_vocab_size: 2
   vocab_size: 50368
-onnxFiles: {}
+onnxFiles:
+  onnx/model.onnx: 603.6
+  onnx/model_quantized.onnx: 152.2
 safetensorsSizeMb: 603.1
 approxSizeMb: 603.1
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

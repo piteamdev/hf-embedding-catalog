@@ -16,7 +16,7 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 27
+downloads: 91
 likes: 4
 modelId: deepvk/roberta-base
 author: deepvk
@@ -88,7 +88,7 @@ cardData:
   library_name: transformers
   pipeline_tag: feature-extraction
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -103,8 +103,7 @@ siblings:
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
 - rfilename: vocab.json
-spaces:
-- eduagarcia/multilingual-tokenizer-leaderboard
+spaces: []
 createdAt: '2023-02-07T14:49:12.000Z'
 safetensors:
   parameters:
@@ -112,7 +111,7 @@ safetensors:
     F32: 124645632
   total: 124646146
 usedStorage: 997260029
-downloadsAllTime: 5891
+downloadsAllTime: 6517
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: models/vk-roberta-base/
@@ -142,4 +141,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 498.6
 approxSizeMb: 498.6
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

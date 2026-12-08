@@ -17,7 +17,7 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 714
+downloads: 343
 likes: 2
 modelId: asapp/sew-d-tiny-100k
 author: asapp
@@ -48,14 +48,15 @@ siblings:
 - rfilename: model.safetensors
 - rfilename: preprocessor_config.json
 - rfilename: pytorch_model.bin
-spaces: []
+spaces:
+- hf-internal-testing/trf-rules-tests-models
 createdAt: '2022-03-02T23:29:05.000Z'
 safetensors:
   parameters:
     F32: 24115103
   total: 24115103
 usedStorage: 193034149
-downloadsAllTime: 346027
+downloadsAllTime: 351363
 inferenceProviderMapping: {}
 configJson:
   activation_dropout: 0.0
@@ -152,4 +153,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 96.5
 approxSizeMb: 96.5
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

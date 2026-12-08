@@ -5,17 +5,17 @@ pipeline_tag: feature-extraction
 library_name: transformers
 tags:
 - transformers
-- pytorch
+- safetensors
 - wav2vec2
 - feature-extraction
 - endpoints_compatible
 - region:us
-downloads: 2
+downloads: 83
 likes: 0
 modelId: techsword/wav2vec-large-xlsr-53-frisian-fame
 author: techsword
-sha: eb4ea70c34983127e36970e06d1b5a3b546c0e6e
-lastModified: '2022-07-23T20:23:55.000Z'
+sha: 38b0d4632a18d0306fb37752d03468c92030ce69
+lastModified: '2026-09-07T14:15:25.000Z'
 gated: false
 disabled: false
 config:
@@ -28,22 +28,25 @@ config:
     eos_token: </s>
     pad_token: <pad>
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoProcessor
 siblings:
 - rfilename: .gitattributes
 - rfilename: config.json
+- rfilename: model.safetensors
 - rfilename: preprocessor_config.json
-- rfilename: pytorch_model.bin
 - rfilename: special_tokens_map.json
 - rfilename: tokenizer_config.json
-- rfilename: training_args.bin
 - rfilename: vocab.json
 spaces: []
 createdAt: '2022-07-23T20:04:30.000Z'
+safetensors:
+  parameters:
+    F32: 315438720
+  total: 315438720
 usedStorage: 2523695028
-downloadsAllTime: 269
+downloadsAllTime: 558
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: /scratch/s4920155/fame_training/save/wietsedv/wav2vec2-large-xlsr-53-frisian/checkpoint-12991
@@ -153,6 +156,6 @@ configJson:
   vocab_size: 93
   xvector_output_dim: 512
 onnxFiles: {}
-safetensorsSizeMb: 0.0
-approxSizeMb: 0.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+safetensorsSizeMb: 1261.8
+approxSizeMb: 1261.8
+fetchedAt: '2026-12-08T14:10:25.000Z'

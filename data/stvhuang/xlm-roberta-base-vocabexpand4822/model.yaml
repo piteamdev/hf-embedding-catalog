@@ -12,7 +12,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 7
+downloads: 100
 likes: 0
 modelId: stvhuang/xlm-roberta-base-vocabexpand4822
 author: stvhuang
@@ -38,7 +38,7 @@ cardData:
   library_name: transformers
   tags: []
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -49,15 +49,14 @@ siblings:
 - rfilename: special_tokens_map.json
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
-spaces:
-- eduagarcia/multilingual-tokenizer-leaderboard
+spaces: []
 createdAt: '2024-03-18T03:19:37.000Z'
 safetensors:
   parameters:
     F32: 281736960
   total: 281736960
 usedStorage: 1144979983
-downloadsAllTime: 65
+downloadsAllTime: 201
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: xlm-roberta-base
@@ -88,4 +87,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1127.0
 approxSizeMb: 1126.9
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

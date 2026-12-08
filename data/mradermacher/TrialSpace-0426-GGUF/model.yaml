@@ -19,8 +19,7 @@ tags:
 - base_model:quantized:ksg-dfci/TrialSpace-0426
 - endpoints_compatible
 - region:us
-- conversational
-downloads: 50
+downloads: 179
 likes: 0
 modelId: mradermacher/TrialSpace-0426-GGUF
 author: mradermacher
@@ -90,6 +89,7 @@ gguf:
     \ is false %}\n        {{- '<think>\\n\\n</think>\\n\\n' }}\n    {%- endif %}\n{%- endif %}"
   bos_token: <|endoftext|>
   eos_token: <|endoftext|>
+  pooling_type: 3
   totalFileSize: 1197629920
 siblings:
 - rfilename: .gitattributes
@@ -109,10 +109,10 @@ siblings:
 spaces: []
 createdAt: '2026-04-07T22:05:06.000Z'
 usedStorage: 5694803904
-downloadsAllTime: 862
+downloadsAllTime: 1427
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-09T22:07:05.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

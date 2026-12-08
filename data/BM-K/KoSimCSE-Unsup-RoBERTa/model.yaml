@@ -18,7 +18,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 8
+downloads: 97
 likes: 1
 modelId: BM-K/KoSimCSE-Unsup-RoBERTa
 author: BM-K
@@ -26,7 +26,7 @@ sha: 2ad405e5b0144794cd66514b894b5337a2d96acd
 lastModified: '2025-02-19T00:18:07.000Z'
 gated: false
 disabled: false
-mask_token: <mask>
+mask_token: '[MASK]'
 config:
   architectures:
   - RobertaModel
@@ -40,7 +40,7 @@ config:
     bos_token: '[CLS]'
     eos_token: '[SEP]'
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -61,7 +61,7 @@ safetensors:
     F32: 110618112
   total: 110618626
 usedStorage: 885057983
-downloadsAllTime: 27637
+downloadsAllTime: 28138
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: klue/roberta-base
@@ -93,4 +93,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 442.5
 approxSizeMb: 442.5
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

@@ -6,6 +6,7 @@ library_name: sentence-transformers
 tags:
 - sentence-transformers
 - safetensors
+- xlm-roberta
 - sentence-similarity
 - feature-extraction
 - dense
@@ -14,9 +15,10 @@ tags:
 - loss:MultipleNegativesRankingLoss
 - arxiv:1908.10084
 - arxiv:1705.00652
+- text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 7
+downloads: 4
 likes: 0
 modelId: qcsun/financial-embedding
 author: qcsun
@@ -24,6 +26,7 @@ sha: 82877d7acebbe2f5670eed3614c407684a88016e
 lastModified: '2025-09-16T01:46:30.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 widgetData:
 - source_sentence: PACER FDS TR SWAN SOS FLEX JULY ETF(PSFJ)周线级别突破关键阻力位，技术面呈现强势
   sentences:
@@ -51,7 +54,18 @@ widgetData:
   - HLGN+
   - 市场关注Horizon Acquisition Corp. Warrant -on Horizon Acqn(HZAC+)期权行权价变动，分析称该调整可能改善短期交易活跃度
 model-index: null
-config: {}
+config:
+  architectures:
+  - XLMRobertaModel
+  model_type: xlm-roberta
+  tokenizer_config:
+    bos_token: <s>
+    cls_token: <s>
+    eos_token: </s>
+    mask_token: <mask>
+    pad_token: <pad>
+    sep_token: </s>
+    unk_token: <unk>
 cardData:
   tags:
   - sentence-transformers
@@ -112,7 +126,7 @@ safetensors:
     F32: 611860480
   total: 611860480
 usedStorage: 2473165679
-downloadsAllTime: 11
+downloadsAllTime: 139
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -143,4 +157,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 2447.5
 approxSizeMb: 2447.4
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

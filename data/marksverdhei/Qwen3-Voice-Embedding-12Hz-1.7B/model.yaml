@@ -22,8 +22,8 @@ tags:
 - base_model:adapter:Qwen/Qwen3-TTS-12Hz-1.7B-Base
 - license:apache-2.0
 - region:us
-downloads: 3715
-likes: 25
+downloads: 5324
+likes: 27
 modelId: marksverdhei/Qwen3-Voice-Embedding-12Hz-1.7B
 author: marksverdhei
 sha: 7577f61c42737fc8064bba773e2a18602df92803
@@ -73,10 +73,15 @@ siblings:
 - rfilename: preprocessor_config.json
 - rfilename: tokenizer_config.json
 - rfilename: tokenizer_ecapa_tdnn.py
-spaces: []
+spaces:
+- Mike0021/zonos2
 createdAt: '2026-02-09T10:36:39.000Z'
+safetensors:
+  parameters:
+    BF16: 12001088
+  total: 12001088
 usedStorage: 24010000
-downloadsAllTime: 18942
+downloadsAllTime: 90896
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -117,5 +122,5 @@ configJson:
   feature_extractor_type: EcapaTdnnFeatureExtractor
 onnxFiles: {}
 safetensorsSizeMb: 24.0
-approxSizeMb: 0.0
-fetchedAt: '2026-06-08T13:32:59.000Z'
+approxSizeMb: 24.0
+fetchedAt: '2026-12-08T14:10:25.000Z'

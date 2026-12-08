@@ -19,12 +19,12 @@ tags:
 - model-index
 - co2_eq_emissions
 - region:us
-downloads: 55
-likes: 4
+downloads: 1935
+likes: 5
 modelId: 1aurent/vit_base_patch16_224.owkin_pancancer
 author: 1aurent
-sha: 3fc9281f2bc722315154278e600a2dc437454c82
-lastModified: '2023-11-15T13:00:34.000Z'
+sha: bd815475c32393c720bc311e2d785963de6788ae
+lastModified: '2026-11-23T07:52:53.000Z'
 gated: false
 disabled: false
 widgetData:
@@ -380,14 +380,15 @@ siblings:
 - rfilename: config.json
 - rfilename: model.safetensors
 - rfilename: pytorch_model.bin
-spaces: []
+spaces:
+- rayennedr/medvisionai
 createdAt: '2023-10-22T22:56:17.000Z'
 safetensors:
   parameters:
     F32: 85798656
   total: 85798656
 usedStorage: 1372918170
-downloadsAllTime: 5324
+downloadsAllTime: 11425
 inferenceProviderMapping: {}
 configJson:
   architecture: vit_base_patch16_224
@@ -402,7 +403,7 @@ configJson:
     - 224
     - 224
     fixed_input_size: true
-    interpolation: bicubic
+    interpolation: bilinear
     crop_pct: 1
     crop_mode: center
     mean:
@@ -419,4 +420,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 343.2
 approxSizeMb: 343.2
-fetchedAt: '2026-06-09T22:07:05.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

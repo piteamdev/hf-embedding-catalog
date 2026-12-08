@@ -17,7 +17,7 @@ tags:
 - base_model:quantized:Manal0809/medical-term-similarity
 - endpoints_compatible
 - region:us
-downloads: 41
+downloads: 164
 likes: 0
 modelId: mradermacher/medical-term-similarity-GGUF
 author: mradermacher
@@ -49,6 +49,7 @@ gguf:
   architecture: bert
   context_length: 512
   causal: false
+  pooling_type: 1
   totalFileSize: 46221440
 siblings:
 - rfilename: .gitattributes
@@ -68,10 +69,10 @@ siblings:
 spaces: []
 createdAt: '2025-04-03T07:28:42.000Z'
 usedStorage: 281643392
-downloadsAllTime: 681
+downloadsAllTime: 1190
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-09T22:07:05.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

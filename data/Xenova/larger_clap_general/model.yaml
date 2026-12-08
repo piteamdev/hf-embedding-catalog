@@ -12,7 +12,7 @@ tags:
 - base_model:laion/larger_clap_general
 - base_model:quantized:laion/larger_clap_general
 - region:us
-downloads: 120
+downloads: 1137
 likes: 0
 modelId: Xenova/larger_clap_general
 author: Xenova
@@ -20,6 +20,7 @@ sha: d78c3994912c441f0151a5cc44d86f6b7bf4c861
 lastModified: '2024-10-08T13:43:45.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -65,7 +66,7 @@ siblings:
 spaces: []
 createdAt: '2023-12-05T15:58:26.000Z'
 usedStorage: 2765523518
-downloadsAllTime: 1402
+downloadsAllTime: 4073
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: laion/larger_clap_general
@@ -90,7 +91,16 @@ configJson:
   text_config:
     model_type: clap_text_model
   transformers_version: 4.36.0.dev0
-onnxFiles: {}
+onnxFiles:
+  onnx/audio_model.onnx: 281.7
+  onnx/audio_model_fp16.onnx: 143.4
+  onnx/audio_model_quantized.onnx: 78.2
+  onnx/model.onnx: 783.4
+  onnx/model_fp16.onnx: 394.7
+  onnx/model_quantized.onnx: 204.9
+  onnx/text_model.onnx: 501.5
+  onnx/text_model_fp16.onnx: 251.0
+  onnx/text_model_quantized.onnx: 126.6
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

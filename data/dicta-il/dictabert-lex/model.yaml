@@ -15,12 +15,12 @@ tags:
 - license:cc-by-4.0
 - text-embeddings-inference
 - region:us
-downloads: 1513
+downloads: 664
 likes: 2
 modelId: dicta-il/dictabert-lex
 author: dicta-il
-sha: 2cb5334d493e5512a361accd96a19a0dc52edd30
-lastModified: '2024-03-20T14:03:59.000Z'
+sha: 91b97a6125732f1c0dda7b479e48050b0fd01ab4
+lastModified: '2026-10-25T11:53:11.000Z'
 gated: false
 disabled: false
 mask_token: '[MASK]'
@@ -32,11 +32,11 @@ config:
     AutoModel: BertForLexPrediction.BertForLexPrediction
   model_type: bert
   tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
     cls_token: '[CLS]'
     mask_token: '[MASK]'
-    pad_token: '[PAD]'
-    sep_token: '[SEP]'
-    unk_token: '[UNK]'
 cardData:
   license: cc-by-4.0
   language:
@@ -49,7 +49,11 @@ transformersInfo:
   processor: AutoTokenizer
 siblings:
 - rfilename: .gitattributes
+- rfilename: BertForJointParsing.py
 - rfilename: BertForLexPrediction.py
+- rfilename: BertForMorphTagging.py
+- rfilename: BertForPrefixMarking.py
+- rfilename: BertForSyntaxParsing.py
 - rfilename: README.md
 - rfilename: config.json
 - rfilename: model.safetensors
@@ -60,13 +64,15 @@ siblings:
 - rfilename: vocab.txt
 spaces:
 - dagger77-MG/fizikal-question-answering
+- shmulc/hebrew-codenames-copilot
+- danielrosehill/Hebrew-AI-Models
 createdAt: '2024-01-08T21:53:38.000Z'
 safetensors:
   parameters:
     F32: 184474880
   total: 184474880
 usedStorage: 1477403377
-downloadsAllTime: 44717
+downloadsAllTime: 76159
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -97,4 +103,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 737.9
 approxSizeMb: 737.9
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

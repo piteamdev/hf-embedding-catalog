@@ -12,7 +12,7 @@ tags:
 - base_model:moonshotai/Kimi-K2.5
 - base_model:finetune:moonshotai/Kimi-K2.5
 - region:us
-downloads: 296
+downloads: 5125
 likes: 0
 modelId: nikita-savelyev-cerebras/tiny-random-kimi-k2.5
 author: nikita-savelyev-cerebras
@@ -74,6 +74,7 @@ transformersInfo:
   auto_model: AutoModel
   custom_class: modeling_kimi_k25.KimiK25ForConditionalGeneration
   pipeline_tag: feature-extraction
+  processor: AutoProcessor
 siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
@@ -100,7 +101,7 @@ safetensors:
     BF16: 3235152
   total: 3235152
 usedStorage: 9285166
-downloadsAllTime: 696
+downloadsAllTime: 24493
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -257,4 +258,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 6.5
 approxSizeMb: 6.5
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

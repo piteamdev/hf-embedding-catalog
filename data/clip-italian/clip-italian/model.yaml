@@ -24,7 +24,7 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 395
+downloads: 200
 likes: 16
 modelId: clip-italian/clip-italian
 author: clip-italian
@@ -32,6 +32,7 @@ sha: 8b1e1e8162f7df366afb8e895fd19af214c78126
 lastModified: '2023-03-16T16:06:34.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -72,14 +73,13 @@ siblings:
 - rfilename: vocab.txt
 spaces:
 - clip-italian/clip-italian-demo
-- eduagarcia/multilingual-tokenizer-leaderboard
 - xxx1/VQA_CAP_GPT
+- UltraMarkoBR/IMG_QUESTION_LLM
 - yang113/VQA_VLE_LLM
 - cagataydag/vlm
-- UltraMarkoBR/IMG_QUESTION_LLM
 createdAt: '2022-03-02T23:29:05.000Z'
 usedStorage: 9549390075
-downloadsAllTime: 134460
+downloadsAllTime: 136803
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: clip-italian
@@ -238,4 +238,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

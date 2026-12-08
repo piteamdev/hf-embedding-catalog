@@ -17,8 +17,8 @@ tags:
 - license:cc-by-nc-4.0
 - model-index
 - region:us
-downloads: 34718
-likes: 511
+downloads: 214299
+likes: 521
 modelId: nvidia/NV-Embed-v2
 author: nvidia
 sha: 3fa59658547db50a1e8e3346cf057fd0c77ed6ef
@@ -2778,11 +2778,11 @@ config:
     AutoModel: modeling_nvembed.NVEmbedModel
   model_type: nvembed
   tokenizer_config:
+    use_default_system_prompt: false
     bos_token: <s>
     eos_token: </s>
-    pad_token: </s>
     unk_token: <unk>
-    use_default_system_prompt: false
+    pad_token: </s>
 cardData:
   tags:
   - mteb
@@ -5561,45 +5561,36 @@ siblings:
 - rfilename: tokenizer.model
 - rfilename: tokenizer_config.json
 spaces:
-- mteb/leaderboard
 - dwb2023/hf_extractor
 - geekyrakshit/medrag
 - ipepe/nomic-embeddings
 - PabloVD/CAMELSDocBot
+- ashwiniai/medrag-multi-modal
 - jaywadekar/gwIAS
 - ai-law-society-lab/Federal_Caselaw_index
 - wathoresanket/multimodal-semantic-pricing
-- maxpar1/leaderboard
-- chahah/ChangBot
-- ashwiniai/medrag-multi-modal
 - chahah/arXiv_reader
+- chahah/ChangBot
 - iamboolean/set50-rag
-- georgeek/HF-LLM-Intent-Detection
 - jugarte00/chatbot-prototype
+- georgeek/HF-LLM-Intent-Detection
 - ai-law-society-lab/NJ-Caselaw-Index
 - jaywadekar/gwfast_bot
 - CGIAR/farmerbot
 - anirudhpratap/nudge-agent
-- retcheto/zeta-researcher
 - retcheto/zeta
-- hts-ai/neocognitive-unix-terminal-8lipy
+- retcheto/zeta-researcher
 - mpalinski/nv-embed-esco
 - secutorpro/pocketpal-ai-landing-page-r70xf
-- kiedistv/leaderboard
-- malyvena/leaderboard
-- HuggingLLM/leaderboard
-- wangsh0111/leaderboard
-- kaotd/leaderboard
-- qiaosong88/leaderboard
-- ArtemBolgov/leaderboard
+- elmarcito/nvidia
+- CollatCred/collatcred-slm
+- HIMANSHUKUMARJHA/g3rag-repro
 createdAt: '2024-08-29T13:00:32.000Z'
 safetensors:
   parameters:
     F16: 7851016192
   total: 7851016192
 usedStorage: 15702563995
-downloadsAllTime: 2036384
-inferenceProviderMapping: {}
 configJson:
   _name_or_path: nvidia/NV-Embed-v2
   add_eos: true
@@ -5696,4 +5687,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 15702.1
 approxSizeMb: 15702.0
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

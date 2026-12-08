@@ -11,7 +11,7 @@ tags:
 - feature-extraction
 - endpoints_compatible
 - region:us
-downloads: 2
+downloads: 3
 likes: 0
 modelId: arg-tech/bart_tuned_wikifact_check_ucu
 author: arg-tech
@@ -62,8 +62,12 @@ siblings:
 - rfilename: vocab.json
 spaces: []
 createdAt: '2025-02-23T20:04:57.000Z'
+safetensors:
+  parameters:
+    F32: 139420416
+  total: 139420416
 usedStorage: 557709920
-downloadsAllTime: 14
+downloadsAllTime: 108
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: models/bart_fine/bert_model_trained/0_Transformer
@@ -134,5 +138,5 @@ configJson:
   vocab_size: 50265
 onnxFiles: {}
 safetensorsSizeMb: 557.7
-approxSizeMb: 0.0
-fetchedAt: '2026-06-09T06:55:53.000Z'
+approxSizeMb: 557.7
+fetchedAt: '2026-12-08T14:10:25.000Z'

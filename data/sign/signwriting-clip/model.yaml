@@ -10,7 +10,7 @@ tags:
 - feature-extraction
 - endpoints_compatible
 - region:us
-downloads: 11
+downloads: 644
 likes: 0
 modelId: sign/signwriting-clip
 author: sign
@@ -18,6 +18,7 @@ sha: 9e2464e40ff767a57ce331d13c7f63d904f30843
 lastModified: '2024-02-23T16:59:21.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 config:
   architectures:
   - VisionTextDualEncoderModel
@@ -31,7 +32,7 @@ config:
     sep_token: </s>
     unk_token: <unk>
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoProcessor
 siblings:
@@ -60,7 +61,7 @@ safetensors:
     F32: 212888064
   total: 212888064
 usedStorage: 1824748693244
-downloadsAllTime: 4503
+downloadsAllTime: 5655
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: /scratch/amoryo/models/signwriting-clip/roberta/clip-roberta
@@ -224,4 +225,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1703.2
 approxSizeMb: 851.6
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

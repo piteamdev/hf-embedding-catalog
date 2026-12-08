@@ -16,12 +16,12 @@ tags:
 - license:apache-2.0
 - endpoints_compatible
 - region:us
-downloads: 319
+downloads: 1080
 likes: 0
 modelId: cstr/f2llm-v2-0.6b-GGUF
 author: cstr
-sha: 4655b524906e3be9133b4c5a5f1732b9f34efb55
-lastModified: '2026-05-16T21:13:24.000Z'
+sha: c29299b73fe0e2135707e89c43badf3077cd38df
+lastModified: '2026-11-02T10:04:57.000Z'
 gated: false
 disabled: false
 model-index: null
@@ -44,21 +44,33 @@ gguf:
   architecture: qwen3
   context_length: 40960
   eos_token: <|im_end|>
-  totalFileSize: 419241728
+  pooling_type: 3
+  totalFileSize: 405479168
 siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
+- rfilename: f2llm-v2-0.6b-c2-imatrix-ab.txt
+- rfilename: f2llm-v2-0.6b-c2.imatrix
+- rfilename: f2llm-v2-0.6b-imatrix-ab.txt
+- rfilename: f2llm-v2-0.6b-iq4_xs-c2.gguf
+- rfilename: f2llm-v2-0.6b-iq4_xs.gguf
+- rfilename: f2llm-v2-0.6b-q4_k-imatrix-c2.gguf
+- rfilename: f2llm-v2-0.6b-q4_k-imatrix.gguf
+- rfilename: f2llm-v2-0.6b-q4_k-mixed.gguf
+- rfilename: f2llm-v2-0.6b-q4_k-mixed.imatrix
 - rfilename: f2llm-v2-0.6b-q4_k.gguf
 - rfilename: f2llm-v2-0.6b-q5_k.gguf
+- rfilename: f2llm-v2-0.6b-q8_0-imatrix.gguf
 - rfilename: f2llm-v2-0.6b-q8_0.gguf
 - rfilename: f2llm-v2-0.6b.gguf
+- rfilename: f2llm-v2-0.6b.imatrix
 spaces: []
 createdAt: '2026-04-15T03:31:45.000Z'
-usedStorage: 13099009504
-downloadsAllTime: 1477
+usedStorage: 15228168160
+downloadsAllTime: 4340
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

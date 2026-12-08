@@ -17,7 +17,7 @@ tags:
 - base_model:quantized:jtatman/minilm-L12-H384-psychology
 - endpoints_compatible
 - region:us
-downloads: 62
+downloads: 153
 likes: 0
 modelId: mradermacher/minilm-L12-H384-psychology-GGUF
 author: mradermacher
@@ -47,6 +47,7 @@ gguf:
   architecture: bert
   context_length: 512
   causal: false
+  pooling_type: 1
   totalFileSize: 67580288
 siblings:
 - rfilename: .gitattributes
@@ -66,10 +67,10 @@ siblings:
 spaces: []
 createdAt: '2025-02-22T05:39:00.000Z'
 usedStorage: 386576768
-downloadsAllTime: 1103
+downloadsAllTime: 1596
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-09T22:07:05.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

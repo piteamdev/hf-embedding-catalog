@@ -18,7 +18,7 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 1797
+downloads: 2311
 likes: 12
 modelId: facebook/data2vec-text-base
 author: facebook
@@ -26,6 +26,7 @@ sha: bd0db19c3500ee7a0b626791db67fa6e9fda9a0b
 lastModified: '2022-04-18T16:03:20.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -33,54 +34,54 @@ config:
   model_type: data2vec-text
   tokenizer_config:
     bos_token:
-      content: <s>
-      single_word: false
-      lstrip: false
-      rstrip: false
-      normalized: true
       __type: AddedToken
+      content: <s>
+      lstrip: false
+      normalized: true
+      rstrip: false
+      single_word: false
     eos_token:
-      content: </s>
-      single_word: false
-      lstrip: false
-      rstrip: false
-      normalized: true
       __type: AddedToken
+      content: </s>
+      lstrip: false
+      normalized: true
+      rstrip: false
+      single_word: false
     unk_token:
+      __type: AddedToken
       content: <unk>
-      single_word: false
       lstrip: false
-      rstrip: false
       normalized: true
-      __type: AddedToken
+      rstrip: false
+      single_word: false
     sep_token:
+      __type: AddedToken
       content: </s>
-      single_word: false
       lstrip: false
-      rstrip: false
       normalized: true
-      __type: AddedToken
-    cls_token:
-      content: <s>
+      rstrip: false
       single_word: false
-      lstrip: false
-      rstrip: false
-      normalized: true
-      __type: AddedToken
     pad_token:
+      __type: AddedToken
       content: <pad>
-      single_word: false
       lstrip: false
-      rstrip: false
       normalized: true
-      __type: AddedToken
-    mask_token:
-      content: <mask>
+      rstrip: false
       single_word: false
-      lstrip: true
-      rstrip: false
-      normalized: true
+    cls_token:
       __type: AddedToken
+      content: <s>
+      lstrip: false
+      normalized: true
+      rstrip: false
+      single_word: false
+    mask_token:
+      __type: AddedToken
+      content: <mask>
+      lstrip: true
+      normalized: true
+      rstrip: false
+      single_word: false
 cardData:
   language: en
   tags:
@@ -108,7 +109,7 @@ spaces:
 createdAt: '2022-03-02T23:29:05.000Z'
 inference: warm
 usedStorage: 997695431
-downloadsAllTime: 112312
+downloadsAllTime: 142695
 inferenceProviderMapping:
   hf-inference:
     status: live
@@ -144,4 +145,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

@@ -19,8 +19,8 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 99
-likes: 1
+downloads: 3
+likes: 0
 modelId: nicholasmarco/simcse-finetunedv2
 author: nicholasmarco
 sha: df34bd1c5ebc8149e2d77e33347517757aba03e0
@@ -162,11 +162,11 @@ config:
   - BertModel
   model_type: bert
   tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
     cls_token: '[CLS]'
     mask_token: '[MASK]'
-    pad_token: '[PAD]'
-    sep_token: '[SEP]'
-    unk_token: '[UNK]'
 cardData:
   tags:
   - sentence-transformers
@@ -324,7 +324,7 @@ safetensors:
     F32: 124441344
   total: 124441344
 usedStorage: 497787728
-downloadsAllTime: 99
+downloadsAllTime: 518
 inferenceProviderMapping: {}
 configJson:
   _num_labels: 5
@@ -376,4 +376,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 497.8
 approxSizeMb: 497.8
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

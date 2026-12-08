@@ -18,14 +18,15 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 94927
-likes: 214
+downloads: 29582
+likes: 240
 modelId: perplexity-ai/pplx-embed-v1-0.6b
 author: perplexity-ai
 sha: 2c4d510dd4a732063c31a0f70193e35067b51fd8
 lastModified: '2026-06-02T12:27:55.000Z'
 gated: false
 disabled: false
+mask_token: â½Ĺ
 model-index: null
 config:
   architectures:
@@ -77,27 +78,21 @@ siblings:
 - rfilename: tokenizer_config.json
 - rfilename: vocab.json
 spaces:
-- mteb/leaderboard
+- MTEB-BR/leaderboard
+- hakari-bench/leaderboard
 - webml-community/pplx-embed-web
-- maxpar1/leaderboard
 - bguberfain/sxsw-2026-recommender
 - charan-1919/charanspace
 - sh21246/hakbu-rag
 - codingwithadi/OpenMark
-- kiedistv/leaderboard
-- malyvena/leaderboard
-- HuggingLLM/leaderboard
-- wangsh0111/leaderboard
-- kaotd/leaderboard
-- qiaosong88/leaderboard
-- ArtemBolgov/leaderboard
+- yjoonjang/ReviewSearch
 createdAt: '2026-01-14T15:05:25.000Z'
 safetensors:
   parameters:
     F32: 596049920
   total: 596049920
 usedStorage: 8291220526
-downloadsAllTime: 1397536
+downloadsAllTime: 2681955
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -174,4 +169,4 @@ onnxFiles:
   onnx/model_quantized.onnx: 0.6
 safetensorsSizeMb: 2384.2
 approxSizeMb: 2384.2
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

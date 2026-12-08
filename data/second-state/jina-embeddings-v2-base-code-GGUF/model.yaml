@@ -19,7 +19,7 @@ tags:
 - base_model:quantized:jinaai/jina-embeddings-v2-base-code
 - license:apache-2.0
 - region:us
-downloads: 697
+downloads: 3127
 likes: 5
 modelId: second-state/jina-embeddings-v2-base-code-GGUF
 author: second-state
@@ -64,6 +64,7 @@ gguf:
   causal: false
   bos_token: <s>
   eos_token: </s>
+  pooling_type: 1
   totalFileSize: 322997920
 siblings:
 - rfilename: .gitattributes
@@ -85,7 +86,7 @@ siblings:
 spaces: []
 createdAt: '2024-12-10T07:27:11.000Z'
 usedStorage: 1678205728
-downloadsAllTime: 9500
+downloadsAllTime: 22478
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: jinaai/jina-bert-v2-qk-post-norm
@@ -123,4 +124,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

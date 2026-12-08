@@ -21,7 +21,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 1
+downloads: 3
 likes: 0
 modelId: albertus-sussex/veriscrape-sbert-movie-reference_1_to_verify_9-fold-9
 author: albertus-sussex
@@ -29,6 +29,7 @@ sha: ab14c71536585c53303fb667f73bb7041d83aa52
 lastModified: '2025-03-30T16:45:30.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: Funny People (2009)
   sentences:
@@ -226,8 +227,6 @@ safetensors:
     F32: 136776192
   total: 136776192
 usedStorage: 547119128
-downloadsAllTime: 12
-inferenceProviderMapping: {}
 configJson:
   _name_or_path: Alibaba-NLP/gte-base-en-v1.5
   architectures:
@@ -271,4 +270,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 547.1
 approxSizeMb: 547.1
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

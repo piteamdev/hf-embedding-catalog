@@ -15,12 +15,12 @@ tags:
 - license:cc-by-4.0
 - text-embeddings-inference
 - region:us
-downloads: 5234
+downloads: 22768
 likes: 5
 modelId: dicta-il/dictabert-joint
 author: dicta-il
-sha: c119de75b7115e746cf21df9a0c06758935d74ad
-lastModified: '2026-05-17T11:19:12.000Z'
+sha: 7b1256fc0846e22d1af431eae299e2dcecee2778
+lastModified: '2026-09-30T22:11:43.000Z'
 gated: false
 disabled: false
 mask_token: '[MASK]'
@@ -32,11 +32,11 @@ config:
     AutoModel: BertForJointParsing.BertForJointParsing
   model_type: bert
   tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
     cls_token: '[CLS]'
     mask_token: '[MASK]'
-    pad_token: '[PAD]'
-    sep_token: '[SEP]'
-    unk_token: '[UNK]'
 cardData:
   license: cc-by-4.0
   language:
@@ -65,13 +65,14 @@ spaces:
 - dicta-il/joint-demo
 - freealise/joint-demo
 - VRDate/dictabert-joint-phonikud-tts
+- danielrosehill/Hebrew-AI-Models
 createdAt: '2024-01-10T15:27:50.000Z'
 safetensors:
   parameters:
     F32: 186012926
   total: 186012926
 usedStorage: 2977907510
-downloadsAllTime: 312929
+downloadsAllTime: 420792
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -164,4 +165,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 744.1
 approxSizeMb: 744.1
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

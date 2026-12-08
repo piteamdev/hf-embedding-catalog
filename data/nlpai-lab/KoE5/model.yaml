@@ -18,12 +18,12 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 17693
-likes: 50
+downloads: 2310
+likes: 53
 modelId: nlpai-lab/KoE5
 author: nlpai-lab
-sha: bc6d284c60fe5a973e74c1751b92594c9f581213
-lastModified: '2024-12-23T05:51:39.000Z'
+sha: 4123c07264e930bdbc8ca651cc27201278f60099
+lastModified: '2026-12-02T10:26:12.000Z'
 gated: false
 disabled: false
 mask_token: <mask>
@@ -34,12 +34,12 @@ config:
   model_type: xlm-roberta
   tokenizer_config:
     bos_token: <s>
-    cls_token: <s>
     eos_token: </s>
-    mask_token: <mask>
-    pad_token: <pad>
-    sep_token: </s>
     unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
+    mask_token: <mask>
 cardData:
   library_name: transformers
   license: mit
@@ -73,7 +73,7 @@ siblings:
 spaces:
 - dasomaru/docker-api
 - lss9566/immunochat2
-- cnp-consulting-group/edu_mapping_2026
+- cnp-ai/edu_mapping_2026
 createdAt: '2024-09-24T11:25:58.000Z'
 safetensors:
   parameters:
@@ -81,7 +81,7 @@ safetensors:
   total: 559890432
 inference: warm
 usedStorage: 2256690163
-downloadsAllTime: 226315
+downloadsAllTime: 426917
 inferenceProviderMapping:
   hf-inference:
     status: live
@@ -117,4 +117,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 2239.6
 approxSizeMb: 2239.6
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

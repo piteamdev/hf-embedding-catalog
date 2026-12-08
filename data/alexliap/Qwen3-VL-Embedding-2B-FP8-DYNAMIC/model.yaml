@@ -22,8 +22,8 @@ tags:
 - endpoints_compatible
 - compressed-tensors
 - region:us
-downloads: 3112
-likes: 6
+downloads: 14112
+likes: 7
 modelId: alexliap/Qwen3-VL-Embedding-2B-FP8-DYNAMIC
 author: alexliap
 sha: a9579345deeb10dc158483b158f425f73702c55e
@@ -36,6 +36,14 @@ config:
   - Qwen3VLModel
   model_type: qwen3_vl
   quantization_config:
+    config_groups:
+      group_0:
+        format: float-quantized
+        targets:
+        - Linear
+        weights:
+          num_bits: 8
+    format: float-quantized
     quant_method: compressed-tensors
   tokenizer_config:
     bos_token: null
@@ -133,7 +141,7 @@ safetensors:
     F8_E4M3: 1409286144
   total: 2128105472
 usedStorage: 5705482673
-downloadsAllTime: 20279
+downloadsAllTime: 43840
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -343,4 +351,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 2847.0
 approxSizeMb: 7074.8
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

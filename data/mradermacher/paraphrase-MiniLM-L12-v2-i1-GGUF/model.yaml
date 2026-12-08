@@ -17,7 +17,7 @@ tags:
 - deploy:azure
 - region:us
 - imatrix
-downloads: 74
+downloads: 305
 likes: 0
 modelId: mradermacher/paraphrase-MiniLM-L12-v2-i1-GGUF
 author: mradermacher
@@ -49,6 +49,7 @@ gguf:
   context_length: 512
   causal: false
   quantize_imatrix_file: paraphrase-MiniLM-L12-v2-i1-GGUF/imatrix.dat
+  pooling_type: 1
   totalFileSize: 23700480
 siblings:
 - rfilename: .gitattributes
@@ -81,10 +82,10 @@ siblings:
 spaces: []
 createdAt: '2025-05-06T15:49:32.000Z'
 usedStorage: 631206203
-downloadsAllTime: 1568
+downloadsAllTime: 2066
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-09T22:07:05.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

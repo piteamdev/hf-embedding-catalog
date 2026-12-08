@@ -16,7 +16,7 @@ tags:
 - license:apache-2.0
 - endpoints_compatible
 - region:us
-downloads: 18790
+downloads: 785
 likes: 11
 modelId: ibm-research/materials.selfies-ted
 author: ibm-research
@@ -24,7 +24,7 @@ sha: 55e83392264cb998f7aa5014847df29868aefeb8
 lastModified: '2025-10-13T17:46:29.000Z'
 gated: false
 disabled: false
-mask_token: <mask>
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -72,11 +72,10 @@ siblings:
 - rfilename: training_args.bin
 spaces:
 - ibm-research/FM4M-demo1
-- eduagarcia/multilingual-tokenizer-leaderboard
 - ibm-research/FM4M-demo2
 - ibm-research/fm4m-eval-demo
 - indra-ipd/test
-- kaurm43/PolyFusionAgent
+- polymer-review-4827-app/PolyFusionAgent
 - ilkhamfy/selfies-ted-api
 createdAt: '2024-10-25T15:28:34.000Z'
 safetensors:
@@ -84,13 +83,8 @@ safetensors:
     F32: 358059096
   total: 358059096
 usedStorage: 5731346244
-downloadsAllTime: 1025912
-inferenceProviderMapping:
-  hf-inference:
-    status: error
-    providerId: ibm-research/materials.selfies-ted
-    task: feature-extraction
-    isModelAuthor: false
+downloadsAllTime: 1070041
+inferenceProviderMapping: {}
 configJson:
   _name_or_path: /gpfs/wscgpfs02/indra/huggingFace/model_base/output/checkpoint-2178
   activation_dropout: 0.0
@@ -133,6 +127,6 @@ configJson:
   use_cache: true
   vocab_size: 3160
 onnxFiles: {}
-safetensorsSizeMb: 0.0
+safetensorsSizeMb: 1432.3
 approxSizeMb: 1432.2
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

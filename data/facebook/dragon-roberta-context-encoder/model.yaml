@@ -12,7 +12,7 @@ tags:
 - arxiv:2302.07452
 - endpoints_compatible
 - region:us
-downloads: 15
+downloads: 3785
 likes: 2
 modelId: facebook/dragon-roberta-context-encoder
 author: facebook
@@ -43,9 +43,15 @@ siblings:
 - rfilename: vocab.json
 spaces: []
 createdAt: '2023-02-16T21:40:32.000Z'
+inference: warm
 usedStorage: 997258305
-downloadsAllTime: 8845
-inferenceProviderMapping: {}
+downloadsAllTime: 14209
+inferenceProviderMapping:
+  hf-inference:
+    status: live
+    providerId: facebook/dragon-roberta-context-encoder
+    task: feature-extraction
+    isModelAuthor: false
 configJson:
   architectures:
   - RobertaForMaskedLM
@@ -68,4 +74,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

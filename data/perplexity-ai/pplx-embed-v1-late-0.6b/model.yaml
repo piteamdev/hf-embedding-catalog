@@ -2,29 +2,34 @@ _id: 69b4283245b9677abe4ddcc1
 id: perplexity-ai/pplx-embed-v1-late-0.6b
 private: false
 pipeline_tag: feature-extraction
-library_name: kernels
+library_name: sentence-transformers
 tags:
-- kernels
+- sentence-transformers
 - safetensors
 - bidirectional_pplx_qwen3
+- multi-vector
 - feature-extraction
 - custom_code
 - late-interaction
 - maxsim
 - pylate
+- kernels
 - base_model:perplexity-ai/pplx-embed-v1-0.6b
 - arxiv:2602.11151
 - base_model:finetune:perplexity-ai/pplx-embed-v1-0.6b
 - license:mit
+- text-embeddings-inference
+- endpoints_compatible
 - region:us
-downloads: 4865
-likes: 27
+downloads: 285
+likes: 32
 modelId: perplexity-ai/pplx-embed-v1-late-0.6b
 author: perplexity-ai
-sha: 35e14f7c0f85720323342965e72f119dc1a937c0
-lastModified: '2026-05-19T15:05:48.000Z'
+sha: 4d28cf627d225552cfc29fb7df6cb0705ea0f1b3
+lastModified: '2026-08-17T16:38:19.000Z'
 gated: false
 disabled: false
+mask_token: â½Ĺ
 model-index: null
 config:
   architectures:
@@ -44,6 +49,8 @@ cardData:
   license: mit
   pipeline_tag: feature-extraction
   tags:
+  - multi-vector
+  - sentence-transformers
   - feature-extraction
   - custom_code
   - late-interaction
@@ -71,14 +78,15 @@ siblings:
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
 - rfilename: vocab.json
-spaces: []
+spaces:
+- hakari-bench/leaderboard
 createdAt: '2026-03-13T15:07:30.000Z'
 safetensors:
   parameters:
     F32: 595778560
   total: 595778560
 usedStorage: 2395095506
-downloadsAllTime: 9640
+downloadsAllTime: 13449
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -152,4 +160,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 2383.7
 approxSizeMb: 2383.1
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

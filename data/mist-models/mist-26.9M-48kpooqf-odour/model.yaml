@@ -16,30 +16,31 @@ tags:
 - arxiv:2510.18900
 - license:apache-2.0
 - region:us
-downloads: 216
-likes: 0
+downloads: 336
+likes: 1
 modelId: mist-models/mist-26.9M-48kpooqf-odour
 author: mist-models
-sha: df1faedc10d99b46c97d26de99b9c01e84f29906
-lastModified: '2026-05-11T19:23:47.000Z'
+sha: 8ae6bf7a865df066c453cee9dd1065df53ce5a14
+lastModified: '2026-12-07T18:50:56.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
   - MISTFinetuned
-  model_type: mist_finetuned
   auto_map:
     AutoConfig: modeling_mist_finetuned.MISTFinetunedConfig
     AutoModel: modeling_mist_finetuned.MISTFinetuned
+  model_type: mist_finetuned
   tokenizer_config:
     bos_token: '[BOS]'
-    cls_token: '[CLS]'
     eos_token: '[EOS]'
-    mask_token: '[MASK]'
-    pad_token: '[PAD]'
-    sep_token: '[SEP]'
     unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
+    cls_token: '[CLS]'
+    mask_token: '[MASK]'
 cardData:
   language: en
   library_name: transformers
@@ -54,6 +55,7 @@ transformersInfo:
   pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitattributes
+- rfilename: LICENSE
 - rfilename: README.md
 - rfilename: config.json
 - rfilename: model.safetensors
@@ -63,14 +65,15 @@ siblings:
 - rfilename: special_tokens_map.json
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
-spaces: []
+spaces:
+- Corollary-Labs/mist-26-9m-odour-online
 createdAt: '2025-11-14T01:56:50.000Z'
 safetensors:
   parameters:
     F32: 27212423
   total: 27212423
 usedStorage: 108866340
-downloadsAllTime: 750
+downloadsAllTime: 17532
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -442,4 +445,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 108.9
 approxSizeMb: 108.8
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

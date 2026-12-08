@@ -16,16 +16,19 @@ tags:
 - mteb
 - deepsparse
 - en
+- base_model:RedHatAI/bge-large-en-v1.5-quant
+- base_model:quantized:RedHatAI/bge-large-en-v1.5-quant
 - license:mit
 - model-index
+- text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 182
+downloads: 119
 likes: 22
 modelId: RedHatAI/bge-large-en-v1.5-quant
 author: RedHatAI
-sha: f805bd9801169b3ed443f628d8a3514dc6298914
-lastModified: '2023-11-13T17:05:07.000Z'
+sha: 56bbaa2fa1aebb050a627c5f96c07a0c47798adc
+lastModified: '2026-12-02T19:43:55.000Z'
 gated: false
 disabled: false
 mask_token: '[MASK]'
@@ -558,7 +561,15 @@ config:
   architectures:
   - BertModel
   model_type: bert
+  tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
+    cls_token: '[CLS]'
+    mask_token: '[MASK]'
 cardData:
+  base_model:
+  - RedHatAI/bge-large-en-v1.5-quant
   license: mit
   language:
   - en
@@ -1106,22 +1117,14 @@ siblings:
 - rfilename: bge-large-latency.png
 - rfilename: config.json
 - rfilename: model.onnx
+- rfilename: special_tokens_map.json
 - rfilename: tokenizer.json
-spaces:
-- mteb/leaderboard_legacy
-- SmileXing/leaderboard
-- sq66/leaderboard_legacy
-- q275343119/leaderboard
-- Chengyanci/11
-- yanciyuyu/1
-- n8n-1/8
-- reader-1/1
-- lake-synctv/leaderboard
-- shiwan7788/leaderboard-uni
-- hhyz/Leaderboard
+- rfilename: tokenizer_config.json
+- rfilename: vocab.txt
+spaces: []
 createdAt: '2023-10-03T15:50:50.000Z'
 usedStorage: 431097315
-downloadsAllTime: 309187
+downloadsAllTime: 309930
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: BAAI/bge-large-en-v1.5
@@ -1155,4 +1158,4 @@ onnxFiles:
   model.onnx: 431.1
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

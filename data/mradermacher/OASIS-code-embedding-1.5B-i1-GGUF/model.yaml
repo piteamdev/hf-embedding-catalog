@@ -16,8 +16,7 @@ tags:
 - endpoints_compatible
 - region:us
 - imatrix
-- conversational
-downloads: 73
+downloads: 450
 likes: 0
 modelId: mradermacher/OASIS-code-embedding-1.5B-i1-GGUF
 author: mradermacher
@@ -72,6 +71,7 @@ gguf:
     n' }}\n{%- endif %}\n"
   bos_token: <|endoftext|>
   eos_token: <|endoftext|>
+  pooling_type: 3
   totalFileSize: 464461696
 siblings:
 - rfilename: .gitattributes
@@ -104,10 +104,10 @@ siblings:
 spaces: []
 createdAt: '2025-05-09T22:59:33.000Z'
 usedStorage: 19059859289
-downloadsAllTime: 8240
+downloadsAllTime: 9943
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-09T22:07:05.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

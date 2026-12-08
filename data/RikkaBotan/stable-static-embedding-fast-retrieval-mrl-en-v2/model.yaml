@@ -33,8 +33,8 @@ downloads: 0
 likes: 5
 modelId: RikkaBotan/stable-static-embedding-fast-retrieval-mrl-en-v2
 author: RikkaBotan
-sha: 627f9d1a07a4e50a206a21868cf49854f7188a6d
-lastModified: '2026-05-13T15:35:11.000Z'
+sha: 928b418b2741b7f7b1b557a53845ac88ad5054c4
+lastModified: '2026-08-29T22:09:35.000Z'
 gated: false
 disabled: false
 widgetData:
@@ -772,15 +772,15 @@ model-index:
       name: Cosine Recall@10
       verified: false
     - type: cosine_ndcg@10
-      value: 0.40874435954405075
+      value: 0.4096191166459956
       name: Cosine Ndcg@10
       verified: false
     - type: cosine_mrr@10
-      value: 0.3037380952380952
+      value: 0.305047619047619
       name: Cosine Mrr@10
       verified: false
     - type: cosine_map@100
-      value: 0.3116060777781293
+      value: 0.31291560158765314
       name: Cosine Map@100
       verified: false
   - task:
@@ -973,15 +973,15 @@ model-index:
       name: Cosine Recall@10
       verified: false
     - type: cosine_ndcg@10
-      value: 0.5158346138571074
+      value: 0.5159019028649492
       name: Cosine Ndcg@10
       verified: false
     - type: cosine_mrr@10
-      value: 0.5666660935436445
+      value: 0.5667668261443771
       name: Cosine Mrr@10
       verified: false
     - type: cosine_map@100
-      value: 0.43208741932678013
+      value: 0.4321876889645497
       name: Cosine Map@100
       verified: false
 config: {}
@@ -1754,15 +1754,15 @@ cardData:
         name: Cosine Recall@10
         verified: false
       - type: cosine_ndcg@10
-        value: 0.40874435954405075
+        value: 0.4096191166459956
         name: Cosine Ndcg@10
         verified: false
       - type: cosine_mrr@10
-        value: 0.3037380952380952
+        value: 0.305047619047619
         name: Cosine Mrr@10
         verified: false
       - type: cosine_map@100
-        value: 0.3116060777781293
+        value: 0.31291560158765314
         name: Cosine Map@100
         verified: false
     - task:
@@ -1955,15 +1955,15 @@ cardData:
         name: Cosine Recall@10
         verified: false
       - type: cosine_ndcg@10
-        value: 0.5158346138571074
+        value: 0.5159019028649492
         name: Cosine Ndcg@10
         verified: false
       - type: cosine_mrr@10
-        value: 0.5666660935436445
+        value: 0.5667668261443771
         name: Cosine Mrr@10
         verified: false
       - type: cosine_map@100
-        value: 0.43208741932678013
+        value: 0.4321876889645497
         name: Cosine Map@100
         verified: false
 siblings:
@@ -1982,14 +1982,7 @@ siblings:
 - rfilename: model.safetensors
 - rfilename: modules.json
 - rfilename: tokenizer.json
-spaces:
-- mteb/leaderboard
-- malyvena/leaderboard
-- HuggingLLM/leaderboard
-- wangsh0111/leaderboard
-- kaotd/leaderboard
-- qiaosong88/leaderboard
-- ArtemBolgov/leaderboard
+spaces: []
 createdAt: '2026-05-12T03:39:46.000Z'
 safetensors:
   parameters:
@@ -2002,4 +1995,4 @@ configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 62.5
 approxSizeMb: 62.5
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

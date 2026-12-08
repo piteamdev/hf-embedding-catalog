@@ -7,11 +7,10 @@ tags:
 - transformers
 - safetensors
 - argus_colqwen35
-- image-feature-extraction
+- feature-extraction
 - visual-document-retrieval
 - colpali
 - colqwen
-- feature-extraction
 - text
 - image
 - multimodal-embedding
@@ -23,14 +22,15 @@ tags:
 - en
 - dataset:vidore/colpali_train_set
 - dataset:llamaindex/vdr-multilingual-train
+- arxiv:2606.04300
 - license:apache-2.0
 - region:us
-downloads: 28
+downloads: 322
 likes: 1
 modelId: DataScience-UIBK/Argus-Colqwen3.5-2b-v0-bf16
 author: DataScience-UIBK
-sha: b1f5d7d1184a1866b4fb1e03bc7eccd3089de919
-lastModified: '2026-05-03T23:33:25.000Z'
+sha: be583870b5d1f6ed6e3a9fa88ef127444c1fb6b2
+lastModified: '2026-08-22T13:38:22.000Z'
 gated: false
 disabled: false
 model-index: null
@@ -142,7 +142,7 @@ cardData:
 transformersInfo:
   auto_model: AutoModel
   custom_class: modeling_argus.ArgusForRetrieval
-  pipeline_tag: image-feature-extraction
+  pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
@@ -159,19 +159,19 @@ siblings:
 spaces:
 - mteb/leaderboard
 - kiedistv/leaderboard
+- qiaosong88/leaderboard
+- ArtemBolgov/leaderboard
 - malyvena/leaderboard
 - HuggingLLM/leaderboard
 - wangsh0111/leaderboard
 - kaotd/leaderboard
-- qiaosong88/leaderboard
-- ArtemBolgov/leaderboard
 createdAt: '2026-05-03T14:34:45.000Z'
 safetensors:
   parameters:
     BF16: 2322372420
   total: 2322372420
 usedStorage: 0
-downloadsAllTime: 53
+downloadsAllTime: 1833
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -286,4 +286,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 4644.8
 approxSizeMb: 4644.7
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

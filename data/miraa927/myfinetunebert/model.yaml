@@ -17,7 +17,7 @@ tags:
 - base_model:finetune:sentence-transformers/all-MiniLM-L6-v2
 - endpoints_compatible
 - region:us
-downloads: 0
+downloads: 2
 likes: 0
 modelId: miraa927/myfinetunebert
 author: miraa927
@@ -25,6 +25,7 @@ sha: 679a947743d3fe8d19366ede905c6db079b924e2
 lastModified: '2025-06-04T15:40:46.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: Quelles sont les personnes impliquées et solicitées et leur statut ?
   sentences:
@@ -115,7 +116,7 @@ safetensors:
     F32: 22713216
   total: 22713216
 usedStorage: 90864192
-downloadsAllTime: 2
+downloadsAllTime: 80
 inferenceProviderMapping: {}
 configJson:
   word_embedding_dimension: 384
@@ -129,4 +130,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 90.9
 approxSizeMb: 90.9
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

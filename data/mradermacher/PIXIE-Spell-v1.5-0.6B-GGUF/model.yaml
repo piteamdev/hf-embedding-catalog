@@ -97,8 +97,7 @@ tags:
 - license:apache-2.0
 - endpoints_compatible
 - region:us
-- conversational
-downloads: 193
+downloads: 131
 likes: 0
 modelId: mradermacher/PIXIE-Spell-v1.5-0.6B-GGUF
 author: mradermacher
@@ -247,6 +246,7 @@ gguf:
     \ is false %}\n        {{- '<think>\\n\\n</think>\\n\\n' }}\n    {%- endif %}\n{%- endif %}"
   bos_token: <|endoftext|>
   eos_token: <|endoftext|>
+  pooling_type: 3
   totalFileSize: 1198183776
 siblings:
 - rfilename: .gitattributes
@@ -266,10 +266,10 @@ siblings:
 spaces: []
 createdAt: '2026-04-23T06:27:58.000Z'
 usedStorage: 5697968256
-downloadsAllTime: 763
+downloadsAllTime: 2045
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

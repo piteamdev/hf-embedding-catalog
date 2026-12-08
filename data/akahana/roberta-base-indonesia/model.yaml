@@ -17,7 +17,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 6
+downloads: 143
 likes: 0
 modelId: akahana/roberta-base-indonesia
 author: akahana
@@ -51,7 +51,7 @@ cardData:
   widget:
   - text: Gajah <mask> sedang makan di kebun binatang.
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -70,8 +70,7 @@ siblings:
 - rfilename: trainer_state.json
 - rfilename: training_args.bin
 - rfilename: vocab.json
-spaces:
-- eduagarcia/multilingual-tokenizer-leaderboard
+spaces: []
 createdAt: '2022-03-02T23:29:05.000Z'
 safetensors:
   parameters:
@@ -79,8 +78,6 @@ safetensors:
     F32: 124697433
   total: 124697947
 usedStorage: 3491963385
-downloadsAllTime: 1038
-inferenceProviderMapping: {}
 configJson:
   _name_or_path: ./roberta-wikipedia/output/checkpoint-32000
   architectures:
@@ -109,4 +106,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 498.8
 approxSizeMb: 498.8
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

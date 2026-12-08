@@ -18,7 +18,7 @@ tags:
 - base_model:quantized:KiruruP/anime-recommendation-multilingual-mpnet-base-v2-final
 - endpoints_compatible
 - region:us
-downloads: 164
+downloads: 144
 likes: 1
 modelId: mradermacher/anime-recommendation-multilingual-mpnet-base-v2-final-GGUF
 author: mradermacher
@@ -53,6 +53,7 @@ gguf:
   causal: false
   bos_token: <s>
   eos_token: </s>
+  pooling_type: 1
   totalFileSize: 562766368
 siblings:
 - rfilename: .gitattributes
@@ -72,10 +73,10 @@ siblings:
 spaces: []
 createdAt: '2025-08-17T13:56:50.000Z'
 usedStorage: 3023263904
-downloadsAllTime: 1330
+downloadsAllTime: 2553
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

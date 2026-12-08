@@ -27,9 +27,8 @@ tags:
 - base_model:quantized:jinaai/jina-embeddings-v5-omni-small-clustering
 - license:cc-by-nc-4.0
 - region:eu
-- conversational
-downloads: 2541
-likes: 1
+downloads: 2000
+likes: 2
 modelId: jinaai/jina-embeddings-v5-omni-small-clustering-GGUF
 author: jinaai
 sha: 59b7edf9c1db0e4dce8a607806b657730a1038a8
@@ -137,6 +136,7 @@ gguf:
     \ %}\n        {{- '<think>\\n\\n</think>\\n\\n' }}\n    {%- endif %}\n{%- endif %}"
   bos_token: <|endoftext|>
   eos_token: <|im_end|>
+  pooling_type: 3
   totalFileSize: 1197638976
 siblings:
 - rfilename: .gitattributes
@@ -162,10 +162,10 @@ siblings:
 spaces: []
 createdAt: '2026-05-03T22:02:34.000Z'
 usedStorage: 15719321108
-downloadsAllTime: 2611
+downloadsAllTime: 7051
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

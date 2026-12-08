@@ -12,17 +12,18 @@ tags:
 - feature-extraction
 - arxiv:2601.08780
 - region:us
-downloads: 40
-likes: 4
+downloads: 110
+likes: 5
 modelId: wi-lab/lwm-spectro
 author: wi-lab
-sha: 79818e08babaf7b1a58e48bed1a01aba316dc49c
-lastModified: '2026-01-27T01:33:53.000Z'
+sha: 369c889f2aba4f1303f6d01140e87f7d3c128110
+lastModified: '2026-10-09T21:52:34.000Z'
 gated: false
 disabled: false
 model-index: null
 config:
   model_type: lwm-spectro-moe
+  num_experts: 3
 cardData:
   library_name: pytorch
   pipeline_tag: feature-extraction
@@ -88,7 +89,7 @@ spaces:
 - wi-lab/lwm-spectro
 createdAt: '2025-11-20T00:36:12.000Z'
 usedStorage: 3417732789
-downloadsAllTime: 187
+downloadsAllTime: 917
 inferenceProviderMapping: {}
 configJson:
   model_type: lwm-spectro-moe
@@ -111,4 +112,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-09T22:07:05.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

@@ -16,30 +16,31 @@ tags:
 - arxiv:2510.18900
 - license:apache-2.0
 - region:us
-downloads: 333
+downloads: 238
 likes: 0
 modelId: mist-models/mist-28M-ttqcvt6fs-toxcast
 author: mist-models
-sha: e2728a5218fa2bc426b7cac83228510d7c97fa6c
-lastModified: '2026-05-11T19:24:19.000Z'
+sha: 3bd51cd822ed5f33c60592b4c27a35e947c1ad43
+lastModified: '2026-12-07T18:51:15.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
   - MISTFinetuned
-  model_type: mist_finetuned
   auto_map:
     AutoConfig: modeling_mist_finetuned.MISTFinetunedConfig
     AutoModel: modeling_mist_finetuned.MISTFinetuned
+  model_type: mist_finetuned
   tokenizer_config:
     bos_token: '[BOS]'
-    cls_token: '[CLS]'
     eos_token: '[EOS]'
-    mask_token: '[MASK]'
-    pad_token: '[PAD]'
-    sep_token: '[SEP]'
     unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
+    cls_token: '[CLS]'
+    mask_token: '[MASK]'
 cardData:
   language: en
   library_name: transformers
@@ -54,6 +55,7 @@ transformersInfo:
   pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitattributes
+- rfilename: LICENSE
 - rfilename: README.md
 - rfilename: config.json
 - rfilename: model.safetensors
@@ -63,14 +65,15 @@ siblings:
 - rfilename: special_tokens_map.json
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
-spaces: []
+spaces:
+- Corollary-Labs/mist-28m-toxcast-online
 createdAt: '2025-11-14T01:57:09.000Z'
 safetensors:
   parameters:
     F32: 27459689
   total: 27459689
 usedStorage: 109855404
-downloadsAllTime: 1087
+downloadsAllTime: 1923
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -1405,4 +1408,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 109.9
 approxSizeMb: 109.8
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

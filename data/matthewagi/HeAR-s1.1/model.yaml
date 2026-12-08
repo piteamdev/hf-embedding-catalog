@@ -7,7 +7,7 @@ tags:
 - transformers
 - safetensors
 - hear_canon_vit
-- image-feature-extraction
+- feature-extraction
 - audio
 - embeddings
 - vision-transformer
@@ -15,12 +15,11 @@ tags:
 - canon
 - maeb
 - mteb
-- feature-extraction
 - custom_code
 - license:other
 - region:us
-downloads: 4
-likes: 0
+downloads: 274
+likes: 1
 modelId: matthewagi/HeAR-s1.1
 author: matthewagi
 sha: a5776bebff935a81c79720467ae1e10a4effe10e
@@ -52,7 +51,7 @@ cardData:
 transformersInfo:
   auto_model: AutoModel
   custom_class: modeling_hear_canon.HearCanonViTModel
-  pipeline_tag: image-feature-extraction
+  pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
@@ -67,21 +66,14 @@ siblings:
 - rfilename: requirements.txt
 - rfilename: smoke_test.py
 - rfilename: training_args.json
-spaces:
-- mteb/leaderboard
-- malyvena/leaderboard
-- HuggingLLM/leaderboard
-- wangsh0111/leaderboard
-- kaotd/leaderboard
-- qiaosong88/leaderboard
-- ArtemBolgov/leaderboard
+spaces: []
 createdAt: '2026-03-26T17:25:56.000Z'
 safetensors:
   parameters:
     F32: 22140288
   total: 22140288
 usedStorage: 88601464
-downloadsAllTime: 52
+downloadsAllTime: 1644
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: HeAR-s1.1
@@ -124,4 +116,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 88.6
 approxSizeMb: 88.6
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

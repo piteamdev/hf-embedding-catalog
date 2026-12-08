@@ -5,17 +5,17 @@ pipeline_tag: feature-extraction
 library_name: transformers
 tags:
 - transformers
-- pytorch
+- safetensors
 - wav2vec2
 - feature-extraction
 - endpoints_compatible
 - region:us
-downloads: 4
+downloads: 85
 likes: 0
 modelId: techsword/wav2vec2-english-pretrained-demo-mtl50
 author: techsword
-sha: e6eb0405c16b7f2b623c3ef1ade4aa0760850fd1
-lastModified: '2023-05-09T19:15:31.000Z'
+sha: 769f2ea6174ff014ce0975a18c1922e46031b26c
+lastModified: '2026-09-07T14:14:50.000Z'
 gated: false
 disabled: false
 config:
@@ -23,17 +23,22 @@ config:
   - Wav2Vec2Model
   model_type: wav2vec2
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoProcessor
 siblings:
 - rfilename: .gitattributes
 - rfilename: config.json
-- rfilename: pytorch_model.bin
+- rfilename: model.safetensors
+- rfilename: preprocessor_config.json
 spaces: []
 createdAt: '2023-05-09T19:14:44.000Z'
+safetensors:
+  parameters:
+    F32: 94381440
+  total: 94381440
 usedStorage: 755151661
-downloadsAllTime: 293
+downloadsAllTime: 567
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: wav2vec2-pretrained-demo-50
@@ -136,6 +141,6 @@ configJson:
   vocab_size: 32
   xvector_output_dim: 512
 onnxFiles: {}
-safetensorsSizeMb: 0.0
-approxSizeMb: 0.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+safetensorsSizeMb: 377.6
+approxSizeMb: 377.5
+fetchedAt: '2026-12-08T14:10:25.000Z'

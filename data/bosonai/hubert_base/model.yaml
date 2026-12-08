@@ -14,8 +14,8 @@ tags:
 - license:apache-2.0
 - endpoints_compatible
 - region:us
-downloads: 68679
-likes: 2
+downloads: 25085
+likes: 3
 modelId: bosonai/hubert_base
 author: bosonai
 sha: d7a7039bd0d93005f6532853db1934722d9a5e02
@@ -53,8 +53,13 @@ safetensors:
     F32: 94371712
   total: 94371712
 usedStorage: 377510632
-downloadsAllTime: 1960365
-inferenceProviderMapping: {}
+downloadsAllTime: 2167917
+inferenceProviderMapping:
+  hf-inference:
+    status: error
+    providerId: bosonai/hubert_base
+    task: feature-extraction
+    isModelAuthor: false
 configJson:
   activation_dropout: 0.1
   apply_spec_augment: true
@@ -124,4 +129,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 377.5
 approxSizeMb: 377.5
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

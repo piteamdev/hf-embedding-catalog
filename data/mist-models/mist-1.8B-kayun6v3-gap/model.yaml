@@ -16,22 +16,22 @@ tags:
 - arxiv:2510.18900
 - license:apache-2.0
 - region:us
-downloads: 366
+downloads: 100
 likes: 0
 modelId: mist-models/mist-1.8B-kayun6v3-gap
 author: mist-models
-sha: 78cc9589afb0474c1535de6b1e89aad19d5f3e93
-lastModified: '2026-05-11T20:15:47.000Z'
+sha: 3205ea2973b309b920c1d9f5952f0b4b2cc85629
+lastModified: '2026-12-07T18:51:29.000Z'
 gated: false
 disabled: false
 model-index: null
 config:
   architectures:
   - MISTFinetuned
-  model_type: mist_finetuned
   auto_map:
     AutoConfig: modeling_mist_finetuned.MISTFinetunedConfig
     AutoModel: modeling_mist_finetuned.MISTFinetuned
+  model_type: mist_finetuned
 cardData:
   language: en
   library_name: transformers
@@ -46,6 +46,7 @@ transformersInfo:
   pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitattributes
+- rfilename: LICENSE
 - rfilename: README.md
 - rfilename: config.json
 - rfilename: model-00001-of-00002.safetensors
@@ -54,14 +55,15 @@ siblings:
 - rfilename: modeling_mist_finetuned.py
 - rfilename: notebook.ipynb
 - rfilename: requirements.txt
-spaces: []
+spaces:
+- Corollary-Labs/mist-1-8b-homo-lumo-gap-online
 createdAt: '2025-11-19T01:48:30.000Z'
 safetensors:
   parameters:
     F32: 1805513475
   total: 1805513475
 usedStorage: 7222111084
-downloadsAllTime: 366
+downloadsAllTime: 1037
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -108,4 +110,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 7222.1
 approxSizeMb: 7222.1
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

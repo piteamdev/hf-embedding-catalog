@@ -21,13 +21,14 @@ tags:
 - endpoints_compatible
 - region:us
 downloads: 0
-likes: 1
+likes: 0
 modelId: TimeNtWait/e5-small-ru-products-qlora_v1
 author: TimeNtWait
 sha: 265318e55187666bf301f58640398069849bf8a0
 lastModified: '2025-07-31T10:07:25.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 widgetData:
 - source_sentence: 'чехол для ноутбука/Для 2016-2019 MacBook Pro 15 дюймов A1707/A1990. Бренд: Нет бренда, Вес товара,  г:
     300, Страна-изготовитель: Китай, Название цвета: синий, Особенности: Противоударный, Рекомендовано для: Apple, Тип: Чехол
@@ -120,12 +121,12 @@ model-index:
 config:
   tokenizer_config:
     bos_token: <s>
-    cls_token: <s>
     eos_token: </s>
-    mask_token: <mask>
-    pad_token: <pad>
-    sep_token: </s>
     unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
+    mask_token: <mask>
 cardData:
   tags:
   - sentence-transformers
@@ -254,4 +255,4 @@ configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 5.4
 approxSizeMb: 0.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

@@ -13,13 +13,14 @@ tags:
 - biology
 - transcriptomics
 - custom_code
+- license:apache-2.0
 - region:us
-downloads: 345
-likes: 2
+downloads: 564
+likes: 4
 modelId: InstaDeepAI/BulkRNABert
 author: InstaDeepAI
-sha: 7bcae6ac4f68fe1c781e8c1a626d8ee023747228
-lastModified: '2025-11-10T15:18:24.000Z'
+sha: 4ee84d56647299e0b0143a6f1b91d9905209f6df
+lastModified: '2026-11-19T10:39:05.000Z'
 gated: false
 disabled: false
 model-index: null
@@ -33,6 +34,7 @@ config:
   tokenizer_config: {}
 cardData:
   library_name: transformers
+  license: apache-2.0
   tags:
   - bulk RNA-seq
   - biology
@@ -43,6 +45,7 @@ transformersInfo:
   pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitattributes
+- rfilename: LICENSE.md
 - rfilename: README.md
 - rfilename: bulkrnabert.py
 - rfilename: config.json
@@ -54,14 +57,16 @@ siblings:
 - rfilename: tokenizer.py
 - rfilename: tokenizer_config.json
 - rfilename: vocab.json
-spaces: []
+spaces:
+- AMRUTHA12092002/bert
+- AMRUTHA12092002/bertendo
 createdAt: '2025-06-24T14:17:36.000Z'
 safetensors:
   parameters:
     F32: 6006130
   total: 6006130
 usedStorage: 72086191
-downloadsAllTime: 6518
+downloadsAllTime: 9603
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -87,4 +92,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 24.0
 approxSizeMb: 24.0
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

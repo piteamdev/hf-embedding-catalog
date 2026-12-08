@@ -21,8 +21,7 @@ tags:
 - license:cc0-1.0
 - endpoints_compatible
 - region:us
-- conversational
-downloads: 177
+downloads: 168
 likes: 0
 modelId: mradermacher/harrier-semantic-v1-GGUF
 author: mradermacher
@@ -94,6 +93,7 @@ gguf:
     {%- if add_generation_prompt %}\n    {{- '<|im_start|>assistant\\n' }}\n    {%- if enable_thinking is defined and enable_thinking\
     \ is false %}\n        {{- '<think>\\n\\n</think>\\n\\n' }}\n    {%- endif %}\n{%- endif %}"
   eos_token: <|endoftext|>
+  pooling_type: 3
   totalFileSize: 1198183232
 siblings:
 - rfilename: .gitattributes
@@ -113,10 +113,10 @@ siblings:
 spaces: []
 createdAt: '2026-04-06T14:10:32.000Z'
 usedStorage: 5697961728
-downloadsAllTime: 864
+downloadsAllTime: 2336
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

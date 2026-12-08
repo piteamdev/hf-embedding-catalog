@@ -16,30 +16,31 @@ tags:
 - arxiv:2510.18900
 - license:apache-2.0
 - region:us
-downloads: 175
+downloads: 240
 likes: 0
 modelId: mist-models/mist-28M-solvent-properties
 author: mist-models
-sha: bcb86b6b8b3fed5dadc6677d2de79cca0020f747
-lastModified: '2026-04-06T00:57:01.000Z'
+sha: da45c159d0bc8a3571349761c8657bb9da5313e4
+lastModified: '2026-12-07T18:51:41.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
   - MISTMultiTask
-  model_type: mist_multitask
   auto_map:
     AutoConfig: modeling_mist_multitask.MISTMultiTaskConfig
     AutoModel: modeling_mist_multitask.MISTMultiTask
+  model_type: mist_multitask
   tokenizer_config:
     bos_token: '[BOS]'
-    cls_token: '[CLS]'
     eos_token: '[EOS]'
-    mask_token: '[MASK]'
-    pad_token: '[PAD]'
-    sep_token: '[SEP]'
     unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
+    cls_token: '[CLS]'
+    mask_token: '[MASK]'
 cardData:
   language: en
   library_name: transformers
@@ -54,6 +55,7 @@ transformersInfo:
   pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitattributes
+- rfilename: LICENSE
 - rfilename: README.md
 - rfilename: config.json
 - rfilename: demo.py
@@ -63,14 +65,15 @@ siblings:
 - rfilename: requirements.txt
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
-spaces: []
+spaces:
+- Corollary-Labs/mist-28m-solvent-properties-online
 createdAt: '2026-04-03T23:39:37.000Z'
 safetensors:
   parameters:
     F32: 28196882
   total: 28196882
 usedStorage: 112805864
-downloadsAllTime: 211
+downloadsAllTime: 834
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -187,4 +190,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 112.8
 approxSizeMb: 112.8
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

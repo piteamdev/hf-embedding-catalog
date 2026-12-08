@@ -13,7 +13,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 5
+downloads: 83
 likes: 0
 modelId: FremyCompany/BioLORD-STAMB2-v1-STS2
 author: FremyCompany
@@ -21,6 +21,7 @@ sha: 00a8e39eb2293a3f896252a1cf0dd60a635aaf91
 lastModified: '2023-08-03T11:20:55.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -37,7 +38,7 @@ config:
 cardData:
   license: other
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -59,7 +60,7 @@ safetensors:
     F32: 109486464
   total: 109486978
 usedStorage: 876002711
-downloadsAllTime: 20389
+downloadsAllTime: 20837
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: output/sick_sts_mednlisim_medsts_defs3ft70s_medcycle1_sentence-transformers-all-mpnet-base-v2-2022-05-09_15-58-30/0_Transformer/
@@ -86,4 +87,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 438.0
 approxSizeMb: 437.9
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

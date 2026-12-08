@@ -18,14 +18,15 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 19918
-likes: 35
+downloads: 5927
+likes: 36
 modelId: Salesforce/SFR-Embedding-Code-400M_R
 author: Salesforce
 sha: cb950dc80d677c6fdc00f56c8ddd20ca2642c59e
 lastModified: '2025-01-24T04:43:57.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -82,15 +83,15 @@ siblings:
 - rfilename: vocab.txt
 spaces:
 - bupa1018/KadiAPY_Coding_Assistant
-- Krishna324/WhatRepo
 - toasted1920/GitRead
+- Krishna324/WhatRepo
 createdAt: '2025-01-16T22:11:19.000Z'
 safetensors:
   parameters:
     BF16: 434139136
   total: 434139136
 usedStorage: 5420602529
-downloadsAllTime: 219716
+downloadsAllTime: 302864
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: /export/xgen-embedding/runs/yeliu/train/code_v4/gte-large_text_code_v4_short_addtext_addsql/checkpoints/step_2000
@@ -143,4 +144,4 @@ onnxFiles:
   onnx/model_uint8.onnx: 445.6
 safetensorsSizeMb: 868.3
 approxSizeMb: 868.3
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

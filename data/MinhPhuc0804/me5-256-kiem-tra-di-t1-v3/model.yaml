@@ -20,8 +20,8 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 5
-likes: 1
+downloads: 3
+likes: 0
 modelId: MinhPhuc0804/me5-256-kiem-tra-di-t1-v3
 author: MinhPhuc0804
 sha: b3adfb5ee3529f9a58c86025baed57245b4a7e35
@@ -277,12 +277,12 @@ config:
   model_type: xlm-roberta
   tokenizer_config:
     bos_token: <s>
-    cls_token: <s>
     eos_token: </s>
-    mask_token: <mask>
-    pad_token: <pad>
-    sep_token: </s>
     unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
+    mask_token: <mask>
 cardData:
   tags:
   - sentence-transformers
@@ -573,7 +573,7 @@ safetensors:
     F32: 559890432
   total: 559890432
 usedStorage: 2261759214
-downloadsAllTime: 23
+downloadsAllTime: 156
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -603,4 +603,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 2239.6
 approxSizeMb: 2239.6
-fetchedAt: '2026-06-09T06:55:53.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

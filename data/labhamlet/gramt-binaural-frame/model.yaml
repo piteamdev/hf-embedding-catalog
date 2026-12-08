@@ -7,22 +7,21 @@ tags:
 - transformers
 - safetensors
 - gramt-binaural-frame
-- image-feature-extraction
+- feature-extraction
 - audio
 - spatial
 - speech
-- feature-extraction
 - custom_code
 - dataset:agkphysics/AudioSet
 - arxiv:2506.00934
 - license:mit
 - region:us
-downloads: 36
-likes: 1
+downloads: 106
+likes: 2
 modelId: labhamlet/gramt-binaural-frame
 author: labhamlet
-sha: ec039f22f90a399e0c9758a850d4c0305ded4bac
-lastModified: '2025-11-05T11:17:01.000Z'
+sha: d516a73a22e0b5f4904108fb6dcab127e845772a
+lastModified: '2026-11-27T09:05:45.000Z'
 gated: false
 disabled: false
 model-index: null
@@ -48,7 +47,7 @@ cardData:
 transformersInfo:
   auto_model: AutoModel
   custom_class: modeling_gramt_binaural_frame.GRAMTBinauralFrameModel
-  pipeline_tag: image-feature-extraction
+  pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitattributes
 - rfilename: Patcher.py
@@ -74,7 +73,7 @@ safetensors:
     F32: 111259600
   total: 111365632
 usedStorage: 445929008
-downloadsAllTime: 1449
+downloadsAllTime: 1738
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -110,4 +109,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 445.9
 approxSizeMb: 445.5
-fetchedAt: '2026-06-09T22:07:05.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

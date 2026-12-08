@@ -11,7 +11,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 3
+downloads: 85
 likes: 0
 modelId: slone/bert-small-from-nllb-200-raw
 author: slone
@@ -19,7 +19,7 @@ sha: a9a6562f0309e63e06e6975c625abf4d5ff02e36
 lastModified: '2023-10-29T16:04:25.000Z'
 gated: false
 disabled: false
-mask_token: '[MASK]'
+mask_token: <mask>
 config:
   architectures:
   - BertModel
@@ -43,11 +43,10 @@ siblings:
 - rfilename: special_tokens_map.json
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
-spaces:
-- eduagarcia/multilingual-tokenizer-leaderboard
+spaces: []
 createdAt: '2023-10-29T15:43:06.000Z'
 usedStorage: 1241757500
-downloadsAllTime: 24
+downloadsAllTime: 153
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -74,4 +73,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

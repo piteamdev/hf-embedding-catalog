@@ -27,14 +27,15 @@ tags:
 - base_model:finetune:jinaai/jina-embeddings-v5-omni-nano
 - license:cc-by-nc-4.0
 - region:eu
-downloads: 371
+downloads: 141
 likes: 3
 modelId: jinaai/jina-embeddings-v5-omni-nano-clustering
 author: jinaai
-sha: 6aeb4946f5a324ae582a4a8d5acb8908ed7fefcd
-lastModified: '2026-06-03T15:26:08.000Z'
+sha: 3906ec91c1f1fdea0fb81b8e992f51ebdc5d6785
+lastModified: '2026-10-11T21:24:32.000Z'
 gated: false
 disabled: false
+mask_token: <|mask|>
 model-index: null
 config:
   architectures:
@@ -46,8 +47,8 @@ config:
   tokenizer_config:
     bos_token: <|begin_of_text|>
     eos_token: <|end_of_text|>
-    mask_token: <|mask|>
     pad_token: <|pad|>
+    mask_token: <|mask|>
   chat_template_jinja: "{%- set image_count = namespace(value=0) %}\n{%- set video_count = namespace(value=0) %}\n{%- macro\
     \ render_content(content, do_vision_count, is_system_content=false) %}\n    {%- if content is string %}\n        {{- content\
     \ }}\n    {%- elif content is iterable and content is not mapping %}\n        {%- for item in content %}\n           \
@@ -168,7 +169,7 @@ safetensors:
     BF16: 947615232
   total: 947615232
 usedStorage: 1913773130
-downloadsAllTime: 11735
+downloadsAllTime: 12693
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -254,4 +255,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1895.3
 approxSizeMb: 1895.2
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

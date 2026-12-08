@@ -12,14 +12,15 @@ tags:
 - base_model:laion/clap-htsat-unfused
 - base_model:quantized:laion/clap-htsat-unfused
 - region:us
-downloads: 4032
-likes: 0
+downloads: 11126
+likes: 2
 modelId: Xenova/clap-htsat-unfused
 author: Xenova
 sha: c28f2883575e590e04d3146ff0713c2448d691ba
 lastModified: '2024-10-08T13:43:20.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -62,10 +63,12 @@ siblings:
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
 - rfilename: vocab.json
-spaces: []
+spaces:
+- Gitor/Animalvo8x
+- ShahzadTariq/Noisearound
 createdAt: '2023-12-01T15:13:17.000Z'
 usedStorage: 2183145744
-downloadsAllTime: 26664
+downloadsAllTime: 58809
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: laion/clap-htsat-unfused
@@ -102,4 +105,4 @@ onnxFiles:
   onnx/text_model_quantized.onnx: 126.6
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

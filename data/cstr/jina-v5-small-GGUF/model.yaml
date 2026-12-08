@@ -16,12 +16,12 @@ tags:
 - license:cc-by-nc-4.0
 - endpoints_compatible
 - region:us
-downloads: 1542
+downloads: 357
 likes: 1
 modelId: cstr/jina-v5-small-GGUF
 author: cstr
-sha: 9a834b4b4fc6da05fc1c1710740b0424b882d2cb
-lastModified: '2026-05-19T04:12:33.000Z'
+sha: bcdbf6d36806d16249d4be36e11bb7df110cfb24
+lastModified: '2026-08-02T15:27:03.000Z'
 gated: false
 disabled: false
 model-index: null
@@ -44,24 +44,29 @@ gguf:
   architecture: qwen3
   context_length: 32768
   eos_token: <|im_end|>
+  pooling_type: 3
   totalFileSize: 2390146752
 siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
 - rfilename: jina-v5-small-classification.gguf
 - rfilename: jina-v5-small-clustering.gguf
+- rfilename: jina-v5-small-imatrix-ab.txt
+- rfilename: jina-v5-small-iq4_xs.gguf
+- rfilename: jina-v5-small-q4_k-imatrix.gguf
 - rfilename: jina-v5-small-q4_k.gguf
 - rfilename: jina-v5-small-q5_k.gguf
 - rfilename: jina-v5-small-q8_0.gguf
 - rfilename: jina-v5-small-text-matching.gguf
 - rfilename: jina-v5-small.gguf
+- rfilename: jina-v5-small.imatrix
 spaces: []
 createdAt: '2026-04-15T03:32:26.000Z'
-usedStorage: 18865058528
-downloadsAllTime: 2810
+usedStorage: 19690946016
+downloadsAllTime: 5275
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

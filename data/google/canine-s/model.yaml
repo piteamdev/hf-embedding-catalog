@@ -119,14 +119,15 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 19145
-likes: 28
+downloads: 5796
+likes: 32
 modelId: google/canine-s
 author: google
 sha: 75d6d0b3f4d0bffed0ca7ddd0b73949977d4ca02
 lastModified: '2024-04-29T10:16:37.000Z'
 gated: false
 disabled: false
+mask_token: 
 model-index: null
 config:
   architectures:
@@ -134,47 +135,47 @@ config:
   model_type: canine
   tokenizer_config:
     bos_token:
-      content: 
-      single_word: false
-      lstrip: false
-      rstrip: false
-      normalized: true
       __type: AddedToken
+      content: 
+      lstrip: false
+      normalized: true
+      rstrip: false
+      single_word: false
     eos_token:
-      content: 
-      single_word: false
-      lstrip: false
-      rstrip: false
-      normalized: true
       __type: AddedToken
+      content: 
+      lstrip: false
+      normalized: true
+      rstrip: false
+      single_word: false
     sep_token:
+      __type: AddedToken
       content: 
-      single_word: false
       lstrip: false
-      rstrip: false
       normalized: true
-      __type: AddedToken
-    cls_token:
-      content: 
+      rstrip: false
       single_word: false
-      lstrip: false
-      rstrip: false
-      normalized: true
-      __type: AddedToken
     pad_token:
+      __type: AddedToken
       content: "\0"
-      single_word: false
       lstrip: false
-      rstrip: false
       normalized: true
-      __type: AddedToken
-    mask_token:
-      content: 
+      rstrip: false
       single_word: false
-      lstrip: true
-      rstrip: false
-      normalized: true
+    cls_token:
       __type: AddedToken
+      content: 
+      lstrip: false
+      normalized: true
+      rstrip: false
+      single_word: false
+    mask_token:
+      __type: AddedToken
+      content: 
+      lstrip: true
+      normalized: true
+      rstrip: false
+      single_word: false
 cardData:
   language:
   - multilingual
@@ -300,8 +301,6 @@ siblings:
 spaces:
 - guymorlan/Arabic2Taatik
 - xlreator/SNOMED-Entity-Linking
-- latincy/latincy-dashboard
-- Sven33/SATEv1.5
 - keysun89/Diff_Hindi
 createdAt: '2022-03-02T23:29:05.000Z'
 safetensors:
@@ -311,7 +310,7 @@ safetensors:
   total: 132099328
 inference: warm
 usedStorage: 1057052813
-downloadsAllTime: 723805
+downloadsAllTime: 940611
 inferenceProviderMapping:
   hf-inference:
     status: live
@@ -344,6 +343,6 @@ configJson:
   upsampling_kernel_size: 4
   use_cache: true
 onnxFiles: {}
-safetensorsSizeMb: 0.0
+safetensorsSizeMb: 528.5
 approxSizeMb: 528.4
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

@@ -17,8 +17,8 @@ tags:
 - base_model:quantized:BAAI/bge-m3
 - license:mit
 - region:us
-downloads: 1810
-likes: 2
+downloads: 10084
+likes: 3
 modelId: gpahal/bge-m3-onnx-int8
 author: gpahal
 sha: 2b34e84df040034d4b9eabb62383a87c18955822
@@ -64,10 +64,11 @@ siblings:
 - rfilename: special_tokens_map.json
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
-spaces: []
+spaces:
+- hvmax/rP
 createdAt: '2025-06-25T08:19:14.000Z'
 usedStorage: 592110346
-downloadsAllTime: 26418
+downloadsAllTime: 61937
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: .
@@ -99,4 +100,4 @@ onnxFiles:
   model_quantized.onnx: 570.0
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

@@ -16,15 +16,15 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 2619
-likes: 8
+downloads: 1177
+likes: 9
 modelId: allegro/herbert-large-cased
 author: allegro
 sha: 8d0fa3bc0566c3a332bec0d471c8d8c37b5cbb90
 lastModified: '2022-06-26T14:18:54.000Z'
 gated: false
 disabled: false
-mask_token: '[MASK]'
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -59,11 +59,12 @@ siblings:
 - rfilename: vocab.json
 spaces: []
 createdAt: '2022-03-02T23:29:05.000Z'
+inference: warm
 usedStorage: 6102409663
-downloadsAllTime: 391535
+downloadsAllTime: 403462
 inferenceProviderMapping:
   hf-inference:
-    status: error
+    status: live
     providerId: allegro/herbert-large-cased
     task: feature-extraction
     isModelAuthor: false
@@ -94,4 +95,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

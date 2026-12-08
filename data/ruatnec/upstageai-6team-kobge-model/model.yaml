@@ -18,7 +18,7 @@ tags:
 - model-index
 - endpoints_compatible
 - region:us
-downloads: 1
+downloads: 4
 likes: 0
 modelId: ruatnec/upstageai-6team-kobge-model
 author: ruatnec
@@ -188,6 +188,8 @@ config:
   architectures:
   - XLMRobertaModel
   model_type: xlm-roberta
+  num_experts: 4
+  num_experts_per_tok: 2
   tokenizer_config:
     bos_token: <s>
     cls_token: <s>
@@ -417,7 +419,7 @@ safetensors:
     F32: 567754752
   total: 567754752
 usedStorage: 2280344505
-downloadsAllTime: 254
+downloadsAllTime: 360
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: /data/ephemeral/home/.cache/huggingface/hub/models--BAAI--bge-m3/snapshots/5617a9f61b028005a4858fdac845db406aefb181
@@ -450,4 +452,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 2271.1
 approxSizeMb: 2271.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

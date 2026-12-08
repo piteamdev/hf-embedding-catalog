@@ -12,14 +12,15 @@ tags:
 - arxiv:2312.00752
 - license:apache-2.0
 - region:us
-downloads: 836
-likes: 11
+downloads: 1161
+likes: 13
 modelId: kuleshov-group/PlantCaduceus_l32
 author: kuleshov-group
 sha: e624c13c3d35415348b854c87a218893b23564f7
 lastModified: '2025-11-08T02:47:56.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -52,11 +53,10 @@ siblings:
 - rfilename: tokenization_caduceus.py
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
-spaces:
-- eduagarcia/multilingual-tokenizer-leaderboard
+spaces: []
 createdAt: '2024-05-19T16:21:39.000Z'
 usedStorage: 5409183930
-downloadsAllTime: 57205
+downloadsAllTime: 67407
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: yairschiff/caduceus_base
@@ -112,4 +112,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

@@ -20,8 +20,7 @@ tags:
 - license:cc-by-nc-4.0
 - endpoints_compatible
 - region:us
-- conversational
-downloads: 274
+downloads: 174
 likes: 0
 modelId: mradermacher/jina-embeddings-v5-text-small-clustering-GGUF
 author: mradermacher
@@ -94,6 +93,7 @@ gguf:
     \ is false %}\n        {{- '<think>\\n\\n</think>\\n\\n' }}\n    {%- endif %}\n{%- endif %}"
   bos_token: <|endoftext|>
   eos_token: <|im_end|>
+  pooling_type: 3
   totalFileSize: 1198183232
 siblings:
 - rfilename: .gitattributes
@@ -113,10 +113,10 @@ siblings:
 spaces: []
 createdAt: '2026-04-03T20:22:11.000Z'
 usedStorage: 5697961728
-downloadsAllTime: 987
+downloadsAllTime: 2011
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

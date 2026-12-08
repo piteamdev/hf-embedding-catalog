@@ -41,7 +41,7 @@ tags:
 - license:apache-2.0
 - endpoints_compatible
 - region:us
-downloads: 0
+downloads: 2
 likes: 0
 modelId: Fantasim/logg-grouping-model
 author: Fantasim
@@ -49,6 +49,7 @@ sha: 521efb36e343c1446b536d968d2ced6d7ccf680e
 lastModified: '2026-03-18T13:24:06.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 widgetData:
 - source_sentence: That is a happy person
   sentences:
@@ -102,7 +103,7 @@ cardData:
   - embedding-data/WikiAnswers
   pipeline_tag: sentence-similarity
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -124,7 +125,7 @@ safetensors:
     F32: 109486464
   total: 109486464
 usedStorage: 437967648
-downloadsAllTime: 15
+downloadsAllTime: 161
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -151,4 +152,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 438.0
 approxSizeMb: 437.9
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

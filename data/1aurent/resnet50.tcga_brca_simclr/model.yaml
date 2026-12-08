@@ -15,12 +15,12 @@ tags:
 - license:gpl-3.0
 - model-index
 - region:us
-downloads: 35
+downloads: 254
 likes: 1
 modelId: 1aurent/resnet50.tcga_brca_simclr
 author: 1aurent
-sha: 203abd98067cd423e70c0d9faf8d8059f0447cb0
-lastModified: '2023-10-31T12:01:28.000Z'
+sha: d90ba0373fbf729dc36aaa6443e6547f16d9c92f
+lastModified: '2026-11-23T07:52:49.000Z'
 gated: false
 disabled: false
 model-index:
@@ -76,7 +76,7 @@ safetensors:
     F32: 23561152
   total: 23561152
 usedStorage: 94273408
-downloadsAllTime: 2598
+downloadsAllTime: 4630
 inferenceProviderMapping: {}
 configJson:
   architecture: resnet50
@@ -99,13 +99,13 @@ configJson:
     test_crop_pct: 1.0
     crop_mode: center
     mean:
-    - 0.485
-    - 0.456
-    - 0.406
+    - 0.5
+    - 0.5
+    - 0.5
     std:
-    - 0.229
-    - 0.224
-    - 0.225
+    - 0.5
+    - 0.5
+    - 0.5
     num_classes: 0
     pool_size:
     - 7
@@ -117,4 +117,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 94.3
 approxSizeMb: 94.2
-fetchedAt: '2026-06-09T22:07:05.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

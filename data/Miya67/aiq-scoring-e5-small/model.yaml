@@ -21,7 +21,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 3
+downloads: 7
 likes: 0
 modelId: Miya67/aiq-scoring-e5-small
 author: Miya67
@@ -29,7 +29,7 @@ sha: d2a734c95aba5aadbf4b7bd58b4d609e374eb5e7
 lastModified: '2026-03-04T12:39:39.000Z'
 gated: false
 disabled: false
-mask_token: '[MASK]'
+mask_token: <mask>
 widgetData:
 - source_sentence: 'query: 問題: そろばん、はさみ、豆腐、拳銃を数えるときに使う、共通の単位は何でしょう? 回答: ちょう'
   sentences:
@@ -132,7 +132,7 @@ safetensors:
     F32: 117653760
   total: 117653760
 usedStorage: 2631519802
-downloadsAllTime: 125
+downloadsAllTime: 418
 inferenceProviderMapping: {}
 configJson:
   add_cross_attention: false
@@ -167,4 +167,4 @@ onnxFiles:
   onnx/model_quantized.onnx: 118.9
 safetensorsSizeMb: 470.6
 approxSizeMb: 470.6
-fetchedAt: '2026-06-09T06:55:53.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

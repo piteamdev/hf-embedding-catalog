@@ -12,14 +12,15 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 1740
-likes: 7
+downloads: 4384
+likes: 9
 modelId: davidrrobinson/BioLingual
 author: davidrrobinson
 sha: 808bb50859ce7d0c0fcc2b233676c7ba9319107e
 lastModified: '2023-07-25T05:31:41.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -51,10 +52,11 @@ siblings:
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
 - rfilename: vocab.json
-spaces: []
+spaces:
+- Gawtam/fox-prototype
 createdAt: '2023-07-24T01:15:23.000Z'
 usedStorage: 1228957273
-downloadsAllTime: 78740
+downloadsAllTime: 100609
 inferenceProviderMapping:
   hf-inference:
     status: error
@@ -260,4 +262,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

@@ -7,7 +7,6 @@ tags:
 - sentence-transformers
 - safetensors
 - bert
-- image-feature-extraction
 - feature-extraction
 - sentence-similarity
 - mteb
@@ -22,7 +21,7 @@ tags:
 - model-index
 - text-embeddings-inference
 - region:us
-downloads: 12
+downloads: 745
 likes: 0
 modelId: arkohut/jina-embeddings-v2-base-zh
 author: arkohut
@@ -30,7 +29,7 @@ sha: 090e4a2cc95bc5880f2922cb3fbe709df1c14d97
 lastModified: '2024-10-18T06:04:55.000Z'
 gated: false
 disabled: false
-mask_token: '[MASK]'
+mask_token: <mask>
 model-index:
 - name: jina-embeddings-v2-base-zh
   results:
@@ -2904,7 +2903,7 @@ cardData:
 transformersInfo:
   auto_model: AutoModel
   custom_class: jinaai/jina-bert-implementation--modeling_bert.JinaBertModel
-  pipeline_tag: image-feature-extraction
+  pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
 - rfilename: .gitattributes
@@ -2927,7 +2926,7 @@ safetensors:
     F16: 160813824
   total: 160813824
 usedStorage: 321648328
-downloadsAllTime: 3524
+downloadsAllTime: 4785
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: jinaai/jina-bert-implementation
@@ -2967,4 +2966,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 321.6
 approxSizeMb: 321.6
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

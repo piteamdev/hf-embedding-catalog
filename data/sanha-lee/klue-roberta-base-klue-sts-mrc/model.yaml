@@ -6,12 +6,14 @@ library_name: sentence-transformers
 tags:
 - sentence-transformers
 - safetensors
+- roberta
 - feature-extraction
 - sentence-similarity
 - transformers
+- text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 1
+downloads: 3
 likes: 0
 modelId: sanha-lee/klue-roberta-base-klue-sts-mrc
 author: sanha-lee
@@ -19,6 +21,7 @@ sha: c426ff658c0b4617da54bd52e1e665cef33d275b
 lastModified: '2025-12-01T05:50:07.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: That is a happy person
   sentences:
@@ -26,7 +29,18 @@ widgetData:
   - That is a very happy person
   - Today is a sunny day
 model-index: null
-config: {}
+config:
+  architectures:
+  - RobertaModel
+  model_type: roberta
+  tokenizer_config:
+    bos_token: '[CLS]'
+    cls_token: '[CLS]'
+    eos_token: '[SEP]'
+    mask_token: '[MASK]'
+    pad_token: '[PAD]'
+    sep_token: '[SEP]'
+    unk_token: '[UNK]'
 cardData:
   library_name: sentence-transformers
   pipeline_tag: sentence-similarity
@@ -37,6 +51,8 @@ cardData:
   - transformers
 transformersInfo:
   auto_model: AutoModel
+  pipeline_tag: feature-extraction
+  processor: AutoTokenizer
 siblings:
 - rfilename: .gitattributes
 - rfilename: 1_Pooling/config.json
@@ -57,7 +73,7 @@ safetensors:
     F32: 110618112
   total: 110618112
 usedStorage: 442494816
-downloadsAllTime: 22
+downloadsAllTime: 100
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: shangrilar/klue-roberta-base-klue-sts
@@ -87,6 +103,6 @@ configJson:
   use_cache: true
   vocab_size: 32000
 onnxFiles: {}
-safetensorsSizeMb: 442.5
+safetensorsSizeMb: 0.0
 approxSizeMb: 442.5
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

@@ -15,8 +15,7 @@ tags:
 - license:apache-2.0
 - endpoints_compatible
 - region:us
-- conversational
-downloads: 353
+downloads: 462
 likes: 1
 modelId: Casual-Autopsy/Qwen3-Embedding-4B-GGUFs
 author: Casual-Autopsy
@@ -63,6 +62,7 @@ gguf:
     \ %}\n    {{- '<|im_start|>assistant\\n' }}\n{%- endif %}\n"
   bos_token: <|endoftext|>
   eos_token: <|endoftext|>
+  pooling_type: 3
   totalFileSize: 8049889824
 siblings:
 - rfilename: .gitattributes
@@ -86,10 +86,10 @@ siblings:
 spaces: []
 createdAt: '2025-11-12T12:56:02.000Z'
 usedStorage: 54445905792
-downloadsAllTime: 3993
+downloadsAllTime: 6561
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

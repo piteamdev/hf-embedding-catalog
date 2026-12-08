@@ -17,7 +17,7 @@ tags:
 - license:apache-2.0
 - endpoints_compatible
 - region:us
-downloads: 349
+downloads: 1210
 likes: 54
 modelId: IDEA-CCNL/Taiyi-CLIP-Roberta-102M-Chinese
 author: IDEA-CCNL
@@ -60,8 +60,8 @@ siblings:
 - rfilename: vocab.txt
 spaces:
 - HaloMaster/chinesesummary
-- skf15963/summary
 - fclong/summary
+- skf15963/summary
 - wodesq/CustomImageClassification
 createdAt: '2022-07-09T07:11:05.000Z'
 safetensors:
@@ -69,9 +69,15 @@ safetensors:
     I64: 512
     F32: 102661376
   total: 102661888
+inference: warm
 usedStorage: 1642814323
-downloadsAllTime: 1625889
-inferenceProviderMapping: {}
+downloadsAllTime: 1629971
+inferenceProviderMapping:
+  hf-inference:
+    status: live
+    providerId: IDEA-CCNL/Taiyi-CLIP-Roberta-102M-Chinese
+    task: feature-extraction
+    isModelAuthor: false
 configJson:
   _name_or_path: hfl/chinese-roberta-wwm-ext
   architectures:
@@ -1133,4 +1139,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 410.7
 approxSizeMb: 410.6
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

@@ -14,15 +14,15 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 39659
-likes: 28
+downloads: 28088
+likes: 31
 modelId: BM-K/KoSimCSE-roberta-multitask
 author: BM-K
 sha: c83e4efdf7ee6647e62498ce8738e4efe10e5def
 lastModified: '2023-03-24T00:48:07.000Z'
 gated: false
 disabled: false
-mask_token: <mask>
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -58,6 +58,9 @@ spaces:
 - mintaeng/FUTFUT
 - mintaeng/fut_gradio
 - lss9566/immunochat
+- YOUNGSEOKKIM/review
+- hoin1218/bge-m3-merchant-region-pair-demo
+- cksleigen/sangsangfinder
 createdAt: '2022-06-01T15:02:22.000Z'
 safetensors:
   parameters:
@@ -66,7 +69,7 @@ safetensors:
   total: 110618626
 inference: warm
 usedStorage: 1770116383
-downloadsAllTime: 1382093
+downloadsAllTime: 1554069
 inferenceProviderMapping:
   hf-inference:
     status: live
@@ -103,4 +106,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 442.5
 approxSizeMb: 442.5
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

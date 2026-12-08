@@ -22,8 +22,7 @@ tags:
 - license:apache-2.0
 - endpoints_compatible
 - region:us
-- conversational
-downloads: 261
+downloads: 159
 likes: 0
 modelId: mradermacher/vietlegal-harrier-0.6b-GGUF
 author: mradermacher
@@ -96,6 +95,7 @@ gguf:
     {%- if add_generation_prompt %}\n    {{- '<|im_start|>assistant\\n' }}\n    {%- if enable_thinking is defined and enable_thinking\
     \ is false %}\n        {{- '<think>\\n\\n</think>\\n\\n' }}\n    {%- endif %}\n{%- endif %}"
   eos_token: <|endoftext|>
+  pooling_type: 3
   totalFileSize: 1198183872
 siblings:
 - rfilename: .gitattributes
@@ -115,10 +115,10 @@ siblings:
 spaces: []
 createdAt: '2026-04-04T20:46:15.000Z'
 usedStorage: 5697969408
-downloadsAllTime: 828
+downloadsAllTime: 2692
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

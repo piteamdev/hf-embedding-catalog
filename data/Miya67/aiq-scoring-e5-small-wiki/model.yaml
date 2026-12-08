@@ -20,7 +20,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 2
+downloads: 4
 likes: 0
 modelId: Miya67/aiq-scoring-e5-small-wiki
 author: Miya67
@@ -28,7 +28,7 @@ sha: 491393f7da76d3cdd4c779d7341f15e445394f89
 lastModified: '2026-03-06T08:30:23.000Z'
 gated: false
 disabled: false
-mask_token: '[MASK]'
+mask_token: <mask>
 widgetData:
 - source_sentence: 'query: 問題: 株式取引などで、自己資金に借入れ金を加えることでより大きな損益が生じることを、「梃子の原理」を意味する英語で「何効果」というでしょう? 回答: レバレッジ'
   sentences:
@@ -124,7 +124,7 @@ safetensors:
     F32: 117653760
   total: 117653760
 usedStorage: 487720445
-downloadsAllTime: 19
+downloadsAllTime: 162
 inferenceProviderMapping: {}
 configJson:
   add_cross_attention: false
@@ -157,4 +157,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 470.6
 approxSizeMb: 470.6
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

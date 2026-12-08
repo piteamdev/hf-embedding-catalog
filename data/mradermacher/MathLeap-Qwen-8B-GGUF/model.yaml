@@ -18,13 +18,12 @@ tags:
 - license:apache-2.0
 - endpoints_compatible
 - region:us
-- conversational
-downloads: 469
+downloads: 267
 likes: 0
 modelId: mradermacher/MathLeap-Qwen-8B-GGUF
 author: mradermacher
-sha: 36322e2b489782221f007674cb5844aa895b53c0
-lastModified: '2026-05-27T07:15:09.000Z'
+sha: 22a34a43b7d00dc350f074df4aeb2bc72efc26c6
+lastModified: '2026-10-17T17:35:25.000Z'
 gated: false
 disabled: false
 model-index: null
@@ -75,6 +74,7 @@ gguf:
     \ %}\n    {{- '<|im_start|>assistant\\n' }}\n{%- endif %}\n"
   bos_token: <|endoftext|>
   eos_token: <|endoftext|>
+  pooling_type: 3
   totalFileSize: 15141156928
 siblings:
 - rfilename: .gitattributes
@@ -94,10 +94,10 @@ siblings:
 spaces: []
 createdAt: '2026-05-27T06:53:35.000Z'
 usedStorage: 68103484224
-downloadsAllTime: 469
+downloadsAllTime: 2087
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

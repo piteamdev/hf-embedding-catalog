@@ -8,19 +8,23 @@ tags:
 - telecom
 - telecommunications
 - gsma
+- rag
+- full-parameter-fine-tuning
 - fine-tuned
 - feature-extraction
 - en
+- dataset:farbodtavakkoli/OTel-Embedding
+- arxiv:2610.07766
 - base_model:sentence-transformers/all-MiniLM-L12-v2
 - base_model:finetune:sentence-transformers/all-MiniLM-L12-v2
 - license:apache-2.0
 - region:us
-downloads: 72720
+downloads: 113
 likes: 0
 modelId: farbodtavakkoli/OTel-Embedding-34M
 author: farbodtavakkoli
-sha: c302c1fbf4f8c17ebef76a04ba28850a7d6b7808
-lastModified: '2026-05-07T09:50:20.000Z'
+sha: ea81ed8050ba8bbf03e8295892323d63b0f6bbf0
+lastModified: '2026-11-01T12:41:27.000Z'
 gated: false
 disabled: false
 mask_token: '[MASK]'
@@ -30,21 +34,25 @@ config:
   - BertModel
   model_type: bert
   tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
     cls_token: '[CLS]'
     mask_token: '[MASK]'
-    pad_token: '[PAD]'
-    sep_token: '[SEP]'
-    unk_token: '[UNK]'
 cardData:
   license: apache-2.0
   language:
   - en
   base_model:
   - sentence-transformers/all-MiniLM-L12-v2
+  datasets:
+  - farbodtavakkoli/OTel-Embedding
   tags:
   - telecom
   - telecommunications
   - gsma
+  - rag
+  - full-parameter-fine-tuning
   - fine-tuned
   pipeline_tag: feature-extraction
 siblings:
@@ -65,7 +73,7 @@ safetensors:
     BF16: 33360000
   total: 33360000
 usedStorage: 66742160
-downloadsAllTime: 1029752
+downloadsAllTime: 1030807
 inferenceProviderMapping: {}
 configJson:
   add_cross_attention: false
@@ -98,4 +106,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 66.7
 approxSizeMb: 66.7
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

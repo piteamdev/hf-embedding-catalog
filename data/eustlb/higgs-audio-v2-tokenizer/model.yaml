@@ -8,15 +8,16 @@ tags:
 - safetensors
 - higgs_audio_v2_tokenizer
 - feature-extraction
-- arxiv:1910.09700
+- audio
+- audio-tokenizer
 - endpoints_compatible
 - region:us
-downloads: 67084
-likes: 0
+downloads: 872156
+likes: 12
 modelId: eustlb/higgs-audio-v2-tokenizer
 author: eustlb
-sha: 528e871c2a26c4f0f7773b9754e2e1acae20899d
-lastModified: '2026-02-19T12:21:54.000Z'
+sha: 0e3a9177c2991016b8e5e17d23aa474ee665bef2
+lastModified: '2026-11-09T15:29:57.000Z'
 gated: false
 disabled: false
 model-index: null
@@ -26,7 +27,9 @@ config:
   model_type: higgs_audio_v2_tokenizer
 cardData:
   library_name: transformers
-  tags: []
+  tags:
+  - audio
+  - audio-tokenizer
 transformersInfo:
   auto_model: AutoModel
   pipeline_tag: feature-extraction
@@ -39,53 +42,59 @@ siblings:
 - rfilename: preprocessor_config.json
 spaces:
 - k2-fsa/OmniVoice
+- harmonyshoes/OmniVoice
+- multimodalart/omnivoice-singing
+- anouarvfx/ostadh-voice
 - oddadmix/Lahgtna-OmniVoice-Demo
-- Fabrice-TIERCELIN/SUPIR
+- robsongomeshf/OmniVoice-PRO
 - nikravan/OmniVoice
 - D3vShoaib/OmniVoice
 - eburondeveloper/OmniVoice
 - network01/OmniVoice
 - Hugejangow/OmniVoice
 - gugghh/OmniVoice
+- abidlabs/OmniVoice
+- bobotfx/TTSOmni
+- Kansasfan/OmniVoice
+- Kremon96/OmniVoice-Singing
 - archivartaunik/OmniVoice
-- eburondeveloper/EburonTTS
 - bilalRHCH/arabic-speech
+- eburondeveloper/EburonTTS
+- bilalRHCH/arabic-tts-api
 - radzie/OmniVoice
 - eburondeveloper/OrbitVoice
 - Vote4me/Hspeak
-- bilalRHCH/arabic-tts-api
 - eburondeveloper/EchoVoice
 - Pablofdfdddddd/OmniVoice
 - nitrox/OmniVoice
 - ksrgszk/OmniVoice
 - errorandco/OmniVoice
 - Ornzora/OmniVoice
+- eburondeveloper/xVoice
+- Offex/OmniVoice
+- ZAIBITECH1/zaibi-tts
 - Lostleo19/OmniVoice
 - bilalRHCH/arabic-tts-worker-1
 - bilalRHCH/arabic-tts-worker-2
 - bilalRHCH/arabic-tts-worker-3
 - bilalRHCH/arabic-tts-worker-4
-- eburondeveloper/xVoice
-- Offex/OmniVoice
-- ZAIBITECH1/zaibi-tts
-- mowojo2532/OmniVoice
-- antifront/OmniVoice
-- Humair332/OmniVoice
-- shelplank8/OmniVoice
-- ronnieeeeeee/OmniVoice
-- marketingcerocerodos/SUPIR
 - srWarez/OmniVoice
 - Humair332/moss-tok
+- mowojo2532/OmniVoice
+- antifront/OmniVoice
 - Frettijr/OmniVoiceFrode
+- Humair332/OmniVoice
+- shelplank8/OmniVoice
+- marketingcerocerodos/SUPIR
+- ronnieeeeeee/OmniVoice
 - NadimPY/OmniVoice
-- Etamus/OmniVoice
-- Pnevka/OmniVoice
 - talegago/SUPIR
+- Etamus/OmniVoice
 - abdussalam816/OmniVoice
-- robsongomeshf/OmniVoice-PRO
+- Pnevka/OmniVoice
 - Sksisidifjdrbshhshd/OmniVoice
-- Thestatefarmguy12/OmniVoice
 - Nithinzz/OmniVoice
+- Thestatefarmguy12/OmniVoice
 - handsoham/OmniVoice
 - moqarashad/omnivoice-tts
 - willrbt98/OmniVoice
@@ -96,42 +105,55 @@ spaces:
 - ViberLu/OmniVoice
 - Johnblick187/OmniVoice
 - webmobriltechnologies/BoomConnext-demo
-- Dodjiq/OmniVoice
-- wesdun/OmniVoice
-- ikik2000/OmniVoice
-- xTHExBEASTx/OmniVoice
-- Supbatomic/OmniVoice
-- DeepNeuralAI/voice_cloning_V2
-- wesleymoscript/OmniVoice
-- rajchavan/OmniVoice
-- tubeyou010392/OmniVoice
-- Uzu117500/SUPIR
-- LanguaMan/OmniVoice
-- Sawerqtybf/OmniVoice
-- Dansouza2222/clonador
-- HutaoManiac/OmniVoice-VN
-- socdame123/clonetts
-- longhoang249/OmniVoice
-- dawood/OmniVoice
-- abidlabs/OmniVoice
-- vunhucuongit/OmniVoice
-- eaysu/OmniVoice-CPU
-- balldgauga/OmniVoice
-- ipriss/omnivoice-zerogpu-test
-- Magen02/OmniVoice
 - bonesmasher/OmniVoice
 - mixdbp/OmniVoice
+- Dodjiq/OmniVoice
+- xTHExBEASTx/OmniVoice
+- wesdun/OmniVoice
+- Supbatomic/OmniVoice
 - Ricoletto1/OmniVoice
+- DeepNeuralAI/voice_cloning_V2
 - vanlong1243/OmniVoice
+- wesleymoscript/OmniVoice
 - magneto34535/apitwoomnii
+- rajchavan/OmniVoice
+- tubeyou010392/OmniVoice
+- xenogolt/OmniVoice
+- LanguaMan/OmniVoice
+- Sawerqtybf/OmniVoice
+- Uzu117500/SUPIR
+- Tuananh20015/OmniVoice
+- dawood/OmniVoice
+- HutaoManiac/OmniVoice-VN
+- vunhucuongit/OmniVoice
+- victorponce003/OmniVoice
+- eaysu/OmniVoice-CPU
+- socdame123/clonetts
+- LukeJacob2023/OmniVoice
+- dinhvietduy/OmniVoice
+- sauravghu/OmniVoicenew
+- balldgauga/OmniVoice
+- longhoang249/OmniVoice
+- ipriss/omnivoice-zerogpu-test
+- ivanpa3/OmniVoiceIv4n
+- ChayapholRoibang/OmniVoice_
+- GautamS17/OmniVoice
+- seosan686/xiaotts
+- yonngddhsdhsdfsdf/OmniVoice
+- Fathi00/OmniVoice
 createdAt: '2026-02-19T12:21:44.000Z'
 safetensors:
   parameters:
     F32: 201400553
   total: 201400553
 usedStorage: 805665628
-downloadsAllTime: 182020
-inferenceProviderMapping: {}
+downloadsAllTime: 1659727
+inferenceProviderMapping:
+  hf-inference:
+    status: error
+    providerId: eustlb/higgs-audio-v2-tokenizer
+    task: feature-extraction
+    isModelAuthor: false
 configJson:
   acoustic_model_config:
     codebook_dim: 8
@@ -251,4 +273,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 805.7
 approxSizeMb: 805.6
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

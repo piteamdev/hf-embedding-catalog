@@ -14,14 +14,15 @@ tags:
 - license:mit
 - endpoints_compatible
 - region:us
-downloads: 111
-likes: 5
+downloads: 1324
+likes: 6
 modelId: SCUT-DLVCLab/lilt-infoxlm-base
 author: SCUT-DLVCLab
 sha: 9f07474e82c0b3fd1a0a8506fa68a10ef5101dd4
 lastModified: '2023-09-11T13:20:42.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -71,8 +72,13 @@ safetensors:
     F32: 284153024
   total: 284153538
 usedStorage: 2290489235
-downloadsAllTime: 35768
-inferenceProviderMapping: {}
+downloadsAllTime: 46209
+inferenceProviderMapping:
+  hf-inference:
+    status: error
+    providerId: SCUT-DLVCLab/lilt-infoxlm-base
+    task: feature-extraction
+    isModelAuthor: false
 configJson:
   architectures:
   - LiltModel
@@ -103,4 +109,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1136.7
 approxSizeMb: 1136.6
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

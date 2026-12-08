@@ -12,7 +12,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 4
+downloads: 916
 likes: 0
 modelId: amadeusai/modernJabuticaBERT-large-8k
 author: amadeusai
@@ -20,6 +20,7 @@ sha: 6f9d3778b2fd4bd69c38f25837735234c01e5b3a
 lastModified: '2025-06-16T02:15:51.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -35,7 +36,7 @@ cardData:
   library_name: transformers
   tags: []
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -53,7 +54,7 @@ safetensors:
     F32: 394781696
   total: 394781696
 usedStorage: 1579143688
-downloadsAllTime: 318
+downloadsAllTime: 2286
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -101,4 +102,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1579.1
 approxSizeMb: 1579.1
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

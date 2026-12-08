@@ -20,13 +20,12 @@ tags:
 - base_model:quantized:lastmass/Qwen3-Embedding-Medical-0.6B
 - endpoints_compatible
 - region:us
-- conversational
-downloads: 70
-likes: 1
+downloads: 133
+likes: 3
 modelId: mradermacher/Qwen3-Embedding-Medical-0.6B-GGUF
 author: mradermacher
-sha: eac4ab6ea53c98ab4815d412af1a7ed58db506c0
-lastModified: '2026-01-23T15:27:08.000Z'
+sha: 8ee49c897b9ef452786aca95fa907ac567dee443
+lastModified: '2026-08-13T12:33:22.000Z'
 gated: false
 disabled: false
 model-index: null
@@ -93,6 +92,7 @@ gguf:
     \ is false %}\n        {{- '<think>\\n\\n</think>\\n\\n' }}\n    {%- endif %}\n{%- endif %}"
   bos_token: <|endoftext|>
   eos_token: <|endoftext|>
+  pooling_type: 3
   totalFileSize: 1197630528
 siblings:
 - rfilename: .gitattributes
@@ -112,10 +112,10 @@ siblings:
 spaces: []
 createdAt: '2026-01-23T15:22:43.000Z'
 usedStorage: 5694811200
-downloadsAllTime: 892
+downloadsAllTime: 2844
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-09T22:07:05.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

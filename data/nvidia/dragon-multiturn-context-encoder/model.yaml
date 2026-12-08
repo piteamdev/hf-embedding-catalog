@@ -15,7 +15,7 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 429
+downloads: 229740
 likes: 25
 modelId: nvidia/dragon-multiturn-context-encoder
 author: nvidia
@@ -56,9 +56,15 @@ siblings:
 spaces:
 - redfernstech/nvidia-dragon-multiturn-context-encoder
 createdAt: '2024-04-30T21:21:45.000Z'
-usedStorage: 438003629
-downloadsAllTime: 5350858
-inferenceProviderMapping: {}
+inference: warm
+usedStorage: 875959141
+downloadsAllTime: 7064873
+inferenceProviderMapping:
+  hf-inference:
+    status: live
+    providerId: nvidia/dragon-multiturn-context-encoder
+    task: feature-extraction
+    isModelAuthor: false
 configJson:
   _name_or_path: facebook/dragon-plus-context-encoder
   architectures:
@@ -86,4 +92,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

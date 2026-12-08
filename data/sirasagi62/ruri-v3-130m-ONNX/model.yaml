@@ -12,7 +12,7 @@ tags:
 - base_model:quantized:cl-nagoya/ruri-v3-130m
 - license:apache-2.0
 - region:us
-downloads: 18
+downloads: 717
 likes: 1
 modelId: sirasagi62/ruri-v3-130m-ONNX
 author: sirasagi62
@@ -20,6 +20,7 @@ sha: 8c13617ef68a165a9a893cbc153e0fc9b3aaf6e9
 lastModified: '2025-10-09T06:37:30.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -40,7 +41,7 @@ cardData:
   - cl-nagoya/ruri-v3-130m
   license: apache-2.0
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -60,10 +61,11 @@ siblings:
 - rfilename: tokenizer.json
 - rfilename: tokenizer.model
 - rfilename: tokenizer_config.json
-spaces: []
+spaces:
+- masahiroid/ruri-atlas
 createdAt: '2025-10-09T06:06:46.000Z'
 usedStorage: 1727152468
-downloadsAllTime: 134
+downloadsAllTime: 1435
 inferenceProviderMapping: {}
 configJson:
   _attn_implementation_autoset: true
@@ -123,4 +125,4 @@ onnxFiles:
   onnx/model_uint8.onnx: 133.3
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

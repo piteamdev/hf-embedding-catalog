@@ -1,0 +1,187 @@
+_id: 6b0438355715fd428c86fcc0
+id: KawsarAhmad/amar-bangla-embed
+private: false
+pipeline_tag: sentence-similarity
+library_name: sentence-transformers
+tags:
+- sentence-transformers
+- onnx
+- safetensors
+- bert
+- sentence-similarity
+- feature-extraction
+- dense
+- matryoshka
+- bengali
+- bangla
+- retrieval
+- rag
+- bn
+- en
+- license:apache-2.0
+- model-index
+- text-embeddings-inference
+- endpoints_compatible
+- region:us
+downloads: 7
+likes: 1
+modelId: KawsarAhmad/amar-bangla-embed
+author: KawsarAhmad
+sha: 24c8856563a73a640e672739ec49eb92011bacf8
+lastModified: '2026-11-23T12:58:56.000Z'
+gated: false
+disabled: false
+mask_token: <mask>
+widgetData:
+- source_sentence: সে একজন সুখী ব্যক্তি
+  sentences:
+  - সে হ্যাপি কুকুর
+  - সে খুব সুখী মানুষ
+  - আজ একটি রৌদ্রোজ্জ্বল দিন
+model-index:
+- name: Amar-Bangla-Embed
+  results:
+  - task:
+      type: sentence-similarity
+      name: Bengali Information Retrieval
+    dataset:
+      name: Wikipedia Zero-Leakage Benchmark
+      type: retrieval
+    metrics:
+    - type: mrr_at_10
+      value: 0.8388
+      name: MRR@10 (Clean Unicode)
+      verified: false
+    - type: mrr_at_10
+      value: 0.8429
+      name: MRR@10 (Bijoy ANSI)
+      verified: false
+    - type: mrr_at_10
+      value: 0.8018
+      name: MRR@10 (Corrupted PDF CMap)
+      verified: false
+    - type: mrr_at_10
+      value: 0.8019
+      name: MRR@10 (Banglish Romanized)
+      verified: false
+config:
+  architectures:
+  - BertModel
+  model_type: bert
+  tokenizer_config:
+    bos_token: <s>
+    eos_token: </s>
+    unk_token: <unk>
+    pad_token: <pad>
+    mask_token: <mask>
+cardData:
+  language:
+  - bn
+  - en
+  license: apache-2.0
+  tags:
+  - sentence-transformers
+  - sentence-similarity
+  - feature-extraction
+  - dense
+  - matryoshka
+  - onnx
+  - bengali
+  - bangla
+  - retrieval
+  - rag
+  pipeline_tag: sentence-similarity
+  library_name: sentence-transformers
+  metrics:
+  - mrr@10
+  - cosine_similarity
+  model-index:
+  - name: Amar-Bangla-Embed
+    results:
+    - task:
+        type: sentence-similarity
+        name: Bengali Information Retrieval
+      dataset:
+        name: Wikipedia Zero-Leakage Benchmark
+        type: retrieval
+      metrics:
+      - type: mrr_at_10
+        value: 0.8388
+        name: MRR@10 (Clean Unicode)
+        verified: false
+      - type: mrr_at_10
+        value: 0.8429
+        name: MRR@10 (Bijoy ANSI)
+        verified: false
+      - type: mrr_at_10
+        value: 0.8018
+        name: MRR@10 (Corrupted PDF CMap)
+        verified: false
+      - type: mrr_at_10
+        value: 0.8019
+        name: MRR@10 (Banglish Romanized)
+        verified: false
+siblings:
+- rfilename: .gitattributes
+- rfilename: 1_Pooling/config.json
+- rfilename: LICENSE
+- rfilename: README.md
+- rfilename: amar_bangla_embed_whitepaper.pdf
+- rfilename: assets/banner.png
+- rfilename: assets/icon.png
+- rfilename: banner.png
+- rfilename: config.json
+- rfilename: config_sentence_transformers.json
+- rfilename: icon.png
+- rfilename: model.safetensors
+- rfilename: modules.json
+- rfilename: onnx/model_int8.onnx
+- rfilename: onnx/tokenizer.json
+- rfilename: onnx/tokenizer_config.json
+- rfilename: sentence_bert_config.json
+- rfilename: special_tokens_map.json
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+spaces: []
+createdAt: '2026-11-23T12:57:25.000Z'
+safetensors:
+  parameters:
+    F16: 52804992
+  total: 52804992
+usedStorage: 175655264
+downloadsAllTime: 7
+inferenceProviderMapping: {}
+configJson:
+  add_cross_attention: false
+  architectures:
+  - BertModel
+  attention_probs_dropout_prob: 0.1
+  bos_token_id: null
+  classifier_dropout: null
+  dtype: float16
+  eos_token_id: null
+  hidden_act: gelu
+  hidden_dropout_prob: 0.1
+  hidden_size: 384
+  initializer_range: 0.02
+  intermediate_size: 1536
+  is_decoder: false
+  layer_norm_eps: 1.0e-12
+  max_position_embeddings: 512
+  model_type: bert
+  num_attention_heads: 12
+  num_hidden_layers: 12
+  num_v4_tokens: 71173
+  pad_token_id: 0
+  position_embedding_type: absolute
+  tie_word_embeddings: true
+  tokenizer_class: XLMRobertaTokenizer
+  transformers_version: 5.5.4
+  type_vocab_size: 2
+  use_cache: true
+  vocab_size: 81160
+onnxFiles:
+  onnx/model_int8.onnx: 69.3
+safetensorsSizeMb: 105.6
+approxSizeMb: 105.6
+fetchedAt: '2026-12-08T14:10:25.000Z'

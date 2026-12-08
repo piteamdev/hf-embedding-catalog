@@ -18,7 +18,7 @@ tags:
 - license:apache-2.0
 - endpoints_compatible
 - region:us
-downloads: 335
+downloads: 113
 likes: 2
 modelId: arthurcollet/Qwen3-VL-Embedding-2B-mlx
 author: arthurcollet
@@ -97,7 +97,7 @@ cardData:
   - embedding
   - mlx
 transformersInfo:
-  auto_model: AutoModelForImageTextToText
+  auto_model: AutoModelForMultimodalLM
   pipeline_tag: image-text-to-text
   processor: AutoProcessor
 siblings:
@@ -123,7 +123,7 @@ safetensors:
     BF16: 2127532032
   total: 2127532032
 usedStorage: 4266563850
-downloadsAllTime: 3295
+downloadsAllTime: 4516
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -187,4 +187,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 4255.1
 approxSizeMb: 4255.1
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

@@ -20,8 +20,8 @@ tags:
 - model-index
 - endpoints_compatible
 - region:us
-downloads: 112
-likes: 0
+downloads: 154
+likes: 5
 modelId: cnmoro/static-nomic-384-pten-v2
 author: cnmoro
 sha: 08981248ac665f19e71df149a2f2b5ef9b514bd7
@@ -1283,15 +1283,18 @@ siblings:
 - rfilename: model.safetensors
 - rfilename: modules.json
 - rfilename: tokenizer.json
-spaces: []
+spaces:
+- MTEB-BR/leaderboard
+- cnmoro/domain-labeler-enpt-demo
+- cnmoro/hybrid-rrf-retrieval
 createdAt: '2026-05-29T12:41:52.000Z'
 safetensors:
   parameters:
     I64: 276214
     F32: 12564214
   total: 12840428
-usedStorage: 157400424
-downloadsAllTime: 112
+usedStorage: 158594156
+downloadsAllTime: 726
 inferenceProviderMapping: {}
 configJson:
   normalize: true
@@ -1300,4 +1303,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 52.5
 approxSizeMb: 51.4
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

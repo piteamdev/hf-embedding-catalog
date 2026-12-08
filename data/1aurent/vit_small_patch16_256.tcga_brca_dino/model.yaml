@@ -15,12 +15,12 @@ tags:
 - license:gpl-3.0
 - model-index
 - region:us
-downloads: 10
-likes: 0
+downloads: 286
+likes: 1
 modelId: 1aurent/vit_small_patch16_256.tcga_brca_dino
 author: 1aurent
-sha: 8f908228f864e59e3f45cd013534330b14b0c3ec
-lastModified: '2023-10-31T09:45:19.000Z'
+sha: 5932ef37d641700d111cce21171702243fcda5f1
+lastModified: '2026-11-23T07:52:57.000Z'
 gated: false
 disabled: false
 model-index:
@@ -76,7 +76,7 @@ safetensors:
     F32: 21665664
   total: 21665664
 usedStorage: 86676336
-downloadsAllTime: 3593
+downloadsAllTime: 4115
 inferenceProviderMapping: {}
 configJson:
   architecture: vit_small_patch16_224
@@ -95,17 +95,17 @@ configJson:
     crop_pct: 1
     crop_mode: center
     mean:
-    - 0.485
-    - 0.456
-    - 0.406
+    - 0.5
+    - 0.5
+    - 0.5
     std:
-    - 0.229
-    - 0.224
-    - 0.225
+    - 0.5
+    - 0.5
+    - 0.5
     pool_size: null
     first_conv: patch_embed.proj
     classifier: head
 onnxFiles: {}
 safetensorsSizeMb: 86.7
 approxSizeMb: 86.7
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

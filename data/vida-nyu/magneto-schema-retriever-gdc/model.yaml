@@ -20,14 +20,15 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 287
-likes: 1
+downloads: 4880
+likes: 2
 modelId: vida-nyu/magneto-schema-retriever-gdc
 author: vida-nyu
 sha: c9ba80625a2a75ebf4a0be3b9d217d0c4bbda0d1
 lastModified: '2025-12-17T06:29:50.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -72,9 +73,15 @@ safetensors:
   parameters:
     F32: 109486464
   total: 109486464
+inference: warm
 usedStorage: 437967672
-downloadsAllTime: 947
-inferenceProviderMapping: {}
+downloadsAllTime: 15406
+inferenceProviderMapping:
+  hf-inference:
+    status: live
+    providerId: vida-nyu/magneto-schema-retriever-gdc
+    task: feature-extraction
+    isModelAuthor: false
 configJson:
   architectures:
   - MPNetModel
@@ -99,4 +106,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 438.0
 approxSizeMb: 437.9
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

@@ -17,7 +17,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 44
+downloads: 604
 likes: 15
 modelId: electroglyph/Qwen3-Embedding-0.6B-onnx-uint8
 author: electroglyph
@@ -81,7 +81,7 @@ cardData:
   - sentence-similarity
   - feature-extraction
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModelForCausalLM
   pipeline_tag: text-generation
   processor: AutoTokenizer
 siblings:
@@ -98,7 +98,7 @@ siblings:
 spaces: []
 createdAt: '2025-06-08T23:20:28.000Z'
 usedStorage: 1265862080
-downloadsAllTime: 3432
+downloadsAllTime: 4634
 inferenceProviderMapping: {}
 configJson:
   _attn_implementation_autoset: true
@@ -134,4 +134,4 @@ onnxFiles:
   dynamic_uint8.onnx: 654.9
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-09T22:07:05.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

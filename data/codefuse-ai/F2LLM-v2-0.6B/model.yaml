@@ -5,6 +5,7 @@ pipeline_tag: feature-extraction
 library_name: transformers
 tags:
 - transformers
+- onnx
 - safetensors
 - qwen3
 - feature-extraction
@@ -99,17 +100,17 @@ tags:
 - dataset:codefuse-ai/F2LLM-v2
 - arxiv:2603.19223
 - base_model:codefuse-ai/F2LLM-v2-0.6B-Preview
-- base_model:finetune:codefuse-ai/F2LLM-v2-0.6B-Preview
+- base_model:quantized:codefuse-ai/F2LLM-v2-0.6B-Preview
 - license:apache-2.0
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 8123
-likes: 5
+downloads: 11593
+likes: 23
 modelId: codefuse-ai/F2LLM-v2-0.6B
 author: codefuse-ai
-sha: 2b4159091278275a3b00d2c39095754d59d7d7de
-lastModified: '2026-05-27T07:51:08.000Z'
+sha: 8786315a8711c242ee03ec67c74dd9ad0a61e2cf
+lastModified: '2026-09-03T11:54:32.000Z'
 gated: false
 disabled: false
 model-index: null
@@ -268,32 +269,40 @@ siblings:
 - rfilename: added_tokens.json
 - rfilename: config.json
 - rfilename: config_sentence_transformers.json
+- rfilename: img/mrl.png
+- rfilename: img/performance.png
 - rfilename: merges.txt
 - rfilename: model.safetensors
 - rfilename: modules.json
+- rfilename: onnx/model.onnx
+- rfilename: onnx/model.onnx_data
 - rfilename: special_tokens_map.json
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
 - rfilename: vocab.json
 spaces:
 - mteb/leaderboard
+- MTEB-BR/leaderboard
+- hakari-bench/leaderboard
+- fastgpu/vram-and-gpu-cost-calculator
+- quocbao747/embedding-model-benchmark
 - maxpar1/leaderboard
 - kiedistv/leaderboard
+- qiaosong88/leaderboard
+- ArtemBolgov/leaderboard
 - malyvena/leaderboard
 - HuggingLLM/leaderboard
 - YSCcccc/f2llm-v2-embedding-demo
 - wangsh0111/leaderboard
 - kaotd/leaderboard
-- qiaosong88/leaderboard
-- ArtemBolgov/leaderboard
 createdAt: '2026-03-02T03:41:40.000Z'
 safetensors:
   parameters:
     BF16: 596049920
   total: 596049920
 inference: warm
-usedStorage: 45301062768
-downloadsAllTime: 14707
+usedStorage: 47688002363
+downloadsAllTime: 101616
 inferenceProviderMapping:
   hf-inference:
     status: live
@@ -358,7 +367,8 @@ configJson:
   use_cache: false
   use_sliding_window: false
   vocab_size: 151936
-onnxFiles: {}
+onnxFiles:
+  onnx/model.onnx: 1.3
 safetensorsSizeMb: 1192.1
 approxSizeMb: 1192.1
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

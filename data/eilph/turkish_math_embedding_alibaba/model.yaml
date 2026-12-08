@@ -20,7 +20,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 1
+downloads: 9
 likes: 1
 modelId: eilph/turkish_math_embedding_alibaba
 author: eilph
@@ -28,6 +28,7 @@ sha: d5b3ff387fa392759d848754bd908dd8aff856b1
 lastModified: '2025-10-22T13:01:02.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 widgetData:
 - source_sentence: Yandaki şekilde A₁, A₂, A₃, ..., Aₙ noktaları çokgenin köşeleri; [A₁A₂], [A₂A₃], ..., [AₙA₁] çokgenin kenarlarıdır.
   sentences:
@@ -159,7 +160,7 @@ safetensors:
     F32: 305368320
   total: 305368320
 usedStorage: 1238570860
-downloadsAllTime: 34
+downloadsAllTime: 157
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -207,4 +208,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1221.5
 approxSizeMb: 1221.5
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

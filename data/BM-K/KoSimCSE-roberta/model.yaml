@@ -14,15 +14,15 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 24345
-likes: 28
+downloads: 70763
+likes: 29
 modelId: BM-K/KoSimCSE-roberta
 author: BM-K
 sha: f8ef6974a7d130d24190641f5dc14c246ea85bb4
 lastModified: '2023-03-24T00:48:01.000Z'
 gated: false
 disabled: false
-mask_token: <mask>
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -61,6 +61,7 @@ spaces:
 - dasomaru/gemma
 - Yrdksam/kpop-recommender
 - ForStream/ontology-prototype
+- hoin1218/bge-m3-merchant-region-pair-demo
 createdAt: '2022-04-05T13:59:27.000Z'
 safetensors:
   parameters:
@@ -69,7 +70,7 @@ safetensors:
   total: 110618626
 inference: warm
 usedStorage: 1327616954
-downloadsAllTime: 837385
+downloadsAllTime: 1147164
 inferenceProviderMapping:
   hf-inference:
     status: live
@@ -106,4 +107,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 442.5
 approxSizeMb: 442.5
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

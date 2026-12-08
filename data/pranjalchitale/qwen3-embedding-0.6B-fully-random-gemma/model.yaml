@@ -12,7 +12,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 9
+downloads: 83
 likes: 0
 modelId: pranjalchitale/qwen3-embedding-0.6B-fully-random-gemma
 author: pranjalchitale
@@ -35,7 +35,7 @@ cardData:
   library_name: transformers
   tags: []
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -53,66 +53,8 @@ safetensors:
     BF16: 708903936
   total: 708903936
 usedStorage: 1451226432
-downloadsAllTime: 173
-inferenceProviderMapping: {}
-configJson:
-  architectures:
-  - Qwen3Model
-  attention_bias: false
-  attention_dropout: 0.0
-  bos_token_id: 151643
-  dtype: bfloat16
-  eos_token_id: 151643
-  head_dim: 128
-  hidden_act: silu
-  hidden_size: 1024
-  initializer_range: 0.02
-  intermediate_size: 3072
-  layer_types:
-  - full_attention
-  - full_attention
-  - full_attention
-  - full_attention
-  - full_attention
-  - full_attention
-  - full_attention
-  - full_attention
-  - full_attention
-  - full_attention
-  - full_attention
-  - full_attention
-  - full_attention
-  - full_attention
-  - full_attention
-  - full_attention
-  - full_attention
-  - full_attention
-  - full_attention
-  - full_attention
-  - full_attention
-  - full_attention
-  - full_attention
-  - full_attention
-  - full_attention
-  - full_attention
-  - full_attention
-  - full_attention
-  max_position_embeddings: 32768
-  max_window_layers: 28
-  model_type: qwen3
-  num_attention_heads: 16
-  num_hidden_layers: 28
-  num_key_value_heads: 8
-  rms_norm_eps: 1.0e-06
-  rope_scaling: null
-  rope_theta: 1000000
-  sliding_window: null
-  tie_word_embeddings: false
-  transformers_version: 4.57.6
-  use_cache: false
-  use_sliding_window: false
-  vocab_size: 262145
+configJson: null
 onnxFiles: {}
-safetensorsSizeMb: 1417.8
+safetensorsSizeMb: 0.0
 approxSizeMb: 1417.8
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

@@ -19,8 +19,8 @@ tags:
 - endpoints_compatible
 - 4-bit
 - region:us
-downloads: 2873
-likes: 8
+downloads: 2193
+likes: 10
 modelId: mlx-community/Qwen3-Embedding-8B-4bit-DWQ
 author: mlx-community
 sha: 885642d6b98742ea03b77a1673579c92ca961efd
@@ -92,8 +92,13 @@ siblings:
 - rfilename: vocab.json
 spaces: []
 createdAt: '2025-06-08T10:51:31.000Z'
+safetensors:
+  parameters:
+    U32: 7566987264
+    BF16: 308224
+  total: 7567295488
 usedStorage: 4268572708
-downloadsAllTime: 33358
+downloadsAllTime: 50792
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -131,5 +136,5 @@ configJson:
   vocab_size: 151665
 onnxFiles: {}
 safetensorsSizeMb: 4257.1
-approxSizeMb: 0.0
-fetchedAt: '2026-06-08T13:32:59.000Z'
+approxSizeMb: 30268.6
+fetchedAt: '2026-12-08T14:10:25.000Z'

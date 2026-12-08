@@ -1,0 +1,314 @@
+_id: 6b13fc76eca6c3dfbc4bdcc0
+id: harveyz1/nomic-embd-code-obfuscate-L1
+private: false
+pipeline_tag: sentence-similarity
+library_name: sentence-transformers
+tags:
+- sentence-transformers
+- safetensors
+- sentence-similarity
+- feature-extraction
+- dense
+- generated_from_trainer
+- dataset_size:70000
+- loss:CachedMultipleNegativesRankingLoss
+- loss:MultipleNegativesRankingLoss
+- arxiv:1908.10084
+- arxiv:2101.06983
+- arxiv:1807.03748
+- base_model:nomic-ai/nomic-embed-code
+- base_model:finetune:nomic-ai/nomic-embed-code
+- model-index
+- endpoints_compatible
+- region:us
+downloads: 0
+likes: 0
+modelId: harveyz1/nomic-embd-code-obfuscate-L1
+author: harveyz1
+sha: 3850bebb865c4512f6defeb20ae13f6e5b0095a0
+lastModified: '2026-12-05T12:00:05.000Z'
+gated: auto
+disabled: false
+widgetData:
+- source_sentence: Sets the id of this EventFrame.
+  sentences:
+  - "def V_9M(YKHO, id):\n    YKHO._id = int(id)"
+  - "def ekm0(YKHO, id):\n    YKHO.id = id"
+  - "def W2tI(YKHO, hbFX):\n    YKHO['id'] = hbFX"
+  - "def id(YKHO, id):\n    YKHO._id = id"
+- source_sentence: Name of the dimension.
+  sentences:
+  - "def _RME(Emd4):\n    return 'column_name'"
+  - "def e_2d(YKHO):\n    return YKHO._dimension"
+  - "def mWFP(YKHO) -> str:\n    pass"
+  - "def mWFP(YKHO) -> str:\n    return qe4Y.get(YKHO, 'name')"
+- source_sentence: Returns a copy of this instance.
+  sentences:
+  - "def FzJk(YKHO) -> i8TU:\n    ..."
+  - "def FzJk(YKHO):\n    return YKHO.__deepcopy__({})"
+  - "def jth9(YKHO):\n    return U7YL.deepcopy(YKHO)"
+  - "def jth9(YKHO):\n    return jth9.deepcopy(YKHO)"
+- source_sentence: Gets the id of this CreatePersonal.
+  sentences:
+  - "def id(YKHO) -> int:\n    return YKHO._id"
+  - "def unpH(YKHO):\n    return YKHO.email"
+  - "def id(YKHO):\n    return YKHO.properties.get('id', None)"
+  - "def id(YKHO) -> str:\n    return YKHO._id"
+- source_sentence: This is a class constructor.
+  sentences:
+  - "def FIMM(YKHO, f2Ca, CKog):\n    YKHO.ctrl = CKog\n    YKHO.fsm_name = f2Ca"
+  - "def FIMM(YKHO, *qIxc, **B2fa):\n    raise NotImplementedError"
+  - "def FIMM(YKHO):\n    pass"
+  - "def FIMM(Ro_8):\n    pass"
+model-index:
+- name: SentenceTransformer based on nomic-ai/nomic-embed-code
+  results:
+  - task:
+      type: information-retrieval
+      name: Information Retrieval
+    dataset:
+      name: heldout
+      type: heldout
+    metrics:
+    - type: cosine_accuracy@1
+      value: 0.689
+      name: Cosine Accuracy@1
+      verified: false
+    - type: cosine_accuracy@3
+      value: 0.829
+      name: Cosine Accuracy@3
+      verified: false
+    - type: cosine_accuracy@5
+      value: 0.879
+      name: Cosine Accuracy@5
+      verified: false
+    - type: cosine_accuracy@10
+      value: 0.922
+      name: Cosine Accuracy@10
+      verified: false
+    - type: cosine_precision@1
+      value: 0.689
+      name: Cosine Precision@1
+      verified: false
+    - type: cosine_precision@3
+      value: 0.2763333333333333
+      name: Cosine Precision@3
+      verified: false
+    - type: cosine_precision@5
+      value: 0.1758
+      name: Cosine Precision@5
+      verified: false
+    - type: cosine_precision@10
+      value: 0.09220000000000002
+      name: Cosine Precision@10
+      verified: false
+    - type: cosine_recall@1
+      value: 0.689
+      name: Cosine Recall@1
+      verified: false
+    - type: cosine_recall@3
+      value: 0.829
+      name: Cosine Recall@3
+      verified: false
+    - type: cosine_recall@5
+      value: 0.879
+      name: Cosine Recall@5
+      verified: false
+    - type: cosine_recall@10
+      value: 0.922
+      name: Cosine Recall@10
+      verified: false
+    - type: cosine_ndcg@10
+      value: 0.8057683854855161
+      name: Cosine Ndcg@10
+      verified: false
+    - type: cosine_mrr@10
+      value: 0.768403571428572
+      name: Cosine Mrr@10
+      verified: false
+    - type: cosine_map@100
+      value: 0.7712228903025403
+      name: Cosine Map@100
+      verified: false
+config:
+  tokenizer_config:
+    bos_token: null
+    eos_token: <|im_end|>
+    unk_token: null
+    pad_token: <|endoftext|>
+  chat_template_jinja: "{%- if tools %}\n    {{- '<|im_start|>system\\n' }}\n    {%- if messages[0]['role'] == 'system' %}\n\
+    \        {{- messages[0]['content'] }}\n    {%- else %}\n        {{- 'You are Qwen, created by Alibaba Cloud. You are\
+    \ a helpful assistant.' }}\n    {%- endif %}\n    {{- \"\\n\\n# Tools\\n\\nYou may call one or more functions to assist\
+    \ with the user query.\\n\\nYou are provided with function signatures within <tools></tools> XML tags:\\n<tools>\" }}\n\
+    \    {%- for tool in tools %}\n        {{- \"\\n\" }}\n        {{- tool | tojson }}\n    {%- endfor %}\n    {{- \"\\n</tools>\\\
+    n\\nFor each function call, return a json object with function name and arguments within <tool_call></tool_call> XML tags:\\\
+    n<tool_call>\\n{\\\"name\\\": <function-name>, \\\"arguments\\\": <args-json-object>}\\n</tool_call><|im_end|>\\n\" }}\n\
+    {%- else %}\n    {%- if messages[0]['role'] == 'system' %}\n        {{- '<|im_start|>system\\n' + messages[0]['content']\
+    \ + '<|im_end|>\\n' }}\n    {%- else %}\n        {{- '<|im_start|>system\\nYou are Qwen, created by Alibaba Cloud. You\
+    \ are a helpful assistant.<|im_end|>\\n' }}\n    {%- endif %}\n{%- endif %}\n{%- for message in messages %}\n    {%- if\
+    \ (message.role == \"user\") or (message.role == \"system\" and not loop.first) or (message.role == \"assistant\" and\
+    \ not message.tool_calls) %}\n        {{- '<|im_start|>' + message.role + '\\n' + message.content + '<|im_end|>' + '\\\
+    n' }}\n    {%- elif message.role == \"assistant\" %}\n        {{- '<|im_start|>' + message.role }}\n        {%- if message.content\
+    \ %}\n            {{- '\\n' + message.content }}\n        {%- endif %}\n        {%- for tool_call in message.tool_calls\
+    \ %}\n            {%- if tool_call.function is defined %}\n                {%- set tool_call = tool_call.function %}\n\
+    \            {%- endif %}\n            {{- '\\n<tool_call>\\n{\"name\": \"' }}\n            {{- tool_call.name }}\n  \
+    \          {{- '\", \"arguments\": ' }}\n            {{- tool_call.arguments | tojson }}\n            {{- '}\\n</tool_call>'\
+    \ }}\n        {%- endfor %}\n        {{- '<|im_end|>\\n' }}\n    {%- elif message.role == \"tool\" %}\n        {%- if\
+    \ (loop.index0 == 0) or (messages[loop.index0 - 1].role != \"tool\") %}\n            {{- '<|im_start|>user' }}\n     \
+    \   {%- endif %}\n        {{- '\\n<tool_response>\\n' }}\n        {{- message.content }}\n        {{- '\\n</tool_response>'\
+    \ }}\n        {%- if loop.last or (messages[loop.index0 + 1].role != \"tool\") %}\n            {{- '<|im_end|>\\n' }}\n\
+    \        {%- endif %}\n    {%- endif %}\n{%- endfor %}\n{%- if add_generation_prompt %}\n    {{- '<|im_start|>assistant\\\
+    n' }}\n{%- endif %}\n"
+cardData:
+  tags:
+  - sentence-transformers
+  - sentence-similarity
+  - feature-extraction
+  - dense
+  - generated_from_trainer
+  - dataset_size:70000
+  - loss:CachedMultipleNegativesRankingLoss
+  - loss:MultipleNegativesRankingLoss
+  base_model: nomic-ai/nomic-embed-code
+  widget:
+  - source_sentence: Sets the id of this EventFrame.
+    sentences:
+    - "def V_9M(YKHO, id):\n    YKHO._id = int(id)"
+    - "def ekm0(YKHO, id):\n    YKHO.id = id"
+    - "def W2tI(YKHO, hbFX):\n    YKHO['id'] = hbFX"
+    - "def id(YKHO, id):\n    YKHO._id = id"
+  - source_sentence: Name of the dimension.
+    sentences:
+    - "def _RME(Emd4):\n    return 'column_name'"
+    - "def e_2d(YKHO):\n    return YKHO._dimension"
+    - "def mWFP(YKHO) -> str:\n    pass"
+    - "def mWFP(YKHO) -> str:\n    return qe4Y.get(YKHO, 'name')"
+  - source_sentence: Returns a copy of this instance.
+    sentences:
+    - "def FzJk(YKHO) -> i8TU:\n    ..."
+    - "def FzJk(YKHO):\n    return YKHO.__deepcopy__({})"
+    - "def jth9(YKHO):\n    return U7YL.deepcopy(YKHO)"
+    - "def jth9(YKHO):\n    return jth9.deepcopy(YKHO)"
+  - source_sentence: Gets the id of this CreatePersonal.
+    sentences:
+    - "def id(YKHO) -> int:\n    return YKHO._id"
+    - "def unpH(YKHO):\n    return YKHO.email"
+    - "def id(YKHO):\n    return YKHO.properties.get('id', None)"
+    - "def id(YKHO) -> str:\n    return YKHO._id"
+  - source_sentence: This is a class constructor.
+    sentences:
+    - "def FIMM(YKHO, f2Ca, CKog):\n    YKHO.ctrl = CKog\n    YKHO.fsm_name = f2Ca"
+    - "def FIMM(YKHO, *qIxc, **B2fa):\n    raise NotImplementedError"
+    - "def FIMM(YKHO):\n    pass"
+    - "def FIMM(Ro_8):\n    pass"
+  pipeline_tag: sentence-similarity
+  library_name: sentence-transformers
+  metrics:
+  - cosine_accuracy@1
+  - cosine_accuracy@3
+  - cosine_accuracy@5
+  - cosine_accuracy@10
+  - cosine_precision@1
+  - cosine_precision@3
+  - cosine_precision@5
+  - cosine_precision@10
+  - cosine_recall@1
+  - cosine_recall@3
+  - cosine_recall@5
+  - cosine_recall@10
+  - cosine_ndcg@10
+  - cosine_mrr@10
+  - cosine_map@100
+  model-index:
+  - name: SentenceTransformer based on nomic-ai/nomic-embed-code
+    results:
+    - task:
+        type: information-retrieval
+        name: Information Retrieval
+      dataset:
+        name: heldout
+        type: heldout
+      metrics:
+      - type: cosine_accuracy@1
+        value: 0.689
+        name: Cosine Accuracy@1
+        verified: false
+      - type: cosine_accuracy@3
+        value: 0.829
+        name: Cosine Accuracy@3
+        verified: false
+      - type: cosine_accuracy@5
+        value: 0.879
+        name: Cosine Accuracy@5
+        verified: false
+      - type: cosine_accuracy@10
+        value: 0.922
+        name: Cosine Accuracy@10
+        verified: false
+      - type: cosine_precision@1
+        value: 0.689
+        name: Cosine Precision@1
+        verified: false
+      - type: cosine_precision@3
+        value: 0.2763333333333333
+        name: Cosine Precision@3
+        verified: false
+      - type: cosine_precision@5
+        value: 0.1758
+        name: Cosine Precision@5
+        verified: false
+      - type: cosine_precision@10
+        value: 0.09220000000000002
+        name: Cosine Precision@10
+        verified: false
+      - type: cosine_recall@1
+        value: 0.689
+        name: Cosine Recall@1
+        verified: false
+      - type: cosine_recall@3
+        value: 0.829
+        name: Cosine Recall@3
+        verified: false
+      - type: cosine_recall@5
+        value: 0.879
+        name: Cosine Recall@5
+        verified: false
+      - type: cosine_recall@10
+        value: 0.922
+        name: Cosine Recall@10
+        verified: false
+      - type: cosine_ndcg@10
+        value: 0.8057683854855161
+        name: Cosine Ndcg@10
+        verified: false
+      - type: cosine_mrr@10
+        value: 0.768403571428572
+        name: Cosine Mrr@10
+        verified: false
+      - type: cosine_map@100
+        value: 0.7712228903025403
+        name: Cosine Map@100
+        verified: false
+siblings:
+- rfilename: .gitattributes
+- rfilename: 1_Pooling/config.json
+- rfilename: 2_Normalize/config.json
+- rfilename: README.md
+- rfilename: adapter_config.json
+- rfilename: adapter_model.safetensors
+- rfilename: chat_template.jinja
+- rfilename: config_sentence_transformers.json
+- rfilename: modules.json
+- rfilename: sentence_bert_config.json
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+spaces: []
+createdAt: '2026-12-05T11:58:46.000Z'
+usedStorage: 92212686
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson: null
+onnxFiles: {}
+safetensorsSizeMb: 80.8
+approxSizeMb: 0.0
+fetchedAt: '2026-12-08T14:10:25.000Z'

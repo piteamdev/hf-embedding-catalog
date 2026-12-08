@@ -8,29 +8,27 @@ tags:
 - safetensors
 - fast_esm3
 - feature-extraction
-- biology
 - protein-language-model
-- esm3
-- multimodal-protein-model
+- fastplms
 - custom_code
 - license:mit
 - region:us
-downloads: 935
+downloads: 161
 likes: 0
 modelId: Synthyra/ESM3_small
 author: Synthyra
-sha: 9838d40a9d309066f7054bda54cc6871ece1347b
-lastModified: '2026-06-02T13:57:05.000Z'
+sha: 231e379810ad84fb9534494fe951878e60e9a5f0
+lastModified: '2026-10-09T17:07:54.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
   - FastESM3Model
   auto_map:
-    AutoConfig: modeling_esm3.FastESM3Config
-    AutoModel: modeling_esm3.FastESM3Model
-    AutoModelForMaskedLM: modeling_esm3.FastESM3Model
+    AutoConfig: modeling_fastplms.FastESM3Config
+    AutoModel: modeling_fastplms.FastESM3Model
   model_type: fast_esm3
   tokenizer_config:
     bos_token: <cls>
@@ -43,23 +41,71 @@ cardData:
   library_name: transformers
   license: mit
   tags:
-  - biology
   - protein-language-model
-  - esm3
-  - multimodal-protein-model
+  - fastplms
 transformersInfo:
   auto_model: AutoModel
-  custom_class: modeling_esm3.FastESM3Model
+  custom_class: modeling_fastplms.FastESM3Model
   pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitattributes
 - rfilename: LICENSE
+- rfilename: LICENSES/FastPLMs-Apache-2.0.txt
+- rfilename: LICENSES/biohub-esm/LICENSE.md
+- rfilename: LICENSES/biohub-esm/THIRD_PARTY_NOTICE.md
+- rfilename: LICENSES/biohub-transformers/LICENSE
 - rfilename: README.md
+- rfilename: THIRD_PARTY_NOTICES.md
 - rfilename: config.json
+- rfilename: fastplms/__init__.py
+- rfilename: fastplms/atomic_files.py
+- rfilename: fastplms/attention/__init__.py
+- rfilename: fastplms/attention/_auto.py
+- rfilename: fastplms/attention/_core.py
+- rfilename: fastplms/attention/_kernel_lock.py
+- rfilename: fastplms/attention/interfaces.py
+- rfilename: fastplms/digests.py
+- rfilename: fastplms/embeddings/__init__.py
+- rfilename: fastplms/embeddings/batches.py
+- rfilename: fastplms/embeddings/feature_runs.py
+- rfilename: fastplms/embeddings/identity.py
+- rfilename: fastplms/embeddings/inputs.py
+- rfilename: fastplms/embeddings/output.py
+- rfilename: fastplms/embeddings/pooling.py
+- rfilename: fastplms/embeddings/runner.py
+- rfilename: fastplms/embeddings/storage.py
+- rfilename: fastplms/embeddings/taps.py
+- rfilename: fastplms/embeddings/token_batches.py
+- rfilename: fastplms/embeddings/token_runs.py
+- rfilename: fastplms/embeddings/tokens.py
+- rfilename: fastplms/embeddings/types.py
+- rfilename: fastplms/features/__init__.py
+- rfilename: fastplms/features/async_writer.py
+- rfilename: fastplms/features/conversion.py
+- rfilename: fastplms/features/digests.py
+- rfilename: fastplms/features/json_files.py
+- rfilename: fastplms/features/layouts.py
+- rfilename: fastplms/features/reader.py
+- rfilename: fastplms/features/receipts.py
+- rfilename: fastplms/features/store.py
+- rfilename: fastplms/features/transactions.py
+- rfilename: fastplms/features/writing.py
+- rfilename: fastplms/json_files.py
+- rfilename: fastplms/models.toml
+- rfilename: fastplms/models/__init__.py
+- rfilename: fastplms/models/esm3/__init__.py
+- rfilename: fastplms/models/esm3/modeling_esm3.py
+- rfilename: fastplms/models/ttt.py
+- rfilename: fastplms/registry.py
+- rfilename: fastplms/runtime.py
+- rfilename: fastplms_bundle.py
 - rfilename: model-00001-of-00002.safetensors
 - rfilename: model-00002-of-00002.safetensors
 - rfilename: model.safetensors.index.json
 - rfilename: modeling_esm3.py
+- rfilename: modeling_fastplms.py
+- rfilename: requirements.txt
+- rfilename: runtime-attestation.json
 - rfilename: special_tokens_map.json
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
@@ -70,16 +116,25 @@ safetensors:
     F32: 1401735748
   total: 1401735748
 usedStorage: 5607006568
-downloadsAllTime: 935
+downloadsAllTime: 1885
 inferenceProviderMapping: {}
 configJson:
   architectures:
   - FastESM3Model
   attn_backend: sdpa
   auto_map:
-    AutoConfig: modeling_esm3.FastESM3Config
-    AutoModel: modeling_esm3.FastESM3Model
-    AutoModelForMaskedLM: modeling_esm3.FastESM3Model
+    AutoConfig: modeling_fastplms.FastESM3Config
+    AutoModel: modeling_fastplms.FastESM3Model
+  fastplms_checkpoint_hash: 53c7d39ae7fa322e5cb8fd60e6a718f9f18da5de87689a9eee7c6b9a509d0cf2
+  fastplms_checkpoint_repo_id: Synthyra/ESM3_small
+  fastplms_checkpoint_revision: 7ddb5a740f9e5f93933eb6410c0ee8684bc63ec1
+  fastplms_model_id: esm3_small
+  fastplms_release_tool_revision: e6dd397a9ad368c998d714f6bd64d40b533d1ed1
+  fastplms_release_tool_sha256: 6d335c05aa49a232086a816deb25d248d1490529e5783acc3355b9bc6f03e0c2
+  fastplms_runtime_bundle_sha256: b02f11de9f863ef10745381a7dc9ba25a161eed3e41ab4d1712ce772d265ae1a
+  fastplms_runtime_revision: e6dd397a9ad368c998d714f6bd64d40b533d1ed1
+  fastplms_source_tree_sha256: 5795b7580de3386dfc62c9caac57363beb4a8de9a6428fbbd6c62ac6c2e65f35
+  fastplms_weights_revision: 7ddb5a740f9e5f93933eb6410c0ee8684bc63ec1
   hidden_size: 1536
   initializer_range: 0.02
   model_name: esm3_sm_open_v1
@@ -93,4 +148,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 5607.0
 approxSizeMb: 5606.9
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

@@ -20,12 +20,12 @@ tags:
 - arxiv:2511.17209
 - license:cc-by-nc-sa-4.0
 - region:us
-downloads: 273
+downloads: 390
 likes: 1
 modelId: cclaess/SPECTRE-Large
 author: cclaess
-sha: c94af45239d9f311cdabda89e2431183bd1322cb
-lastModified: '2026-05-20T12:12:21.000Z'
+sha: e9ad7d194d6e8598345111234c5d0056d90ddc40
+lastModified: '2026-07-17T11:36:36.000Z'
 gated: false
 disabled: false
 model-index: null
@@ -75,9 +75,11 @@ siblings:
 - rfilename: spectre/models/layers/rotary_pos_embed.py
 - rfilename: spectre/models/vision_transformer.py
 - rfilename: spectre/models/vision_transformer_features.py
+- rfilename: spectre/presets.py
 - rfilename: spectre/utils/__init__.py
 - rfilename: spectre/utils/_utils.py
 - rfilename: spectre/utils/modeling.py
+- rfilename: spectre/windowing.py
 spaces: []
 createdAt: '2026-05-20T10:46:52.000Z'
 safetensors:
@@ -85,7 +87,7 @@ safetensors:
     F32: 396917310
   total: 396917310
 usedStorage: 3178773470
-downloadsAllTime: 273
+downloadsAllTime: 3054
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -101,6 +103,10 @@ configJson:
     rope_kwargs:
       base: 1000.0
   backbone_name: vit_large_patch16_128
+  crop_size:
+  - 128
+  - 128
+  - 64
   dtype: float32
   feature_combiner_kwargs:
     global_pool: ''
@@ -110,9 +116,16 @@ configJson:
     rope_kwargs:
       base: 100.0
   feature_combiner_name: feat_vit_large
+  hu_range:
+  - -1000.0
+  - 1000.0
+  include_feature_combiner: true
   model_type: spectre
+  orientation: RAS
+  preset: spectre-large
   transformers_version: 5.3.0
+  voxel_spacing: null
 onnxFiles: {}
 safetensorsSizeMb: 1587.7
 approxSizeMb: 1587.7
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

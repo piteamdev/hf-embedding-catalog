@@ -15,7 +15,7 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 3774
+downloads: 1533
 likes: 4
 modelId: slprl/mhubert-base-25hz
 author: slprl
@@ -41,11 +41,21 @@ siblings:
 - rfilename: config.json
 - rfilename: model.safetensors
 - rfilename: preprocessor_config.json
-spaces: []
+spaces:
+- danielrosehill/Hebrew-AI-Models
 createdAt: '2024-10-24T15:27:07.000Z'
+safetensors:
+  parameters:
+    F32: 94898944
+  total: 94898944
 usedStorage: 759240144
-downloadsAllTime: 77077
-inferenceProviderMapping: {}
+downloadsAllTime: 89338
+inferenceProviderMapping:
+  hf-inference:
+    status: error
+    providerId: slprl/mhubert-base-25hz
+    task: feature-extraction
+    isModelAuthor: false
 configJson:
   _name_or_path: /cs/labs/adiyoss/gallilmaimon/ckpts/hf_hubert/mhubert_base_25hz/
   activation_dropout: 0.1
@@ -122,6 +132,6 @@ configJson:
   use_weighted_layer_sum: false
   vocab_size: 32
 onnxFiles: {}
-safetensorsSizeMb: 379.6
-approxSizeMb: 0.0
-fetchedAt: '2026-06-08T13:32:59.000Z'
+safetensorsSizeMb: 0.0
+approxSizeMb: 379.6
+fetchedAt: '2026-12-08T14:10:25.000Z'

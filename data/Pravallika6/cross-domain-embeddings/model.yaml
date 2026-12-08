@@ -21,7 +21,7 @@ tags:
 - endpoints_compatible
 - region:us
 downloads: 4
-likes: 1
+likes: 0
 modelId: Pravallika6/cross-domain-embeddings
 author: Pravallika6
 sha: e517c846cd0083ca0ccacbaf6e2be1e375777c79
@@ -4789,11 +4789,11 @@ config:
   - BertModel
   model_type: bert
   tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
     cls_token: '[CLS]'
     mask_token: '[MASK]'
-    pad_token: '[PAD]'
-    sep_token: '[SEP]'
-    unk_token: '[UNK]'
 cardData:
   tags:
   - sentence-transformers
@@ -9594,7 +9594,7 @@ safetensors:
     F32: 22713216
   total: 22713216
 usedStorage: 90864176
-downloadsAllTime: 52
+downloadsAllTime: 213
 inferenceProviderMapping: {}
 configJson:
   add_cross_attention: false
@@ -9627,4 +9627,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 90.9
 approxSizeMb: 90.9
-fetchedAt: '2026-06-09T06:55:53.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

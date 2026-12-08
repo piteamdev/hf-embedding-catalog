@@ -12,7 +12,7 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 15
+downloads: 93
 likes: 6
 modelId: DeepChem/SmilesTokenizer_PubChem_1M
 author: DeepChem
@@ -20,7 +20,7 @@ sha: 4922f620c0488ad0362ba89430f8c96041072c29
 lastModified: '2021-05-31T20:54:05.000Z'
 gated: false
 disabled: false
-mask_token: <mask>
+mask_token: '[MASK]'
 config:
   architectures:
   - RobertaModel
@@ -76,7 +76,7 @@ config:
       normalized: true
       __type: AddedToken
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -93,7 +93,7 @@ siblings:
 spaces: []
 createdAt: '2022-03-02T23:29:04.000Z'
 usedStorage: 667667935
-downloadsAllTime: 6873
+downloadsAllTime: 7162
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: seyonec/SMILES_tokenized_PubChem_shard00_160k
@@ -122,4 +122,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

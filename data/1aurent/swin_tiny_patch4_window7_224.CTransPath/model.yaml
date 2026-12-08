@@ -14,12 +14,12 @@ tags:
 - license:gpl-3.0
 - model-index
 - region:us
-downloads: 1132
+downloads: 3995
 likes: 3
 modelId: 1aurent/swin_tiny_patch4_window7_224.CTransPath
 author: 1aurent
-sha: 59c740e4ed91dda4ebe094b64e4cd2e015c31810
-lastModified: '2023-10-31T19:08:27.000Z'
+sha: 61bba4fa42592fb75c322bf0cef3506d898b25e4
+lastModified: '2026-11-23T07:52:50.000Z'
 gated: false
 disabled: false
 model-index:
@@ -364,7 +364,7 @@ safetensors:
     F32: 27741002
   total: 27769814
 usedStorage: 221313544
-downloadsAllTime: 119977
+downloadsAllTime: 133608
 inferenceProviderMapping: {}
 configJson:
   architecture: swin_tiny_patch4_window7_224
@@ -379,8 +379,8 @@ configJson:
     - 224
     - 224
     fixed_input_size: true
-    interpolation: bicubic
-    crop_pct: 0.9
+    interpolation: bilinear
+    crop_pct: 1.0
     crop_mode: center
     mean:
     - 0.485
@@ -400,4 +400,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 111.2
 approxSizeMb: 111.1
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

@@ -14,8 +14,8 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 99919
-likes: 68
+downloads: 274394
+likes: 70
 modelId: microsoft/unixcoder-base
 author: microsoft
 sha: 5604afdc964f6c53782a6813140ade5216b99006
@@ -29,55 +29,55 @@ config:
   - RobertaModel
   model_type: roberta
   tokenizer_config:
-    unk_token:
-      content: <unk>
-      single_word: false
-      lstrip: false
-      rstrip: false
-      normalized: true
-      __type: AddedToken
     bos_token:
-      content: <s>
-      single_word: false
-      lstrip: false
-      rstrip: false
-      normalized: true
       __type: AddedToken
+      content: <s>
+      lstrip: false
+      normalized: true
+      rstrip: false
+      single_word: false
     eos_token:
-      content: </s>
-      single_word: false
-      lstrip: false
-      rstrip: false
-      normalized: true
       __type: AddedToken
+      content: </s>
+      lstrip: false
+      normalized: true
+      rstrip: false
+      single_word: false
+    unk_token:
+      __type: AddedToken
+      content: <unk>
+      lstrip: false
+      normalized: true
+      rstrip: false
+      single_word: false
     sep_token:
+      __type: AddedToken
       content: </s>
-      single_word: false
       lstrip: false
-      rstrip: false
       normalized: true
-      __type: AddedToken
-    cls_token:
-      content: <s>
+      rstrip: false
       single_word: false
-      lstrip: false
-      rstrip: false
-      normalized: true
-      __type: AddedToken
     pad_token:
+      __type: AddedToken
       content: <pad>
-      single_word: false
       lstrip: false
-      rstrip: false
       normalized: true
-      __type: AddedToken
-    mask_token:
-      content: <mask>
+      rstrip: false
       single_word: false
-      lstrip: true
-      rstrip: false
-      normalized: true
+    cls_token:
       __type: AddedToken
+      content: <s>
+      lstrip: false
+      normalized: true
+      rstrip: false
+      single_word: false
+    mask_token:
+      __type: AddedToken
+      content: <mask>
+      lstrip: true
+      normalized: true
+      rstrip: false
+      single_word: false
 cardData:
   language:
   - en
@@ -96,17 +96,18 @@ siblings:
 - rfilename: tokenizer_config.json
 - rfilename: vocab.json
 spaces:
-- eduagarcia/multilingual-tokenizer-leaderboard
 - himansha2001/algox-backend
+- xcvbbb/ai-code-detector
 - Anushka0007/EvalAI
 - Speedofmastery/orynxml-agents
 - sailesh27/vibeatlas-code-search
 - ss123qwd/unifide-ai-detector
 - joshnavip/ai-code-detection
+- CamQuest/codesearch
 createdAt: '2022-03-23T05:47:38.000Z'
 inference: warm
 usedStorage: 1511308709
-downloadsAllTime: 4942038
+downloadsAllTime: 6268526
 inferenceProviderMapping:
   hf-inference:
     status: live
@@ -142,4 +143,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

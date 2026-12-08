@@ -6,6 +6,7 @@ library_name: sentence-transformers
 tags:
 - sentence-transformers
 - safetensors
+- mpnet
 - sentence-similarity
 - feature-extraction
 - dense
@@ -17,9 +18,10 @@ tags:
 - base_model:microsoft/mpnet-base
 - base_model:finetune:microsoft/mpnet-base
 - model-index
+- text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 0
+downloads: 5
 likes: 0
 modelId: sahithkumar7/final-mpnet-base-fullfinetuned-epoch3
 author: sahithkumar7
@@ -27,6 +29,7 @@ sha: afc0495293eac4f3e44a9d86fd7811aca1d99dd6
 lastModified: '2025-08-04T19:28:39.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 widgetData:
 - source_sentence: What is the department of medicine located at?
   sentences:
@@ -334,7 +337,18 @@ model-index:
       value: 0.9800000190734863
       name: Cosine Accuracy
       verified: false
-config: {}
+config:
+  architectures:
+  - MPNetModel
+  model_type: mpnet
+  tokenizer_config:
+    bos_token: <s>
+    cls_token: <s>
+    eos_token: </s>
+    mask_token: <mask>
+    pad_token: <pad>
+    sep_token: </s>
+    unk_token: '[UNK]'
 cardData:
   tags:
   - sentence-transformers
@@ -678,7 +692,7 @@ safetensors:
     F32: 109486464
   total: 109486464
 usedStorage: 437967672
-downloadsAllTime: 52
+downloadsAllTime: 333
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -704,4 +718,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 438.0
 approxSizeMb: 437.9
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

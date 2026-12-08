@@ -6,6 +6,7 @@ library_name: sentence-transformers
 tags:
 - sentence-transformers
 - safetensors
+- xlm-roberta
 - sentence-similarity
 - feature-extraction
 - dense
@@ -17,9 +18,10 @@ tags:
 - base_model:intfloat/multilingual-e5-large
 - base_model:finetune:intfloat/multilingual-e5-large
 - model-index
+- text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 3
+downloads: 2
 likes: 0
 modelId: cuadron11/mle5_large_berria
 author: cuadron11
@@ -27,6 +29,7 @@ sha: a0b40d4694f68f576cf1207d62fd8848b1424229
 lastModified: '2026-02-18T00:51:35.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 widgetData:
 - source_sentence: Zer egiten zuen Angelitak larunbatetan?
   sentences:
@@ -409,7 +412,18 @@ model-index:
       value: 0.8685561418533325
       name: Cosine Accuracy
       verified: false
-config: {}
+config:
+  architectures:
+  - XLMRobertaModel
+  model_type: xlm-roberta
+  tokenizer_config:
+    bos_token: <s>
+    cls_token: <s>
+    eos_token: </s>
+    mask_token: <mask>
+    pad_token: <pad>
+    sep_token: </s>
+    unk_token: <unk>
 cardData:
   tags:
   - sentence-transformers
@@ -826,7 +840,7 @@ safetensors:
     F32: 559890432
   total: 559890432
 usedStorage: 2261759214
-downloadsAllTime: 13
+downloadsAllTime: 107
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -856,4 +870,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 2239.6
 approxSizeMb: 2239.6
-fetchedAt: '2026-06-09T06:55:53.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

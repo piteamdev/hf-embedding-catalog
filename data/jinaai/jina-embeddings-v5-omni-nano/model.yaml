@@ -25,14 +25,15 @@ tags:
 - arxiv:2605.08384
 - license:cc-by-nc-4.0
 - region:eu
-downloads: 84674
-likes: 29
+downloads: 2054
+likes: 50
 modelId: jinaai/jina-embeddings-v5-omni-nano
 author: jinaai
-sha: a7c0964e4796a7f96e8165383a85d324901f1a94
-lastModified: '2026-06-03T15:26:08.000Z'
+sha: 14b55e6b7004a8b6d53a6a8d2ff3cf69a502bd50
+lastModified: '2026-10-11T21:24:23.000Z'
 gated: false
 disabled: false
+mask_token: <|mask|>
 model-index: null
 config:
   architectures:
@@ -168,21 +169,14 @@ siblings:
 - rfilename: vllm_jina_v5_omni.py
 - rfilename: vllm_llava_eurobert_audio.py
 spaces:
-- mteb/leaderboard
 - shreyask/jina-omni-webgpu
-- malyvena/leaderboard
-- HuggingLLM/leaderboard
-- wangsh0111/leaderboard
-- kaotd/leaderboard
-- qiaosong88/leaderboard
-- ArtemBolgov/leaderboard
 createdAt: '2026-04-01T22:06:51.000Z'
 safetensors:
   parameters:
     BF16: 985984512
   total: 985984512
 usedStorage: 2044872882
-downloadsAllTime: 99098
+downloadsAllTime: 252265
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -278,4 +272,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 2026.4
 approxSizeMb: 1972.0
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

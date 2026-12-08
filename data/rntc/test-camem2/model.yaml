@@ -13,7 +13,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 5
+downloads: 83
 likes: 0
 modelId: rntc/test-camem2
 author: rntc
@@ -21,7 +21,7 @@ sha: 1bf14d9d22c635c8b437f587ccd758084790cd6a
 lastModified: '2024-06-21T11:53:43.000Z'
 gated: false
 disabled: false
-mask_token: <mask>
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -39,7 +39,7 @@ cardData:
   library_name: transformers
   tags: []
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -59,37 +59,10 @@ safetensors:
     F32: 111600384
   total: 111600384
 usedStorage: 893053643
-downloadsAllTime: 232
+downloadsAllTime: 340
 inferenceProviderMapping: {}
-configJson:
-  _name_or_path: /data/almanach/user/wantoun/scratch/camembertv2/runs/models/camembertv2-base-fp32-take5/post/ckpt-88500/pt
-  architectures:
-  - RobertaModel
-  attention_probs_dropout_prob: 0.1
-  bos_token_id: 1
-  classifier_dropout: null
-  embedding_size: 768
-  eos_token_id: 2
-  hidden_act: gelu
-  hidden_dropout_prob: 0.1
-  hidden_size: 768
-  initializer_range: 0.02
-  intermediate_size: 3072
-  layer_norm_eps: 1.0e-07
-  max_position_embeddings: 1025
-  model_name: camembertv2-base-fp32-take5
-  model_type: roberta
-  num_attention_heads: 12
-  num_hidden_layers: 12
-  pad_token_id: 0
-  position_biased_input: true
-  position_embedding_type: absolute
-  torch_dtype: float32
-  transformers_version: 4.41.2
-  type_vocab_size: 1
-  use_cache: true
-  vocab_size: 32768
+configJson: null
 onnxFiles: {}
-safetensorsSizeMb: 446.4
+safetensorsSizeMb: 0.0
 approxSizeMb: 446.4
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

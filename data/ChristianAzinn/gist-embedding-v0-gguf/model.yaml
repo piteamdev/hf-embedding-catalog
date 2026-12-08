@@ -16,7 +16,7 @@ tags:
 - base_model:quantized:avsolatorio/GIST-Embedding-v0
 - license:mit
 - region:us
-downloads: 205
+downloads: 206
 likes: 0
 modelId: ChristianAzinn/gist-embedding-v0-gguf
 author: ChristianAzinn
@@ -48,6 +48,7 @@ gguf:
   causal: false
   bos_token: '[CLS]'
   eos_token: '[SEP]'
+  pooling_type: 2
   totalFileSize: 218789984
 siblings:
 - rfilename: .gitattributes
@@ -69,10 +70,8 @@ siblings:
 spaces: []
 createdAt: '2024-04-07T20:14:18.000Z'
 usedStorage: 1570657632
-downloadsAllTime: 7941
-inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

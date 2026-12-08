@@ -8,16 +8,22 @@ tags:
 - safetensors
 - residue-classification
 - feature-extraction
+- protein
+- bioinformatics
+- embeddings
+- sequence-modeling
 - custom_code
+- doi:10.57967/hf/10993
 - region:us
-downloads: 88
-likes: 0
+downloads: 139
+likes: 3
 modelId: area-science-park/ESM3-PPISites
 author: area-science-park
-sha: 2eba25cc0c7b8d3589af9db0c322a9f075e15f75
-lastModified: '2026-05-29T19:04:53.000Z'
+sha: 7c9f7bd5f539746222294ade940551652c1de7e4
+lastModified: '2026-06-20T17:10:52.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -34,8 +40,13 @@ config:
     pad_token: <pad>
     unk_token: <unk>
 cardData:
+  tags:
+  - protein
+  - bioinformatics
+  - embeddings
+  - sequence-modeling
   library_name: transformers
-  tags: []
+  pipeline_tag: feature-extraction
 transformersInfo:
   auto_model: AutoModel
   custom_class: modeling_residue_classification.ModelForResidueClassification
@@ -59,7 +70,7 @@ safetensors:
     F32: 1401740357
   total: 1401740357
 usedStorage: 11214051912
-downloadsAllTime: 140
+downloadsAllTime: 812
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -76,4 +87,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 5607.0
 approxSizeMb: 5607.0
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

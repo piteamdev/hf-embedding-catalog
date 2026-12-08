@@ -18,7 +18,7 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 129712
+downloads: 5294
 likes: 6
 modelId: funnel-transformer/small
 author: funnel-transformer
@@ -26,6 +26,7 @@ sha: 81e9124473a26bd4ff7244e1c1c544ef8e22ed08
 lastModified: '2024-02-29T09:00:06.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -61,12 +62,11 @@ siblings:
 - rfilename: tokenizer_config.json
 - rfilename: vocab.txt
 spaces:
-- eduagarcia/multilingual-tokenizer-leaderboard
 - docs-demos/funnel-transformer-small
 createdAt: '2022-03-02T23:29:05.000Z'
 inference: warm
 usedStorage: 2096672342
-downloadsAllTime: 2521091
+downloadsAllTime: 2890182
 inferenceProviderMapping:
   hf-inference:
     status: live
@@ -109,4 +109,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

@@ -11,7 +11,7 @@ tags:
 - base_model:sentence-transformers/xlm-r-100langs-bert-base-nli-stsb-mean-tokens
 - base_model:quantized:sentence-transformers/xlm-r-100langs-bert-base-nli-stsb-mean-tokens
 - region:us
-downloads: 40
+downloads: 99
 likes: 0
 modelId: Xenova/xlm-r-100langs-bert-base-nli-stsb-mean-tokens
 author: Xenova
@@ -43,7 +43,7 @@ cardData:
   base_model: sentence-transformers/xlm-r-100langs-bert-base-nli-stsb-mean-tokens
   library_name: transformers.js
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -65,7 +65,7 @@ siblings:
 spaces: []
 createdAt: '2023-05-23T14:32:31.000Z'
 usedStorage: 4875382596
-downloadsAllTime: 669
+downloadsAllTime: 1674
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: sentence-transformers/xlm-r-100langs-bert-base-nli-stsb-mean-tokens
@@ -104,4 +104,4 @@ onnxFiles:
   onnx/model_uint8.onnx: 278.2
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-09T22:07:05.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

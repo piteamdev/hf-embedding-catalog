@@ -14,7 +14,7 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 2121
+downloads: 2686
 likes: 6
 modelId: nvidia/groupvit-gcc-yfcc
 author: nvidia
@@ -42,7 +42,6 @@ config:
       normalized: true
       rstrip: false
       single_word: false
-    pad_token: <|endoftext|>
     unk_token:
       __type: AddedToken
       content: <|endoftext|>
@@ -50,6 +49,7 @@ config:
       normalized: true
       rstrip: false
       single_word: false
+    pad_token: <|endoftext|>
 cardData:
   tags:
   - vision
@@ -72,7 +72,7 @@ siblings:
 spaces: []
 createdAt: '2022-06-21T08:48:32.000Z'
 usedStorage: 669750197
-downloadsAllTime: 94125
+downloadsAllTime: 145554
 inferenceProviderMapping:
   hf-inference:
     status: error
@@ -254,4 +254,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

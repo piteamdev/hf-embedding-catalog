@@ -14,7 +14,7 @@ tags:
 - base_model:quantized:sentence-transformers/msmarco-MiniLM-L6-cos-v5
 - endpoints_compatible
 - region:us
-downloads: 41
+downloads: 148
 likes: 0
 modelId: mradermacher/msmarco-MiniLM-L6-cos-v5-GGUF
 author: mradermacher
@@ -44,6 +44,7 @@ gguf:
   architecture: bert
   context_length: 512
   causal: false
+  pooling_type: 1
   totalFileSize: 46221120
 siblings:
 - rfilename: .gitattributes
@@ -63,10 +64,10 @@ siblings:
 spaces: []
 createdAt: '2025-04-03T17:11:15.000Z'
 usedStorage: 281639552
-downloadsAllTime: 1553
+downloadsAllTime: 2211
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-09T22:07:05.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

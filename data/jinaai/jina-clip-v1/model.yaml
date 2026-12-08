@@ -21,14 +21,15 @@ tags:
 - arxiv:2405.20204
 - license:apache-2.0
 - region:eu
-downloads: 58447
-likes: 256
+downloads: 252035
+likes: 259
 modelId: jinaai/jina-clip-v1
 author: jinaai
 sha: ceb3e44ca4d6eceaa4f3fb58b1c1a5748b3f29b6
 lastModified: '2026-04-08T14:04:01.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -90,41 +91,20 @@ siblings:
 - rfilename: tokenizer_config.json
 - rfilename: vocab.txt
 spaces:
-- mteb/leaderboard
-- mteb/leaderboard_legacy
 - Xenova/webgpu-jina-clip
 - Marqo/Ecommerce-Embedding-Benchmarks
-- eduagarcia/multilingual-tokenizer-leaderboard
-- SmileXing/leaderboard
 - Nymbo/webgpu-jina-clip
-- maxpar1/leaderboard
-- sq66/leaderboard_legacy
 - wilwork/jina-clip-v1-test
 - wilwork/KC
-- q275343119/leaderboard
-- Chengyanci/11
-- yanciyuyu/1
-- n8n-1/8
-- reader-1/1
-- lake-synctv/leaderboard
-- shiwan7788/leaderboard-uni
 - naamaslomi/art_completion_demo
 - YogPandya/personal-rag-backend
-- hhyz/Leaderboard
-- kiedistv/leaderboard
-- malyvena/leaderboard
-- HuggingLLM/leaderboard
-- wangsh0111/leaderboard
-- kaotd/leaderboard
-- qiaosong88/leaderboard
-- ArtemBolgov/leaderboard
 createdAt: '2024-05-21T13:52:49.000Z'
 safetensors:
   parameters:
     F32: 222672128
   total: 222672128
 usedStorage: 4825101677
-downloadsAllTime: 4695183
+downloadsAllTime: 5509393
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: jinaai/jina-clip-v1
@@ -208,4 +188,4 @@ onnxFiles:
   onnx/vision_model_uint8.onnx: 87.9
 safetensorsSizeMb: 890.7
 approxSizeMb: 890.7
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

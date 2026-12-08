@@ -22,7 +22,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 11
+downloads: 127
 likes: 3
 modelId: Alibaba-NLP/LaSER-Qwen3-4B
 author: Alibaba-NLP
@@ -93,7 +93,7 @@ cardData:
   datasets:
   - jinjiajie/LaSER-Training
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModelForCausalLM
   pipeline_tag: text-generation
   processor: AutoTokenizer
 siblings:
@@ -117,7 +117,7 @@ safetensors:
     F16: 4022468096
   total: 4022468096
 usedStorage: 8056404246
-downloadsAllTime: 136
+downloadsAllTime: 644
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -150,4 +150,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 8045.0
 approxSizeMb: 8044.9
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

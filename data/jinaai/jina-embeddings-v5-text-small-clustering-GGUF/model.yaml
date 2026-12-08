@@ -17,8 +17,7 @@ tags:
 - base_model:quantized:jinaai/jina-embeddings-v5-text-small
 - license:cc-by-nc-4.0
 - region:eu
-- conversational
-downloads: 1374
+downloads: 1925
 likes: 0
 modelId: jinaai/jina-embeddings-v5-text-small-clustering-GGUF
 author: jinaai
@@ -85,6 +84,7 @@ gguf:
     \ is false %}\n        {{- '<think>\\n\\n</think>\\n\\n' }}\n    {%- endif %}\n{%- endif %}"
   bos_token: <|endoftext|>
   eos_token: <|im_end|>
+  pooling_type: 3
   totalFileSize: 1198182464
 siblings:
 - rfilename: .gitattributes
@@ -106,10 +106,10 @@ siblings:
 spaces: []
 createdAt: '2026-02-18T14:59:00.000Z'
 usedStorage: 13046821870
-downloadsAllTime: 7330
+downloadsAllTime: 12069
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

@@ -14,9 +14,8 @@ tags:
 - license:mit
 - endpoints_compatible
 - region:us
-- conversational
-downloads: 720
-likes: 4
+downloads: 1891
+likes: 7
 modelId: SuperPauly/harrier-oss-v1-0.6b-gguf
 author: SuperPauly
 sha: 5283b8a315ebee0cdc65c04fd7646b3fce8e7c80
@@ -76,6 +75,7 @@ gguf:
     {%- if add_generation_prompt %}\n    {{- '<|im_start|>assistant\\n' }}\n    {%- if enable_thinking is defined and enable_thinking\
     \ is false %}\n        {{- '<think>\\n\\n</think>\\n\\n' }}\n    {%- endif %}\n{%- endif %}"
   eos_token: <|endoftext|>
+  pooling_type: 3
   totalFileSize: 1198183232
 siblings:
 - rfilename: .gitattributes
@@ -88,11 +88,11 @@ siblings:
 - rfilename: harrier-oss-v1-0.6B-TQ2_0.gguf
 spaces: []
 createdAt: '2026-04-01T00:23:31.000Z'
-usedStorage: 3152872320
-downloadsAllTime: 5627
+usedStorage: 3792320192
+downloadsAllTime: 11614
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

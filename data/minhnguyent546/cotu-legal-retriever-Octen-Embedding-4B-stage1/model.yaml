@@ -19,13 +19,13 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 8
+downloads: 0
 likes: 0
 modelId: minhnguyent546/cotu-legal-retriever-Octen-Embedding-4B-stage1
 author: minhnguyent546
-sha: f765f70ca98d643f70c94dfcd678a346c33159cc
-lastModified: '2026-05-03T11:04:37.000Z'
-gated: false
+sha: cedbbfc3b29436ceed0dd5f3dbac7763c44f0555
+lastModified: '2026-08-28T03:44:02.000Z'
+gated: manual
 disabled: false
 widgetData:
 - source_sentence: Nếu một người vi phạm các quy định về vệ sinh nơi công cộng, họ sẽ bị xử lý như thế nào?
@@ -331,76 +331,10 @@ safetensors:
     BF16: 4021774336
   total: 4021774336
 usedStorage: 0
-downloadsAllTime: 46
+downloadsAllTime: 208
 inferenceProviderMapping: {}
-configJson:
-  architectures:
-  - Qwen3Model
-  attention_bias: false
-  attention_dropout: 0.0
-  bos_token_id: 151643
-  dtype: bfloat16
-  eos_token_id: 151645
-  head_dim: 128
-  hidden_act: silu
-  hidden_size: 2560
-  initializer_range: 0.02
-  intermediate_size: 9728
-  layer_types:
-  - full_attention
-  - full_attention
-  - full_attention
-  - full_attention
-  - full_attention
-  - full_attention
-  - full_attention
-  - full_attention
-  - full_attention
-  - full_attention
-  - full_attention
-  - full_attention
-  - full_attention
-  - full_attention
-  - full_attention
-  - full_attention
-  - full_attention
-  - full_attention
-  - full_attention
-  - full_attention
-  - full_attention
-  - full_attention
-  - full_attention
-  - full_attention
-  - full_attention
-  - full_attention
-  - full_attention
-  - full_attention
-  - full_attention
-  - full_attention
-  - full_attention
-  - full_attention
-  - full_attention
-  - full_attention
-  - full_attention
-  - full_attention
-  max_position_embeddings: 40960
-  max_window_layers: 36
-  model_type: qwen3
-  num_attention_heads: 32
-  num_hidden_layers: 36
-  num_key_value_heads: 8
-  pad_token_id: null
-  rms_norm_eps: 1.0e-06
-  rope_parameters:
-    rope_theta: 1000000
-    rope_type: default
-  sliding_window: null
-  tie_word_embeddings: true
-  transformers_version: 5.5.4
-  use_cache: true
-  use_sliding_window: false
-  vocab_size: 151665
+configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 8043.6
 approxSizeMb: 8043.5
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

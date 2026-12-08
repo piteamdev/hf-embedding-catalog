@@ -11,7 +11,7 @@ tags:
 - base_model:squeezebert/squeezebert-uncased
 - base_model:quantized:squeezebert/squeezebert-uncased
 - region:us
-downloads: 46
+downloads: 92
 likes: 0
 modelId: Xenova/squeezebert-uncased
 author: Xenova
@@ -19,6 +19,7 @@ sha: 9e43e89f03ccbe9e79112cd6ad793a9b2398a806
 lastModified: '2025-07-22T00:08:24.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   model_type: squeezebert
@@ -52,7 +53,7 @@ siblings:
 spaces: []
 createdAt: '2023-05-03T20:10:05.000Z'
 usedStorage: 962895480
-downloadsAllTime: 674
+downloadsAllTime: 1625
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: squeezebert/squeezebert-uncased
@@ -88,4 +89,4 @@ onnxFiles:
   onnx/model_uint8.onnx: 51.2
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-09T22:07:05.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

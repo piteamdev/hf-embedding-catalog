@@ -21,15 +21,15 @@ tags:
 - model-index
 - text-embeddings-inference
 - region:eu
-downloads: 21786
-likes: 35
+downloads: 9673
+likes: 36
 modelId: jinaai/jina-embeddings-v2-base-es
 author: jinaai
 sha: 8e2d780d8fd38f81ca9123ee28e4c5a968aaf21e
 lastModified: '2025-01-06T16:27:28.000Z'
 gated: false
 disabled: false
-mask_token: '[MASK]'
+mask_token: <mask>
 model-index:
 - name: jina-embeddings-v2-base-es
   results:
@@ -8785,41 +8785,28 @@ siblings:
 - rfilename: tokenizer_config.json
 - rfilename: vocab.json
 spaces:
-- mteb/leaderboard_legacy
-- eduagarcia/multilingual-tokenizer-leaderboard
-- SmileXing/leaderboard
 - Steven10429/apply_lora_and_quantize
-- DanofficeIT/privatellm
+- kazutab/mindmap-studio
 - Arrcttacsrks/Chat_X
+- DanofficeIT/privatellm
 - Mat17892/iris
 - elimoralsmendox/Chatbot_cabi_jina_embeddings
-- elimoralsmendox/Chatbot_turismo_Jina_embeddings
-- JairoDanielMT/vector_store_api
 - YZ-TAN/flask-llama
+- elimoralsmendox/Chatbot_turismo_Jina_embeddings
 - zaldivards/contextqasv-tool
 - KBaba7/llama.cpp
-- sq66/leaderboard_legacy
 - thejarll/Taller_1
-- thejarll/Taller_1_2
 - thejarll/TALLER_1_3
-- q275343119/leaderboard
+- thejarll/Taller_1_2
 - jorcagra/spanish-embeddings-api
-- Chengyanci/11
-- yanciyuyu/1
-- n8n-1/8
-- reader-1/1
-- lake-synctv/leaderboard
-- shiwan7788/leaderboard-uni
 - YogPandya/personal-rag-backend
-- hhyz/Leaderboard
-- Jodaro/hermes3-llama-cpp
 createdAt: '2024-01-24T09:54:03.000Z'
 safetensors:
   parameters:
     F16: 160850688
   total: 160850688
 usedStorage: 2087898900
-downloadsAllTime: 476964
+downloadsAllTime: 528295
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: jinaai/jina-bert-v2-qk-devlin-norm-1e-2
@@ -8861,4 +8848,4 @@ onnxFiles:
   onnx/model_quantized.onnx: 161.8
 safetensorsSizeMb: 321.7
 approxSizeMb: 321.7
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

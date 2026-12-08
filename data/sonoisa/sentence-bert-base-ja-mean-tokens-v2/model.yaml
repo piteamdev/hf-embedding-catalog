@@ -16,7 +16,7 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 52052
+downloads: 32140
 likes: 51
 modelId: sonoisa/sentence-bert-base-ja-mean-tokens-v2
 author: sonoisa
@@ -60,8 +60,8 @@ siblings:
 spaces:
 - mya-mya/HimitsudoguSearch
 - AhmedSSabir/Demo-for-Gender-Score-jp
-- cawacci/chatwithdocuments
 - cawacci/chatwithdocuments2
+- cawacci/chatwithdocuments
 - Mochi2277/iwatamap
 - tthogho1/higmachat
 createdAt: '2022-03-02T23:29:05.000Z'
@@ -70,11 +70,12 @@ safetensors:
     I64: 512
     F32: 110617344
   total: 110617856
+inference: warm
 usedStorage: 1774866635
-downloadsAllTime: 9372224
+downloadsAllTime: 10320556
 inferenceProviderMapping:
   hf-inference:
-    status: error
+    status: live
     providerId: sonoisa/sentence-bert-base-ja-mean-tokens-v2
     task: feature-extraction
     isModelAuthor: false
@@ -105,4 +106,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 442.5
 approxSizeMb: 442.5
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

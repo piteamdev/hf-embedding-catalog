@@ -23,7 +23,7 @@ tags:
 - license:apache-2.0
 - text-embeddings-inference
 - region:us
-downloads: 10
+downloads: 220
 likes: 0
 modelId: michaelfeil/jina-embeddings-v2-base-code
 author: michaelfeil
@@ -31,7 +31,7 @@ sha: 3614af068ab8485eefd9986de46ff48670584052
 lastModified: '2024-05-12T03:52:29.000Z'
 gated: false
 disabled: false
-mask_token: '[MASK]'
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -94,25 +94,14 @@ siblings:
 - rfilename: trainer_state.json
 - rfilename: vocab.json
 spaces:
-- mteb/leaderboard_legacy
-- SmileXing/leaderboard
 - cvllama3hackathon/MongooseMiner
-- sq66/leaderboard_legacy
-- q275343119/leaderboard
-- Chengyanci/11
-- yanciyuyu/1
-- n8n-1/8
-- reader-1/1
-- lake-synctv/leaderboard
-- shiwan7788/leaderboard-uni
-- hhyz/Leaderboard
 createdAt: '2024-05-12T03:49:48.000Z'
 safetensors:
   parameters:
     F16: 160869120
   total: 160869120
 usedStorage: 1768040493
-downloadsAllTime: 490
+downloadsAllTime: 997
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: jinaai/jina-bert-v2-qk-post-norm
@@ -153,4 +142,4 @@ onnxFiles:
   onnx/model_quantized.onnx: 161.9
 safetensorsSizeMb: 321.8
 approxSizeMb: 321.7
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

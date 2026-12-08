@@ -16,22 +16,22 @@ tags:
 - arxiv:2510.18900
 - license:apache-2.0
 - region:us
-downloads: 382
+downloads: 98
 likes: 0
 modelId: mist-models/mist-1.8B-hxiygjsm-esol
 author: mist-models
-sha: 492b867c874317c7b91aca36774561e701400280
-lastModified: '2026-05-11T19:23:25.000Z'
+sha: 06ac6f15c2f6cb1d23bb5545184d2ec335baccee
+lastModified: '2026-12-07T18:51:25.000Z'
 gated: false
 disabled: false
 model-index: null
 config:
   architectures:
   - MISTFinetuned
-  model_type: mist_finetuned
   auto_map:
     AutoConfig: modeling_mist_finetuned.MISTFinetunedConfig
     AutoModel: modeling_mist_finetuned.MISTFinetuned
+  model_type: mist_finetuned
 cardData:
   language: en
   library_name: transformers
@@ -46,6 +46,7 @@ transformersInfo:
   pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitattributes
+- rfilename: LICENSE
 - rfilename: README.md
 - rfilename: config.json
 - rfilename: model-00001-of-00002.safetensors
@@ -54,14 +55,15 @@ siblings:
 - rfilename: modeling_mist_finetuned.py
 - rfilename: notebook.ipynb
 - rfilename: requirements.txt
-spaces: []
+spaces:
+- Corollary-Labs/mist-1-8b-esol-online
 createdAt: '2025-11-19T01:42:26.000Z'
 safetensors:
   parameters:
     F32: 1805513475
   total: 1805513475
 usedStorage: 7222111084
-downloadsAllTime: 393
+downloadsAllTime: 1073
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -155,8 +157,8 @@ configJson:
     output_size: 1
   tokenizer_class: SmirkTokenizerFast
   transform:
-    class: IdentityTransform
-    num_outputs: null
+    class: Standardize
+    num_outputs: 1
   transformers_version: 4.57.1
   auto_map:
     AutoConfig: modeling_mist_finetuned.MISTFinetunedConfig
@@ -164,4 +166,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 7222.1
 approxSizeMb: 7222.1
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

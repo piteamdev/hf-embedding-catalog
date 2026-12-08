@@ -6,6 +6,7 @@ library_name: sentence-transformers
 tags:
 - sentence-transformers
 - safetensors
+- xlm-roberta
 - sentence-similarity
 - feature-extraction
 - dense
@@ -16,6 +17,7 @@ tags:
 - arxiv:1908.10084
 - arxiv:1705.00652
 - model-index
+- text-embeddings-inference
 - endpoints_compatible
 - region:us
 downloads: 1
@@ -26,6 +28,7 @@ sha: c4bbc5258f49fd1dda0bf65569069d1e2731d405
 lastModified: '2025-10-28T10:05:40.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 widgetData:
 - source_sentence: यथोवाच भगवान् धन्वन्तरिः ||२||
   sentences:
@@ -302,7 +305,18 @@ model-index:
       value: 0.9996037483215332
       name: Cosine Accuracy
       verified: false
-config: {}
+config:
+  architectures:
+  - XLMRobertaModel
+  model_type: xlm-roberta
+  tokenizer_config:
+    bos_token: <s>
+    cls_token: <s>
+    eos_token: </s>
+    mask_token: <mask>
+    pad_token: <pad>
+    sep_token: </s>
+    unk_token: <unk>
 cardData:
   tags:
   - sentence-transformers
@@ -621,7 +635,7 @@ safetensors:
     F32: 597028864
   total: 597028864
 usedStorage: 7181797733
-downloadsAllTime: 134
+downloadsAllTime: 231
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -651,4 +665,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 2388.2
 approxSizeMb: 2388.1
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

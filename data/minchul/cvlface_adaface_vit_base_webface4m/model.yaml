@@ -11,8 +11,8 @@ tags:
 - en
 - arxiv:2010.11929
 - region:us
-downloads: 78
-likes: 1
+downloads: 328
+likes: 2
 modelId: minchul/cvlface_adaface_vit_base_webface4m
 author: minchul
 sha: c6fed2ff09ac0a29cccc72c09127ad7b4bd3fa9e
@@ -58,8 +58,29 @@ safetensors:
     F32: 114871808
   total: 114871808
 usedStorage: 919069729
-configJson: null
+downloadsAllTime: 2465
+inferenceProviderMapping: {}
+configJson:
+  architectures:
+  - CVLFaceRecognitionModel
+  auto_map:
+    AutoConfig: wrapper.ModelConfig
+    AutoModel: wrapper.CVLFaceRecognitionModel
+  conf:
+    color_space: RGB
+    freeze: false
+    input_size:
+    - 3
+    - 112
+    - 112
+    mask_ratio: 0.0
+    name: base
+    output_dim: 512
+    start_from: ''
+    yaml_path: models/vit/configs/v1_base.yaml
+  torch_dtype: float32
+  transformers_version: 4.33.0
 onnxFiles: {}
-safetensorsSizeMb: 0.0
+safetensorsSizeMb: 459.5
 approxSizeMb: 459.5
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

@@ -11,8 +11,8 @@ tags:
 - arxiv:1910.09700
 - endpoints_compatible
 - region:us
-downloads: 5
-likes: 0
+downloads: 1084
+likes: 2
 modelId: amadeusai/JabuticaBERT-Large
 author: amadeusai
 sha: 3b3b5c6a1dc3475df922dc70560e7b62ca3c751c
@@ -54,9 +54,15 @@ safetensors:
   parameters:
     F32: 434012160
   total: 434012160
+inference: warm
 usedStorage: 3474556494
-downloadsAllTime: 242
-inferenceProviderMapping: {}
+downloadsAllTime: 3402
+inferenceProviderMapping:
+  hf-inference:
+    status: live
+    providerId: amadeusai/JabuticaBERT-Large
+    task: feature-extraction
+    isModelAuthor: false
 configJson:
   architectures:
   - DebertaV2Model
@@ -93,4 +99,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1736.1
 approxSizeMb: 1736.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

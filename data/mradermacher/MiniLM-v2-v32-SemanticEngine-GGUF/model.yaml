@@ -18,7 +18,7 @@ tags:
 - base_model:quantized:LamaDiab/MiniLM-v2-v32-SemanticEngine
 - endpoints_compatible
 - region:us
-downloads: 45
+downloads: 89
 likes: 0
 modelId: mradermacher/MiniLM-v2-v32-SemanticEngine-GGUF
 author: mradermacher
@@ -53,6 +53,7 @@ gguf:
   causal: false
   bos_token: '[CLS]'
   eos_token: '[SEP]'
+  pooling_type: 1
   totalFileSize: 46221632
 siblings:
 - rfilename: .gitattributes
@@ -72,10 +73,10 @@ siblings:
 spaces: []
 createdAt: '2025-12-04T01:54:15.000Z'
 usedStorage: 281645696
-downloadsAllTime: 373
+downloadsAllTime: 906
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-09T22:07:05.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

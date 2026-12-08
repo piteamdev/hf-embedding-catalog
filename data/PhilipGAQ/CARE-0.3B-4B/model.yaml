@@ -2,20 +2,30 @@ _id: 69d8efd6f7bb6cdb5fe9c12b
 id: PhilipGAQ/CARE-0.3B-4B
 private: false
 pipeline_tag: sentence-similarity
+library_name: transformers
 tags:
+- transformers
 - tensorboard
 - safetensors
+- chinese
+- medical
+- information-retrieval
+- dense-retrieval
+- text-embeddings
+- asymmetric-encoder
+- cmedteb
 - sentence-similarity
 - zh
 - arxiv:2604.10937
 - license:cc-by-nc-sa-4.0
+- endpoints_compatible
 - region:us
 downloads: 0
 likes: 2
 modelId: PhilipGAQ/CARE-0.3B-4B
 author: PhilipGAQ
-sha: d13d545bc1003eb9b596344be5554122e229a624
-lastModified: '2026-04-14T02:23:19.000Z'
+sha: 0e1b7d3911f87a5e5ec3866dff528221e8984d3a
+lastModified: '2026-07-29T06:20:12.000Z'
 gated: false
 disabled: false
 widgetData:
@@ -31,6 +41,17 @@ cardData:
   language:
   - zh
   pipeline_tag: sentence-similarity
+  library_name: transformers
+  tags:
+  - chinese
+  - medical
+  - information-retrieval
+  - dense-retrieval
+  - text-embeddings
+  - asymmetric-encoder
+  - cmedteb
+transformersInfo:
+  auto_model: AutoModel
 siblings:
 - rfilename: .gitattributes
 - rfilename: .msc
@@ -70,4 +91,4 @@ configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 16832.9
 approxSizeMb: 0.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

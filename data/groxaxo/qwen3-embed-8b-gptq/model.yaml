@@ -20,12 +20,12 @@ tags:
 - endpoints_compatible
 - compressed-tensors
 - region:us
-downloads: 10372
+downloads: 197
 likes: 2
 modelId: groxaxo/qwen3-embed-8b-gptq
 author: groxaxo
-sha: a26951347e4a5aec4b0c3480017a5b7a11e7bc10
-lastModified: '2026-02-26T09:07:11.000Z'
+sha: e572905d0e00fdeecffed37251ab707ab32aa298
+lastModified: '2026-08-22T08:00:45.000Z'
 gated: false
 disabled: false
 model-index: null
@@ -34,6 +34,15 @@ config:
   - Qwen3Model
   model_type: qwen3
   quantization_config:
+    config_groups:
+      group_0:
+        format: pack-quantized
+        targets:
+        - Linear
+        weights:
+          num_bits: 4
+    format: pack-quantized
+    ignore: []
     quant_method: compressed-tensors
   tokenizer_config:
     bos_token: null
@@ -94,12 +103,11 @@ spaces: []
 createdAt: '2026-02-22T23:09:50.000Z'
 safetensors:
   parameters:
-    I64: 504
     I32: 6945767424
-    F16: 675791872
-  total: 7621559800
+    F16: 621528064
+  total: 7567295488
 usedStorage: 4835991451
-downloadsAllTime: 13719
+downloadsAllTime: 16642
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -198,5 +206,5 @@ configJson:
   vocab_size: 151665
 onnxFiles: {}
 safetensorsSizeMb: 4824.6
-approxSizeMb: 29134.7
-fetchedAt: '2026-06-08T13:32:59.000Z'
+approxSizeMb: 29026.1
+fetchedAt: '2026-12-08T14:10:25.000Z'

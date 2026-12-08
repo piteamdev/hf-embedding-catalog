@@ -12,7 +12,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 27
+downloads: 123
 likes: 1
 modelId: libryo-ai/BAAI-bge-m3-int8
 author: libryo-ai
@@ -37,7 +37,7 @@ config:
 cardData:
   license: mit
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -49,10 +49,11 @@ siblings:
 - rfilename: special_tokens_map.json
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
-spaces: []
+spaces:
+- the-only-ashutosh/vapi-embed
 createdAt: '2024-06-11T05:52:52.000Z'
 usedStorage: 586804337
-downloadsAllTime: 1696
+downloadsAllTime: 2918
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: m3
@@ -84,4 +85,4 @@ onnxFiles:
   model.onnx: 569.7
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

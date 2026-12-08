@@ -11,7 +11,7 @@ tags:
 - feature-extraction
 - endpoints_compatible
 - region:us
-downloads: 3
+downloads: 95
 likes: 0
 modelId: gaotianyu1350/unsup-simcse-roberta-base
 author: gaotianyu1350
@@ -33,7 +33,7 @@ config:
     pad_token: <pad>
     mask_token: <mask>
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -54,7 +54,7 @@ siblings:
 spaces: []
 createdAt: '2022-03-02T23:29:05.000Z'
 usedStorage: 2493140501
-downloadsAllTime: 468
+downloadsAllTime: 608
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: result/roberta-base-cls_before_pooler-sym_mlp-mlp_bert-bs256-gpu2-gs1-lr5e-5-m=stsb-norm0.05-l32-wiki-id-1epoch
@@ -83,4 +83,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

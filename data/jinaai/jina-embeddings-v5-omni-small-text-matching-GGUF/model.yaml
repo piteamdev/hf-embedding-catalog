@@ -27,9 +27,8 @@ tags:
 - base_model:quantized:jinaai/jina-embeddings-v5-omni-small-text-matching
 - license:cc-by-nc-4.0
 - region:eu
-- conversational
-downloads: 2947
-likes: 3
+downloads: 1439
+likes: 5
 modelId: jinaai/jina-embeddings-v5-omni-small-text-matching-GGUF
 author: jinaai
 sha: 73bedffda72c12be239e9490d226882bfa4e50c2
@@ -137,6 +136,7 @@ gguf:
     \ %}\n        {{- '<think>\\n\\n</think>\\n\\n' }}\n    {%- endif %}\n{%- endif %}"
   bos_token: <|endoftext|>
   eos_token: <|im_end|>
+  pooling_type: 3
   totalFileSize: 1197638976
 siblings:
 - rfilename: .gitattributes
@@ -162,10 +162,10 @@ siblings:
 spaces: []
 createdAt: '2026-05-03T22:24:47.000Z'
 usedStorage: 15719321108
-downloadsAllTime: 3016
+downloadsAllTime: 8083
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

@@ -6,6 +6,7 @@ library_name: sentence-transformers
 tags:
 - sentence-transformers
 - safetensors
+- gemma3_text
 - sentence-similarity
 - feature-extraction
 - dense
@@ -19,9 +20,10 @@ tags:
 - base_model:google/embeddinggemma-300m
 - base_model:finetune:google/embeddinggemma-300m
 - model-index
+- text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 0
+downloads: 3
 likes: 0
 modelId: deebak14/embedding_gemma_ft_v1
 author: deebak14
@@ -115,7 +117,16 @@ model-index:
       value: 1
       name: Cosine Accuracy
       verified: false
-config: {}
+config:
+  architectures:
+  - Gemma3TextModel
+  model_type: gemma3_text
+  tokenizer_config:
+    bos_token: <bos>
+    eos_token: <eos>
+    pad_token: <pad>
+    unk_token: <unk>
+    use_default_system_prompt: false
 cardData:
   tags:
   - sentence-transformers
@@ -244,7 +255,7 @@ safetensors:
     F32: 302863104
   total: 302863104
 usedStorage: 1268434952
-downloadsAllTime: 40
+downloadsAllTime: 152
 inferenceProviderMapping: {}
 configJson:
   _sliding_window_pattern: 6
@@ -306,4 +317,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1230.4
 approxSizeMb: 1211.5
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

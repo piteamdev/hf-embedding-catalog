@@ -11,8 +11,8 @@ tags:
 - feature-extraction
 - custom_code
 - region:us
-downloads: 24227
-likes: 10
+downloads: 6911
+likes: 11
 modelId: shunk031/aesthetics-predictor-v2-sac-logos-ava1-l14-linearMSE
 author: shunk031
 sha: 684098de3856fa4678bf800efc05635de5b6cde5
@@ -41,7 +41,6 @@ config:
       normalized: true
       rstrip: false
       single_word: false
-    pad_token: <|endoftext|>
     unk_token:
       __type: AddedToken
       content: <|endoftext|>
@@ -49,6 +48,7 @@ config:
       normalized: true
       rstrip: false
       single_word: false
+    pad_token: <|endoftext|>
 transformersInfo:
   auto_model: AutoModel
   custom_class: modeling_v2.AestheticsPredictorV2Linear
@@ -75,7 +75,7 @@ safetensors:
     F32: 304894177
   total: 304894434
 usedStorage: 4878760952
-downloadsAllTime: 276635
+downloadsAllTime: 386940
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -103,4 +103,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1219.6
 approxSizeMb: 1219.6
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

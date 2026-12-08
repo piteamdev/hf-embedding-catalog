@@ -14,7 +14,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 81
+downloads: 145
 likes: 5
 modelId: odunola/sentence-transformers-bible-reference-final
 author: odunola
@@ -22,6 +22,7 @@ sha: 4233d105c7ef9443295b3e3a0ebbd0263889791e
 lastModified: '2023-07-12T20:20:22.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -62,10 +63,10 @@ siblings:
 - rfilename: tokenizer_config.json
 - rfilename: vocab.txt
 spaces:
-- aidantze/selahsearch-NLP
+- aidantze/selahsearch-NLP-deprecated
 createdAt: '2023-06-18T23:33:09.000Z'
 usedStorage: 875988365
-downloadsAllTime: 3287
+downloadsAllTime: 4716
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: odunola/sentence-transformers-bible-reference
@@ -92,4 +93,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

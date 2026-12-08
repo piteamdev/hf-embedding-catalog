@@ -2,25 +2,29 @@ _id: 69e29d577eaea8555cd4f5da
 id: darkmaniac7/bge-small-en-MNN
 private: false
 pipeline_tag: feature-extraction
+library_name: mnn
 tags:
+- mnn
 - tflite
 - bert
-- mnn
 - embedding
 - sentence-similarity
 - bge
+- tokforge
+- on-device
+- rag
 - feature-extraction
 - en
 - base_model:BAAI/bge-small-en-v1.5
-- base_model:finetune:BAAI/bge-small-en-v1.5
+- base_model:quantized:BAAI/bge-small-en-v1.5
 - license:mit
 - region:us
-downloads: 171
+downloads: 7192
 likes: 0
 modelId: darkmaniac7/bge-small-en-MNN
 author: darkmaniac7
-sha: e4ca50d3508bdcb61430462e52b5bddabbec28f8
-lastModified: '2026-06-06T21:43:05.000Z'
+sha: 3b0187cbbeb715e225f6f48112c1eadeb81a0a9a
+lastModified: '2026-11-11T05:33:03.000Z'
 gated: false
 disabled: false
 mask_token: '[MASK]'
@@ -28,13 +32,17 @@ model-index: null
 config:
   model_type: bert
   tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
     cls_token: '[CLS]'
     mask_token: '[MASK]'
-    pad_token: '[PAD]'
-    sep_token: '[SEP]'
-    unk_token: '[UNK]'
 cardData:
   license: mit
+  base_model: BAAI/bge-small-en-v1.5
+  base_model_relation: quantized
+  pipeline_tag: feature-extraction
+  library_name: mnn
   language:
   - en
   tags:
@@ -43,8 +51,10 @@ cardData:
   - sentence-similarity
   - bge
   - bert
-  base_model: BAAI/bge-small-en-v1.5
-  pipeline_tag: feature-extraction
+  - tokforge
+  - on-device
+  - tflite
+  - rag
 siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
@@ -62,7 +72,7 @@ siblings:
 spaces: []
 createdAt: '2026-04-17T20:51:35.000Z'
 usedStorage: 206424376
-downloadsAllTime: 186
+downloadsAllTime: 103649
 inferenceProviderMapping: {}
 configJson:
   model_type: bert
@@ -91,4 +101,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

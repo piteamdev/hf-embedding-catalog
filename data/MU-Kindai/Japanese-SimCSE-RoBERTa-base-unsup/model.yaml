@@ -12,7 +12,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 12
+downloads: 215
 likes: 0
 modelId: MU-Kindai/Japanese-SimCSE-RoBERTa-base-unsup
 author: MU-Kindai
@@ -20,7 +20,7 @@ sha: 989faf94357a3661d856267a3247ef7ff3bc6b4b
 lastModified: '2022-12-27T06:40:58.000Z'
 gated: false
 disabled: false
-mask_token: <mask>
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -43,7 +43,7 @@ config:
 cardData:
   license: mit
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -60,7 +60,7 @@ siblings:
 spaces: []
 createdAt: '2022-12-27T06:39:10.000Z'
 usedStorage: 885857881
-downloadsAllTime: 334
+downloadsAllTime: 815
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: result/my-unsup-simcse-roberta-base-stsb
@@ -90,4 +90,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

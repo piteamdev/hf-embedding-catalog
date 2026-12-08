@@ -6,28 +6,42 @@ library_name: transformers
 tags:
 - transformers
 - safetensors
+- llama_bidirec
+- feature-extraction
 - text
 - text-embedding
 - retrieval
 - semantic-search
 - transformer
-- feature-extraction
+- custom_code
 - dataset:xlangai/BRIGHT
+- arxiv:2610.05750
 - base_model:meta-llama/Llama-3.2-3B
 - base_model:finetune:meta-llama/Llama-3.2-3B
 - license:cc-by-4.0
+- text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 10300
-likes: 20
+downloads: 362
+likes: 28
 modelId: nvidia/llama-nv-embed-reasoning-3b
 author: nvidia
-sha: 4234447befe1cac7cf4e995da8fcf64307c60168
-lastModified: '2026-05-20T18:23:24.000Z'
+sha: ca4de70043881020b683a6556ce1d73fa7702345
+lastModified: '2026-10-26T10:12:00.000Z'
 gated: false
 disabled: false
 model-index: null
-config: {}
+config:
+  architectures:
+  - LlamaBidirectionalModel
+  auto_map:
+    AutoConfig: llama_bidirectional_model.LlamaBidirectionalConfig
+    AutoModel: llama_bidirectional_model.LlamaBidirectionalModel
+  model_type: llama_bidirec
+  tokenizer_config:
+    bos_token: <|begin_of_text|>
+    eos_token: <|end_of_text|>
+    pad_token: <|end_of_text|>
 cardData:
   license: cc-by-4.0
   base_model:
@@ -44,6 +58,8 @@ cardData:
   - transformer
 transformersInfo:
   auto_model: AutoModel
+  custom_class: llama_bidirectional_model.LlamaBidirectionalModel
+  pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitattributes
 - rfilename: CONTRIBUTING.md
@@ -68,7 +84,7 @@ safetensors:
     BF16: 3212749824
   total: 3212749824
 usedStorage: 6442737440
-downloadsAllTime: 14681
+downloadsAllTime: 30008
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -109,4 +125,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 6425.5
 approxSizeMb: 6425.5
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

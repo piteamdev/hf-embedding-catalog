@@ -11,7 +11,7 @@ tags:
 - feature-extraction
 - endpoints_compatible
 - region:us
-downloads: 4
+downloads: 113
 likes: 0
 modelId: voidful/mbart-large-50-many-to-many-unit
 author: voidful
@@ -19,6 +19,7 @@ sha: 4abc37ef9beb3804dcb398f278c64d7a289dbd29
 lastModified: '2023-07-24T18:30:46.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 config:
   architectures:
   - MBartModel
@@ -38,7 +39,7 @@ config:
     sep_token: </s>
     unk_token: <unk>
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -57,7 +58,7 @@ safetensors:
     F32: 611876864
   total: 611876864
 usedStorage: 4900302766
-downloadsAllTime: 492
+downloadsAllTime: 959
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: facebook/mbart-large-50-many-to-many-mmt
@@ -116,4 +117,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 2447.6
 approxSizeMb: 2447.5
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

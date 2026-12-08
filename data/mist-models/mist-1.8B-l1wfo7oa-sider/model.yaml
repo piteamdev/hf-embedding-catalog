@@ -16,22 +16,22 @@ tags:
 - arxiv:2510.18900
 - license:apache-2.0
 - region:us
-downloads: 411
+downloads: 107
 likes: 0
 modelId: mist-models/mist-1.8B-l1wfo7oa-sider
 author: mist-models
-sha: 5f1aa0c7e3c227f1e623f160694295b181866d91
-lastModified: '2026-05-11T20:41:51.000Z'
+sha: d4a9e82f1b57fb9147891dd65b40dbfd4bf33f64
+lastModified: '2026-12-07T18:51:30.000Z'
 gated: false
 disabled: false
 model-index: null
 config:
   architectures:
   - MISTFinetuned
-  model_type: mist_finetuned
   auto_map:
     AutoConfig: modeling_mist_finetuned.MISTFinetunedConfig
     AutoModel: modeling_mist_finetuned.MISTFinetuned
+  model_type: mist_finetuned
 cardData:
   language: en
   library_name: transformers
@@ -46,6 +46,7 @@ transformersInfo:
   pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitattributes
+- rfilename: LICENSE
 - rfilename: README.md
 - rfilename: config.json
 - rfilename: model-00001-of-00002.safetensors
@@ -54,14 +55,15 @@ siblings:
 - rfilename: modeling_mist_finetuned.py
 - rfilename: notebook.ipynb
 - rfilename: requirements.txt
-spaces: []
+spaces:
+- Corollary-Labs/mist-1-8b-sider-online
 createdAt: '2025-11-19T01:49:42.000Z'
 safetensors:
   parameters:
     F32: 1805573403
   total: 1805573403
 usedStorage: 7222350628
-downloadsAllTime: 418
+downloadsAllTime: 1100
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -216,4 +218,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 7222.4
 approxSizeMb: 7222.3
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

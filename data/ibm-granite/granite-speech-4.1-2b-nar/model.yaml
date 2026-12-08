@@ -12,6 +12,8 @@ tags:
 - asr
 - non-autoregressive
 - ctc
+- speech_recognition
+- automatic_speech_recognition
 - custom_code
 - en
 - fr
@@ -28,12 +30,12 @@ tags:
 - base_model:finetune:ibm-granite/granite-4.0-1b-base
 - license:apache-2.0
 - region:us
-downloads: 29552
-likes: 50
+downloads: 153768
+likes: 62
 modelId: ibm-granite/granite-speech-4.1-2b-nar
 author: ibm-granite
-sha: 99a4df9007ac5682f9daa093fb7008ff606e9a5d
-lastModified: '2026-05-21T09:50:13.000Z'
+sha: 2a43cb08122f9ec35ecfa12f67dc7d8a242dae6d
+lastModified: '2026-12-05T14:08:35.000Z'
 gated: false
 disabled: false
 model-index: null
@@ -49,8 +51,8 @@ config:
   tokenizer_config:
     bos_token: <|end_of_text|>
     eos_token: <|end_of_text|>
-    pad_token: <|pad|>
     unk_token: <|unk|>
+    pad_token: <|pad|>
   chat_template_jinja: "{%- set tools_system_message_prefix = 'You are a helpful assistant with access to the following tools.\
     \ You may call one or more tools to assist with the user query.\\n\\nYou are provided with function signatures within\
     \ <tools></tools> XML tags:\\n<tools>'  %}\n{%- set tools_system_message_suffix = '\\n</tools>\\n\\nFor each tool call,\
@@ -122,6 +124,8 @@ cardData:
   - asr
   - non-autoregressive
   - ctc
+  - speech_recognition
+  - automatic_speech_recognition
 transformersInfo:
   auto_model: AutoModel
   custom_class: modeling_granite_speech_nar.GraniteSpeechNarForASR
@@ -149,14 +153,15 @@ siblings:
 - rfilename: tokenizer_config.json
 - rfilename: vocab.json
 spaces:
-- bezzam/open-asr-leaderboard-granite
+- hf-audio/open_asr_leaderboard
+- hf-audio/open-asr-leaderboard-granite-nar
 createdAt: '2026-03-10T12:21:20.000Z'
 safetensors:
   parameters:
     BF16: 2254635356
   total: 2254635356
-usedStorage: 27686700579
-downloadsAllTime: 31544
+usedStorage: 36705353603
+downloadsAllTime: 854378
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -247,4 +252,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 4509.4
 approxSizeMb: 4509.3
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

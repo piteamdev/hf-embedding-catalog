@@ -10,17 +10,20 @@ tags:
 - feature-extraction
 - sentence-similarity
 - transformers
+- dataset:hanhainebula/reason-embed-data
 - arxiv:2510.08252
+- base_model:hanhainebula/qwen3-4b-ft-msmarco
+- base_model:finetune:hanhainebula/qwen3-4b-ft-msmarco
 - license:apache-2.0
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 2149
-likes: 2
+downloads: 322
+likes: 4
 modelId: hanhainebula/reason-embed-qwen3-4b-0928
 author: hanhainebula
-sha: 4c1b7e7fa2706e026944f338b00aa33de5ea84ce
-lastModified: '2025-10-12T03:13:46.000Z'
+sha: 048461e2e4106012afb52ebae037ed9a172ef5c3
+lastModified: '2026-06-09T03:00:18.000Z'
 gated: false
 disabled: false
 model-index: null
@@ -77,6 +80,9 @@ cardData:
   - sentence-transformers
   - transformers
   license: apache-2.0
+  base_model: hanhainebula/qwen3-4b-ft-msmarco
+  datasets:
+  - hanhainebula/reason-embed-data
 transformersInfo:
   auto_model: AutoModel
   pipeline_tag: feature-extraction
@@ -108,7 +114,7 @@ safetensors:
     F32: 4022468096
   total: 4022468096
 usedStorage: 16101649824
-downloadsAllTime: 3413
+downloadsAllTime: 6448
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -141,4 +147,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 16089.9
 approxSizeMb: 16089.9
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

@@ -19,8 +19,8 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 1708
-likes: 136
+downloads: 1278
+likes: 137
 modelId: BAAI/bge-en-icl
 author: BAAI
 sha: 971c7e1445cc86656ca0bd85ed770b8675a40bb5
@@ -4618,9 +4618,10 @@ siblings:
 spaces:
 - mteb/leaderboard
 - Agents-MCP-Hackathon/doc-mcp
-- Agents-MCP-Hackathon/NoCoMind-Dynamic-Customizable-AI-Agent-Systems
 - eduagarcia/multilingual-tokenizer-leaderboard
+- Agents-MCP-Hackathon/NoCoMind-Dynamic-Customizable-AI-Agent-Systems
 - ipepe/nomic-embeddings
+- MCP-1st-Birthday/12-Angry-Agent
 - maxpar1/leaderboard
 - jeevanions/ai-safety-chatty
 - jeevanions/SafeGuardAI
@@ -4632,23 +4633,29 @@ spaces:
 - DakshChaudhary/Data_Analyst_Assistant
 - luciagomez/MisPhil_v3
 - egoriow/qwen3-rag
-- MCP-1st-Birthday/12-Angry-Agent
 - aishwaryagune/framewise
 - kiedistv/leaderboard
+- qiaosong88/leaderboard
+- ArtemBolgov/leaderboard
 - malyvena/leaderboard
 - HuggingLLM/leaderboard
 - wangsh0111/leaderboard
 - kaotd/leaderboard
-- qiaosong88/leaderboard
-- ArtemBolgov/leaderboard
+- tirth2101/doc-mcp
 createdAt: '2024-07-25T09:37:34.000Z'
 safetensors:
   parameters:
     F32: 7110672384
   total: 7110672384
+inference: warm
 usedStorage: 28443214739
-downloadsAllTime: 260758
-inferenceProviderMapping: {}
+downloadsAllTime: 283248
+inferenceProviderMapping:
+  deepinfra:
+    status: live
+    providerId: BAAI/bge-en-icl
+    task: feature-extraction
+    isModelAuthor: false
 configJson:
   _name_or_path: bge-en-mistral
   architectures:
@@ -4676,4 +4683,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 28442.7
 approxSizeMb: 28442.7
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

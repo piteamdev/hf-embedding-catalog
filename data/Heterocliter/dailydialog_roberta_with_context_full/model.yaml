@@ -14,7 +14,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 4
+downloads: 88
 likes: 0
 modelId: Heterocliter/dailydialog_roberta_with_context_full
 author: Heterocliter
@@ -41,7 +41,7 @@ cardData:
   base_model:
   - FacebookAI/roberta-base
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -59,7 +59,7 @@ safetensors:
     F32: 124645632
   total: 124645632
 usedStorage: 1495922167
-downloadsAllTime: 70
+downloadsAllTime: 179
 inferenceProviderMapping: {}
 configJson:
   add_cross_attention: false
@@ -90,4 +90,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 498.6
 approxSizeMb: 498.6
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

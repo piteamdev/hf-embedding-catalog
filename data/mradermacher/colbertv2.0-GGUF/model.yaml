@@ -10,6 +10,7 @@ tags:
 - sentence-similarity
 - feature-extraction
 - ColBERT
+- multi-vector
 - PyLate
 - en
 - base_model:lightonai/colbertv2.0
@@ -17,12 +18,12 @@ tags:
 - license:mit
 - endpoints_compatible
 - region:us
-downloads: 193
-likes: 2
+downloads: 504
+likes: 3
 modelId: mradermacher/colbertv2.0-GGUF
 author: mradermacher
-sha: d3176e4384c0e321e813ce4b7df0a4a6e0bfdad1
-lastModified: '2025-03-03T06:48:53.000Z'
+sha: f11bfc87d6089c786170191f91f9c29d1a4b3da6
+lastModified: '2026-11-13T04:18:59.000Z'
 gated: false
 disabled: false
 model-index: null
@@ -33,12 +34,15 @@ cardData:
   - en
   library_name: transformers
   license: mit
+  mradermacher:
+    readme_rev: 1
   quantized_by: mradermacher
   tags:
   - sentence-transformers
   - sentence-similarity
   - feature-extraction
   - ColBERT
+  - multi-vector
   - PyLate
 transformersInfo:
   auto_model: AutoModel
@@ -66,10 +70,10 @@ siblings:
 spaces: []
 createdAt: '2025-03-03T06:46:36.000Z'
 usedStorage: 1050045280
-downloadsAllTime: 2554
+downloadsAllTime: 4051
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

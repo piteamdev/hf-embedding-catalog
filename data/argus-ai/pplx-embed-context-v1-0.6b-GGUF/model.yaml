@@ -13,7 +13,7 @@ tags:
 - base_model:quantized:perplexity-ai/pplx-embed-context-v1-0.6b
 - endpoints_compatible
 - region:us
-downloads: 136
+downloads: 103
 likes: 2
 modelId: argus-ai/pplx-embed-context-v1-0.6b-GGUF
 author: argus-ai
@@ -40,6 +40,7 @@ gguf:
   causal: false
   bos_token: <|endoftext|>
   eos_token: <|endoftext|>
+  pooling_type: 1
   totalFileSize: 1198178208
 siblings:
 - rfilename: .gitattributes
@@ -51,10 +52,10 @@ siblings:
 spaces: []
 createdAt: '2026-02-28T11:36:24.000Z'
 usedStorage: 4624468608
-downloadsAllTime: 1155
+downloadsAllTime: 1991
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

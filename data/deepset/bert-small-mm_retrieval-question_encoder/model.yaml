@@ -11,7 +11,7 @@ tags:
 - feature-extraction
 - endpoints_compatible
 - region:us
-downloads: 4808
+downloads: 553
 likes: 2
 modelId: deepset/bert-small-mm_retrieval-question_encoder
 author: deepset
@@ -19,6 +19,7 @@ sha: 9c9246a3391607da77a5dad17dfbed601a09c8c3
 lastModified: '2023-05-05T06:56:01.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 config:
   architectures:
   - DPRQuestionEncoder
@@ -49,15 +50,9 @@ safetensors:
     I64: 512
     F32: 28763648
   total: 28764160
-inference: warm
 usedStorage: 230157781
-downloadsAllTime: 202368
-inferenceProviderMapping:
-  hf-inference:
-    status: live
-    providerId: deepset/bert-small-mm_retrieval-question_encoder
-    task: feature-extraction
-    isModelAuthor: false
+downloadsAllTime: 213851
+inferenceProviderMapping: {}
 configJson:
   _name_or_path: deepset/bert-small-mm_retrieval-question_encoder
   architectures:
@@ -86,4 +81,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 115.1
 approxSizeMb: 115.1
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

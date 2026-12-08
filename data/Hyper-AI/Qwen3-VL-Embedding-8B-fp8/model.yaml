@@ -20,7 +20,7 @@ tags:
 - endpoints_compatible
 - compressed-tensors
 - region:us
-downloads: 30
+downloads: 1413
 likes: 2
 modelId: Hyper-AI/Qwen3-VL-Embedding-8B-fp8
 author: Hyper-AI
@@ -34,6 +34,14 @@ config:
   - Qwen3VLForConditionalGeneration
   model_type: qwen3_vl
   quantization_config:
+    config_groups:
+      fp8:
+        format: float-quantized
+        targets:
+        - Linear
+        weights:
+          num_bits: 8
+    format: float-quantized
     quant_method: compressed-tensors
   tokenizer_config:
     bos_token: null
@@ -130,7 +138,7 @@ safetensors:
     F8_E4M3: 6945767424
   total: 8146194672
 usedStorage: 9358169545
-downloadsAllTime: 137
+downloadsAllTime: 4969
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -347,4 +355,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 9346.7
 approxSizeMb: 30183.9
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

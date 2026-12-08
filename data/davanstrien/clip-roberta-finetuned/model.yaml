@@ -13,7 +13,7 @@ tags:
 - dataset:davanstrien/manuscript_noisy_labels_iiif
 - endpoints_compatible
 - region:us
-downloads: 5
+downloads: 156
 likes: 0
 modelId: davanstrien/clip-roberta-finetuned
 author: davanstrien
@@ -21,6 +21,7 @@ sha: aaf97d71276b9d75118a7e6ef392c73a6019922c
 lastModified: '2022-07-15T16:09:56.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index:
 - name: clip-roberta-finetuned
   results: []
@@ -45,7 +46,7 @@ cardData:
   - name: clip-roberta-finetuned
     results: []
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoProcessor
 siblings:
@@ -82,7 +83,7 @@ siblings:
 spaces: []
 createdAt: '2022-07-13T22:17:56.000Z'
 usedStorage: 144793753541
-downloadsAllTime: 578
+downloadsAllTime: 1572
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: ./clip-roberta
@@ -242,4 +243,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

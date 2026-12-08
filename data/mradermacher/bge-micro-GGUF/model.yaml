@@ -15,7 +15,7 @@ tags:
 - base_model:quantized:TaylorAI/bge-micro
 - endpoints_compatible
 - region:us
-downloads: 52
+downloads: 229
 likes: 0
 modelId: mradermacher/bge-micro-GGUF
 author: mradermacher
@@ -46,6 +46,7 @@ gguf:
   architecture: bert
   context_length: 512
   causal: false
+  pooling_type: 1
   totalFileSize: 35541504
 siblings:
 - rfilename: .gitattributes
@@ -65,10 +66,10 @@ siblings:
 spaces: []
 createdAt: '2025-04-25T10:11:34.000Z'
 usedStorage: 229576064
-downloadsAllTime: 1040
+downloadsAllTime: 1946
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-09T22:07:05.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

@@ -13,7 +13,7 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 13
+downloads: 3460
 likes: 2
 modelId: Unbabel/xlm-roberta-comet-small
 author: Unbabel
@@ -41,7 +41,7 @@ config:
       normalized: true
       __type: AddedToken
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -55,9 +55,15 @@ siblings:
 - rfilename: tokenizer_config.json
 spaces: []
 createdAt: '2022-03-02T23:29:05.000Z'
+inference: warm
 usedStorage: 859896804
-downloadsAllTime: 122601
-inferenceProviderMapping: {}
+downloadsAllTime: 132511
+inferenceProviderMapping:
+  hf-inference:
+    status: live
+    providerId: Unbabel/xlm-roberta-comet-small
+    task: feature-extraction
+    isModelAuthor: false
 configJson:
   _name_or_path: nreimers/mMiniLMv2-L6-H384-distilled-from-XLMR-Large
   architectures:
@@ -85,4 +91,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

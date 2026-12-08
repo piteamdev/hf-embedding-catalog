@@ -12,7 +12,7 @@ tags:
 - feature-extraction
 - endpoints_compatible
 - region:us
-downloads: 5
+downloads: 88
 likes: 0
 modelId: mm/roberta-base-mld
 author: mm
@@ -27,7 +27,7 @@ config:
   model_type: roberta
   tokenizer_config: {}
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -43,8 +43,12 @@ siblings:
 - rfilename: vocab.json
 spaces: []
 createdAt: '2022-03-02T23:29:05.000Z'
+safetensors:
+  parameters:
+    F32: 124645632
+  total: 124645632
 usedStorage: 1497212830
-downloadsAllTime: 528
+downloadsAllTime: 976
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -79,5 +83,5 @@ configJson:
   vocab_size: 50265
 onnxFiles: {}
 safetensorsSizeMb: 498.6
-approxSizeMb: 0.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+approxSizeMb: 498.6
+fetchedAt: '2026-12-08T14:10:25.000Z'

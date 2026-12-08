@@ -18,7 +18,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 61
+downloads: 605
 likes: 0
 modelId: woodx/Qwen3-Embedding-0.6B-SGLang
 author: woodx
@@ -82,7 +82,7 @@ cardData:
   - sentence-similarity
   - feature-extraction
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModelForCausalLM
   pipeline_tag: text-generation
   processor: AutoTokenizer
 siblings:
@@ -99,8 +99,12 @@ siblings:
 - rfilename: vocab.json
 spaces: []
 createdAt: '2025-06-07T16:35:39.000Z'
+safetensors:
+  parameters:
+    F32: 595776512
+  total: 595776512
 usedStorage: 2394565017
-downloadsAllTime: 1050
+downloadsAllTime: 4357
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -132,5 +136,5 @@ configJson:
   vocab_size: 151669
 onnxFiles: {}
 safetensorsSizeMb: 2383.1
-approxSizeMb: 0.0
-fetchedAt: '2026-06-09T22:07:05.000Z'
+approxSizeMb: 2383.1
+fetchedAt: '2026-12-08T14:10:25.000Z'

@@ -20,8 +20,7 @@ tags:
 - endpoints_compatible
 - region:us
 - imatrix
-- conversational
-downloads: 136
+downloads: 112
 likes: 2
 modelId: ENOSYS/Qwen3-Embedding-0.6B-750-v1-GGUF
 author: ENOSYS
@@ -90,6 +89,7 @@ gguf:
     \ is false %}\n        {{- '<think>\\n\\n</think>\\n\\n' }}\n    {%- endif %}\n{%- endif %}"
   bos_token: <|endoftext|>
   eos_token: <|endoftext|>
+  pooling_type: 3
   totalFileSize: 143184864
 siblings:
 - rfilename: .gitattributes
@@ -132,10 +132,10 @@ siblings:
 spaces: []
 createdAt: '2026-03-19T09:43:12.000Z'
 usedStorage: 2257961728
-downloadsAllTime: 1538
+downloadsAllTime: 2021
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

@@ -7,10 +7,9 @@ tags:
 - transformers
 - safetensors
 - viclip_ot
-- image-feature-extraction
+- feature-extraction
 - vietnamese
 - image-text-retrieval
-- feature-extraction
 - clip
 - optimal-transport
 - sentence-transformers
@@ -22,14 +21,15 @@ tags:
 - base_model:finetune:keepitreal/vietnamese-sbert
 - license:gpl-3.0
 - region:us
-downloads: 4
-likes: 1
+downloads: 89
+likes: 2
 modelId: minhnguyent546/ViSigLIP-OT
 author: minhnguyent546
-sha: b983a4d6a4a74760c8cff529087b9da384f893e2
-lastModified: '2026-03-02T08:09:27.000Z'
-gated: manual
+sha: 1f3f9034d89b1e3c15c9f11073907f9f5f452ccd
+lastModified: '2026-11-25T15:29:55.000Z'
+gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -40,12 +40,12 @@ config:
   model_type: viclip_ot
   tokenizer_config:
     bos_token: <s>
-    cls_token: <s>
     eos_token: </s>
-    mask_token: <mask>
-    pad_token: <pad>
-    sep_token: </s>
     unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
+    mask_token: <mask>
 cardData:
   license: gpl-3.0
   language:
@@ -65,7 +65,7 @@ cardData:
 transformersInfo:
   auto_model: AutoModel
   custom_class: modeling_viclip_ot.ViCLIPOTModel
-  pipeline_tag: image-feature-extraction
+  pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
@@ -92,10 +92,35 @@ safetensors:
     F32: 221229312
   total: 221229312
 usedStorage: 884961680
-downloadsAllTime: 80
+downloadsAllTime: 617
 inferenceProviderMapping: {}
-configJson: null
+configJson:
+  architectures:
+  - ViCLIPOTModel
+  auto_map:
+    AutoConfig: configuration_viclip_ot.ViCLIPOTConfig
+    AutoModel: modeling_viclip_ot.ViCLIPOTModel
+  dtype: float32
+  embed_dim: 768
+  initial_temperature: 0.06
+  initializer_factor: 1.0
+  logit_bias: -9
+  model_type: viclip_ot
+  output_attentions: false
+  text_config:
+    model_name: keepitreal/vietnamese-sbert
+    model_type: viclip_ot_text
+    proj: none
+    proj_bias: false
+  transformers_version: 4.57.3
+  vision_config:
+    model_name: timm/vit_base_patch16_dinov3.lvd1689m
+    model_type: viclip_ot_vision
+    pool: avg
+    proj: linear
+    proj_bias: false
+    proj_dropout_rate: 0.1
 onnxFiles: {}
 safetensorsSizeMb: 885.0
 approxSizeMb: 884.9
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

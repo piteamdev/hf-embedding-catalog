@@ -23,9 +23,8 @@ tags:
 - license:cc-by-nc-4.0
 - text-embeddings-inference
 - region:eu
-- conversational
-downloads: 2658
-likes: 6
+downloads: 2702
+likes: 7
 modelId: jinaai/jina-embeddings-v5-text-small-clustering
 author: jinaai
 sha: 4ab9d9d3c5cca288d9ab38c1dc5228124fdf3271
@@ -139,6 +138,7 @@ gguf:
     \ is false %}\n        {{- '<think>\\n\\n</think>\\n\\n' }}\n    {%- endif %}\n{%- endif %}"
   bos_token: <|endoftext|>
   eos_token: <|im_end|>
+  pooling_type: 3
   totalFileSize: 1198182464
 siblings:
 - rfilename: .gitattributes
@@ -176,7 +176,7 @@ safetensors:
     BF16: 596049920
   total: 596049920
 usedStorage: 15433553339
-downloadsAllTime: 24493
+downloadsAllTime: 40574
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -246,4 +246,4 @@ onnxFiles:
   onnx/model.onnx: 1.3
 safetensorsSizeMb: 1192.1
 approxSizeMb: 1192.1
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

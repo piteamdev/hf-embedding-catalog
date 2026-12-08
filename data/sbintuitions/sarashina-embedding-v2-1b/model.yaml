@@ -15,14 +15,15 @@ tags:
 - base_model:finetune:sbintuitions/sarashina2.2-1b
 - text-embeddings-inference
 - region:us
-downloads: 1259
-likes: 25
+downloads: 1790
+likes: 28
 modelId: sbintuitions/sarashina-embedding-v2-1b
 author: sbintuitions
 sha: 1f3408afaa7b617e3445d891310a9c26dd0c68a5
 lastModified: '2025-08-21T03:55:32.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -70,22 +71,14 @@ siblings:
 - rfilename: tokenizer.model
 - rfilename: tokenizer_config.json
 spaces:
-- mteb/leaderboard
-- maxpar1/leaderboard
-- kiedistv/leaderboard
-- malyvena/leaderboard
-- HuggingLLM/leaderboard
-- wangsh0111/leaderboard
-- kaotd/leaderboard
-- qiaosong88/leaderboard
-- ArtemBolgov/leaderboard
+- hakari-bench/leaderboard
 createdAt: '2025-07-30T02:33:28.000Z'
 safetensors:
   parameters:
     F32: 1224038144
   total: 1224038144
 usedStorage: 4898008151
-downloadsAllTime: 68072
+downloadsAllTime: 84180
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -117,4 +110,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 4896.2
 approxSizeMb: 4896.2
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

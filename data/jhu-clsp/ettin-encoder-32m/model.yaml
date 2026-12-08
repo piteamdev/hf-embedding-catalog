@@ -15,14 +15,15 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 2534
-likes: 13
+downloads: 15186
+likes: 19
 modelId: jhu-clsp/ettin-encoder-32m
 author: jhu-clsp
 sha: 1b8ba06455dd44f80fc9c1ca9e22806157a57379
 lastModified: '2025-07-18T14:04:36.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -56,10 +57,11 @@ siblings:
 - rfilename: tokenizer_config.json
 spaces:
 - arthrod/gliner-ptbr-pii-demo
+- x-hunter123345/skry-gpu
 createdAt: '2025-03-24T10:02:41.000Z'
 inference: warm
 usedStorage: 30546312684
-downloadsAllTime: 18667
+downloadsAllTime: 78810
 inferenceProviderMapping:
   hf-inference:
     status: live
@@ -113,4 +115,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

@@ -16,8 +16,8 @@ tags:
 - license:apache-2.0
 - endpoints_compatible
 - region:us
-downloads: 482
-likes: 1
+downloads: 1418
+likes: 2
 modelId: reazon-research/japanese-hubert-base-k2
 author: reazon-research
 sha: a9f26026165f8b80256f0aeecee53dedf81abce1
@@ -56,8 +56,13 @@ safetensors:
     F32: 94371712
   total: 94371712
 usedStorage: 377510632
-downloadsAllTime: 2135
-inferenceProviderMapping: {}
+downloadsAllTime: 6572
+inferenceProviderMapping:
+  hf-inference:
+    status: error
+    providerId: reazon-research/japanese-hubert-base-k2
+    task: feature-extraction
+    isModelAuthor: false
 configJson:
   activation_dropout: 0.1
   apply_spec_augment: true
@@ -128,4 +133,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 377.5
 approxSizeMb: 377.5
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

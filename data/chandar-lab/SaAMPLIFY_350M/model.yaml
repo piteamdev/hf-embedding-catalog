@@ -11,7 +11,7 @@ tags:
 - custom_code
 - arxiv:1910.09700
 - region:us
-downloads: 171
+downloads: 1747
 likes: 0
 modelId: chandar-lab/SaAMPLIFY_350M
 author: chandar-lab
@@ -19,6 +19,7 @@ sha: 921156dec59bcc6d4e9caa72ba4ef1d986517fc1
 lastModified: '2025-09-05T06:07:53.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -52,14 +53,15 @@ siblings:
 - rfilename: tokenizer.json
 - rfilename: tokenizer.py
 - rfilename: tokenizer_config.json
-spaces: []
+spaces:
+- sbrandeis/tokenizers-parity-p0wave-3836c318
 createdAt: '2025-05-21T19:47:49.000Z'
 safetensors:
   parameters:
     F32: 354008667
   total: 354008667
 usedStorage: 1416062764
-downloadsAllTime: 196656
+downloadsAllTime: 232306
 inferenceProviderMapping: {}
 configJson:
   _name_: PLM
@@ -98,4 +100,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1416.1
 approxSizeMb: 1416.0
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

@@ -14,8 +14,8 @@ tags:
 - license:other
 - endpoints_compatible
 - region:us
-downloads: 434
-likes: 61
+downloads: 229946
+likes: 60
 modelId: nvidia/dragon-multiturn-query-encoder
 author: nvidia
 sha: b4dfda0f262c3441c610e33258b798749e54ed7e
@@ -58,9 +58,15 @@ siblings:
 - rfilename: vocab.txt
 spaces: []
 createdAt: '2024-04-30T18:44:35.000Z'
-usedStorage: 438003629
-downloadsAllTime: 5263525
-inferenceProviderMapping: {}
+inference: warm
+usedStorage: 875959141
+downloadsAllTime: 6979440
+inferenceProviderMapping:
+  hf-inference:
+    status: live
+    providerId: nvidia/dragon-multiturn-query-encoder
+    task: feature-extraction
+    isModelAuthor: false
 configJson:
   _name_or_path: facebook/dragon-plus-query-encoder
   architectures:
@@ -88,4 +94,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

@@ -24,7 +24,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 2
+downloads: 3
 likes: 0
 modelId: iamkpi/modernbert-embed-base-legal-matryoshka-2
 author: iamkpi
@@ -32,6 +32,7 @@ sha: 3500db2968dcba189b1c2212e623234545b2d4bf
 lastModified: '2025-08-02T21:22:44.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: "and denies the plaintiff’s motion for sanctions.10 \nII. \nLEGAL STANDARDS \nA. \nFOIA \nCongress enacted\
     \ the FOIA, 5 U.S.C. § 552, “‘to pierce the veil of administrative secrecy \nand to open agency action to the light of\
@@ -848,7 +849,7 @@ safetensors:
     F32: 149014272
   total: 149014272
 usedStorage: 596070136
-downloadsAllTime: 30
+downloadsAllTime: 119
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -896,4 +897,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 596.1
 approxSizeMb: 596.1
-fetchedAt: '2026-06-09T06:55:53.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

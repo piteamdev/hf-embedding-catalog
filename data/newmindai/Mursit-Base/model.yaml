@@ -24,7 +24,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 84
+downloads: 103
 likes: 3
 modelId: newmindai/Mursit-Base
 author: newmindai
@@ -32,6 +32,7 @@ sha: aedc579cac4124fb07a96d48643210f832afb1ed
 lastModified: '2026-01-27T13:57:43.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -86,8 +87,12 @@ siblings:
 - rfilename: tokenizer_config.json
 spaces: []
 createdAt: '2026-01-16T13:58:59.000Z'
+safetensors:
+  parameters:
+    F32: 156299392
+  total: 156299392
 usedStorage: 1878308797
-downloadsAllTime: 196
+downloadsAllTime: 844
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -133,5 +138,5 @@ configJson:
 onnxFiles:
   model.onnx: 625.8
 safetensorsSizeMb: 625.2
-approxSizeMb: 0.0
-fetchedAt: '2026-06-08T16:42:43.000Z'
+approxSizeMb: 625.2
+fetchedAt: '2026-12-08T14:10:25.000Z'

@@ -15,14 +15,15 @@ tags:
 - arxiv:2203.12277
 - license:apache-2.0
 - region:us
-downloads: 83
-likes: 30
+downloads: 241
+likes: 32
 modelId: xusenlin/uie-base
 author: xusenlin
 sha: e3d345bb0fe5e6aeb4e6cf07196be086dc3999e6
 lastModified: '2024-12-30T08:23:25.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -31,11 +32,11 @@ config:
     AutoModel: modeling_uie.UIEModel
   model_type: ernie
   tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
     cls_token: '[CLS]'
     mask_token: '[MASK]'
-    pad_token: '[PAD]'
-    sep_token: '[SEP]'
-    unk_token: '[UNK]'
 cardData:
   language:
   - zh
@@ -63,7 +64,7 @@ siblings:
 spaces: []
 createdAt: '2022-12-07T09:11:24.000Z'
 usedStorage: 1415513627
-downloadsAllTime: 10641
+downloadsAllTime: 11478
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: uie_base_pytorch
@@ -95,4 +96,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

@@ -22,14 +22,15 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 576
-likes: 26
+downloads: 665
+likes: 25
 modelId: metagene-ai/METAGENE-1
 author: metagene-ai
 sha: ad8a1e0ee62b85058bfc05d823d8e8d4759edc48
 lastModified: '2025-03-05T04:11:54.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -78,14 +79,14 @@ siblings:
 - rfilename: tokenizer.model
 - rfilename: tokenizer_config.json
 spaces:
-- eduagarcia/multilingual-tokenizer-leaderboard
+- sbrandeis/tokenizers-parity-p0wave-3836c318
 createdAt: '2024-12-29T11:42:40.000Z'
 safetensors:
   parameters:
     F32: 6484660224
   total: 6484660224
 usedStorage: 25938680616
-downloadsAllTime: 10490
+downloadsAllTime: 14219
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: metagene-ai/METAGENE-1
@@ -123,4 +124,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 25938.7
 approxSizeMb: 25938.6
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

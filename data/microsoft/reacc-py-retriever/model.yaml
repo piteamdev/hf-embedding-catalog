@@ -12,7 +12,7 @@ tags:
 - license:mit
 - endpoints_compatible
 - region:us
-downloads: 11
+downloads: 141
 likes: 4
 modelId: microsoft/reacc-py-retriever
 author: microsoft
@@ -27,59 +27,59 @@ config:
   - RobertaModel
   model_type: roberta
   tokenizer_config:
-    unk_token:
-      content: <unk>
-      single_word: false
-      lstrip: false
-      rstrip: false
-      normalized: true
-      __type: AddedToken
     bos_token:
-      content: <s>
-      single_word: false
-      lstrip: false
-      rstrip: false
-      normalized: true
       __type: AddedToken
+      content: <s>
+      lstrip: false
+      normalized: true
+      rstrip: false
+      single_word: false
     eos_token:
-      content: </s>
-      single_word: false
-      lstrip: false
-      rstrip: false
-      normalized: true
       __type: AddedToken
+      content: </s>
+      lstrip: false
+      normalized: true
+      rstrip: false
+      single_word: false
+    unk_token:
+      __type: AddedToken
+      content: <unk>
+      lstrip: false
+      normalized: true
+      rstrip: false
+      single_word: false
     sep_token:
+      __type: AddedToken
       content: </s>
-      single_word: false
       lstrip: false
-      rstrip: false
       normalized: true
-      __type: AddedToken
-    cls_token:
-      content: <s>
+      rstrip: false
       single_word: false
-      lstrip: false
-      rstrip: false
-      normalized: true
-      __type: AddedToken
     pad_token:
+      __type: AddedToken
       content: <pad>
-      single_word: false
       lstrip: false
-      rstrip: false
       normalized: true
-      __type: AddedToken
-    mask_token:
-      content: <mask>
+      rstrip: false
       single_word: false
-      lstrip: true
-      rstrip: false
-      normalized: true
+    cls_token:
       __type: AddedToken
+      content: <s>
+      lstrip: false
+      normalized: true
+      rstrip: false
+      single_word: false
+    mask_token:
+      __type: AddedToken
+      content: <mask>
+      lstrip: true
+      normalized: true
+      rstrip: false
+      single_word: false
 cardData:
   license: mit
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -95,7 +95,7 @@ siblings:
 spaces: []
 createdAt: '2022-04-12T07:41:18.000Z'
 usedStorage: 992563089
-downloadsAllTime: 4928
+downloadsAllTime: 5573
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -126,4 +126,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

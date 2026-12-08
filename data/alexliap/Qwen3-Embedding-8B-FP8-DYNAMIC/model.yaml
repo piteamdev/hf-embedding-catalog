@@ -21,8 +21,8 @@ tags:
 - license:apache-2.0
 - endpoints_compatible
 - region:us
-downloads: 802
-likes: 1
+downloads: 3112
+likes: 3
 modelId: alexliap/Qwen3-Embedding-8B-FP8-DYNAMIC
 author: alexliap
 sha: 3407c74e1c9933b2878e8ec3e8deb4065bc02d8d
@@ -35,6 +35,14 @@ config:
   - Qwen3Model
   model_type: qwen3
   quantization_config:
+    config_groups:
+      group_0:
+        format: float-quantized
+        targets:
+        - Linear
+        weights:
+          num_bits: 8
+    format: float-quantized
     quant_method: compressed-tensors
   tokenizer_config:
     bos_token: null
@@ -104,7 +112,7 @@ safetensors:
     F8_E4M3: 6945767424
   total: 7568696320
 usedStorage: 8203119787
-downloadsAllTime: 5034
+downloadsAllTime: 26266
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -216,4 +224,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 8191.7
 approxSizeMb: 29028.9
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

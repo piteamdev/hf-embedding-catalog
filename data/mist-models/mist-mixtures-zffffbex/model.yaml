@@ -14,28 +14,28 @@ tags:
 - custom_code
 - en
 - arxiv:2510.18900
-- license:gpl-3.0
+- license:apache-2.0
 - region:us
-downloads: 306
+downloads: 100
 likes: 0
 modelId: mist-models/mist-mixtures-zffffbex
 author: mist-models
-sha: cb54e41fa6c477e705419232752971e4463cd699
-lastModified: '2026-05-11T19:24:31.000Z'
+sha: 6afda247c309031e583e522dc2cd72fdc3ece853
+lastModified: '2026-12-07T18:51:21.000Z'
 gated: false
 disabled: false
 model-index: null
 config:
   architectures:
   - MISTExcessPhysics
-  model_type: mist_excess_physics
   auto_map:
     AutoConfig: modeling_mist_excess_physics.MISTExcessPhysicsConfig
     AutoModel: modeling_mist_excess_physics.MISTExcessPhysics
+  model_type: mist_excess_physics
 cardData:
   language: en
   library_name: transformers
-  license: gpl-3.0
+  license: apache-2.0
   tags:
   - mist
   - chemistry
@@ -46,19 +46,21 @@ transformersInfo:
   pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitattributes
+- rfilename: LICENSE
 - rfilename: README.md
 - rfilename: config.json
 - rfilename: model.safetensors
 - rfilename: modeling_mist_excess_physics.py
 - rfilename: requirements.txt
-spaces: []
+spaces:
+- Corollary-Labs/mist-mixtures-online
 createdAt: '2025-11-14T01:57:14.000Z'
 safetensors:
   parameters:
     F32: 27418148
   total: 27418148
 usedStorage: 109690040
-downloadsAllTime: 22996
+downloadsAllTime: 23695
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -168,4 +170,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 109.7
 approxSizeMb: 109.7
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

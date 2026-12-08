@@ -19,7 +19,7 @@ tags:
 - endpoints_compatible
 - 4-bit
 - region:us
-downloads: 131
+downloads: 173
 likes: 0
 modelId: arthurcollet/Qwen3-VL-Embedding-2B-mlx-4bit
 author: arthurcollet
@@ -100,7 +100,7 @@ cardData:
   - embedding
   - mlx
 transformersInfo:
-  auto_model: AutoModelForImageTextToText
+  auto_model: AutoModelForMultimodalLM
   pipeline_tag: image-text-to-text
   processor: AutoProcessor
 siblings:
@@ -123,11 +123,11 @@ spaces: []
 createdAt: '2026-01-13T15:48:14.000Z'
 safetensors:
   parameters:
-    BF16: 460845056
-    U32: 215056384
-  total: 675901440
+    U32: 1720451072
+    BF16: 407080960
+  total: 2127532032
 usedStorage: 1793464678
-downloadsAllTime: 1521
+downloadsAllTime: 2256
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -198,5 +198,5 @@ configJson:
   vision_start_token_id: 151652
 onnxFiles: {}
 safetensorsSizeMb: 1782.0
-approxSizeMb: 1781.9
-fetchedAt: '2026-06-08T16:42:43.000Z'
+approxSizeMb: 7696.0
+fetchedAt: '2026-12-08T14:10:25.000Z'

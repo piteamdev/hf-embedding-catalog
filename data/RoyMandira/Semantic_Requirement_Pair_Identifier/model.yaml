@@ -17,7 +17,7 @@ tags:
 - base_model:finetune:sentence-transformers/all-MiniLM-L6-v2
 - endpoints_compatible
 - region:us
-downloads: 1
+downloads: 4
 likes: 0
 modelId: RoyMandira/Semantic_Requirement_Pair_Identifier
 author: RoyMandira
@@ -25,6 +25,7 @@ sha: d617873d410625d89ee8bad2ee57a7df8c5dfa11
 lastModified: '2025-10-13T13:01:51.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: The system's contact form must include a CAPTCHA to prevent spam.
   sentences:
@@ -132,7 +133,7 @@ safetensors:
     F32: 22713216
   total: 22713216
 usedStorage: 90864192
-downloadsAllTime: 4
+downloadsAllTime: 104
 inferenceProviderMapping: {}
 configJson:
   word_embedding_dimension: 384
@@ -146,4 +147,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 90.9
 approxSizeMb: 90.9
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

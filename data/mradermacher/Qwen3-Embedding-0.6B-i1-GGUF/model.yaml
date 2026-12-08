@@ -17,9 +17,8 @@ tags:
 - endpoints_compatible
 - region:us
 - imatrix
-- conversational
-downloads: 1251
-likes: 2
+downloads: 525
+likes: 3
 modelId: mradermacher/Qwen3-Embedding-0.6B-i1-GGUF
 author: mradermacher
 sha: 348092e70c5b39ac8d6e13555a0a85d7d4f354ac
@@ -87,6 +86,7 @@ gguf:
     \ is false %}\n        {{- '<think>\\n\\n</think>\\n\\n' }}\n    {%- endif %}\n{%- endif %}"
   bos_token: <|endoftext|>
   eos_token: <|endoftext|>
+  pooling_type: 3
   totalFileSize: 215858528
 siblings:
 - rfilename: .gitattributes
@@ -119,10 +119,10 @@ siblings:
 spaces: []
 createdAt: '2026-04-23T23:34:28.000Z'
 usedStorage: 7973624096
-downloadsAllTime: 7548
+downloadsAllTime: 11201
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

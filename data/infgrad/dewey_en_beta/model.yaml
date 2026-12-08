@@ -20,7 +20,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 106
+downloads: 231
 likes: 19
 modelId: infgrad/dewey_en_beta
 author: infgrad
@@ -28,6 +28,7 @@ sha: b815718879af65f2336ee7b92d5bb2407bfec9c7
 lastModified: '2025-03-29T08:35:00.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -79,8 +80,12 @@ siblings:
 - rfilename: tokenizer_config.json
 spaces: []
 createdAt: '2025-03-23T08:56:47.000Z'
+safetensors:
+  parameters:
+    F32: 398982144
+  total: 398982144
 usedStorage: 1596154607
-downloadsAllTime: 6905
+downloadsAllTime: 7808
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -129,5 +134,5 @@ configJson:
   tie_word_embeddings: false
 onnxFiles: {}
 safetensorsSizeMb: 1595.9
-approxSizeMb: 0.0
-fetchedAt: '2026-06-08T16:42:43.000Z'
+approxSizeMb: 1595.9
+fetchedAt: '2026-12-08T14:10:25.000Z'

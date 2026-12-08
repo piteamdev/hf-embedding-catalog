@@ -10,7 +10,7 @@ tags:
 - feature-extraction
 - endpoints_compatible
 - region:us
-downloads: 32
+downloads: 84
 likes: 0
 modelId: kehanlu/mandarin-wav2vec2
 author: kehanlu
@@ -28,7 +28,7 @@ config:
     eos_token: </s>
     pad_token: <blank>
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoProcessor
 siblings:
@@ -42,7 +42,7 @@ siblings:
 spaces: []
 createdAt: '2022-10-30T15:54:50.000Z'
 usedStorage: 755063571
-downloadsAllTime: 6757
+downloadsAllTime: 7553
 inferenceProviderMapping: {}
 configJson:
   activation_dropout: 0.1
@@ -144,4 +144,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

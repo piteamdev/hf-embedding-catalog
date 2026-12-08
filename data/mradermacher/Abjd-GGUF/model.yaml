@@ -17,8 +17,7 @@ tags:
 - base_model:quantized:Abdelkareem/Abjd
 - endpoints_compatible
 - region:us
-- conversational
-downloads: 68
+downloads: 85
 likes: 0
 modelId: mradermacher/Abjd-GGUF
 author: mradermacher
@@ -86,6 +85,7 @@ gguf:
     \ is false %}\n        {{- '<think>\\n\\n</think>\\n\\n' }}\n    {%- endif %}\n{%- endif %}"
   bos_token: <|endoftext|>
   eos_token: <|endoftext|>
+  pooling_type: 3
   totalFileSize: 882958656
 siblings:
 - rfilename: .gitattributes
@@ -105,10 +105,10 @@ siblings:
 spaces: []
 createdAt: '2026-04-03T19:44:47.000Z'
 usedStorage: 4311730240
-downloadsAllTime: 558
+downloadsAllTime: 1364
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-09T22:07:05.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

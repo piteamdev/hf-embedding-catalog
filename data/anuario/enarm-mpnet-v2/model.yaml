@@ -21,7 +21,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 1
+downloads: 2
 likes: 0
 modelId: anuario/enarm-mpnet-v2
 author: anuario
@@ -29,6 +29,7 @@ sha: f675df3e92429a82b0778dc1bd11c689cdcb5966
 lastModified: '2026-01-02T18:26:45.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 widgetData:
 - source_sentence: Hallazgos clínicos de la sífilis terciaria
   sentences:
@@ -364,7 +365,7 @@ safetensors:
     F32: 109486464
   total: 109486464
 usedStorage: 3056604836
-downloadsAllTime: 22
+downloadsAllTime: 124
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -390,4 +391,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1313.9
 approxSizeMb: 437.9
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

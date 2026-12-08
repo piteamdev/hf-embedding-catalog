@@ -7,10 +7,9 @@ tags:
 - transformers
 - safetensors
 - c2llm
-- image-feature-extraction
+- feature-extraction
 - code
 - sentence-transformers
-- feature-extraction
 - custom_code
 - zh
 - en
@@ -19,7 +18,7 @@ tags:
 - base_model:finetune:Qwen/Qwen2.5-Coder-7B-Instruct
 - license:apache-2.0
 - region:us
-downloads: 67
+downloads: 232
 likes: 10
 modelId: codefuse-ai/C2LLM-7B
 author: codefuse-ai
@@ -78,7 +77,7 @@ cardData:
 transformersInfo:
   auto_model: AutoModel
   custom_class: modeling_c2llm.C2LLMForEmbedding
-  pipeline_tag: image-feature-extraction
+  pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
@@ -104,19 +103,19 @@ spaces:
 - mteb/leaderboard
 - maxpar1/leaderboard
 - kiedistv/leaderboard
+- qiaosong88/leaderboard
+- ArtemBolgov/leaderboard
 - malyvena/leaderboard
 - HuggingLLM/leaderboard
 - wangsh0111/leaderboard
 - kaotd/leaderboard
-- qiaosong88/leaderboard
-- ArtemBolgov/leaderboard
 createdAt: '2025-12-22T06:45:21.000Z'
 safetensors:
   parameters:
     BF16: 7667028992
   total: 7667028992
 usedStorage: 15345523376
-downloadsAllTime: 2501
+downloadsAllTime: 4538
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -156,4 +155,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 15334.1
 approxSizeMb: 15334.1
-fetchedAt: '2026-06-09T22:07:05.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

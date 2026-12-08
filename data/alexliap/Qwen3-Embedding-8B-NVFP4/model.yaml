@@ -21,8 +21,8 @@ tags:
 - endpoints_compatible
 - 8-bit
 - region:us
-downloads: 57459
-likes: 4
+downloads: 229567
+likes: 8
 modelId: alexliap/Qwen3-Embedding-8B-NVFP4
 author: alexliap
 sha: 3fe75d301f8b336668ab3d7fc8af39b4500e3f81
@@ -35,6 +35,14 @@ config:
   - Qwen3Model
   model_type: qwen3
   quantization_config:
+    config_groups:
+      group_0:
+        format: nvfp4-pack-quantized
+        targets:
+        - Linear
+        weights:
+          num_bits: 4
+    format: nvfp4-pack-quantized
     quant_method: compressed-tensors
   tokenizer_config:
     bos_token: null
@@ -105,7 +113,7 @@ safetensors:
     U8: 3472883712
   total: 4528522744
 usedStorage: 5161600475
-downloadsAllTime: 66601
+downloadsAllTime: 364031
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -217,4 +225,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 5150.2
 approxSizeMb: 6452.4
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

@@ -15,7 +15,7 @@ tags:
 - 8-bit
 - compressed-tensors
 - region:us
-downloads: 30
+downloads: 800
 likes: 1
 modelId: dolfsai/Qwen3-Embedding-0.6B-vllm-W8A8
 author: dolfsai
@@ -29,6 +29,13 @@ config:
   - Qwen3ForCausalLM
   model_type: qwen3
   quantization_config:
+    config_groups:
+      group_0:
+        targets:
+        - Linear
+        weights:
+          num_bits: 8
+    format: int-quantized
     quant_method: compressed-tensors
   tokenizer_config:
     bos_token: null
@@ -102,7 +109,7 @@ safetensors:
     I8: 440401920
   total: 751429632
 usedStorage: 1073938873
-downloadsAllTime: 886
+downloadsAllTime: 63476
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -170,4 +177,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1062.5
 approxSizeMb: 1062.5
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

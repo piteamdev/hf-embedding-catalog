@@ -18,8 +18,8 @@ tags:
 - license:apache-2.0
 - endpoints_compatible
 - region:us
-downloads: 15
-likes: 3
+downloads: 186
+likes: 4
 modelId: Alibaba-NLP/E2Rank-4B
 author: Alibaba-NLP
 sha: a391c990dc87ec26d3d664ed9a2fe67e98e75e61
@@ -86,7 +86,7 @@ cardData:
   datasets:
   - Alibaba-NLP/E2Rank_ranking_datasets
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -103,14 +103,15 @@ siblings:
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
 - rfilename: vocab.json
-spaces: []
+spaces:
+- mteb/leaderboard
 createdAt: '2025-10-24T05:18:50.000Z'
 safetensors:
   parameters:
     BF16: 4022468096
   total: 4022468096
 usedStorage: 8056402529
-downloadsAllTime: 643
+downloadsAllTime: 1664
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -143,4 +144,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 8045.0
 approxSizeMb: 8044.9
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

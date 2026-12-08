@@ -15,23 +15,23 @@ tags:
 - custom_code
 - license:apache-2.0
 - region:us
-downloads: 308
+downloads: 118
 likes: 0
 modelId: TuKoResearch/AuriStream7BDeep_40Pred_BigAudioDataset_500k
 author: TuKoResearch
-sha: 80ca6b7615e2d1cb3c089d8d660878814843e290
-lastModified: '2025-12-10T00:00:22.000Z'
+sha: 41264fd47423b5a4ed920c08d1ddea43d14fa9eb
+lastModified: '2026-11-25T19:33:42.000Z'
 gated: manual
 disabled: false
 model-index: null
 config:
-  model_type: AuriStream
   architectures:
   - AuriStreamModel
   auto_map:
     AutoConfig: TuKoResearch/AuriStream-base--configuration_auristream.AuriStreamConfig
     AutoModel: TuKoResearch/AuriStream-base--modeling_auristream.AuriStreamModel
     AutoModelForCausalLM: TuKoResearch/AuriStream-base--modeling_auristream.AuriStreamModel
+  model_type: AuriStream
 cardData:
   license: apache-2.0
   tags:
@@ -56,8 +56,10 @@ safetensors:
     F32: 8410077440
   total: 8410077440
 usedStorage: 33640379960
+downloadsAllTime: 2315
+inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 33640.4
 approxSizeMb: 33640.3
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

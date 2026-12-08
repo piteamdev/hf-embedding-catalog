@@ -12,7 +12,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 3
+downloads: 83
 likes: 0
 modelId: guilhermelmello/qwen-pt-base-unigram-8k-sample
 author: guilhermelmello
@@ -34,7 +34,7 @@ cardData:
   library_name: transformers
   tags: []
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -52,50 +52,8 @@ safetensors:
     F32: 196964352
   total: 196964352
 usedStorage: 787871560
-downloadsAllTime: 9
-inferenceProviderMapping: {}
-configJson:
-  architectures:
-  - Qwen3Model
-  attention_bias: false
-  attention_dropout: 0.0
-  dtype: float32
-  eos_token_id: 2
-  head_dim: 128
-  hidden_act: silu
-  hidden_size: 1024
-  initializer_range: 0.02
-  intermediate_size: 3072
-  layer_types:
-  - full_attention
-  - full_attention
-  - full_attention
-  - full_attention
-  - full_attention
-  - full_attention
-  - full_attention
-  - full_attention
-  - full_attention
-  - full_attention
-  - full_attention
-  - full_attention
-  max_position_embeddings: 2048
-  max_window_layers: 28
-  model_type: qwen3
-  num_attention_heads: 16
-  num_hidden_layers: 12
-  num_key_value_heads: 8
-  pad_token_id: 0
-  rms_norm_eps: 1.0e-06
-  rope_scaling: null
-  rope_theta: 1000000
-  sliding_window: null
-  tie_word_embeddings: true
-  transformers_version: 4.57.1
-  use_cache: true
-  use_sliding_window: false
-  vocab_size: 8000
+configJson: null
 onnxFiles: {}
-safetensorsSizeMb: 787.9
+safetensorsSizeMb: 0.0
 approxSizeMb: 787.9
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

@@ -104,12 +104,12 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 3519
-likes: 4
+downloads: 1035
+likes: 7
 modelId: codefuse-ai/F2LLM-v2-160M
 author: codefuse-ai
-sha: 60229594f9498ae44c553f1f8cebf32559bc8577
-lastModified: '2026-05-27T07:49:43.000Z'
+sha: 4ffe22c31406fc321b65a05b15563d38275ee51f
+lastModified: '2026-09-03T11:58:16.000Z'
 gated: false
 disabled: false
 model-index: null
@@ -268,6 +268,8 @@ siblings:
 - rfilename: added_tokens.json
 - rfilename: config.json
 - rfilename: config_sentence_transformers.json
+- rfilename: img/mrl.png
+- rfilename: img/performance.png
 - rfilename: merges.txt
 - rfilename: model.safetensors
 - rfilename: modules.json
@@ -277,23 +279,25 @@ siblings:
 - rfilename: vocab.json
 spaces:
 - mteb/leaderboard
-- mteb-pt/leaderboard
+- MTEB-BR/leaderboard
+- hakari-bench/leaderboard
+- quocbao747/embedding-model-benchmark
 - maxpar1/leaderboard
 - kiedistv/leaderboard
+- qiaosong88/leaderboard
+- ArtemBolgov/leaderboard
 - malyvena/leaderboard
 - HuggingLLM/leaderboard
 - wangsh0111/leaderboard
 - kaotd/leaderboard
-- qiaosong88/leaderboard
-- ArtemBolgov/leaderboard
 createdAt: '2026-03-09T08:47:30.000Z'
 safetensors:
   parameters:
     BF16: 159185024
   total: 159185024
 inference: warm
-usedStorage: 10824944960
-downloadsAllTime: 12656
+usedStorage: 10826419436
+downloadsAllTime: 24528
 inferenceProviderMapping:
   hf-inference:
     status: live
@@ -342,4 +346,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 318.4
 approxSizeMb: 318.4
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

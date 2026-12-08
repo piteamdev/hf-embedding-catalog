@@ -16,22 +16,22 @@ tags:
 - arxiv:2510.18900
 - license:apache-2.0
 - region:us
-downloads: 382
+downloads: 99
 likes: 0
 modelId: mist-models/mist-1.8B-m50jgolp-bace
 author: mist-models
-sha: e55a29814a08b0dea84e2dde34c5cf4272610517
-lastModified: '2026-05-11T19:23:39.000Z'
+sha: fec2f42d7f01a59b97730cf3bf4dbc09e22a1e03
+lastModified: '2026-12-07T18:51:33.000Z'
 gated: false
 disabled: false
 model-index: null
 config:
   architectures:
   - MISTFinetuned
-  model_type: mist_finetuned
   auto_map:
     AutoConfig: modeling_mist_finetuned.MISTFinetunedConfig
     AutoModel: modeling_mist_finetuned.MISTFinetuned
+  model_type: mist_finetuned
 cardData:
   language: en
   library_name: transformers
@@ -46,6 +46,7 @@ transformersInfo:
   pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitattributes
+- rfilename: LICENSE
 - rfilename: README.md
 - rfilename: config.json
 - rfilename: model-00001-of-00002.safetensors
@@ -54,14 +55,15 @@ siblings:
 - rfilename: modeling_mist_finetuned.py
 - rfilename: notebook.ipynb
 - rfilename: requirements.txt
-spaces: []
+spaces:
+- Corollary-Labs/mist-1-8b-bace-online
 createdAt: '2025-11-19T01:52:09.000Z'
 safetensors:
   parameters:
     F32: 1805513473
   total: 1805513473
 usedStorage: 7222110908
-downloadsAllTime: 393
+downloadsAllTime: 1046
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -165,4 +167,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 7222.1
 approxSizeMb: 7222.1
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

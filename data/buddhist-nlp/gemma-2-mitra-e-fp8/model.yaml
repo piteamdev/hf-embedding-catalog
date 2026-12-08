@@ -12,8 +12,8 @@ tags:
 - endpoints_compatible
 - compressed-tensors
 - region:us
-downloads: 161
-likes: 1
+downloads: 85
+likes: 2
 modelId: buddhist-nlp/gemma-2-mitra-e-fp8
 author: buddhist-nlp
 sha: 306996907ccd64d0dac8e9ec2327c71b5ec3f5dc
@@ -26,6 +26,14 @@ config:
   - Gemma2Model
   model_type: gemma2
   quantization_config:
+    config_groups:
+      group_0:
+        format: float-quantized
+        targets:
+        - Linear
+        weights:
+          num_bits: 8
+    format: float-quantized
     quant_method: compressed-tensors
   tokenizer_config:
     bos_token: <bos>
@@ -61,7 +69,7 @@ safetensors:
     F8_E4M3: 8323596288
   total: 9243562496
 usedStorage: 36034500844
-downloadsAllTime: 432
+downloadsAllTime: 132517
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -183,4 +191,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 12003.5
 approxSizeMb: 36974.2
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

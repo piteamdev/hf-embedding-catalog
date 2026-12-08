@@ -30,8 +30,8 @@ tags:
 - license:apache-2.0
 - endpoints_compatible
 - region:us
-downloads: 2374
-likes: 4
+downloads: 821
+likes: 6
 modelId: RamManavalan/Qwen3-VL-Embedding-8B-FP8
 author: RamManavalan
 sha: e20bfb51280b2ae55736b16bdb6291d6e2c26486
@@ -44,6 +44,14 @@ config:
   - Qwen3VLForConditionalGeneration
   model_type: qwen3_vl
   quantization_config:
+    config_groups:
+      group_0:
+        format: float-quantized
+        targets:
+        - Linear
+        weights:
+          num_bits: 8
+    format: float-quantized
     quant_method: compressed-tensors
   tokenizer_config:
     bos_token: null
@@ -123,7 +131,7 @@ cardData:
   base_model: Qwen/Qwen3-VL-Embedding-8B
   pipeline_tag: feature-extraction
 transformersInfo:
-  auto_model: AutoModelForImageTextToText
+  auto_model: AutoModelForMultimodalLM
   pipeline_tag: image-text-to-text
   processor: AutoProcessor
 siblings:
@@ -162,7 +170,7 @@ safetensors:
     F8_E4M3: 6945767424
   total: 8768524528
 usedStorage: 10602830369
-downloadsAllTime: 131744
+downloadsAllTime: 1240541
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -384,4 +392,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 10591.4
 approxSizeMb: 31428.6
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

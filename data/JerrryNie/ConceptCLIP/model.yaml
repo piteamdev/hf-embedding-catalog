@@ -11,22 +11,25 @@ tags:
 - medical
 - vision-language
 - clip
-- various modalities
+- various-modalities
 - explainable-ai
 - multimodal
+- biomedical-foundation-model
+- nature-biomedical-engineering
 - custom_code
 - en
 - arxiv:2501.15579
 - license:mit
 - region:us
-downloads: 79
-likes: 5
+downloads: 351
+likes: 17
 modelId: JerrryNie/ConceptCLIP
 author: JerrryNie
-sha: 8120d7f1e07b590a7dce35bd2a01126b0e42b6c3
-lastModified: '2026-04-18T02:42:36.000Z'
+sha: 9abbacccc68f3a20126a17b63da1cec8261393b5
+lastModified: '2026-12-04T09:58:23.000Z'
 gated: auto
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -36,11 +39,11 @@ config:
     AutoModel: modeling_conceptclip.ConceptCLIP
   model_type: conceptclip
   tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
     cls_token: '[CLS]'
     mask_token: '[MASK]'
-    pad_token: '[PAD]'
-    sep_token: '[SEP]'
-    unk_token: '[UNK]'
 cardData:
   library_name: transformers
   pipeline_tag: feature-extraction
@@ -48,10 +51,12 @@ cardData:
   - medical
   - vision-language
   - clip
-  - various modalities
+  - various-modalities
   - conceptclip
   - explainable-ai
   - multimodal
+  - biomedical-foundation-model
+  - nature-biomedical-engineering
   license: mit
   language:
   - en
@@ -107,10 +112,10 @@ safetensors:
     F32: 542868032
   total: 542868032
 usedStorage: 2171535856
-downloadsAllTime: 11742
+downloadsAllTime: 14798
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
-safetensorsSizeMb: 0.0
+safetensorsSizeMb: 2171.5
 approxSizeMb: 2171.5
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

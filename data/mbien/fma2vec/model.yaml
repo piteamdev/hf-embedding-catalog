@@ -11,7 +11,7 @@ tags:
 - feature-extraction
 - endpoints_compatible
 - region:us
-downloads: 8
+downloads: 86
 likes: 0
 modelId: mbien/fma2vec
 author: mbien
@@ -24,7 +24,7 @@ config:
   - Wav2Vec2Model
   model_type: wav2vec2
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoProcessor
 siblings:
@@ -40,7 +40,7 @@ safetensors:
     F32: 94371712
   total: 94371712
 usedStorage: 755080338
-downloadsAllTime: 451
+downloadsAllTime: 879
 inferenceProviderMapping: {}
 configJson:
   activation_dropout: 0.1
@@ -108,4 +108,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 377.5
 approxSizeMb: 377.5
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

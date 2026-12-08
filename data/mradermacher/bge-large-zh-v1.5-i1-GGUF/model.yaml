@@ -16,7 +16,7 @@ tags:
 - endpoints_compatible
 - region:us
 - imatrix
-downloads: 443
+downloads: 235
 likes: 2
 modelId: mradermacher/bge-large-zh-v1.5-i1-GGUF
 author: mradermacher
@@ -50,6 +50,7 @@ gguf:
   quantize_imatrix_file: bge-large-zh-v1.5-i1-GGUF/imatrix.dat
   bos_token: '[PAD]'
   eos_token: '[unused2]'
+  pooling_type: 2
   totalFileSize: 89818976
 siblings:
 - rfilename: .gitattributes
@@ -82,10 +83,10 @@ siblings:
 spaces: []
 createdAt: '2025-04-06T05:32:41.000Z'
 usedStorage: 3893010383
-downloadsAllTime: 3222
+downloadsAllTime: 5552
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

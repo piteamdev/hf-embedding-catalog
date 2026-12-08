@@ -12,7 +12,7 @@ tags:
 - base_model:sentence-transformers/multi-qa-mpnet-base-dot-v1
 - base_model:quantized:sentence-transformers/multi-qa-mpnet-base-dot-v1
 - region:us
-downloads: 1863
+downloads: 1622
 likes: 1
 modelId: Xenova/multi-qa-mpnet-base-dot-v1
 author: Xenova
@@ -20,6 +20,7 @@ sha: 24f038d7d7a487902c7d1430c9fae500bf2af4f5
 lastModified: '2025-07-22T00:06:57.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -61,7 +62,7 @@ spaces:
 - chryzxc/portfolio-inference-provider
 createdAt: '2023-05-23T14:30:52.000Z'
 usedStorage: 1482056109
-downloadsAllTime: 10200
+downloadsAllTime: 23421
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: sentence-transformers/multi-qa-mpnet-base-dot-v1
@@ -95,4 +96,4 @@ onnxFiles:
   onnx/model_uint8.onnx: 109.6
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

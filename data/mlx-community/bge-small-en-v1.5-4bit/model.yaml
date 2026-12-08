@@ -18,7 +18,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 296
+downloads: 302
 likes: 1
 modelId: mlx-community/bge-small-en-v1.5-4bit
 author: mlx-community
@@ -7021,8 +7021,13 @@ siblings:
 - rfilename: vocab.txt
 spaces: []
 createdAt: '2025-04-02T16:21:14.000Z'
+safetensors:
+  parameters:
+    F16: 61056
+    U32: 33298944
+  total: 33360000
 usedStorage: 18891297
-downloadsAllTime: 2550
+downloadsAllTime: 4020
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -7055,5 +7060,5 @@ configJson:
   vocab_size: 30522
 onnxFiles: {}
 safetensorsSizeMb: 18.9
-approxSizeMb: 0.0
-fetchedAt: '2026-06-08T13:32:59.000Z'
+approxSizeMb: 133.3
+fetchedAt: '2026-12-08T14:10:25.000Z'

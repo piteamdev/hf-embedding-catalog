@@ -7,17 +7,16 @@ tags:
 - transformers
 - safetensors
 - avhubert
-- image-feature-extraction
+- feature-extraction
 - AVSR
 - AVHuBERT
-- feature-extraction
 - custom_code
 - ja
 - arxiv:2201.02184
 - arxiv:2201.01763
 - license:apache-2.0
 - region:us
-downloads: 50
+downloads: 106
 likes: 0
 modelId: enactic/japanese-avhubert-large
 author: enactic
@@ -45,7 +44,7 @@ cardData:
 transformersInfo:
   auto_model: AutoModel
   custom_class: modeling_avhubert.AVHubertModel
-  pipeline_tag: image-feature-extraction
+  pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
@@ -65,7 +64,7 @@ safetensors:
     F32: 324632576
   total: 324632576
 usedStorage: 1298593992
-downloadsAllTime: 99
+downloadsAllTime: 351
 inferenceProviderMapping: {}
 configJson:
   activation_dropout: 0.0
@@ -390,4 +389,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1298.6
 approxSizeMb: 1298.5
-fetchedAt: '2026-06-09T22:07:05.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

@@ -25,7 +25,7 @@ tags:
 - 4-bit
 - bitsandbytes
 - region:us
-downloads: 133
+downloads: 210
 likes: 0
 modelId: gabor-hosu/e5-mistral-7b-instruct-bnb-4bit
 author: gabor-hosu
@@ -8727,11 +8727,11 @@ config:
     load_in_8bit: false
     quant_method: bitsandbytes
   tokenizer_config:
+    use_default_system_prompt: false
     bos_token: <s>
     eos_token: </s>
-    pad_token: </s>
     unk_token: <unk>
-    use_default_system_prompt: false
+    pad_token: </s>
 cardData:
   base_model:
   - intfloat/e5-mistral-7b-instruct
@@ -17444,12 +17444,11 @@ spaces: []
 createdAt: '2026-01-09T18:50:16.000Z'
 safetensors:
   parameters:
-    F32: 486912
     F16: 131338240
-    U8: 7197502862
-  total: 7329328014
+    U8: 6979321856
+  total: 7110660096
 usedStorage: 3863534975
-downloadsAllTime: 715
+downloadsAllTime: 2079431
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -17492,5 +17491,5 @@ configJson:
   vocab_size: 32000
 onnxFiles: {}
 safetensorsSizeMb: 3863.5
-approxSizeMb: 7462.1
-fetchedAt: '2026-06-08T16:42:43.000Z'
+approxSizeMb: 7242.0
+fetchedAt: '2026-12-08T14:10:25.000Z'

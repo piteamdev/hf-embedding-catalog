@@ -26,7 +26,7 @@ tags:
 - base_model:quantized:sentence-transformers/multi-qa-MiniLM-L6-cos-v1
 - endpoints_compatible
 - region:us
-downloads: 141
+downloads: 166
 likes: 0
 modelId: mradermacher/multi-qa-MiniLM-L6-cos-v1-GGUF
 author: mradermacher
@@ -69,6 +69,7 @@ gguf:
   architecture: bert
   context_length: 512
   causal: false
+  pooling_type: 1
   totalFileSize: 46222656
 siblings:
 - rfilename: .gitattributes
@@ -88,10 +89,10 @@ siblings:
 spaces: []
 createdAt: '2025-03-18T09:31:50.000Z'
 usedStorage: 281657984
-downloadsAllTime: 1637
+downloadsAllTime: 2573
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

@@ -12,7 +12,7 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 49655
+downloads: 60234
 likes: 0
 modelId: mlsa-iai-msu-lab/sci-rus-tiny3
 author: mlsa-iai-msu-lab
@@ -50,11 +50,14 @@ siblings:
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
 - rfilename: vocab.json
-spaces:
-- eduagarcia/multilingual-tokenizer-leaderboard
+spaces: []
 createdAt: '2024-03-07T16:54:43.000Z'
+safetensors:
+  parameters:
+    F32: 23038248
+  total: 23038248
 usedStorage: 901239339
-downloadsAllTime: 2943780
+downloadsAllTime: 3225407
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: /data/gerasimenko/archive/checkpoint/scirus_tiny3
@@ -83,5 +86,5 @@ configJson:
   vocab_size: 50265
 onnxFiles: {}
 safetensorsSizeMb: 92.2
-approxSizeMb: 0.0
-fetchedAt: '2026-06-08T13:32:59.000Z'
+approxSizeMb: 92.2
+fetchedAt: '2026-12-08T14:10:25.000Z'

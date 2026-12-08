@@ -16,12 +16,12 @@ tags:
 - license:apache-2.0
 - endpoints_compatible
 - region:us
-downloads: 250
+downloads: 969
 likes: 0
 modelId: cstr/mxbai-rerank-base-v1-GGUF
 author: cstr
-sha: 8eb465c502e5b83d87ed430aaccc8a2205bb8e81
-lastModified: '2026-05-17T18:36:25.000Z'
+sha: 5b165473678425c25a5790218905e1bd7bf07712
+lastModified: '2026-08-05T12:55:30.000Z'
 gated: false
 disabled: false
 model-index: null
@@ -40,25 +40,39 @@ cardData:
   pipeline_tag: feature-extraction
   base_model: mixedbread-ai/mxbai-rerank-base-v1
 gguf:
-  total: 183832321
+  total: 184422913
   architecture: bert
   context_length: 512
   bos_token: '[CLS]'
   eos_token: '[SEP]'
-  totalFileSize: 156355104
+  pooling_type: 1
+  totalFileSize: 570959776
 siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
+- rfilename: mxbai-rerank-base-v1-f7-imatrix-ab.txt
+- rfilename: mxbai-rerank-base-v1-f7.imatrix
+- rfilename: mxbai-rerank-base-v1-g7c.gguf
+- rfilename: mxbai-rerank-base-v1-imatrix-ab.txt
+- rfilename: mxbai-rerank-base-v1-iq4_xs-f7.gguf
+- rfilename: mxbai-rerank-base-v1-iq4_xs-g7c.gguf
+- rfilename: mxbai-rerank-base-v1-iq4_xs.gguf
+- rfilename: mxbai-rerank-base-v1-q4_k-g7c.gguf
+- rfilename: mxbai-rerank-base-v1-q4_k-imatrix-f7.gguf
+- rfilename: mxbai-rerank-base-v1-q4_k-imatrix-g7c.gguf
+- rfilename: mxbai-rerank-base-v1-q4_k-imatrix.gguf
 - rfilename: mxbai-rerank-base-v1-q4_k.gguf
+- rfilename: mxbai-rerank-base-v1-q8_0-g7c.gguf
 - rfilename: mxbai-rerank-base-v1-q8_0.gguf
 - rfilename: mxbai-rerank-base-v1.gguf
+- rfilename: mxbai-rerank-base-v1.imatrix
 spaces: []
 createdAt: '2026-04-17T07:19:57.000Z'
-usedStorage: 2189075776
-downloadsAllTime: 430
+usedStorage: 4358070144
+downloadsAllTime: 3993
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

@@ -17,14 +17,15 @@ tags:
 - base_model:quantized:ModernVBERT/colmodernvbert
 - license:mit
 - region:us
-downloads: 170
-likes: 6
+downloads: 1011
+likes: 7
 modelId: Qdrant/colmodernvbert
 author: Qdrant
-sha: 6d54b9924e54e7c0061173d134dec496b15b3842
-lastModified: '2026-01-02T15:28:22.000Z'
+sha: b2e872d04c5c456ae798598b293b2da153eb4223
+lastModified: '2026-10-07T06:03:26.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -54,6 +55,7 @@ siblings:
 - rfilename: README.md
 - rfilename: config.json
 - rfilename: model.onnx
+- rfilename: model_v2.onnx
 - rfilename: preprocessor_config.json
 - rfilename: processor_config.json
 - rfilename: special_tokens_map.json
@@ -61,8 +63,8 @@ siblings:
 - rfilename: tokenizer_config.json
 spaces: []
 createdAt: '2025-12-09T11:24:23.000Z'
-usedStorage: 2028215297
-downloadsAllTime: 1603
+usedStorage: 3026301277
+downloadsAllTime: 6984
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: ModernVBERT/colmodernvbert
@@ -100,6 +102,7 @@ configJson:
   additional_vocab_size: 40
 onnxFiles:
   model.onnx: 1012.5
+  model_v2.onnx: 998.1
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

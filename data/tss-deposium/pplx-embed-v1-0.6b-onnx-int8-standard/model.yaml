@@ -7,7 +7,6 @@ tags:
 - transformers.js
 - onnx
 - bidirectional_pplx_qwen3
-- image-feature-extraction
 - feature-extraction
 - embeddings
 - int8
@@ -53,14 +52,15 @@ tags:
 - arxiv:2602.11151
 - license:mit
 - region:us
-downloads: 8
-likes: 0
+downloads: 1083
+likes: 1
 modelId: tss-deposium/pplx-embed-v1-0.6b-onnx-int8-standard
 author: tss-deposium
-sha: a18fdffe7480e6ea5643acb7757142b33838817a
-lastModified: '2026-04-09T01:32:18.000Z'
+sha: 4efb5a7b7ca171b619fadb33ed1f978e4b367689
+lastModified: '2026-09-17T00:02:04.000Z'
 gated: false
 disabled: false
+mask_token: â½Ĺ
 model-index: null
 config:
   architectures:
@@ -131,19 +131,22 @@ cardData:
 transformersInfo:
   auto_model: AutoModel
   custom_class: modeling.PPLXQwen3Model
-  pipeline_tag: image-feature-extraction
+  pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
 - rfilename: config.json
 - rfilename: onnx/model.onnx
+- rfilename: onnx/model_fp16.onnx
+- rfilename: onnx/model_int8.onnx
+- rfilename: onnx/model_int8f16.onnx
 - rfilename: onnx/model_quantized.onnx
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
 spaces: []
 createdAt: '2026-03-27T20:43:57.000Z'
-usedStorage: 1818644532
-downloadsAllTime: 204
+usedStorage: 5512384013
+downloadsAllTime: 7893
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -212,7 +215,10 @@ configJson:
     model_file_name: model
 onnxFiles:
   onnx/model.onnx: 602.4
+  onnx/model_fp16.onnx: 1193.6
+  onnx/model_int8.onnx: 667.3
+  onnx/model_int8f16.onnx: 639.2
   onnx/model_quantized.onnx: 602.4
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

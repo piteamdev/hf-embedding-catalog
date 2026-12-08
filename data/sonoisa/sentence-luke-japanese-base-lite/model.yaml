@@ -17,7 +17,7 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 30806
+downloads: 6836
 likes: 14
 modelId: sonoisa/sentence-luke-japanese-base-lite
 author: sonoisa
@@ -25,6 +25,7 @@ sha: 077a25faeb919d233b27e7864cc7467e523c7443
 lastModified: '2024-12-12T13:26:21.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -68,8 +69,7 @@ siblings:
 - rfilename: sentencepiece.bpe.model
 - rfilename: special_tokens_map.json
 - rfilename: tokenizer_config.json
-spaces:
-- eduagarcia/multilingual-tokenizer-leaderboard
+spaces: []
 createdAt: '2023-03-19T14:44:42.000Z'
 safetensors:
   parameters:
@@ -77,7 +77,7 @@ safetensors:
   total: 133067008
 inference: warm
 usedStorage: 1065503050
-downloadsAllTime: 3645400
+downloadsAllTime: 3693125
 inferenceProviderMapping:
   hf-inference:
     status: live
@@ -117,4 +117,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 532.3
 approxSizeMb: 532.3
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

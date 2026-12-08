@@ -19,14 +19,15 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 19338
-likes: 55
+downloads: 3376
+likes: 57
 modelId: perplexity-ai/pplx-embed-context-v1-0.6b
 author: perplexity-ai
-sha: c2fe8bee1aee42534425a1dfa7f976f6c1a5d16b
-lastModified: '2026-03-02T09:28:54.000Z'
+sha: b42df969d4d78d1840769e45c68c4e4ce763768b
+lastModified: '2026-06-16T12:04:51.000Z'
 gated: false
 disabled: false
+mask_token: â½Ĺ
 model-index: null
 config:
   architectures:
@@ -88,7 +89,7 @@ safetensors:
     F32: 596049920
   total: 596049920
 usedStorage: 8291216374
-downloadsAllTime: 204644
+downloadsAllTime: 287718
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -154,7 +155,10 @@ configJson:
   attn_implementation: sdpa
   vocab_size: 151936
   use_bidirectional_attention: true
-onnxFiles: {}
-safetensorsSizeMb: 0.0
+onnxFiles:
+  onnx/model.onnx: 0.5
+  onnx/model_q4.onnx: 0.6
+  onnx/model_quantized.onnx: 0.6
+safetensorsSizeMb: 2384.2
 approxSizeMb: 2384.2
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

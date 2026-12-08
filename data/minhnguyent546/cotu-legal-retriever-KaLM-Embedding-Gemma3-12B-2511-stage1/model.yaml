@@ -19,14 +19,15 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 8
-likes: 0
+downloads: 0
+likes: 1
 modelId: minhnguyent546/cotu-legal-retriever-KaLM-Embedding-Gemma3-12B-2511-stage1
 author: minhnguyent546
 sha: 66f21819c0ce13ceb32f5c1cdbf33f611a844158
 lastModified: '2026-05-04T07:26:52.000Z'
-gated: false
+gated: manual
 disabled: false
+mask_token: <mask>
 widgetData:
 - source_sentence: Nếu một người vi phạm các quy định về vệ sinh nơi công cộng, họ sẽ bị xử lý như thế nào?
   sentences:
@@ -313,98 +314,10 @@ safetensors:
     BF16: 11766034176
   total: 11766034176
 usedStorage: 23565522252
-downloadsAllTime: 32
+downloadsAllTime: 165
 inferenceProviderMapping: {}
-configJson:
-  _sliding_window_pattern: 6
-  architectures:
-  - Gemma3TextModel
-  attention_bias: false
-  attention_dropout: 0.0
-  attn_logit_softcapping: null
-  bos_token_id: 2
-  cache_implementation: hybrid
-  dtype: bfloat16
-  eos_token_id: 1
-  final_logit_softcapping: null
-  head_dim: 256
-  hidden_activation: gelu_pytorch_tanh
-  hidden_size: 3840
-  initializer_range: 0.02
-  intermediate_size: 15360
-  layer_types:
-  - sliding_attention
-  - sliding_attention
-  - sliding_attention
-  - sliding_attention
-  - sliding_attention
-  - full_attention
-  - sliding_attention
-  - sliding_attention
-  - sliding_attention
-  - sliding_attention
-  - sliding_attention
-  - full_attention
-  - sliding_attention
-  - sliding_attention
-  - sliding_attention
-  - sliding_attention
-  - sliding_attention
-  - full_attention
-  - sliding_attention
-  - sliding_attention
-  - sliding_attention
-  - sliding_attention
-  - sliding_attention
-  - full_attention
-  - sliding_attention
-  - sliding_attention
-  - sliding_attention
-  - sliding_attention
-  - sliding_attention
-  - full_attention
-  - sliding_attention
-  - sliding_attention
-  - sliding_attention
-  - sliding_attention
-  - sliding_attention
-  - full_attention
-  - sliding_attention
-  - sliding_attention
-  - sliding_attention
-  - sliding_attention
-  - sliding_attention
-  - full_attention
-  - sliding_attention
-  - sliding_attention
-  - sliding_attention
-  - sliding_attention
-  - sliding_attention
-  - full_attention
-  max_position_embeddings: 131072
-  model_type: gemma3_text
-  num_attention_heads: 16
-  num_hidden_layers: 48
-  num_key_value_heads: 8
-  pad_token_id: 0
-  query_pre_attn_scalar: 256
-  rms_norm_eps: 1.0e-06
-  rope_parameters:
-    full_attention:
-      factor: 8.0
-      rope_theta: 1000000.0
-      rope_type: linear
-    sliding_attention:
-      rope_theta: 10000.0
-      rope_type: default
-  sliding_window: 1024
-  tie_word_embeddings: true
-  tokenizer_class: GemmaTokenizer
-  transformers_version: 5.5.4
-  use_bidirectional_attention: false
-  use_cache: true
-  vocab_size: 262208
+configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 23532.1
 approxSizeMb: 23532.1
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

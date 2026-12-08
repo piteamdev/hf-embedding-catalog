@@ -5,6 +5,7 @@ pipeline_tag: feature-extraction
 library_name: nemo
 tags:
 - nemo
+- gguf
 - feature-extraction
 - arxiv:2508.05835
 - arxiv:2010.05646
@@ -13,12 +14,12 @@ tags:
 - arxiv:2409.12117
 - license:other
 - region:us
-downloads: 9435
-likes: 13
+downloads: 7001
+likes: 20
 modelId: nvidia/nemo-nano-codec-22khz-1.89kbps-21.5fps
 author: nvidia
-sha: 3c482a402a3c4cf33690a2c0f0a7d41afea6bd6a
-lastModified: '2025-08-30T15:50:27.000Z'
+sha: fc00890b604aa2de298d2641ffc6c5f6caf8c4d7
+lastModified: '2026-08-05T14:56:02.000Z'
 gated: false
 disabled: false
 model-index: null
@@ -28,19 +29,30 @@ cardData:
   license_name: nvidia-open-model-license
   license_link: https://developer.download.nvidia.com/licenses/nvidia-open-model-license-agreement-june-2024.pdf
   pipeline_tag: feature-extraction
+gguf:
+  total: 39294603
+  architecture: nemo-nano-codec
+  totalFileSize: 78823104
 siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
 - rfilename: nemo-nano-codec-22khz-1.89kbps-21.5fps.nemo
+- rfilename: nemo_nano_codec_22khz_1.89kbps_21.5fps.decoder.f16.gguf
 spaces:
 - nvidia/magpie_tts_multilingual_demo
+- nineninesix/gepard
+- Mike0021/avatar-demo
+- build-small-hackathon/Scriptorium
+- akhaliq/gepard
+- mbovingfred/magpie-tts-studio
 - subhankarg/MagpieTTS_Internal_Demo
+- blackBolf/MagpieTTS_Internal_Demo
 createdAt: '2025-08-06T20:40:32.000Z'
-usedStorage: 425021440
-downloadsAllTime: 33719
+usedStorage: 503844544
+downloadsAllTime: 123975
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

@@ -8,29 +8,27 @@ tags:
 - safetensors
 - fast_esmfold
 - feature-extraction
-- protein
-- structure-prediction
-- esmfold
-- test-time-training
+- protein-language-model
+- fastplms
 - custom_code
-- arxiv:2411.02109
-- arxiv:2412.05496
+- license:mit
 - region:us
-downloads: 205
+downloads: 84
 likes: 0
 modelId: Synthyra/FastESMFold
 author: Synthyra
-sha: 049d1b77e6cdb39256264822a8bdd78264eeb3e3
-lastModified: '2026-06-02T13:57:55.000Z'
+sha: 2ca20a1523c2f7aaad3bc5faaaa2daa92c632321
+lastModified: '2026-10-09T17:08:34.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
   - FastEsmForProteinFolding
   auto_map:
-    AutoConfig: modeling_fast_esmfold.FastEsmFoldConfig
-    AutoModel: modeling_fast_esmfold.FastEsmForProteinFolding
+    AutoConfig: modeling_fastplms.FastEsmFoldConfig
+    AutoModel: modeling_fastplms.FastEsmForProteinFolding
   model_type: fast_esmfold
   tokenizer_config:
     cls_token: <cls>
@@ -40,27 +38,81 @@ config:
     unk_token: <unk>
 cardData:
   library_name: transformers
+  license: mit
   tags:
-  - protein
-  - structure-prediction
-  - esmfold
-  - test-time-training
+  - protein-language-model
+  - fastplms
 transformersInfo:
   auto_model: AutoModel
-  custom_class: modeling_fast_esmfold.FastEsmForProteinFolding
+  custom_class: modeling_fastplms.FastEsmForProteinFolding
   pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitattributes
 - rfilename: LICENSE
+- rfilename: LICENSES/FastPLMs-Apache-2.0.txt
+- rfilename: LICENSES/fair-esm/LICENSE
+- rfilename: LICENSES/fair-esm/PROVENANCE.md
+- rfilename: LICENSES/fair-esm/SOURCE_RECORD.md
+- rfilename: LICENSES/openfold/LICENSE
+- rfilename: LICENSES/openfold/MODIFICATIONS.md
+- rfilename: LICENSES/openfold/PROVENANCE.md
+- rfilename: LICENSES/openfold/SOURCE_RECORD.md
 - rfilename: README.md
+- rfilename: THIRD_PARTY_NOTICES.md
 - rfilename: config.json
 - rfilename: embedding_mixin.py
 - rfilename: entrypoint_setup.py
+- rfilename: fastplms/__init__.py
+- rfilename: fastplms/atomic_files.py
+- rfilename: fastplms/attention/__init__.py
+- rfilename: fastplms/attention/_auto.py
+- rfilename: fastplms/attention/_core.py
+- rfilename: fastplms/attention/_kernel_lock.py
+- rfilename: fastplms/attention/interfaces.py
+- rfilename: fastplms/digests.py
+- rfilename: fastplms/embeddings/__init__.py
+- rfilename: fastplms/embeddings/batches.py
+- rfilename: fastplms/embeddings/feature_runs.py
+- rfilename: fastplms/embeddings/identity.py
+- rfilename: fastplms/embeddings/inputs.py
+- rfilename: fastplms/embeddings/output.py
+- rfilename: fastplms/embeddings/pooling.py
+- rfilename: fastplms/embeddings/runner.py
+- rfilename: fastplms/embeddings/storage.py
+- rfilename: fastplms/embeddings/taps.py
+- rfilename: fastplms/embeddings/token_batches.py
+- rfilename: fastplms/embeddings/token_runs.py
+- rfilename: fastplms/embeddings/tokens.py
+- rfilename: fastplms/embeddings/types.py
+- rfilename: fastplms/features/__init__.py
+- rfilename: fastplms/features/async_writer.py
+- rfilename: fastplms/features/conversion.py
+- rfilename: fastplms/features/digests.py
+- rfilename: fastplms/features/json_files.py
+- rfilename: fastplms/features/layouts.py
+- rfilename: fastplms/features/reader.py
+- rfilename: fastplms/features/receipts.py
+- rfilename: fastplms/features/store.py
+- rfilename: fastplms/features/transactions.py
+- rfilename: fastplms/features/writing.py
+- rfilename: fastplms/json_files.py
+- rfilename: fastplms/models.toml
+- rfilename: fastplms/models/__init__.py
+- rfilename: fastplms/models/_esm_rotary.py
+- rfilename: fastplms/models/classification_probe.py
+- rfilename: fastplms/models/esmfold/__init__.py
+- rfilename: fastplms/models/esmfold/modeling_fast_esmfold.py
+- rfilename: fastplms/registry.py
+- rfilename: fastplms/runtime.py
+- rfilename: fastplms_bundle.py
 - rfilename: model-00001-of-00003.safetensors
 - rfilename: model-00002-of-00003.safetensors
 - rfilename: model-00003-of-00003.safetensors
 - rfilename: model.safetensors.index.json
 - rfilename: modeling_fast_esmfold.py
+- rfilename: modeling_fastplms.py
+- rfilename: requirements.txt
+- rfilename: runtime-attestation.json
 - rfilename: special_tokens_map.json
 - rfilename: tokenizer_config.json
 - rfilename: vocab.txt
@@ -72,7 +124,7 @@ safetensors:
     F32: 3531685860
   total: 3531684708
 usedStorage: 14127274696
-downloadsAllTime: 758
+downloadsAllTime: 1191
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -80,8 +132,8 @@ configJson:
   attention_probs_dropout_prob: 0.0
   attn_backend: sdpa
   auto_map:
-    AutoConfig: modeling_fast_esmfold.FastEsmFoldConfig
-    AutoModel: modeling_fast_esmfold.FastEsmForProteinFolding
+    AutoConfig: modeling_fastplms.FastEsmFoldConfig
+    AutoModel: modeling_fastplms.FastEsmForProteinFolding
   classifier_dropout: null
   dtype: float32
   emb_layer_norm_before: false
@@ -123,6 +175,16 @@ configJson:
         sequence_dim: 384
         trans_scale_factor: 10
     use_esm_attn_map: false
+  fastplms_checkpoint_hash: 50adf597cd90d0d7db0e3684f2e73c62297fc556cf1dad459c923977ad8108ba
+  fastplms_checkpoint_repo_id: Synthyra/FastESMFold
+  fastplms_checkpoint_revision: b88c8cb50d19b2cf7ab4fee4b0a61f5e02da7823
+  fastplms_model_id: esmfold
+  fastplms_release_tool_revision: e6dd397a9ad368c998d714f6bd64d40b533d1ed1
+  fastplms_release_tool_sha256: 6d335c05aa49a232086a816deb25d248d1490529e5783acc3355b9bc6f03e0c2
+  fastplms_runtime_bundle_sha256: 899b79836910097d523aa944c1342d227221c535365e90dfd15ba72dabbb1875
+  fastplms_runtime_revision: e6dd397a9ad368c998d714f6bd64d40b533d1ed1
+  fastplms_source_tree_sha256: 45689da1c4bc32afb64352fe83809f9c506186de963e5db3968613d40b796644
+  fastplms_weights_revision: b88c8cb50d19b2cf7ab4fee4b0a61f5e02da7823
   hidden_act: gelu
   hidden_dropout_prob: 0.0
   hidden_size: 2560
@@ -186,4 +248,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 14127.3
 approxSizeMb: 14126.7
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

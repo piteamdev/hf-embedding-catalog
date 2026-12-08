@@ -20,7 +20,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 1
+downloads: 3
 likes: 0
 modelId: linu23/embeddinggemma-300M-KorSTS
 author: linu23
@@ -28,6 +28,7 @@ sha: 2075549529f206d6b28d8a684a01d0805de2751e
 lastModified: '2026-01-29T09:21:49.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 widgetData:
 - source_sentence: 그 부품은, 158개의 부품이 있었고, 우리는 그것을 분해해야 했고 다시 조립해야 했습니다. 다시 분해하고 결코 실수하지 않았습니다.
   sentences:
@@ -128,7 +129,7 @@ safetensors:
     F32: 302863104
   total: 302863104
 usedStorage: 2475237346
-downloadsAllTime: 24
+downloadsAllTime: 135
 inferenceProviderMapping: {}
 configJson:
   _sliding_window_pattern: 6
@@ -195,4 +196,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1230.4
 approxSizeMb: 1211.5
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

@@ -1,0 +1,1129 @@
+_id: 6b166d04967230e2b7edfd7a
+id: donggcao18/swerankembed-small-neg8
+private: false
+pipeline_tag: sentence-similarity
+library_name: sentence-transformers
+tags:
+- sentence-transformers
+- safetensors
+- nomic_bert
+- sentence-similarity
+- feature-extraction
+- generated_from_trainer
+- dataset_size:211863
+- loss:CachedMultipleNegativesRankingLoss
+- custom_code
+- arxiv:1908.10084
+- arxiv:2101.06983
+- base_model:nomic-ai/CodeRankEmbed
+- base_model:finetune:nomic-ai/CodeRankEmbed
+- text-embeddings-inference
+- endpoints_compatible
+- region:us
+downloads: 7
+likes: 0
+modelId: donggcao18/swerankembed-small-neg8
+author: donggcao18
+sha: f8139ee0f3bf362181c0575033c7d8e4061d219c
+lastModified: '2026-12-07T08:25:03.000Z'
+gated: false
+disabled: false
+mask_token: '[MASK]'
+widgetData:
+- source_sentence: "Represent this query for searching relevant code: Adafruit-Blinka 9.2.0 fails on RPi Zero 2 because of\
+    \ lgpio\n### Board Name\n\nRaspberry Zero 2W\n\n### Steps\n\n`pip install 'Adafruit-Blinka==9.2.0'`\n(This is on RPi OS\
+    \ Trixie with Python 3.13.5)\n\n### Description\n\nI tried installing `Adafruit-Blinka==9.2.0` but it failed with `ERROR:\
+    \ Failed building wheel for lgpio`\nDowngrading to `Adafruit-Blinka==9.1.0` seems to work fine.\n<details>\n<summary>Click\
+    \ for the full log</summary>\n\nInstalling `Adafruit-Blinka==9.2.0` fails:\n```sh\n$ pip install 'Adafruit-Blinka==9.2.0'\n\
+    Looking in indexes: https://pypi.org/simple, https://www.piwheels.org/simple\nCollecting Adafruit-Blinka==9.2.0\n  Using\
+    \ cached adafruit_blinka-9.2.0-py3-none-any.whl.metadata (5.9 kB)\nRequirement already satisfied: Adafruit-PlatformDetect>=3.89.1\
+    \ in ./venv/lib/python3.13/site-packages (from Adafruit-Blinka==9.2.0) (3.89.1)\nRequirement already satisfied: Adafruit-PureIO>=1.1.7\
+    \ in ./venv/lib/python3.13/site-packages (from Adafruit-Blinka==9.2.0) (1.1.11)\nRequirement already satisfied: binho-host-adapter>=0.1.6\
+    \ in ./venv/lib/python3.13/site-packages (from Adafruit-Blinka==9.2.0) (0.1.6)\nRequirement already satisfied: pyftdi>=0.40.0\
+    \ in ./venv/lib/python3.13/site-packages (from Adafruit-Blinka==9.2.0) (0.57.2)\nRequirement already satisfied: adafruit-circuitpython-typing\
+    \ in ./venv/lib/python3.13/site-packages (from Adafruit-Blinka==9.2.0) (1.12.3)\nRequirement already satisfied: sysv_ipc>=1.1.0\
+    \ in ./venv/lib/python3.13/site-packages (from Adafruit-Blinka==9.2.0) (1.2.0)\nRequirement already satisfied: rpi_ws281x>=4.0.0\
+    \ in ./venv/lib/python3.13/site-packages (from Adafruit-Blinka==9.2.0) (5.0.0)\nCollecting lgpio>=0.2.2.0 (from Adafruit-Blinka==9.2.0)\n\
+    \  Using cached lgpio-0.2.2.0.tar.gz (90 kB)\n  Installing build dependencies ... done\n  Getting requirements to build\
+    \ wheel ... done\n  Preparing metadata (pyproject.toml) ... done\nRequirement already satisfied: RPi.GPIO in ./venv/lib/python3.13/site-packages\
+    \ (from Adafruit-Blinka==9.2.0) (0.7.1)\nRequirement already satisfied: Adafruit-Blinka-Raspberry-Pi5-Neopixel in ./venv/lib/python3.13/site-packages\
+    \ (from Adafruit-Blinka==9.2.0) (1.0.0rc2)\nRequirement already satisfied: pyserial in ./venv/lib/python3.13/site-packages\
+    \ (from binho-host-adapter>=0.1.6->Adafruit-Blinka==9.2.0) (3.5)\nRequirement already satisfied: pyusb!=1.2.0,>=1.0.0\
+    \ in ./venv/lib/python3.13/site-packages (from pyftdi>=0.40.0->Adafruit-Blinka==9.2.0) (1.3.1)\nRequirement already satisfied:\
+    \ adafruit-circuitpython-busdevice in ./venv/lib/python3.13/site-packages (from adafruit-circuitpython-typing->Adafruit-Blinka==9.2.0)\
+    \ (5.2.17)\nRequirement already satisfied: adafruit-circuitpython-requests in ./venv/lib/python3.13/site-packages (from\
+    \ adafruit-circuitpython-typing->Adafruit-Blinka==9.2.0) (4.1.17)\nRequirement already satisfied: typing_extensions~=4.0\
+    \ in ./venv/lib/python3.13/site-packages (from adafruit-circuitpython-typing->Adafruit-Blinka==9.2.0) (4.16.0)\nRequirement\
+    \ already satisfied: Adafruit-Circuitpython-ConnectionManager in ./venv/lib/python3.13/site-packages (from adafruit-circuitpython-requests->adafruit-circuitpython-typing->Adafruit-Blinka==9.2.0)\
+    \ (3.1.8)\nUsing cached adafruit_blinka-9.2.0-py3-none-any.whl (1.1 MB)\nBuilding wheels for collected packages: lgpio\n\
+    \  Building wheel for lgpio (pyproject.toml) ... error\n  error: subprocess-exited-with-error\n  \n  × Building wheel\
+    \ for lgpio (pyproject.toml) did not run successfully.\n  │ exit code: 1\n  ╰─> [8 lines of output]\n      running bdist_wheel\n\
+    \      running build\n      running build_py\n      running build_ext\n      building '_lgpio' extension\n      swigging\
+    \ lgpio.i to lgpio_wrap.c\n      swig -python -o lgpio_wrap.c lgpio.i\n      error: command 'swig' failed: No such file\
+    \ or directory\n      [end of output]\n  \n  note: This error originates from a subprocess, and is likely not a problem\
+    \ with pip.\n  ERROR: Failed building wheel for lgpio\nFailed to build lgpio\nerror: failed-wheel-build-for-install\n\n\
+    × Failed to build installable wheels for some pyproject.toml based projects\n╰─> lgpio\n```\n\n`Adafruit-Blinka==9.1.0`\
+    \ works:\n```sh\n$ pip install 'Adafruit-Blinka==9.1.0'\nLooking in indexes: https://pypi.org/simple, https://www.piwheels.org/simple\n\
+    Collecting Adafruit-Blinka==9.1.0\n  Downloading adafruit_blinka-9.1.0-py3-none-any.whl.metadata (5.9 kB)\nCollecting\
+    \ Adafruit-PlatformDetect>=3.70.1 (from Adafruit-Blinka==9.1.0)\n  Using cached adafruit_platformdetect-3.89.1-py3-none-any.whl.metadata\
+    \ (3.8 kB)\nCollecting Adafruit-PureIO>=1.1.7 (from Adafruit-Blinka==9.1.0)\n  Using cached Adafruit_PureIO-1.1.11-py3-none-any.whl.metadata\
+    \ (3.0 kB)\nCollecting binho-host-adapter>=0.1.6 (from Adafruit-Blinka==9.1.0)\n  Using cached binho_host_adapter-0.1.6-py3-none-any.whl.metadata\
+    \ (2.0 kB)\nCollecting pyftdi>=0.40.0 (from Adafruit-Blinka==9.1.0)\n  Using cached pyftdi-0.57.2-py3-none-any.whl.metadata\
+    \ (3.4 kB)\nCollecting adafruit-circuitpython-typing (from Adafruit-Blinka==9.1.0)\n  Using cached adafruit_circuitpython_typing-1.12.3-py3-none-any.whl.metadata\
+    \ (3.3 kB)\nCollecting sysv_ipc>=1.1.0 (from Adafruit-Blinka==9.1.0)\n  Using cached sysv_ipc-1.2.0-cp313-cp313-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl.metadata\
+    \ (2.4 kB)\nCollecting rpi_ws281x>=4.0.0 (from Adafruit-Blinka==9.1.0)\n  Using cached rpi_ws281x-5.0.0-cp313-cp313-linux_aarch64.whl\n\
+    Collecting RPi.GPIO (from Adafruit-Blinka==9.1.0)\n  Using cached rpi_gpio-0.7.1-cp313-cp313-linux_aarch64.whl\nCollecting\
+    \ Adafruit-Blinka-Raspberry-Pi5-Neopixel (from Adafruit-Blinka==9.1.0)\n  Using cached Adafruit_Blinka_Raspberry_Pi5_Neopixel-1.0.0rc2-cp313-cp313-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl.metadata\
+    \ (547 bytes)\nCollecting pyserial (from binho-host-adapter>=0.1.6->Adafruit-Blinka==9.1.0)\n  Using cached pyserial-3.5-py2.py3-none-any.whl.metadata\
+    \ (1.6 kB)\nCollecting pyusb!=1.2.0,>=1.0.0 (from pyftdi>=0.40.0->Adafruit-Blinka==9.1.0)\n  Using cached pyusb-1.3.1-py3-none-any.whl.metadata\
+    \ (2.6 kB)\nCollecting adafruit-circuitpython-busdevice (from adafruit-circuitpython-typing->Adafruit-Blinka==9.1.0)\n\
+    \  Using cached adafruit_circuitpython_busdevice-5.2.17-py3-none-any.whl.metadata (4.1 kB)\nCollecting adafruit-circuitpython-requests\
+    \ (from adafruit-circuitpython-typing->Adafruit-Blinka==9.1.0)\n  Using cached adafruit_circuitpython_requests-4.1.17-py3-none-any.whl.metadata\
+    \ (3.6 kB)\nCollecting typing_extensions~=4.0 (from adafruit-circuitpython-typing->Adafruit-Blinka==9.1.0)\n  Using cached\
+    \ typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)\nCollecting Adafruit-Circuitpython-ConnectionManager (from\
+    \ adafruit-circuitpython-requests->adafruit-circuitpython-typing->Adafruit-Blinka==9.1.0)\n  Using cached adafruit_circuitpython_connectionmanager-3.1.8-py3-none-any.whl.metadata\
+    \ (4.5 kB)\nDownloading adafruit_blinka-9.1.0-py3-none-any.whl (1.1 MB)\n   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.1/1.1\
+    \ MB 802.8 kB/s  0:00:01\nUsing cached adafruit_platformdetect-3.89.1-py3-none-any.whl (27 kB)\nUsing cached Adafruit_PureIO-1.1.11-py3-none-any.whl\
+    \ (10 kB)\nUsing cached binho_host_adapter-0.1.6-py3-none-any.whl (10 kB)\nUsing cached pyftdi-0.57.2-py3-none-any.whl\
+    \ (146 kB)\nUsing cached pyserial-3.5-py2.py3-none-any.whl (90 kB)\nUsing cached pyusb-1.3.1-py3-none-any.whl (58 kB)\n\
+    Using cached sysv_ipc-1.2.0-cp313-cp313-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl (72 kB)\n\
+    Using cached Adafruit_Blinka_Raspberry_Pi5_Neopixel-1.0.0rc2-cp313-cp313-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl\
+    \ (80 kB)\nUsing cached adafruit_circuitpython_typing-1.12.3-py3-none-any.whl (11 kB)\nUsing cached typing_extensions-4.16.0-py3-none-any.whl\
+    \ (45 kB)\nUsing cached adafruit_circuitpython_busdevice-5.2.17-py3-none-any.whl (7.5 kB)\nUsing cached adafruit_circuitpython_requests-4.1.17-py3-none-any.whl\
+    \ (10 kB)\nUsing cached adafruit_circuitpython_connectionmanager-3.1.8-py3-none-any.whl (7.8 kB)\nInstalling collected\
+    \ packages: sysv_ipc, RPi.GPIO, pyserial, Adafruit-PlatformDetect, typing_extensions, rpi_ws281x, pyusb, binho-host-adapter,\
+    \ Adafruit-PureIO, Adafruit-Blinka-Raspberry-Pi5-Neopixel, pyftdi, Adafruit-Circuitpython-ConnectionManager, adafruit-circuitpython-requests,\
+    \ adafruit-circuitpython-busdevice, adafruit-circuitpython-typing, Adafruit-Blinka\nSuccessfully installed Adafruit-Blinka-9.1.0\
+    \ Adafruit-Blinka-Raspberry-Pi5-Neopixel-1.0.0rc2 Adafruit-Circuitpython-ConnectionManager-3.1.8 Adafruit-PlatformDetect-3.89.1\
+    \ Adafruit-PureIO-1.1.11 RPi.GPIO-0.7.1 adafruit-circuitpython-busdevice-5.2.17 adafruit-circuitpython-requests-4.1.17\
+    \ adafruit-circuitpython-typing-1.12.3 binho-host-adapter-0.1.6 pyftdi-0.57.2 pyserial-3.5 pyusb-1.3.1 rpi_ws281x-5.0.0\
+    \ sysv_ipc-1.2.0 typing_extensions-4.16.0\n\n```\n\n</details>\n\n\n### Additional information\n\nThis might be related:\
+    \ https://github.com/adafruit/Adafruit_Blinka/pull/1107\n"
+  sentences:
+  - "src/adafruit_blinka/microcontroller/rp2040_u2if/analogio.py/AnalogIn_Pico/__init__\nclass AnalogIn_Pico:    def __init__(self,\
+    \ pin):\n        # per their pinout, why only two?\n        if pin.id not in (26, 27):\n            raise ValueError(\"\
+    Pin does not support ADC.\")\n        super().__init__(pin)"
+  - "src/bitbangio.py/I2C/__init__\nclass I2C:    def __init__(self, scl, sda, frequency=400000):\n        # TODO: This one\
+    \ is a bit questionable:\n        if agnostic.board_id == ap_board.PYBOARD:\n            raise NotImplementedError(\"\
+    No software I2C on {}\".format(agnostic.board_id))\n        if agnostic.detector.board.any_embedded_linux:\n         \
+    \   # TODO: Attempt to load this library automatically\n            raise NotImplementedError(\n                \"For\
+    \ bitbangio on Linux, please use Adafruit_CircuitPython_BitbangIO\"\n            )\n        self.init(scl, sda, frequency)"
+  - "src/busio.py/UART/__init__\nclass UART:    def __init__(\n        self,\n        tx,\n        rx,\n        baudrate=9600,\n\
+    \        bits=8,\n        parity=None,\n        stop=1,\n        timeout=1,\n        receiver_buffer_size=64,\n      \
+    \  flow=None,\n    ):\n        if detector.board.any_embedded_linux:\n            from adafruit_blinka.microcontroller.generic_linux.uart\
+    \ import (\n                UART as _UART,\n            )\n        elif detector.board.binho_nova:\n            from adafruit_blinka.microcontroller.nova.uart\
+    \ import UART as _UART\n        elif detector.board.greatfet_one:\n            from adafruit_blinka.microcontroller.nxp_lpc4330.uart\
+    \ import UART as _UART\n        elif detector.chip.id in (ap_chip.RP2040, ap_chip.RP2350):\n            from adafruit_blinka.microcontroller.rp2040.uart\
+    \ import UART as _UART\n        else:\n            from machine import UART as _UART\n\n        from microcontroller.pin\
+    \ import uartPorts\n\n        self._baudrate = baudrate\n        self._timeout = timeout\n\n        if flow is not None:\
+    \  # default 0\n            raise NotImplementedError(\n                \"Parameter '{}' unsupported on {}\".format(\"\
+    flow\", agnostic.board_id)\n            )\n\n        # translate parity flag for Micropython\n        if parity is UART.Parity.ODD:\n\
+    \            parity = 1\n        elif parity is UART.Parity.EVEN:\n            parity = 0\n        elif parity is None:\n\
+    \            pass\n        else:\n            raise ValueError(\"Invalid parity\")\n\n        if detector.board.any_embedded_linux:\n\
+    \            # check tx and rx have hardware support\n            for portId, portTx, portRx in uartPorts:\n         \
+    \       if portTx == tx and portRx == rx:\n                    self._uart = _UART(\n                        portId,\n\
+    \                        baudrate=baudrate,\n                        bits=bits,\n                        parity=parity,\n\
+    \                        stop=stop,\n                        timeout=timeout,\n                        receiver_buffer_size=receiver_buffer_size,\n\
+    \                    )\n                    break\n            else:\n                raise ValueError(\n            \
+    \        \"No Hardware UART on (tx,rx)={}\\nValid UART ports: {}\".format(\n                        (tx, rx), uartPorts\n\
+    \                    )\n                )\n        elif detector.chip.id in (ap_chip.RP2040, ap_chip.RP2350):\n      \
+    \      self._uart = _UART(\n                tx,\n                rx,\n                baudrate=baudrate,\n           \
+    \     bits=bits,\n                parity=parity,\n                stop=stop,\n            )\n        else:\n         \
+    \   # check tx and rx have hardware support\n            for portId, portTx, portRx in uartPorts:  #\n               \
+    \ if portTx == tx and portRx == rx:\n                    self._uart = _UART(\n                        portId,\n      \
+    \                  baudrate,\n                        bits=bits,\n                        parity=parity,\n           \
+    \             stop=stop,\n                        timeout=timeout,\n                        read_buf_len=receiver_buffer_size,\n\
+    \                    )\n                    break\n            else:\n                raise ValueError(\n            \
+    \        \"No Hardware UART on (tx,rx)={}\\nValid UART ports: {}\".format(\n                        (tx, rx), uartPorts\n\
+    \                    )\n                )"
+  - "src/busio.py/I2C/init\nclass I2C:    def init(self, scl, sda, frequency):\n        \"\"\"Initialization\"\"\"\n     \
+    \   self.deinit()\n        if detector.board.ftdi_ft232h:\n            from adafruit_blinka.microcontroller.ftdi_mpsse.mpsse.i2c\
+    \ import I2C as _I2C\n\n            self._i2c = _I2C(frequency=frequency)\n            return\n        if detector.board.binho_nova:\n\
+    \            from adafruit_blinka.microcontroller.nova.i2c import I2C as _I2C\n\n            self._i2c = _I2C(frequency=frequency)\n\
+    \            return\n        if detector.board.microchip_mcp2221:\n            from adafruit_blinka.microcontroller.mcp2221.i2c\
+    \ import I2C as _I2C\n\n            self._i2c = _I2C(frequency=frequency)\n            return\n\n        if detector.board.OS_AGNOSTIC_BOARD:\n\
+    \            from adafruit_blinka.microcontroller.generic_agnostic_board.i2c import (\n                I2C as _I2C,\n\
+    \            )\n\n            self._i2c = _I2C(frequency=frequency)\n            return\n\n        if detector.board.greatfet_one:\n\
+    \            from adafruit_blinka.microcontroller.nxp_lpc4330.i2c import I2C as _I2C\n\n            self._i2c = _I2C(frequency=frequency)\n\
+    \            return\n        if detector.board.pico_u2if:\n            from adafruit_blinka.microcontroller.rp2040_u2if.i2c\
+    \ import I2C_Pico as _I2C\n\n            self._i2c = _I2C(scl, sda, frequency=frequency)\n            return\n       \
+    \ if detector.board.feather_u2if:\n            from adafruit_blinka.microcontroller.rp2040_u2if.i2c import (\n       \
+    \         I2C_Feather as _I2C,\n            )\n\n            self._i2c = _I2C(scl, sda, frequency=frequency)\n       \
+    \     return\n        if detector.board.feather_can_u2if:\n            from adafruit_blinka.microcontroller.rp2040_u2if.i2c\
+    \ import (\n                I2C_Feather_CAN as _I2C,\n            )\n\n            self._i2c = _I2C(scl, sda, frequency=frequency)\n\
+    \            return\n        if detector.board.feather_epd_u2if:\n            from adafruit_blinka.microcontroller.rp2040_u2if.i2c\
+    \ import (\n                I2C_Feather_EPD as _I2C,\n            )\n\n            self._i2c = _I2C(scl, sda, frequency=frequency)\n\
+    \            return\n        if detector.board.feather_rfm_u2if:\n            from adafruit_blinka.microcontroller.rp2040_u2if.i2c\
+    \ import (\n                I2C_Feather_RFM as _I2C,\n            )\n\n            self._i2c = _I2C(scl, sda, frequency=frequency)\n\
+    \            return\n        if detector.board.qtpy_u2if:\n            from adafruit_blinka.microcontroller.rp2040_u2if.i2c\
+    \ import I2C_QTPY as _I2C\n\n            self._i2c = _I2C(scl, sda, frequency=frequency)\n            return\n       \
+    \ if detector.board.itsybitsy_u2if:\n            from adafruit_blinka.microcontroller.rp2040_u2if.i2c import (\n     \
+    \           I2C_ItsyBitsy as _I2C,\n            )\n\n            self._i2c = _I2C(scl, sda, frequency=frequency)\n   \
+    \         return\n        if detector.board.macropad_u2if:\n            from adafruit_blinka.microcontroller.rp2040_u2if.i2c\
+    \ import (\n                I2C_MacroPad as _I2C,\n            )\n\n            self._i2c = _I2C(scl, sda, frequency=frequency)\n\
+    \            return\n        if detector.board.qt2040_trinkey_u2if:\n            from adafruit_blinka.microcontroller.rp2040_u2if.i2c\
+    \ import (\n                I2C_QT2040_Trinkey as _I2C,\n            )\n\n            self._i2c = _I2C(scl, sda, frequency=frequency)\n\
+    \            return\n        if detector.board.kb2040_u2if:\n            from adafruit_blinka.microcontroller.rp2040_u2if.i2c\
+    \ import (\n                I2C_KB2040 as _I2C,\n            )\n\n            self._i2c = _I2C(scl, sda, frequency=frequency)\n\
+    \            return\n        if detector.board.radxa_x4_u2if:\n            from adafruit_blinka.microcontroller.rp2040_u2if.i2c\
+    \ import (\n                I2C_Radxa_X4 as _I2C,\n            )\n\n            self._i2c = _I2C(scl, sda, frequency=frequency)\n\
+    \            return\n        if detector.chip.id in (ap_chip.RP2040, ap_chip.RP2350):\n            from adafruit_blinka.microcontroller.rp2040.i2c\
+    \ import I2C as _I2C\n\n            self._i2c = _I2C(scl, sda, frequency=frequency)\n            return\n        if detector.board.any_siemens_iot2000:\n\
+    \            from adafruit_blinka.microcontroller.am65xx.i2c import I2C as _I2C\n\n            self._i2c = _I2C(frequency=frequency)\n\
+    \            return\n\n        if detector.board.any_embedded_linux:\n            from adafruit_blinka.microcontroller.generic_linux.i2c\
+    \ import I2C as _I2C\n\n            if frequency == 100000:\n                frequency = None  # Set to None if default\
+    \ to avoid triggering warning\n        elif detector.board.ftdi_ft2232h:\n            from adafruit_blinka.microcontroller.ftdi_mpsse.mpsse.i2c\
+    \ import I2C as _I2C\n        elif detector.board.ftdi_ft4232h:\n            from adafruit_blinka.microcontroller.ftdi_mpsse.mpsse.i2c\
+    \ import I2C as _I2C\n        else:\n            from adafruit_blinka.microcontroller.generic_micropython.i2c import (\n\
+    \                I2C as _I2C,\n            )\n        from microcontroller.pin import i2cPorts\n\n        for portId,\
+    \ portScl, portSda in i2cPorts:\n            try:\n                # pylint: disable=unexpected-keyword-arg\n        \
+    \        if scl == portScl and sda == portSda:\n                    self._i2c = _I2C(portId, mode=_I2C.MASTER, baudrate=frequency)\n\
+    \                    break\n                # pylint: enable=unexpected-keyword-arg\n            except RuntimeError:\n\
+    \                pass\n        else:\n            raise ValueError(\n                f\"No Hardware I2C on (scl,sda)={(scl,\
+    \ sda)}\\n\"\n                f\"Valid I2C ports: {i2cPorts}.\\nMake sure I2C is enabled.\"\n            )\n        if\
+    \ threading is not None:\n            self._lock = threading.RLock()"
+  - "src/adafruit_blinka/microcontroller/nxp_lpc4330/i2c.py/I2C/__init__\nclass I2C:    def __init__(self, *, frequency=100000):\n\
+    \        self._gf = GreatFET()"
+  - "src/adafruit_blinka/importing.py/raise_for_missing_platform_dependency\ndef raise_for_missing_platform_dependency(error:\
+    \ ModuleNotFoundError):\n    \"\"\"Raise a helpful message for known optional platform dependencies.\"\"\"\n    install_command\
+    \ = PLATFORM_DEPENDENCY_INSTALLS.get(error.name)\n    if install_command is None:\n        raise error\n\n    message\
+    \ = (\n        f\"The platform library '{error.name}' was not found. \"\n        f\"To install, try typing: {install_command}\"\
+    \n    )\n    if error.name == \"lgpio\":\n        message += (\n            \"\\nOn Raspberry Pi OS, you can also try:\
+    \ \"\n            \"sudo apt-get install -y python3-lgpio\"\n        )\n    raise RuntimeError(message) from error"
+  - "src/adafruit_blinka/microcontroller/rp2040_u2if/i2c.py/I2C/__init__\nclass I2C:    def __init__(self, index, *, frequency=100000):\n\
+    \        self._index = index\n        rp2040_u2if.i2c_set_port(self._index)\n        rp2040_u2if.i2c_configure(frequency)"
+  - "src/adafruit_blinka/microcontroller/generic_agnostic_board/i2c.py/I2C/__init__\nclass I2C:    def __init__(self, *, frequency=100000):\n\
+    \        # self._generic_agnostic_board = generic_agnostic_board\n        self.freq = frequency"
+  - "scripts/update_platformdetect_min.py/main\ndef main() -> int:\n    parser = argparse.ArgumentParser()\n    parser.add_argument(\n\
+    \        \"version\",\n        nargs=\"?\",\n        help=\"Version to set. Defaults to the latest Adafruit-PlatformDetect\
+    \ version on PyPI.\",\n    )\n    args = parser.parse_args()\n\n    version = args.version or latest_pypi_version()\n\
+    \    update_requirement(version)\n    return 0"
+- source_sentence: "Represent this query for searching relevant code: Can't use user defined Tp limits in PropertyPlot in\
+    \ Python\nIf I want to adjust the tp limits of a PropertyPlot by using the function [set_Tp_limits()](https://github.com/CoolProp/CoolProp/blob/c4108e5a57e6846c553978c538d4d9981ea1d46f/wrappers/Python/CoolProp/Plots/Common.py#L883),\
+    \ e.g.:\r\n```python\r\nimport CoolProp\r\nfrom CoolProp.Plots import PropertyPlot\r\nplot = PropertyPlot('Water', 'hs',\
+    \ tp_limits = 'ORC')\r\nplot.set_Tp_limits([10, 800, 0.1, 40])\r\nplot.calc_isolines()\r\nplot.show()\r\n```\r\nI get\
+    \ the Error:\r\n`TypeError: unhashable type: 'list'`\r\n\r\nThis can be fixed by intending those [two lines](https://github.com/CoolProp/CoolProp/blob/c4108e5a57e6846c553978c538d4d9981ea1d46f/wrappers/Python/CoolProp/Plots/Common.py#L776-L777).\r\
+    \n\n"
+  sentences:
+  - "wrappers/Python/CoolProp/Plots/PsychChart.py/HumidityLines/plot\nclass HumidityLines:    def plot(self, ax):\n      \
+    \  for RH in self.RH_values:\n            w = [HAPropsSI('W', 'T', T, 'P', p, 'R', RH) for T in Tdb]\n            ax.plot(Tdb\
+    \ - 273.15, w, 'r', lw=1)"
+  - "wrappers/Python/CoolProp/Plots/ConsistencyPlots_pcsaft.py/ConsistencyFigure/calc_Tmax_curve\nclass ConsistencyFigure:\
+    \    def calc_Tmax_curve(self):\n        HEOS = CP.AbstractState(self.additional_backend, self.fluid)\n        PCSAFT\
+    \ = CP.AbstractState(self.backend, self.fluid)\n        # rhomolar, smolar, hmolar, T, p, umolar = [], [], [], [], [],\
+    \ []\n        rhomolar, T, p = [], [], []\n\n        for _p in np.logspace(np.log10(HEOS.keyed_output(CP.iP_min) * 1.01),\
+    \ np.log10(HEOS.keyed_output(CP.iP_max)), 300):\n            try:\n                PCSAFT.update(CP.PT_INPUTS, _p, HEOS.keyed_output(CP.iT_max))\n\
+    \            except ValueError as VE:\n                print(1, 'Tmax', _p, VE)\n                print('T', PCSAFT.T())\n\
+    \                print('p', PCSAFT.p())\n                print('rhomolar', PCSAFT.rhomolar())\n                myprint(1,\
+    \ 'Tmax', _p, VE)\n                continue\n\n            try:\n                T.append(PCSAFT.T())\n              \
+    \  p.append(PCSAFT.p())\n                rhomolar.append(PCSAFT.rhomolar())\n                # hmolar.append(PCSAFT.hmolar())\n\
+    \                # smolar.append(PCSAFT.smolar())\n                # umolar.append(PCSAFT.umolar())\n            except\
+    \ ValueError as VE:\n                myprint(1, 'Tmax access', VE)\n\n        self.Tmax = dict(T=np.array(T),\n      \
+    \                   P=np.array(p),\n                         Dmolar=np.array(rhomolar))"
+  - 'wrappers/Python/CoolProp/Plots/Plots.py/PropertyPlot/isolines
+
+    class PropertyPlot:    def isolines(self): return self._isolines'
+  - "wrappers/Python/CoolProp/Plots/Common.py/BasePlot/get_Tp_limits\nclass BasePlot:    def get_Tp_limits(self):\n      \
+    \  \"\"\"Get the limits for the graphs in temperature and pressure, based on\n        the active units: [Tmin, Tmax, pmin,\
+    \ pmax]\"\"\"\n        limits = self._get_Tp_limits()\n        dim = self._system[CoolProp.iT]\n        limits[0] = dim.from_SI(limits[0])\n\
+    \        limits[1] = dim.from_SI(limits[1])\n        dim = self._system[CoolProp.iP]\n        limits[2] = dim.from_SI(limits[2])\n\
+    \        limits[3] = dim.from_SI(limits[3])\n        return limits"
+  - "wrappers/Python/CoolProp/Plots/Common.py/BasePlot/set_Tp_limits\nclass BasePlot:    def set_Tp_limits(self, limits):\n\
+    \        \"\"\"Set the limits for the graphs in temperature and pressure, based on\n        the active units: [Tmin, Tmax,\
+    \ pmin, pmax]\"\"\"\n        dim = self._system[CoolProp.iT]\n        limits[0] = dim.to_SI(limits[0])\n        limits[1]\
+    \ = dim.to_SI(limits[1])\n        dim = self._system[CoolProp.iP]\n        limits[2] = dim.to_SI(limits[2])\n        limits[3]\
+    \ = dim.to_SI(limits[3])\n        self.limits = limits"
+  - "wrappers/Python/CoolProp/Plots/psy.py/PsyCoolprop/LineList\nclass PsyCoolprop:    def LineList(name, Preferences):\n\
+    \        \"\"\"Return a list with the values of isoline name to plot\"\"\"\n        if Preferences.getboolean(\"Psychr\"\
+    , name + \"Custom\"):\n            t = []\n            for i in Preferences.get(\"Psychr\", name + 'List').split(','):\n\
+    \                if i:\n                    t.append(float(i))\n        else:\n            start = Preferences.getfloat(\"\
+    Psychr\", name + \"Start\")\n            end = Preferences.getfloat(\"Psychr\", name + \"End\")\n            step = Preferences.getfloat(\"\
+    Psychr\", name + \"Step\")\n            t = np.arange(start, end, step)\n        return t"
+  - "wrappers/Python/CoolProp/Plots/Plots.py/PropertyPlot/draw\nclass PropertyPlot:    def draw(self):\n        self.get_axis_limits()\n\
+    \        self.draw_isolines()"
+  - "wrappers/Python/CoolProp/Plots/Plots.py/PropertyPlot/draw_isolines\nclass PropertyPlot:    def draw_isolines(self):\n\
+    \        dimx = self._system[self._x_index]\n        dimy = self._system[self._y_index]\n\n        sat_props = self.props[CoolProp.iQ].copy()\n\
+    \        if 'lw' in sat_props: sat_props['lw'] *= 2.0\n        else: sat_props['lw'] = 1.0\n        if 'alpha' in sat_props:\
+    \ min([sat_props['alpha'] * 2.0, 1.0])\n        else: sat_props['alpha'] = 1.0\n\n        for i in self.isolines:\n  \
+    \          props = self.props[i]\n            dew = None; bub = None\n            xcrit = None; ycrit = None\n       \
+    \     if i == CoolProp.iQ:\n                for line in self.isolines[i]:\n                    if line.value == 0.0: bub\
+    \ = line\n                    elif line.value == 1.0: dew = line\n                if dew is not None and bub is not None:\n\
+    \                    xmin, xmax, ymin, ymax = self.get_axis_limits()\n                    xmin = dimx.to_SI(xmin)\n  \
+    \                  xmax = dimx.to_SI(xmax)\n                    ymin = dimy.to_SI(ymin)\n                    ymax = dimy.to_SI(ymax)\n\
+    \                    dx = xmax - xmin\n                    dy = ymax - ymin\n                    dew_filter = np.logical_and(np.isfinite(dew.x),\
+    \ np.isfinite(dew.y))\n                    #dew_filter = np.logical_and(dew_filter,dew.x>dew.x[-1])\n                \
+    \    stp = min([dew_filter.size, 10])\n                    dew_filter[0:-stp] = False\n                    bub_filter\
+    \ = np.logical_and(np.isfinite(bub.x), np.isfinite(bub.y))\n\n                    if self._x_index == CoolProp.iP or self._x_index\
+    \ == CoolProp.iDmass:\n                        filter_x = lambda x: np.log10(x)\n                    else:\n         \
+    \               filter_x = lambda x: x\n                    if self._y_index == CoolProp.iP or self._y_index == CoolProp.iDmass:\n\
+    \                        filter_y = lambda y: np.log10(y)\n                    else:\n                        filter_y\
+    \ = lambda y: y\n\n                    if (  # (filter_x(dew.x[dew_filter][-1])-filter_x(bub.x[bub_filter][-1])) > 0.010*filter_x(dx)\
+    \ and\n                        (filter_x(dew.x[dew_filter][-1]) - filter_x(bub.x[bub_filter][-1])) < 0.050 * filter_x(dx)\
+    \ or\n                        (filter_y(dew.y[dew_filter][-1]) - filter_y(bub.y[bub_filter][-1])) < 0.010 * filter_y(dy)):\n\
+    \                        x = np.linspace(bub.x[bub_filter][-1], dew.x[dew_filter][-1], 11)\n                        y\
+    \ = interpolate_values_1d(\n                          np.append(bub.x[bub_filter], dew.x[dew_filter][::-1]),\n       \
+    \                   np.append(bub.y[bub_filter], dew.y[dew_filter][::-1]),\n                          x_points=x,\n  \
+    \                        kind='cubic')\n                        self.axis.plot(dimx.from_SI(x), dimy.from_SI(y), **sat_props)\n\
+    \                        warnings.warn(\"Detected an incomplete phase envelope, fixing it numerically.\")\n          \
+    \              xcrit = x[5]; ycrit = y[5]\n                        #Tcrit = self.state.trivial_keyed_output(CoolProp.iT_critical)\n\
+    \                        #Dcrit = self.state.trivial_keyed_output(CoolProp.irhomass_critical)\n                      \
+    \  # try:\n                        #    self.state.update(CoolProp.DmassT_INPUTS, Dcrit, Tcrit)\n                    \
+    \    #    xcrit = self.state.keyed_output(self._x_index)\n                        #    ycrit = self.state.keyed_output(self._y_index)\n\
+    \                        # except:\n                        #    xcrit = x[5]; ycrit = y[5]\n                        #\
+    \    pass\n                        #self.axis.plot(dimx.from_SI(np.array([bub.x[bub_filter][-1], dew.x[dew_filter][-1]])),dimy.from_SI(np.array([bub.y[bub_filter][-1],\
+    \ dew.y[dew_filter][-1]])),'o')\n            for line in self.isolines[i]:\n                if line.i_index == CoolProp.iQ:\n\
+    \                    if line.value == 0.0 or line.value == 1.0:\n                        self.axis.plot(dimx.from_SI(line.x),\
+    \ dimy.from_SI(line.y), **sat_props)\n                    else:\n                        if xcrit is not None and ycrit\
+    \ is not None:\n                            self.axis.plot(dimx.from_SI(np.append(line.x, xcrit)), dimy.from_SI(np.append(line.y,\
+    \ ycrit)), **props)\n                            # try:\n                            #    x = np.append(line.x,[xcrit])\n\
+    \                            #    y = np.append(line.y,[ycrit])\n                            #    fltr = np.logical_and(np.isfinite(x),np.isfinite(y))\n\
+    \                            #    f = interp1d(x[fltr][-3:],y[fltr][-3:],kind='linear') # could also be quadratic\n  \
+    \                          #    x = np.linspace(x[fltr][-2], x[fltr][-1], 5)\n                            #    y = f(x)\n\
+    \                            #    #f = interp1d(y[fltr][-5:],x[fltr][-5:],kind='cubic')\n                            #\
+    \    #y = np.linspace(y[fltr][-2], y[fltr][-1], 5)\n                            #    #x = f(y)\n                     \
+    \       #    self.axis.plot(dimx.from_SI(np.append(line.x,x)),dimy.from_SI(np.append(line.y,y)),**props)\n           \
+    \                 # except:\n                            #    self.axis.plot(dimx.from_SI(np.append(line.x,xcrit)),dimy.from_SI(np.append(line.y,ycrit)),**props)\n\
+    \                            #    pass\n                else:\n                    self.axis.plot(dimx.from_SI(line.x),\
+    \ dimy.from_SI(line.y), **props)"
+  - "wrappers/Python/CoolProp/Plots/Plots.py/PropertyPlot/calc_isolines\nclass PropertyPlot:    def calc_isolines(self, iso_type=None,\
+    \ iso_range=None, num=15, rounding=False, points=250):\n        \"\"\"Calculate lines with constant values of type 'iso_type'\
+    \ in terms of x and y as\n        defined by the plot object. 'iso_range' either is a collection of values or\n      \
+    \  simply the minimum and maximum value between which 'num' lines get calculated.\n        The 'rounding' parameter can\
+    \ be used to generate prettier labels if needed.\n        \"\"\"\n\n        if iso_type is None or iso_type == 'all':\n\
+    \            for i_type in IsoLine.XY_SWITCH:\n                if IsoLine.XY_SWITCH[i_type].get(self.y_index * 10 + self.x_index,\
+    \ None) is not None:\n                    self.calc_isolines(i_type, None, num, rounding, points)\n            return\n\
+    \n        if iso_range is None:\n            if iso_type is CoolProp.iQ:\n                iso_range = [0.0, 1.0]\n   \
+    \         else:\n                limits = self.get_axis_limits(iso_type, CoolProp.iT)\n                iso_range = [limits[0],\
+    \ limits[1]]\n\n        if len(iso_range) <= 1 and num != 1:\n            raise ValueError('You have to provide two values\
+    \ for the iso_range, {0} is not valid.'.format(iso_range))\n\n        if len(iso_range) == 2 and (num is None or num <\
+    \ 2):\n            raise ValueError('Please specify the number of isoline you want e.g. num=10.')\n\n        iso_range\
+    \ = np.sort(np.unique(iso_range))\n        # Generate iso ranges\n        if len(iso_range) == 2:\n            iso_range\
+    \ = self.generate_ranges(iso_type, iso_range[0], iso_range[1], num)\n        if rounding:\n            iso_range = self._plotRound(iso_range)\n\
+    \n        # Limits are already in SI units\n        limits = self._get_axis_limits()\n\n        ixrange = self.generate_ranges(self._x_index,\
+    \ limits[0], limits[1], points)\n        iyrange = self.generate_ranges(self._y_index, limits[2], limits[3], points)\n\
+    \n        dim = self._system[iso_type]\n\n        lines = self.isolines.get(iso_type, [])\n        for i in range(num):\n\
+    \            lines.append(IsoLine(iso_type, self._x_index, self._y_index, value=dim.to_SI(iso_range[i]), state=self._state))\n\
+    \            lines[-1].calc_range(ixrange, iyrange)\n            lines[-1].sanitize_data()\n        self.isolines[iso_type]\
+    \ = lines\n        return"
+- source_sentence: "Represent this query for searching relevant code: ConfigSpace numpy issue\nTo replicate the issue :\r\n\
+    conda create --name my_env python=3.8   \r\nand install the package and run the tests  \r\nThe reason is https://numpy.org/devdocs/release/1.20.0-notes.html#deprecations\
+    \          \r\n\r\ntest_configspace_from_dict.py:53\r\n  /ConfigSpace/test/test_configspace_from_dict.py:53: DeprecationWarning:\
+    \ `np.int` is a deprecated alias for the builtin `int`. To silence this warning, use `int` by itself. Doing this will\
+    \ not modify any behavior and is safe. When replacing `np.int`, you may wish to use e.g. `np.int64` or `np.int32` to specify\
+    \ the precision. If you wish to review your current use, check the release note link for additional information.\r\n \
+    \ Deprecated in NumPy 1.20; for more details and guidance: https://numpy.org/devdocs/release/1.20.0-notes.html#deprecations\r\
+    \n    UniformIntegerHyperparameter(\"hp\", -5, 5),\n"
+  sentences:
+  - "ConfigSpace/nx/classes/graph.py/Graph/get_edge_data\nclass Graph:    def get_edge_data(self, u, v, default=None):\n \
+    \       \"\"\"Return the attribute dictionary associated with edge (u,v).\n\n        Parameters\n        ----------\n\
+    \        u,v : nodes\n        default:  any Python object (default=None)\n            Value to return if the edge (u,v)\
+    \ is not found.\n\n        Returns\n        -------\n        edge_dict : dictionary\n            The edge attribute dictionary.\n\
+    \n        Notes\n        -----\n        It is faster to use G[u][v].\n\n        >>> G = nx.Graph()   # or DiGraph, MultiGraph,\
+    \ MultiDiGraph, etc\n        >>> G.add_path([0,1,2,3])\n        >>> G[0][1]\n        {}\n\n        Warning: Assigning\
+    \ G[u][v] corrupts the graph data structure.\n        But it is safe to assign attributes to that dictionary,\n\n    \
+    \    >>> G[0][1]['weight'] = 7\n        >>> G[0][1]['weight']\n        7\n        >>> G[1][0]['weight']\n        7\n\n\
+    \        Examples\n        --------\n        >>> G = nx.Graph()   # or DiGraph, MultiGraph, MultiDiGraph, etc\n      \
+    \  >>> G.add_path([0,1,2,3])\n        >>> G.get_edge_data(0,1) # default edge data is {}\n        {}\n        >>> e =\
+    \ (0,1)\n        >>> G.get_edge_data(*e) # tuple form\n        {}\n        >>> G.get_edge_data('a','b',default=0) # edge\
+    \ not in graph, return 0\n        0\n        \"\"\"\n        try:\n            return self.adj[u][v]\n        except KeyError:\n\
+    \            return default"
+  - "ConfigSpace/setup.py/get_authors\ndef get_authors(fname):\n    \"\"\"Get the authors\"\"\"\n    with open(fname, \"r\"\
+    ) as f:\n        content = f.read()\n\n    return [\n        line.replace(\",\", \"\").replace('\"', \"\").replace(\"\
+    \    \", \"\")  # Remove noise\n        for line in content.split(\"\\n\")\n        if line.startswith(\" \")  # Lines\
+    \ with space\n    ]"
+  - "ConfigSpace/read_and_write/json.py/_construct_forbidden_equals\ndef _construct_forbidden_equals(\n        clause: Dict,\n\
+    \        cs: ConfigurationSpace,\n) -> ForbiddenEqualsClause:\n    return ForbiddenEqualsClause(\n        hyperparameter=cs.get_hyperparameter(clause['name']),\n\
+    \        value=clause['value']\n    )"
+  - "ConfigSpace/nx/classes/digraph.py/DiGraph/in_degree\nclass DiGraph:    def in_degree(self, nbunch=None, weight=None):\n\
+    \        \"\"\"Return the in-degree of a node or nodes.\n\n        The node in-degree is the number of edges pointing\
+    \ in to the node.\n\n        Parameters\n        ----------\n        nbunch : iterable container, optional (default=all\
+    \ nodes)\n            A container of nodes.  The container will be iterated\n            through once.\n\n        weight\
+    \ : string or None, optional (default=None)\n           The edge attribute that holds the numerical value used\n     \
+    \      as a weight.  If None, then each edge has weight 1.\n           The degree is the sum of the edge weights adjacent\
+    \ to the node.\n\n        Returns\n        -------\n        nd : dictionary, or number\n            A dictionary with\
+    \ nodes as keys and in-degree as values or\n            a number if a single node is specified.\n\n        See Also\n\
+    \        --------\n        degree, out_degree, in_degree_iter\n\n        Examples\n        --------\n        >>> G = nx.DiGraph()\
+    \   # or MultiDiGraph\n        >>> G.add_path([0,1,2,3])\n        >>> G.in_degree(0)\n        0\n        >>> G.in_degree([0,1])\n\
+    \        {0: 0, 1: 1}\n        >>> list(G.in_degree([0,1]).values())\n        [0, 1]\n        \"\"\"\n        if nbunch\
+    \ in self:  # return a single node\n            return next(self.in_degree_iter(nbunch, weight))[1]\n        else:  #\
+    \ return a dict\n            return dict(self.in_degree_iter(nbunch, weight))"
+  - "ConfigSpace/nx/classes/digraph.py/DiGraph/predecessors\nclass DiGraph:    def predecessors(self, n):\n        \"\"\"\
+    Return a list of predecessor nodes of n.\"\"\"\n        return list(self.predecessors_iter(n))"
+  - "ConfigSpace/functional.py/arange_chunked\ndef arange_chunked(\n    start: int,\n    stop: int,\n    step: int = 1,\n\
+    \    *,\n    chunk_size: int,\n) -> Iterator[np.ndarray]:\n    \"\"\"Get np.arange in a chunked fashion.\n\n    >>> list(arange_chunked(0,\
+    \ 10, 3))\n    [array([0, 1, 2]), array([3, 4, 5]), array([6, 7, 8]), array([9])]\n\n    Parameters\n    ----------\n\
+    \    start: int\n        The start of the range\n\n    stop: int\n        The stop of the range\n\n    chunk_size: int\n\
+    \        The size of the chunks\n\n    step: int = 1\n        The step size\n\n    Returns\n    -------\n    Iterator[np.ndarray]\n\
+    \    \"\"\"\n    assert step > 0\n    assert chunk_size > 0\n    assert start < stop\n    n_items = int(np.ceil((stop\
+    \ - start) / step))\n    n_chunks = int(np.ceil(n_items / chunk_size))\n\n    for chunk in range(0, n_chunks):\n     \
+    \   chunk_start = start + (chunk * chunk_size)\n        chunk_stop = min(chunk_start + chunk_size, stop)\n        yield\
+    \ np.arange(chunk_start, chunk_stop, step)"
+  - "ConfigSpace/nx/classes/digraph.py/DiGraph/subgraph\nclass DiGraph:    def subgraph(self, nbunch):\n        \"\"\"Return\
+    \ the subgraph induced on nodes in nbunch.\n\n        The induced subgraph of the graph contains the nodes in nbunch\n\
+    \        and the edges between those nodes.\n\n        Parameters\n        ----------\n        nbunch : list, iterable\n\
+    \            A container of nodes which will be iterated through once.\n\n        Returns\n        -------\n        G\
+    \ : Graph\n            A subgraph of the graph with the same edge attributes.\n\n        Notes\n        -----\n      \
+    \  The graph, edge or node attributes just point to the original graph.\n        So changes to the node or edge structure\
+    \ will not be reflected in\n        the original graph while changes to the attributes will.\n\n        To create a subgraph\
+    \ with its own copy of the edge/node attributes use:\n        nx.Graph(G.subgraph(nbunch))\n\n        If edge attributes\
+    \ are containers, a deep copy can be obtained using:\n        G.subgraph(nbunch).copy()\n\n        For an inplace reduction\
+    \ of a graph to a subgraph you can remove nodes:\n        G.remove_nodes_from([ n in G if n not in set(nbunch)])\n\n \
+    \       Examples\n        --------\n        >>> G = nx.Graph()   # or DiGraph, MultiGraph, MultiDiGraph, etc\n       \
+    \ >>> G.add_path([0,1,2,3])\n        >>> H = G.subgraph([0,1,2])\n        >>> H.edges()\n        [(0, 1), (1, 2)]\n  \
+    \      \"\"\"\n        bunch = self.nbunch_iter(nbunch)\n        # create new graph and copy subgraph into it\n      \
+    \  H = self.__class__()\n        # copy node and attribute dictionaries\n        for n in bunch:\n            H.node[n]\
+    \ = self.node[n]\n        # namespace shortcuts for speed\n        H_succ = H.succ\n        H_pred = H.pred\n        self_succ\
+    \ = self.succ\n        # add nodes\n        for n in H:\n            H_succ[n] = collections.OrderedDict()\n         \
+    \   H_pred[n] = collections.OrderedDict()\n        # add edges\n        for u in H_succ:\n            Hnbrs = H_succ[u]\n\
+    \            for v, datadict in self_succ[u].items():\n                if v in H_succ:\n                    # add both\
+    \ representations of edge: u-v and v-u\n                    Hnbrs[v] = datadict\n                    H_pred[v][u] = datadict\n\
+    \        H.graph = self.graph\n        return H"
+  - "ConfigSpace/nx/classes/digraph.py/DiGraph/add_nodes_from\nclass DiGraph:    def add_nodes_from(self, nodes, **attr):\n\
+    \        \"\"\"Add multiple nodes.\n\n        Parameters\n        ----------\n        nodes : iterable container\n   \
+    \         A container of nodes (list, dict, set, etc.).\n            OR\n            A container of (node, attribute dict)\
+    \ tuples.\n            Node attributes are updated using the attribute dict.\n        attr : keyword arguments, optional\
+    \ (default= no attributes)\n            Update attributes for all nodes in nodes.\n            Node attributes specified\
+    \ in nodes as a tuple\n            take precedence over attributes specified generally.\n\n        See Also\n        --------\n\
+    \        add_node\n\n        Examples\n        --------\n        >>> G = nx.Graph()   # or DiGraph, MultiGraph, MultiDiGraph,\
+    \ etc\n        >>> G.add_nodes_from('Hello')\n        >>> K3 = nx.Graph([(0,1),(1,2),(2,0)])\n        >>> G.add_nodes_from(K3)\n\
+    \        >>> sorted(G.nodes(),key=str)\n        [0, 1, 2, 'H', 'e', 'l', 'o']\n\n        Use keywords to update specific\
+    \ node attributes for every node.\n\n        >>> G.add_nodes_from([1,2], size=10)\n        >>> G.add_nodes_from([3,4],\
+    \ weight=0.4)\n\n        Use (node, attrdict) tuples to update attributes for specific\n        nodes.\n\n        >>>\
+    \ G.add_nodes_from([(1,dict(size=11)), (2,{'color':'blue'})])\n        >>> G.node[1]['size']\n        11\n        >>>\
+    \ H = nx.Graph()\n        >>> H.add_nodes_from(G.nodes(data=True))\n        >>> H.node[1]['size']\n        11\n\n    \
+    \    \"\"\"\n        for n in nodes:\n            try:\n                newnode = n not in self.succ\n            except\
+    \ TypeError:\n                nn, ndict = n\n                if nn not in self.succ:\n                    self.succ[nn]\
+    \ = collections.OrderedDict()\n                    self.pred[nn] = collections.OrderedDict()\n                    newdict\
+    \ = attr.copy()\n                    newdict.update(ndict)\n                    self.node[nn] = newdict\n            \
+    \    else:\n                    olddict = self.node[nn]\n                    olddict.update(attr)\n                  \
+    \  olddict.update(ndict)\n                continue\n            if newnode:\n                self.succ[n] = collections.OrderedDict()\n\
+    \                self.pred[n] = collections.OrderedDict()\n                self.node[n] = attr.copy()\n            else:\n\
+    \                self.node[n].update(attr)"
+  - "ConfigSpace/nx/classes/graph.py/Graph/has_edge\nclass Graph:    def has_edge(self, u, v):\n        \"\"\"Return True\
+    \ if the edge (u,v) is in the graph.\n\n        Parameters\n        ----------\n        u,v : nodes\n            Nodes\
+    \ can be, for example, strings or numbers.\n            Nodes must be hashable (and not None) Python objects.\n\n    \
+    \    Returns\n        -------\n        edge_ind : bool\n            True if edge is in the graph, False otherwise.\n\n\
+    \        Examples\n        --------\n        Can be called either using two nodes u,v or edge tuple (u,v)\n\n        >>>\
+    \ G = nx.Graph()   # or DiGraph, MultiGraph, MultiDiGraph, etc\n        >>> G.add_path([0,1,2,3])\n        >>> G.has_edge(0,1)\
+    \  # using two nodes\n        True\n        >>> e = (0,1)\n        >>> G.has_edge(*e)  #  e is a 2-tuple (u,v)\n     \
+    \   True\n        >>> e = (0,1,{'weight':7})\n        >>> G.has_edge(*e[:2])  # e is a 3-tuple (u,v,data_dictionary)\n\
+    \        True\n\n        The following syntax are all equivalent:\n\n        >>> G.has_edge(0,1)\n        True\n     \
+    \   >>> 1 in G[0]  # though this gives KeyError if 0 not in G\n        True\n\n        \"\"\"\n        try:\n        \
+    \    return v in self.adj[u]\n        except KeyError:\n            return False"
+- source_sentence: 'Represent this query for searching relevant code: Marian-converter support pre-norm?
+
+    When I use ct2-marian-converter marian pre-norm model, the set_layer_norm function seems not match the key (encoder_l9_ffn_ffn_ln_scale_pre).
+    Can I just simply change the string?
+
+    '
+  sentences:
+  - "python/ctranslate2/converters/opennmt_tf.py/set_layer_norm_from_wrapper\n    def set_layer_norm_from_wrapper(spec, module):\n\
+    \        set_layer_norm(\n            spec,\n            module.output_layer_norm\n            if module.input_layer_norm\
+    \ is None\n            else module.input_layer_norm,\n        )"
+  - "python/ctranslate2/converters/fairseq.py/set_layer_norm\ndef set_layer_norm(spec, module):\n    spec.gamma = module.weight.numpy()\n\
+    \    spec.beta = module.bias.numpy()"
+  - "python/ctranslate2/converters/opennmt_tf.py/set_ffn\n    def set_ffn(spec, module):\n        set_linear(spec.linear_0,\
+    \ module.layer.inner)\n        set_linear(spec.linear_1, module.layer.outer)\n        set_layer_norm_from_wrapper(spec.layer_norm,\
+    \ module)"
+  - "python/ctranslate2/converters/opennmt_py.py/set_ffn\ndef set_ffn(spec, variables, scope):\n    set_layer_norm(spec.layer_norm,\
+    \ variables, \"%s.layer_norm\" % scope)\n    set_linear(spec.linear_0, variables, \"%s.w_1\" % scope)\n    set_linear(spec.linear_1,\
+    \ variables, \"%s.w_2\" % scope)"
+  - "python/ctranslate2/converters/opennmt_py.py/set_layer_norm\ndef set_layer_norm(spec, variables, scope):\n    try:\n \
+    \       spec.gamma = _get_variable(variables, \"%s.weight\" % scope)\n        spec.beta = _get_variable(variables, \"\
+    %s.bias\" % scope)\n    except KeyError:\n        # Compatibility with older models using a custom LayerNorm module.\n\
+    \        spec.gamma = _get_variable(variables, \"%s.a_2\" % scope)\n        spec.beta = _get_variable(variables, \"%s.b_2\"\
+    \ % scope)"
+  - "python/ctranslate2/converters/fairseq.py/set_ffn\ndef set_ffn(spec, module):\n    set_layer_norm(spec.layer_norm, module.final_layer_norm)\n\
+    \    set_linear(spec.linear_0, module.fc1)\n    set_linear(spec.linear_1, module.fc2)"
+  - "python/ctranslate2/converters/openai_gpt2.py/set_layer_norm\ndef set_layer_norm(spec, weights, scope):\n    spec.gamma\
+    \ = weights[\"%s/g\" % scope]\n    spec.beta = weights[\"%s/b\" % scope]"
+  - "python/ctranslate2/converters/opennmt_tf.py/set_ffn_v2\ndef set_ffn_v2(spec, variables, scope):\n    try:\n        set_layer_norm(spec.layer_norm,\
+    \ variables, \"%s/input_layer_norm\" % scope)\n    except KeyError:\n        set_layer_norm(spec.layer_norm, variables,\
+    \ \"%s/output_layer_norm\" % scope)\n    set_linear(spec.linear_0, variables, \"%s/layer/inner\" % scope)\n    set_linear(spec.linear_1,\
+    \ variables, \"%s/layer/outer\" % scope)"
+  - "python/ctranslate2/converters/marian.py/set_layer_norm\ndef set_layer_norm(spec, weights, scope):\n    spec.gamma = weights[\"\
+    %s_ln_scale\" % scope].squeeze()\n    spec.beta = weights[\"%s_ln_bias\" % scope].squeeze()"
+- source_sentence: "Represent this query for searching relevant code: --excludeDirRegex does not work when source is B2\n\
+    The new filtering that lets you exclude an entire directory works in the `LocalFolder` class, but not the `B2Folder` class.\r\
+    \n\r\nI think there are two possible approaches to fixing it: (1) change B2Folder to simulate the existence of directories,\
+    \ and check them for exclusion, or (2) extend `ScanPoliciesManager.should_exclude_file` to also test whether any of the\
+    \ directories in the path are excluded.  I like #2, but I think it would need optimization to avoid checking every parent\
+    \ directory of every file.\n"
+  sentences:
+  - "b2/sync/sync.py/sync_folders\ndef sync_folders(\n    source_folder,\n    dest_folder,\n    args,\n    now_millis,\n \
+    \   stdout,\n    no_progress,\n    max_workers,\n    policies_manager=DEFAULT_SCAN_MANAGER,\n    dry_run=False,\n    allow_empty_source=False\n\
+    ):\n    \"\"\"\n    Syncs two folders.  Always ensures that every file in the\n    source is also in the destination.\
+    \  Deletes any file versions\n    in the destination older than history_days.\n    \"\"\"\n\n    # For downloads, make\
+    \ sure that the target directory is there.\n    if dest_folder.folder_type() == 'local' and not dry_run:\n        dest_folder.ensure_present()\n\
+    \n    if source_folder.folder_type() == 'local' and not allow_empty_source:\n        source_folder.ensure_non_empty()\n\
+    \n    # Make a reporter to report progress.\n    with SyncReport(stdout, no_progress) as reporter:\n\n        # Make an\
+    \ executor to count files and run all of the actions.  This is\n        # not the same as the executor in the API object,\
+    \ which is used for\n        # uploads.  The tasks in this executor wait for uploads.  Putting them\n        # in the\
+    \ same thread pool could lead to deadlock.\n        #\n        # We use an executor with a bounded queue to avoid using\
+    \ up lots of memory\n        # when syncing lots of files.\n        unbounded_executor = futures.ThreadPoolExecutor(max_workers=max_workers)\n\
+    \        queue_limit = max_workers + 1000\n        sync_executor = BoundedQueueExecutor(unbounded_executor, queue_limit=queue_limit)\n\
+    \n        # First, start the thread that counts the local files.  That's the operation\n        # that should be fastest,\
+    \ and it provides scale for the progress reporting.\n        local_folder = None\n        if source_folder.folder_type()\
+    \ == 'local':\n            local_folder = source_folder\n        if dest_folder.folder_type() == 'local':\n          \
+    \  local_folder = dest_folder\n        if local_folder is None:\n            raise ValueError('neither folder is a local\
+    \ folder')\n        sync_executor.submit(count_files, local_folder, reporter)\n\n        # Schedule each of the actions\n\
+    \        bucket = None\n        if source_folder.folder_type() == 'b2':\n            bucket = source_folder.bucket\n \
+    \       if dest_folder.folder_type() == 'b2':\n            bucket = dest_folder.bucket\n        if bucket is None:\n \
+    \           raise ValueError('neither folder is a b2 folder')\n        total_files = 0\n        total_bytes = 0\n    \
+    \    for action in make_folder_sync_actions(\n            source_folder, dest_folder, args, now_millis, reporter, policies_manager\n\
+    \        ):\n            logging.debug('scheduling action %s on bucket %s', action, bucket)\n            sync_executor.submit(action.run,\
+    \ bucket, reporter, dry_run)\n            total_files += 1\n            total_bytes += action.get_bytes()\n        reporter.end_compare(total_files,\
+    \ total_bytes)\n        # Wait for everything to finish\n        sync_executor.shutdown()\n        if sync_executor.get_num_exceptions()\
+    \ != 0:\n            raise CommandError('sync is incomplete')"
+  - "b2/console_tool.py/local_path_to_b2_path\ndef local_path_to_b2_path(path):\n    \"\"\"\n    Ensures that the separator\
+    \ in the path is '/', not '\\'.\n\n    :param path: A path from the local file system\n    :return: A path that uses '/'\
+    \ as the separator.\n    \"\"\"\n    return path.replace(os.path.sep, '/')"
+  - "b2/sync/policy.py/make_b2_delete_actions\ndef make_b2_delete_actions(source_file, dest_file, dest_folder, transferred):\n\
+    \    \"\"\"\n    Creates the actions to delete files stored on B2, which are not present locally.\n    \"\"\"\n    if\
+    \ dest_file is None:\n        # B2 does not really store folders, so there is no need to hide\n        # them or delete\
+    \ them\n        raise StopIteration()\n    for version_index, version in enumerate(dest_file.versions):\n        keep\
+    \ = (version_index == 0) and (source_file is not None) and not transferred\n        if not keep:\n            yield B2DeleteAction(\n\
+    \                dest_file.name,\n                dest_folder.make_full_path(dest_file.name),\n                version.id_,\n\
+    \                make_b2_delete_note(version, version_index, transferred),\n            )"
+  - "b2/sync/folder.py/LocalFolder/_handle_non_unicode_file_name\nclass LocalFolder:    def _handle_non_unicode_file_name(self,\
+    \ name):\n        \"\"\"\n        Decide what to do with a name returned from os.listdir()\n        that isn't unicode.\
+    \  We think that this only happens when\n        the file name can't be decoded using the file system\n        encoding.\
+    \  Just in case that's not true, we'll allow all-ascii\n        names.\n        \"\"\"\n        # if it's all ascii, allow\
+    \ it\n        if six.PY2:\n            if all(ord(c) <= 127 for c in name):\n                return name\n        else:\n\
+    \            if all(b <= 127 for b in name):\n                return name\n        raise EnvironmentEncodingError(repr(name),\
+    \ sys.getfilesystemencoding())"
+  - "b2/sync/folder.py/B2Folder/all_files\nclass B2Folder:    def all_files(self, reporter, policies_manager=DEFAULT_SCAN_MANAGER):\n\
+    \        current_name = None\n        current_versions = []\n        for (file_version_info, folder_name) in self.bucket.ls(\n\
+    \            self.folder_name, show_versions=True, recursive=True, fetch_count=1000\n        ):\n            assert file_version_info.file_name.startswith(self.prefix)\n\
+    \            if file_version_info.action == 'start':\n                continue\n            file_name = file_version_info.file_name[len(self.prefix):]\n\
+    \n            if policies_manager.should_exclude_file(file_name):\n                continue\n\n            if current_name\
+    \ != file_name and current_name is not None:\n                yield File(current_name, current_versions)\n           \
+    \     current_versions = []\n            file_info = file_version_info.file_info\n            if SRC_LAST_MODIFIED_MILLIS\
+    \ in file_info:\n                mod_time_millis = int(file_info[SRC_LAST_MODIFIED_MILLIS])\n            else:\n     \
+    \           mod_time_millis = file_version_info.upload_timestamp\n            assert file_version_info.size is not None\n\
+    \            file_version = FileVersion(\n                file_version_info.id_, file_version_info.file_name, mod_time_millis,\n\
+    \                file_version_info.action, file_version_info.size\n            )\n            current_versions.append(file_version)\n\
+    \            current_name = file_name\n        if current_name is not None:\n            yield File(current_name, current_versions)"
+  - "b2/sync/scan_policies.py/ScanPoliciesManager/__init__\nclass ScanPoliciesManager:    def __init__(\n        self,\n \
+    \       exclude_dir_regexes=tuple(),\n        exclude_file_regexes=tuple(),\n        include_file_regexes=tuple(),\n \
+    \   ):\n        self._exclude_dir_set = RegexSet(exclude_dir_regexes)\n        self._exclude_file_set = RegexSet(exclude_file_regexes)\n\
+    \        self._include_file_set = RegexSet(include_file_regexes)"
+  - "b2/sync/folder.py/LocalFolder/all_files\nclass LocalFolder:    def all_files(self, reporter, policies_manager=DEFAULT_SCAN_MANAGER):\n\
+    \        for file_object in self._walk_relative_paths(self.root, '', reporter, policies_manager):\n            yield file_object"
+  - "b2/sync/scan_policies.py/ScanPoliciesManager/should_exclude_file\nclass ScanPoliciesManager:    def should_exclude_file(self,\
+    \ file_path):\n        \"\"\"\n        Given the full path of a file, should it be excluded from the scan?\n\n       \
+    \ :param file_path: The path of the file, relative to the root directory\n                          being scanned.\n \
+    \       :return: True iff excluded.\n        \"\"\"\n        return self._exclude_file_set.matches(file_path) and \\\n\
+    \               not self._include_file_set.matches(file_path)"
+  - "b2/sync/folder.py/AbstractFolder/all_files\nclass AbstractFolder:    def all_files(self, reporter, policies_manager):\n\
+    \        \"\"\"\n        Returns an iterator over all of the files in the folder, in\n        the order that B2 uses.\n\
+    \n        It also performs filtering using policies manager.\n\n        No matter what the folder separator on the local\
+    \ file system\n        is, \"/\" is used in the returned file names.\n\n        If a file is found, but does not exist\
+    \ (for example due to\n        a broken symlink or a race), reporter will be informed about\n        each such problem.\n\
+    \        \"\"\""
+model-index: null
+config:
+  architectures:
+  - NomicBertModel
+  auto_map:
+    AutoConfig: nomic-ai/CodeRankEmbed--configuration_hf_nomic_bert.NomicBertConfig
+    AutoModel: nomic-ai/CodeRankEmbed--modeling_hf_nomic_bert.NomicBertModel
+  model_type: nomic_bert
+  tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
+    cls_token: '[CLS]'
+    mask_token: '[MASK]'
+cardData:
+  tags:
+  - sentence-transformers
+  - sentence-similarity
+  - feature-extraction
+  - generated_from_trainer
+  - dataset_size:211863
+  - loss:CachedMultipleNegativesRankingLoss
+  base_model: nomic-ai/CodeRankEmbed
+  widget:
+  - source_sentence: "Represent this query for searching relevant code: Adafruit-Blinka 9.2.0 fails on RPi Zero 2 because\
+      \ of lgpio\n### Board Name\n\nRaspberry Zero 2W\n\n### Steps\n\n`pip install 'Adafruit-Blinka==9.2.0'`\n(This is on\
+      \ RPi OS Trixie with Python 3.13.5)\n\n### Description\n\nI tried installing `Adafruit-Blinka==9.2.0` but it failed\
+      \ with `ERROR: Failed building wheel for lgpio`\nDowngrading to `Adafruit-Blinka==9.1.0` seems to work fine.\n<details>\n\
+      <summary>Click for the full log</summary>\n\nInstalling `Adafruit-Blinka==9.2.0` fails:\n```sh\n$ pip install 'Adafruit-Blinka==9.2.0'\n\
+      Looking in indexes: https://pypi.org/simple, https://www.piwheels.org/simple\nCollecting Adafruit-Blinka==9.2.0\n  Using\
+      \ cached adafruit_blinka-9.2.0-py3-none-any.whl.metadata (5.9 kB)\nRequirement already satisfied: Adafruit-PlatformDetect>=3.89.1\
+      \ in ./venv/lib/python3.13/site-packages (from Adafruit-Blinka==9.2.0) (3.89.1)\nRequirement already satisfied: Adafruit-PureIO>=1.1.7\
+      \ in ./venv/lib/python3.13/site-packages (from Adafruit-Blinka==9.2.0) (1.1.11)\nRequirement already satisfied: binho-host-adapter>=0.1.6\
+      \ in ./venv/lib/python3.13/site-packages (from Adafruit-Blinka==9.2.0) (0.1.6)\nRequirement already satisfied: pyftdi>=0.40.0\
+      \ in ./venv/lib/python3.13/site-packages (from Adafruit-Blinka==9.2.0) (0.57.2)\nRequirement already satisfied: adafruit-circuitpython-typing\
+      \ in ./venv/lib/python3.13/site-packages (from Adafruit-Blinka==9.2.0) (1.12.3)\nRequirement already satisfied: sysv_ipc>=1.1.0\
+      \ in ./venv/lib/python3.13/site-packages (from Adafruit-Blinka==9.2.0) (1.2.0)\nRequirement already satisfied: rpi_ws281x>=4.0.0\
+      \ in ./venv/lib/python3.13/site-packages (from Adafruit-Blinka==9.2.0) (5.0.0)\nCollecting lgpio>=0.2.2.0 (from Adafruit-Blinka==9.2.0)\n\
+      \  Using cached lgpio-0.2.2.0.tar.gz (90 kB)\n  Installing build dependencies ... done\n  Getting requirements to build\
+      \ wheel ... done\n  Preparing metadata (pyproject.toml) ... done\nRequirement already satisfied: RPi.GPIO in ./venv/lib/python3.13/site-packages\
+      \ (from Adafruit-Blinka==9.2.0) (0.7.1)\nRequirement already satisfied: Adafruit-Blinka-Raspberry-Pi5-Neopixel in ./venv/lib/python3.13/site-packages\
+      \ (from Adafruit-Blinka==9.2.0) (1.0.0rc2)\nRequirement already satisfied: pyserial in ./venv/lib/python3.13/site-packages\
+      \ (from binho-host-adapter>=0.1.6->Adafruit-Blinka==9.2.0) (3.5)\nRequirement already satisfied: pyusb!=1.2.0,>=1.0.0\
+      \ in ./venv/lib/python3.13/site-packages (from pyftdi>=0.40.0->Adafruit-Blinka==9.2.0) (1.3.1)\nRequirement already\
+      \ satisfied: adafruit-circuitpython-busdevice in ./venv/lib/python3.13/site-packages (from adafruit-circuitpython-typing->Adafruit-Blinka==9.2.0)\
+      \ (5.2.17)\nRequirement already satisfied: adafruit-circuitpython-requests in ./venv/lib/python3.13/site-packages (from\
+      \ adafruit-circuitpython-typing->Adafruit-Blinka==9.2.0) (4.1.17)\nRequirement already satisfied: typing_extensions~=4.0\
+      \ in ./venv/lib/python3.13/site-packages (from adafruit-circuitpython-typing->Adafruit-Blinka==9.2.0) (4.16.0)\nRequirement\
+      \ already satisfied: Adafruit-Circuitpython-ConnectionManager in ./venv/lib/python3.13/site-packages (from adafruit-circuitpython-requests->adafruit-circuitpython-typing->Adafruit-Blinka==9.2.0)\
+      \ (3.1.8)\nUsing cached adafruit_blinka-9.2.0-py3-none-any.whl (1.1 MB)\nBuilding wheels for collected packages: lgpio\n\
+      \  Building wheel for lgpio (pyproject.toml) ... error\n  error: subprocess-exited-with-error\n  \n  × Building wheel\
+      \ for lgpio (pyproject.toml) did not run successfully.\n  │ exit code: 1\n  ╰─> [8 lines of output]\n      running bdist_wheel\n\
+      \      running build\n      running build_py\n      running build_ext\n      building '_lgpio' extension\n      swigging\
+      \ lgpio.i to lgpio_wrap.c\n      swig -python -o lgpio_wrap.c lgpio.i\n      error: command 'swig' failed: No such file\
+      \ or directory\n      [end of output]\n  \n  note: This error originates from a subprocess, and is likely not a problem\
+      \ with pip.\n  ERROR: Failed building wheel for lgpio\nFailed to build lgpio\nerror: failed-wheel-build-for-install\n\
+      \n× Failed to build installable wheels for some pyproject.toml based projects\n╰─> lgpio\n```\n\n`Adafruit-Blinka==9.1.0`\
+      \ works:\n```sh\n$ pip install 'Adafruit-Blinka==9.1.0'\nLooking in indexes: https://pypi.org/simple, https://www.piwheels.org/simple\n\
+      Collecting Adafruit-Blinka==9.1.0\n  Downloading adafruit_blinka-9.1.0-py3-none-any.whl.metadata (5.9 kB)\nCollecting\
+      \ Adafruit-PlatformDetect>=3.70.1 (from Adafruit-Blinka==9.1.0)\n  Using cached adafruit_platformdetect-3.89.1-py3-none-any.whl.metadata\
+      \ (3.8 kB)\nCollecting Adafruit-PureIO>=1.1.7 (from Adafruit-Blinka==9.1.0)\n  Using cached Adafruit_PureIO-1.1.11-py3-none-any.whl.metadata\
+      \ (3.0 kB)\nCollecting binho-host-adapter>=0.1.6 (from Adafruit-Blinka==9.1.0)\n  Using cached binho_host_adapter-0.1.6-py3-none-any.whl.metadata\
+      \ (2.0 kB)\nCollecting pyftdi>=0.40.0 (from Adafruit-Blinka==9.1.0)\n  Using cached pyftdi-0.57.2-py3-none-any.whl.metadata\
+      \ (3.4 kB)\nCollecting adafruit-circuitpython-typing (from Adafruit-Blinka==9.1.0)\n  Using cached adafruit_circuitpython_typing-1.12.3-py3-none-any.whl.metadata\
+      \ (3.3 kB)\nCollecting sysv_ipc>=1.1.0 (from Adafruit-Blinka==9.1.0)\n  Using cached sysv_ipc-1.2.0-cp313-cp313-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl.metadata\
+      \ (2.4 kB)\nCollecting rpi_ws281x>=4.0.0 (from Adafruit-Blinka==9.1.0)\n  Using cached rpi_ws281x-5.0.0-cp313-cp313-linux_aarch64.whl\n\
+      Collecting RPi.GPIO (from Adafruit-Blinka==9.1.0)\n  Using cached rpi_gpio-0.7.1-cp313-cp313-linux_aarch64.whl\nCollecting\
+      \ Adafruit-Blinka-Raspberry-Pi5-Neopixel (from Adafruit-Blinka==9.1.0)\n  Using cached Adafruit_Blinka_Raspberry_Pi5_Neopixel-1.0.0rc2-cp313-cp313-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl.metadata\
+      \ (547 bytes)\nCollecting pyserial (from binho-host-adapter>=0.1.6->Adafruit-Blinka==9.1.0)\n  Using cached pyserial-3.5-py2.py3-none-any.whl.metadata\
+      \ (1.6 kB)\nCollecting pyusb!=1.2.0,>=1.0.0 (from pyftdi>=0.40.0->Adafruit-Blinka==9.1.0)\n  Using cached pyusb-1.3.1-py3-none-any.whl.metadata\
+      \ (2.6 kB)\nCollecting adafruit-circuitpython-busdevice (from adafruit-circuitpython-typing->Adafruit-Blinka==9.1.0)\n\
+      \  Using cached adafruit_circuitpython_busdevice-5.2.17-py3-none-any.whl.metadata (4.1 kB)\nCollecting adafruit-circuitpython-requests\
+      \ (from adafruit-circuitpython-typing->Adafruit-Blinka==9.1.0)\n  Using cached adafruit_circuitpython_requests-4.1.17-py3-none-any.whl.metadata\
+      \ (3.6 kB)\nCollecting typing_extensions~=4.0 (from adafruit-circuitpython-typing->Adafruit-Blinka==9.1.0)\n  Using\
+      \ cached typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)\nCollecting Adafruit-Circuitpython-ConnectionManager\
+      \ (from adafruit-circuitpython-requests->adafruit-circuitpython-typing->Adafruit-Blinka==9.1.0)\n  Using cached adafruit_circuitpython_connectionmanager-3.1.8-py3-none-any.whl.metadata\
+      \ (4.5 kB)\nDownloading adafruit_blinka-9.1.0-py3-none-any.whl (1.1 MB)\n   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\
+      \ 1.1/1.1 MB 802.8 kB/s  0:00:01\nUsing cached adafruit_platformdetect-3.89.1-py3-none-any.whl (27 kB)\nUsing cached\
+      \ Adafruit_PureIO-1.1.11-py3-none-any.whl (10 kB)\nUsing cached binho_host_adapter-0.1.6-py3-none-any.whl (10 kB)\n\
+      Using cached pyftdi-0.57.2-py3-none-any.whl (146 kB)\nUsing cached pyserial-3.5-py2.py3-none-any.whl (90 kB)\nUsing\
+      \ cached pyusb-1.3.1-py3-none-any.whl (58 kB)\nUsing cached sysv_ipc-1.2.0-cp313-cp313-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl\
+      \ (72 kB)\nUsing cached Adafruit_Blinka_Raspberry_Pi5_Neopixel-1.0.0rc2-cp313-cp313-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl\
+      \ (80 kB)\nUsing cached adafruit_circuitpython_typing-1.12.3-py3-none-any.whl (11 kB)\nUsing cached typing_extensions-4.16.0-py3-none-any.whl\
+      \ (45 kB)\nUsing cached adafruit_circuitpython_busdevice-5.2.17-py3-none-any.whl (7.5 kB)\nUsing cached adafruit_circuitpython_requests-4.1.17-py3-none-any.whl\
+      \ (10 kB)\nUsing cached adafruit_circuitpython_connectionmanager-3.1.8-py3-none-any.whl (7.8 kB)\nInstalling collected\
+      \ packages: sysv_ipc, RPi.GPIO, pyserial, Adafruit-PlatformDetect, typing_extensions, rpi_ws281x, pyusb, binho-host-adapter,\
+      \ Adafruit-PureIO, Adafruit-Blinka-Raspberry-Pi5-Neopixel, pyftdi, Adafruit-Circuitpython-ConnectionManager, adafruit-circuitpython-requests,\
+      \ adafruit-circuitpython-busdevice, adafruit-circuitpython-typing, Adafruit-Blinka\nSuccessfully installed Adafruit-Blinka-9.1.0\
+      \ Adafruit-Blinka-Raspberry-Pi5-Neopixel-1.0.0rc2 Adafruit-Circuitpython-ConnectionManager-3.1.8 Adafruit-PlatformDetect-3.89.1\
+      \ Adafruit-PureIO-1.1.11 RPi.GPIO-0.7.1 adafruit-circuitpython-busdevice-5.2.17 adafruit-circuitpython-requests-4.1.17\
+      \ adafruit-circuitpython-typing-1.12.3 binho-host-adapter-0.1.6 pyftdi-0.57.2 pyserial-3.5 pyusb-1.3.1 rpi_ws281x-5.0.0\
+      \ sysv_ipc-1.2.0 typing_extensions-4.16.0\n\n```\n\n</details>\n\n\n### Additional information\n\nThis might be related:\
+      \ https://github.com/adafruit/Adafruit_Blinka/pull/1107\n"
+    sentences:
+    - "src/adafruit_blinka/microcontroller/rp2040_u2if/analogio.py/AnalogIn_Pico/__init__\nclass AnalogIn_Pico:    def __init__(self,\
+      \ pin):\n        # per their pinout, why only two?\n        if pin.id not in (26, 27):\n            raise ValueError(\"\
+      Pin does not support ADC.\")\n        super().__init__(pin)"
+    - "src/bitbangio.py/I2C/__init__\nclass I2C:    def __init__(self, scl, sda, frequency=400000):\n        # TODO: This\
+      \ one is a bit questionable:\n        if agnostic.board_id == ap_board.PYBOARD:\n            raise NotImplementedError(\"\
+      No software I2C on {}\".format(agnostic.board_id))\n        if agnostic.detector.board.any_embedded_linux:\n       \
+      \     # TODO: Attempt to load this library automatically\n            raise NotImplementedError(\n                \"\
+      For bitbangio on Linux, please use Adafruit_CircuitPython_BitbangIO\"\n            )\n        self.init(scl, sda, frequency)"
+    - "src/busio.py/UART/__init__\nclass UART:    def __init__(\n        self,\n        tx,\n        rx,\n        baudrate=9600,\n\
+      \        bits=8,\n        parity=None,\n        stop=1,\n        timeout=1,\n        receiver_buffer_size=64,\n    \
+      \    flow=None,\n    ):\n        if detector.board.any_embedded_linux:\n            from adafruit_blinka.microcontroller.generic_linux.uart\
+      \ import (\n                UART as _UART,\n            )\n        elif detector.board.binho_nova:\n            from\
+      \ adafruit_blinka.microcontroller.nova.uart import UART as _UART\n        elif detector.board.greatfet_one:\n      \
+      \      from adafruit_blinka.microcontroller.nxp_lpc4330.uart import UART as _UART\n        elif detector.chip.id in\
+      \ (ap_chip.RP2040, ap_chip.RP2350):\n            from adafruit_blinka.microcontroller.rp2040.uart import UART as _UART\n\
+      \        else:\n            from machine import UART as _UART\n\n        from microcontroller.pin import uartPorts\n\
+      \n        self._baudrate = baudrate\n        self._timeout = timeout\n\n        if flow is not None:  # default 0\n\
+      \            raise NotImplementedError(\n                \"Parameter '{}' unsupported on {}\".format(\"flow\", agnostic.board_id)\n\
+      \            )\n\n        # translate parity flag for Micropython\n        if parity is UART.Parity.ODD:\n         \
+      \   parity = 1\n        elif parity is UART.Parity.EVEN:\n            parity = 0\n        elif parity is None:\n   \
+      \         pass\n        else:\n            raise ValueError(\"Invalid parity\")\n\n        if detector.board.any_embedded_linux:\n\
+      \            # check tx and rx have hardware support\n            for portId, portTx, portRx in uartPorts:\n       \
+      \         if portTx == tx and portRx == rx:\n                    self._uart = _UART(\n                        portId,\n\
+      \                        baudrate=baudrate,\n                        bits=bits,\n                        parity=parity,\n\
+      \                        stop=stop,\n                        timeout=timeout,\n                        receiver_buffer_size=receiver_buffer_size,\n\
+      \                    )\n                    break\n            else:\n                raise ValueError(\n          \
+      \          \"No Hardware UART on (tx,rx)={}\\nValid UART ports: {}\".format(\n                        (tx, rx), uartPorts\n\
+      \                    )\n                )\n        elif detector.chip.id in (ap_chip.RP2040, ap_chip.RP2350):\n    \
+      \        self._uart = _UART(\n                tx,\n                rx,\n                baudrate=baudrate,\n       \
+      \         bits=bits,\n                parity=parity,\n                stop=stop,\n            )\n        else:\n   \
+      \         # check tx and rx have hardware support\n            for portId, portTx, portRx in uartPorts:  #\n       \
+      \         if portTx == tx and portRx == rx:\n                    self._uart = _UART(\n                        portId,\n\
+      \                        baudrate,\n                        bits=bits,\n                        parity=parity,\n   \
+      \                     stop=stop,\n                        timeout=timeout,\n                        read_buf_len=receiver_buffer_size,\n\
+      \                    )\n                    break\n            else:\n                raise ValueError(\n          \
+      \          \"No Hardware UART on (tx,rx)={}\\nValid UART ports: {}\".format(\n                        (tx, rx), uartPorts\n\
+      \                    )\n                )"
+    - "src/busio.py/I2C/init\nclass I2C:    def init(self, scl, sda, frequency):\n        \"\"\"Initialization\"\"\"\n   \
+      \     self.deinit()\n        if detector.board.ftdi_ft232h:\n            from adafruit_blinka.microcontroller.ftdi_mpsse.mpsse.i2c\
+      \ import I2C as _I2C\n\n            self._i2c = _I2C(frequency=frequency)\n            return\n        if detector.board.binho_nova:\n\
+      \            from adafruit_blinka.microcontroller.nova.i2c import I2C as _I2C\n\n            self._i2c = _I2C(frequency=frequency)\n\
+      \            return\n        if detector.board.microchip_mcp2221:\n            from adafruit_blinka.microcontroller.mcp2221.i2c\
+      \ import I2C as _I2C\n\n            self._i2c = _I2C(frequency=frequency)\n            return\n\n        if detector.board.OS_AGNOSTIC_BOARD:\n\
+      \            from adafruit_blinka.microcontroller.generic_agnostic_board.i2c import (\n                I2C as _I2C,\n\
+      \            )\n\n            self._i2c = _I2C(frequency=frequency)\n            return\n\n        if detector.board.greatfet_one:\n\
+      \            from adafruit_blinka.microcontroller.nxp_lpc4330.i2c import I2C as _I2C\n\n            self._i2c = _I2C(frequency=frequency)\n\
+      \            return\n        if detector.board.pico_u2if:\n            from adafruit_blinka.microcontroller.rp2040_u2if.i2c\
+      \ import I2C_Pico as _I2C\n\n            self._i2c = _I2C(scl, sda, frequency=frequency)\n            return\n     \
+      \   if detector.board.feather_u2if:\n            from adafruit_blinka.microcontroller.rp2040_u2if.i2c import (\n   \
+      \             I2C_Feather as _I2C,\n            )\n\n            self._i2c = _I2C(scl, sda, frequency=frequency)\n \
+      \           return\n        if detector.board.feather_can_u2if:\n            from adafruit_blinka.microcontroller.rp2040_u2if.i2c\
+      \ import (\n                I2C_Feather_CAN as _I2C,\n            )\n\n            self._i2c = _I2C(scl, sda, frequency=frequency)\n\
+      \            return\n        if detector.board.feather_epd_u2if:\n            from adafruit_blinka.microcontroller.rp2040_u2if.i2c\
+      \ import (\n                I2C_Feather_EPD as _I2C,\n            )\n\n            self._i2c = _I2C(scl, sda, frequency=frequency)\n\
+      \            return\n        if detector.board.feather_rfm_u2if:\n            from adafruit_blinka.microcontroller.rp2040_u2if.i2c\
+      \ import (\n                I2C_Feather_RFM as _I2C,\n            )\n\n            self._i2c = _I2C(scl, sda, frequency=frequency)\n\
+      \            return\n        if detector.board.qtpy_u2if:\n            from adafruit_blinka.microcontroller.rp2040_u2if.i2c\
+      \ import I2C_QTPY as _I2C\n\n            self._i2c = _I2C(scl, sda, frequency=frequency)\n            return\n     \
+      \   if detector.board.itsybitsy_u2if:\n            from adafruit_blinka.microcontroller.rp2040_u2if.i2c import (\n \
+      \               I2C_ItsyBitsy as _I2C,\n            )\n\n            self._i2c = _I2C(scl, sda, frequency=frequency)\n\
+      \            return\n        if detector.board.macropad_u2if:\n            from adafruit_blinka.microcontroller.rp2040_u2if.i2c\
+      \ import (\n                I2C_MacroPad as _I2C,\n            )\n\n            self._i2c = _I2C(scl, sda, frequency=frequency)\n\
+      \            return\n        if detector.board.qt2040_trinkey_u2if:\n            from adafruit_blinka.microcontroller.rp2040_u2if.i2c\
+      \ import (\n                I2C_QT2040_Trinkey as _I2C,\n            )\n\n            self._i2c = _I2C(scl, sda, frequency=frequency)\n\
+      \            return\n        if detector.board.kb2040_u2if:\n            from adafruit_blinka.microcontroller.rp2040_u2if.i2c\
+      \ import (\n                I2C_KB2040 as _I2C,\n            )\n\n            self._i2c = _I2C(scl, sda, frequency=frequency)\n\
+      \            return\n        if detector.board.radxa_x4_u2if:\n            from adafruit_blinka.microcontroller.rp2040_u2if.i2c\
+      \ import (\n                I2C_Radxa_X4 as _I2C,\n            )\n\n            self._i2c = _I2C(scl, sda, frequency=frequency)\n\
+      \            return\n        if detector.chip.id in (ap_chip.RP2040, ap_chip.RP2350):\n            from adafruit_blinka.microcontroller.rp2040.i2c\
+      \ import I2C as _I2C\n\n            self._i2c = _I2C(scl, sda, frequency=frequency)\n            return\n        if\
+      \ detector.board.any_siemens_iot2000:\n            from adafruit_blinka.microcontroller.am65xx.i2c import I2C as _I2C\n\
+      \n            self._i2c = _I2C(frequency=frequency)\n            return\n\n        if detector.board.any_embedded_linux:\n\
+      \            from adafruit_blinka.microcontroller.generic_linux.i2c import I2C as _I2C\n\n            if frequency ==\
+      \ 100000:\n                frequency = None  # Set to None if default to avoid triggering warning\n        elif detector.board.ftdi_ft2232h:\n\
+      \            from adafruit_blinka.microcontroller.ftdi_mpsse.mpsse.i2c import I2C as _I2C\n        elif detector.board.ftdi_ft4232h:\n\
+      \            from adafruit_blinka.microcontroller.ftdi_mpsse.mpsse.i2c import I2C as _I2C\n        else:\n         \
+      \   from adafruit_blinka.microcontroller.generic_micropython.i2c import (\n                I2C as _I2C,\n          \
+      \  )\n        from microcontroller.pin import i2cPorts\n\n        for portId, portScl, portSda in i2cPorts:\n      \
+      \      try:\n                # pylint: disable=unexpected-keyword-arg\n                if scl == portScl and sda ==\
+      \ portSda:\n                    self._i2c = _I2C(portId, mode=_I2C.MASTER, baudrate=frequency)\n                   \
+      \ break\n                # pylint: enable=unexpected-keyword-arg\n            except RuntimeError:\n               \
+      \ pass\n        else:\n            raise ValueError(\n                f\"No Hardware I2C on (scl,sda)={(scl, sda)}\\\
+      n\"\n                f\"Valid I2C ports: {i2cPorts}.\\nMake sure I2C is enabled.\"\n            )\n        if threading\
+      \ is not None:\n            self._lock = threading.RLock()"
+    - "src/adafruit_blinka/microcontroller/nxp_lpc4330/i2c.py/I2C/__init__\nclass I2C:    def __init__(self, *, frequency=100000):\n\
+      \        self._gf = GreatFET()"
+    - "src/adafruit_blinka/importing.py/raise_for_missing_platform_dependency\ndef raise_for_missing_platform_dependency(error:\
+      \ ModuleNotFoundError):\n    \"\"\"Raise a helpful message for known optional platform dependencies.\"\"\"\n    install_command\
+      \ = PLATFORM_DEPENDENCY_INSTALLS.get(error.name)\n    if install_command is None:\n        raise error\n\n    message\
+      \ = (\n        f\"The platform library '{error.name}' was not found. \"\n        f\"To install, try typing: {install_command}\"\
+      \n    )\n    if error.name == \"lgpio\":\n        message += (\n            \"\\nOn Raspberry Pi OS, you can also try:\
+      \ \"\n            \"sudo apt-get install -y python3-lgpio\"\n        )\n    raise RuntimeError(message) from error"
+    - "src/adafruit_blinka/microcontroller/rp2040_u2if/i2c.py/I2C/__init__\nclass I2C:    def __init__(self, index, *, frequency=100000):\n\
+      \        self._index = index\n        rp2040_u2if.i2c_set_port(self._index)\n        rp2040_u2if.i2c_configure(frequency)"
+    - "src/adafruit_blinka/microcontroller/generic_agnostic_board/i2c.py/I2C/__init__\nclass I2C:    def __init__(self, *,\
+      \ frequency=100000):\n        # self._generic_agnostic_board = generic_agnostic_board\n        self.freq = frequency"
+    - "scripts/update_platformdetect_min.py/main\ndef main() -> int:\n    parser = argparse.ArgumentParser()\n    parser.add_argument(\n\
+      \        \"version\",\n        nargs=\"?\",\n        help=\"Version to set. Defaults to the latest Adafruit-PlatformDetect\
+      \ version on PyPI.\",\n    )\n    args = parser.parse_args()\n\n    version = args.version or latest_pypi_version()\n\
+      \    update_requirement(version)\n    return 0"
+  - source_sentence: "Represent this query for searching relevant code: Can't use user defined Tp limits in PropertyPlot in\
+      \ Python\nIf I want to adjust the tp limits of a PropertyPlot by using the function [set_Tp_limits()](https://github.com/CoolProp/CoolProp/blob/c4108e5a57e6846c553978c538d4d9981ea1d46f/wrappers/Python/CoolProp/Plots/Common.py#L883),\
+      \ e.g.:\r\n```python\r\nimport CoolProp\r\nfrom CoolProp.Plots import PropertyPlot\r\nplot = PropertyPlot('Water', 'hs',\
+      \ tp_limits = 'ORC')\r\nplot.set_Tp_limits([10, 800, 0.1, 40])\r\nplot.calc_isolines()\r\nplot.show()\r\n```\r\nI get\
+      \ the Error:\r\n`TypeError: unhashable type: 'list'`\r\n\r\nThis can be fixed by intending those [two lines](https://github.com/CoolProp/CoolProp/blob/c4108e5a57e6846c553978c538d4d9981ea1d46f/wrappers/Python/CoolProp/Plots/Common.py#L776-L777).\r\
+      \n\n"
+    sentences:
+    - "wrappers/Python/CoolProp/Plots/PsychChart.py/HumidityLines/plot\nclass HumidityLines:    def plot(self, ax):\n    \
+      \    for RH in self.RH_values:\n            w = [HAPropsSI('W', 'T', T, 'P', p, 'R', RH) for T in Tdb]\n           \
+      \ ax.plot(Tdb - 273.15, w, 'r', lw=1)"
+    - "wrappers/Python/CoolProp/Plots/ConsistencyPlots_pcsaft.py/ConsistencyFigure/calc_Tmax_curve\nclass ConsistencyFigure:\
+      \    def calc_Tmax_curve(self):\n        HEOS = CP.AbstractState(self.additional_backend, self.fluid)\n        PCSAFT\
+      \ = CP.AbstractState(self.backend, self.fluid)\n        # rhomolar, smolar, hmolar, T, p, umolar = [], [], [], [], [],\
+      \ []\n        rhomolar, T, p = [], [], []\n\n        for _p in np.logspace(np.log10(HEOS.keyed_output(CP.iP_min) * 1.01),\
+      \ np.log10(HEOS.keyed_output(CP.iP_max)), 300):\n            try:\n                PCSAFT.update(CP.PT_INPUTS, _p, HEOS.keyed_output(CP.iT_max))\n\
+      \            except ValueError as VE:\n                print(1, 'Tmax', _p, VE)\n                print('T', PCSAFT.T())\n\
+      \                print('p', PCSAFT.p())\n                print('rhomolar', PCSAFT.rhomolar())\n                myprint(1,\
+      \ 'Tmax', _p, VE)\n                continue\n\n            try:\n                T.append(PCSAFT.T())\n            \
+      \    p.append(PCSAFT.p())\n                rhomolar.append(PCSAFT.rhomolar())\n                # hmolar.append(PCSAFT.hmolar())\n\
+      \                # smolar.append(PCSAFT.smolar())\n                # umolar.append(PCSAFT.umolar())\n            except\
+      \ ValueError as VE:\n                myprint(1, 'Tmax access', VE)\n\n        self.Tmax = dict(T=np.array(T),\n    \
+      \                     P=np.array(p),\n                         Dmolar=np.array(rhomolar))"
+    - 'wrappers/Python/CoolProp/Plots/Plots.py/PropertyPlot/isolines
+
+      class PropertyPlot:    def isolines(self): return self._isolines'
+    - "wrappers/Python/CoolProp/Plots/Common.py/BasePlot/get_Tp_limits\nclass BasePlot:    def get_Tp_limits(self):\n    \
+      \    \"\"\"Get the limits for the graphs in temperature and pressure, based on\n        the active units: [Tmin, Tmax,\
+      \ pmin, pmax]\"\"\"\n        limits = self._get_Tp_limits()\n        dim = self._system[CoolProp.iT]\n        limits[0]\
+      \ = dim.from_SI(limits[0])\n        limits[1] = dim.from_SI(limits[1])\n        dim = self._system[CoolProp.iP]\n  \
+      \      limits[2] = dim.from_SI(limits[2])\n        limits[3] = dim.from_SI(limits[3])\n        return limits"
+    - "wrappers/Python/CoolProp/Plots/Common.py/BasePlot/set_Tp_limits\nclass BasePlot:    def set_Tp_limits(self, limits):\n\
+      \        \"\"\"Set the limits for the graphs in temperature and pressure, based on\n        the active units: [Tmin,\
+      \ Tmax, pmin, pmax]\"\"\"\n        dim = self._system[CoolProp.iT]\n        limits[0] = dim.to_SI(limits[0])\n     \
+      \   limits[1] = dim.to_SI(limits[1])\n        dim = self._system[CoolProp.iP]\n        limits[2] = dim.to_SI(limits[2])\n\
+      \        limits[3] = dim.to_SI(limits[3])\n        self.limits = limits"
+    - "wrappers/Python/CoolProp/Plots/psy.py/PsyCoolprop/LineList\nclass PsyCoolprop:    def LineList(name, Preferences):\n\
+      \        \"\"\"Return a list with the values of isoline name to plot\"\"\"\n        if Preferences.getboolean(\"Psychr\"\
+      , name + \"Custom\"):\n            t = []\n            for i in Preferences.get(\"Psychr\", name + 'List').split(','):\n\
+      \                if i:\n                    t.append(float(i))\n        else:\n            start = Preferences.getfloat(\"\
+      Psychr\", name + \"Start\")\n            end = Preferences.getfloat(\"Psychr\", name + \"End\")\n            step =\
+      \ Preferences.getfloat(\"Psychr\", name + \"Step\")\n            t = np.arange(start, end, step)\n        return t"
+    - "wrappers/Python/CoolProp/Plots/Plots.py/PropertyPlot/draw\nclass PropertyPlot:    def draw(self):\n        self.get_axis_limits()\n\
+      \        self.draw_isolines()"
+    - "wrappers/Python/CoolProp/Plots/Plots.py/PropertyPlot/draw_isolines\nclass PropertyPlot:    def draw_isolines(self):\n\
+      \        dimx = self._system[self._x_index]\n        dimy = self._system[self._y_index]\n\n        sat_props = self.props[CoolProp.iQ].copy()\n\
+      \        if 'lw' in sat_props: sat_props['lw'] *= 2.0\n        else: sat_props['lw'] = 1.0\n        if 'alpha' in sat_props:\
+      \ min([sat_props['alpha'] * 2.0, 1.0])\n        else: sat_props['alpha'] = 1.0\n\n        for i in self.isolines:\n\
+      \            props = self.props[i]\n            dew = None; bub = None\n            xcrit = None; ycrit = None\n   \
+      \         if i == CoolProp.iQ:\n                for line in self.isolines[i]:\n                    if line.value ==\
+      \ 0.0: bub = line\n                    elif line.value == 1.0: dew = line\n                if dew is not None and bub\
+      \ is not None:\n                    xmin, xmax, ymin, ymax = self.get_axis_limits()\n                    xmin = dimx.to_SI(xmin)\n\
+      \                    xmax = dimx.to_SI(xmax)\n                    ymin = dimy.to_SI(ymin)\n                    ymax\
+      \ = dimy.to_SI(ymax)\n                    dx = xmax - xmin\n                    dy = ymax - ymin\n                 \
+      \   dew_filter = np.logical_and(np.isfinite(dew.x), np.isfinite(dew.y))\n                    #dew_filter = np.logical_and(dew_filter,dew.x>dew.x[-1])\n\
+      \                    stp = min([dew_filter.size, 10])\n                    dew_filter[0:-stp] = False\n            \
+      \        bub_filter = np.logical_and(np.isfinite(bub.x), np.isfinite(bub.y))\n\n                    if self._x_index\
+      \ == CoolProp.iP or self._x_index == CoolProp.iDmass:\n                        filter_x = lambda x: np.log10(x)\n  \
+      \                  else:\n                        filter_x = lambda x: x\n                    if self._y_index == CoolProp.iP\
+      \ or self._y_index == CoolProp.iDmass:\n                        filter_y = lambda y: np.log10(y)\n                 \
+      \   else:\n                        filter_y = lambda y: y\n\n                    if (  # (filter_x(dew.x[dew_filter][-1])-filter_x(bub.x[bub_filter][-1]))\
+      \ > 0.010*filter_x(dx) and\n                        (filter_x(dew.x[dew_filter][-1]) - filter_x(bub.x[bub_filter][-1]))\
+      \ < 0.050 * filter_x(dx) or\n                        (filter_y(dew.y[dew_filter][-1]) - filter_y(bub.y[bub_filter][-1]))\
+      \ < 0.010 * filter_y(dy)):\n                        x = np.linspace(bub.x[bub_filter][-1], dew.x[dew_filter][-1], 11)\n\
+      \                        y = interpolate_values_1d(\n                          np.append(bub.x[bub_filter], dew.x[dew_filter][::-1]),\n\
+      \                          np.append(bub.y[bub_filter], dew.y[dew_filter][::-1]),\n                          x_points=x,\n\
+      \                          kind='cubic')\n                        self.axis.plot(dimx.from_SI(x), dimy.from_SI(y), **sat_props)\n\
+      \                        warnings.warn(\"Detected an incomplete phase envelope, fixing it numerically.\")\n        \
+      \                xcrit = x[5]; ycrit = y[5]\n                        #Tcrit = self.state.trivial_keyed_output(CoolProp.iT_critical)\n\
+      \                        #Dcrit = self.state.trivial_keyed_output(CoolProp.irhomass_critical)\n                    \
+      \    # try:\n                        #    self.state.update(CoolProp.DmassT_INPUTS, Dcrit, Tcrit)\n                \
+      \        #    xcrit = self.state.keyed_output(self._x_index)\n                        #    ycrit = self.state.keyed_output(self._y_index)\n\
+      \                        # except:\n                        #    xcrit = x[5]; ycrit = y[5]\n                      \
+      \  #    pass\n                        #self.axis.plot(dimx.from_SI(np.array([bub.x[bub_filter][-1], dew.x[dew_filter][-1]])),dimy.from_SI(np.array([bub.y[bub_filter][-1],\
+      \ dew.y[dew_filter][-1]])),'o')\n            for line in self.isolines[i]:\n                if line.i_index == CoolProp.iQ:\n\
+      \                    if line.value == 0.0 or line.value == 1.0:\n                        self.axis.plot(dimx.from_SI(line.x),\
+      \ dimy.from_SI(line.y), **sat_props)\n                    else:\n                        if xcrit is not None and ycrit\
+      \ is not None:\n                            self.axis.plot(dimx.from_SI(np.append(line.x, xcrit)), dimy.from_SI(np.append(line.y,\
+      \ ycrit)), **props)\n                            # try:\n                            #    x = np.append(line.x,[xcrit])\n\
+      \                            #    y = np.append(line.y,[ycrit])\n                            #    fltr = np.logical_and(np.isfinite(x),np.isfinite(y))\n\
+      \                            #    f = interp1d(x[fltr][-3:],y[fltr][-3:],kind='linear') # could also be quadratic\n\
+      \                            #    x = np.linspace(x[fltr][-2], x[fltr][-1], 5)\n                            #    y =\
+      \ f(x)\n                            #    #f = interp1d(y[fltr][-5:],x[fltr][-5:],kind='cubic')\n                   \
+      \         #    #y = np.linspace(y[fltr][-2], y[fltr][-1], 5)\n                            #    #x = f(y)\n         \
+      \                   #    self.axis.plot(dimx.from_SI(np.append(line.x,x)),dimy.from_SI(np.append(line.y,y)),**props)\n\
+      \                            # except:\n                            #    self.axis.plot(dimx.from_SI(np.append(line.x,xcrit)),dimy.from_SI(np.append(line.y,ycrit)),**props)\n\
+      \                            #    pass\n                else:\n                    self.axis.plot(dimx.from_SI(line.x),\
+      \ dimy.from_SI(line.y), **props)"
+    - "wrappers/Python/CoolProp/Plots/Plots.py/PropertyPlot/calc_isolines\nclass PropertyPlot:    def calc_isolines(self,\
+      \ iso_type=None, iso_range=None, num=15, rounding=False, points=250):\n        \"\"\"Calculate lines with constant values\
+      \ of type 'iso_type' in terms of x and y as\n        defined by the plot object. 'iso_range' either is a collection\
+      \ of values or\n        simply the minimum and maximum value between which 'num' lines get calculated.\n        The\
+      \ 'rounding' parameter can be used to generate prettier labels if needed.\n        \"\"\"\n\n        if iso_type is\
+      \ None or iso_type == 'all':\n            for i_type in IsoLine.XY_SWITCH:\n                if IsoLine.XY_SWITCH[i_type].get(self.y_index\
+      \ * 10 + self.x_index, None) is not None:\n                    self.calc_isolines(i_type, None, num, rounding, points)\n\
+      \            return\n\n        if iso_range is None:\n            if iso_type is CoolProp.iQ:\n                iso_range\
+      \ = [0.0, 1.0]\n            else:\n                limits = self.get_axis_limits(iso_type, CoolProp.iT)\n          \
+      \      iso_range = [limits[0], limits[1]]\n\n        if len(iso_range) <= 1 and num != 1:\n            raise ValueError('You\
+      \ have to provide two values for the iso_range, {0} is not valid.'.format(iso_range))\n\n        if len(iso_range) ==\
+      \ 2 and (num is None or num < 2):\n            raise ValueError('Please specify the number of isoline you want e.g.\
+      \ num=10.')\n\n        iso_range = np.sort(np.unique(iso_range))\n        # Generate iso ranges\n        if len(iso_range)\
+      \ == 2:\n            iso_range = self.generate_ranges(iso_type, iso_range[0], iso_range[1], num)\n        if rounding:\n\
+      \            iso_range = self._plotRound(iso_range)\n\n        # Limits are already in SI units\n        limits = self._get_axis_limits()\n\
+      \n        ixrange = self.generate_ranges(self._x_index, limits[0], limits[1], points)\n        iyrange = self.generate_ranges(self._y_index,\
+      \ limits[2], limits[3], points)\n\n        dim = self._system[iso_type]\n\n        lines = self.isolines.get(iso_type,\
+      \ [])\n        for i in range(num):\n            lines.append(IsoLine(iso_type, self._x_index, self._y_index, value=dim.to_SI(iso_range[i]),\
+      \ state=self._state))\n            lines[-1].calc_range(ixrange, iyrange)\n            lines[-1].sanitize_data()\n \
+      \       self.isolines[iso_type] = lines\n        return"
+  - source_sentence: "Represent this query for searching relevant code: ConfigSpace numpy issue\nTo replicate the issue :\r\
+      \nconda create --name my_env python=3.8   \r\nand install the package and run the tests  \r\nThe reason is https://numpy.org/devdocs/release/1.20.0-notes.html#deprecations\
+      \          \r\n\r\ntest_configspace_from_dict.py:53\r\n  /ConfigSpace/test/test_configspace_from_dict.py:53: DeprecationWarning:\
+      \ `np.int` is a deprecated alias for the builtin `int`. To silence this warning, use `int` by itself. Doing this will\
+      \ not modify any behavior and is safe. When replacing `np.int`, you may wish to use e.g. `np.int64` or `np.int32` to\
+      \ specify the precision. If you wish to review your current use, check the release note link for additional information.\r\
+      \n  Deprecated in NumPy 1.20; for more details and guidance: https://numpy.org/devdocs/release/1.20.0-notes.html#deprecations\r\
+      \n    UniformIntegerHyperparameter(\"hp\", -5, 5),\n"
+    sentences:
+    - "ConfigSpace/nx/classes/graph.py/Graph/get_edge_data\nclass Graph:    def get_edge_data(self, u, v, default=None):\n\
+      \        \"\"\"Return the attribute dictionary associated with edge (u,v).\n\n        Parameters\n        ----------\n\
+      \        u,v : nodes\n        default:  any Python object (default=None)\n            Value to return if the edge (u,v)\
+      \ is not found.\n\n        Returns\n        -------\n        edge_dict : dictionary\n            The edge attribute\
+      \ dictionary.\n\n        Notes\n        -----\n        It is faster to use G[u][v].\n\n        >>> G = nx.Graph()  \
+      \ # or DiGraph, MultiGraph, MultiDiGraph, etc\n        >>> G.add_path([0,1,2,3])\n        >>> G[0][1]\n        {}\n\n\
+      \        Warning: Assigning G[u][v] corrupts the graph data structure.\n        But it is safe to assign attributes\
+      \ to that dictionary,\n\n        >>> G[0][1]['weight'] = 7\n        >>> G[0][1]['weight']\n        7\n        >>> G[1][0]['weight']\n\
+      \        7\n\n        Examples\n        --------\n        >>> G = nx.Graph()   # or DiGraph, MultiGraph, MultiDiGraph,\
+      \ etc\n        >>> G.add_path([0,1,2,3])\n        >>> G.get_edge_data(0,1) # default edge data is {}\n        {}\n \
+      \       >>> e = (0,1)\n        >>> G.get_edge_data(*e) # tuple form\n        {}\n        >>> G.get_edge_data('a','b',default=0)\
+      \ # edge not in graph, return 0\n        0\n        \"\"\"\n        try:\n            return self.adj[u][v]\n      \
+      \  except KeyError:\n            return default"
+    - "ConfigSpace/setup.py/get_authors\ndef get_authors(fname):\n    \"\"\"Get the authors\"\"\"\n    with open(fname, \"\
+      r\") as f:\n        content = f.read()\n\n    return [\n        line.replace(\",\", \"\").replace('\"', \"\").replace(\"\
+      \    \", \"\")  # Remove noise\n        for line in content.split(\"\\n\")\n        if line.startswith(\" \")  # Lines\
+      \ with space\n    ]"
+    - "ConfigSpace/read_and_write/json.py/_construct_forbidden_equals\ndef _construct_forbidden_equals(\n        clause: Dict,\n\
+      \        cs: ConfigurationSpace,\n) -> ForbiddenEqualsClause:\n    return ForbiddenEqualsClause(\n        hyperparameter=cs.get_hyperparameter(clause['name']),\n\
+      \        value=clause['value']\n    )"
+    - "ConfigSpace/nx/classes/digraph.py/DiGraph/in_degree\nclass DiGraph:    def in_degree(self, nbunch=None, weight=None):\n\
+      \        \"\"\"Return the in-degree of a node or nodes.\n\n        The node in-degree is the number of edges pointing\
+      \ in to the node.\n\n        Parameters\n        ----------\n        nbunch : iterable container, optional (default=all\
+      \ nodes)\n            A container of nodes.  The container will be iterated\n            through once.\n\n        weight\
+      \ : string or None, optional (default=None)\n           The edge attribute that holds the numerical value used\n   \
+      \        as a weight.  If None, then each edge has weight 1.\n           The degree is the sum of the edge weights adjacent\
+      \ to the node.\n\n        Returns\n        -------\n        nd : dictionary, or number\n            A dictionary with\
+      \ nodes as keys and in-degree as values or\n            a number if a single node is specified.\n\n        See Also\n\
+      \        --------\n        degree, out_degree, in_degree_iter\n\n        Examples\n        --------\n        >>> G =\
+      \ nx.DiGraph()   # or MultiDiGraph\n        >>> G.add_path([0,1,2,3])\n        >>> G.in_degree(0)\n        0\n     \
+      \   >>> G.in_degree([0,1])\n        {0: 0, 1: 1}\n        >>> list(G.in_degree([0,1]).values())\n        [0, 1]\n  \
+      \      \"\"\"\n        if nbunch in self:  # return a single node\n            return next(self.in_degree_iter(nbunch,\
+      \ weight))[1]\n        else:  # return a dict\n            return dict(self.in_degree_iter(nbunch, weight))"
+    - "ConfigSpace/nx/classes/digraph.py/DiGraph/predecessors\nclass DiGraph:    def predecessors(self, n):\n        \"\"\"\
+      Return a list of predecessor nodes of n.\"\"\"\n        return list(self.predecessors_iter(n))"
+    - "ConfigSpace/functional.py/arange_chunked\ndef arange_chunked(\n    start: int,\n    stop: int,\n    step: int = 1,\n\
+      \    *,\n    chunk_size: int,\n) -> Iterator[np.ndarray]:\n    \"\"\"Get np.arange in a chunked fashion.\n\n    >>>\
+      \ list(arange_chunked(0, 10, 3))\n    [array([0, 1, 2]), array([3, 4, 5]), array([6, 7, 8]), array([9])]\n\n    Parameters\n\
+      \    ----------\n    start: int\n        The start of the range\n\n    stop: int\n        The stop of the range\n\n\
+      \    chunk_size: int\n        The size of the chunks\n\n    step: int = 1\n        The step size\n\n    Returns\n  \
+      \  -------\n    Iterator[np.ndarray]\n    \"\"\"\n    assert step > 0\n    assert chunk_size > 0\n    assert start <\
+      \ stop\n    n_items = int(np.ceil((stop - start) / step))\n    n_chunks = int(np.ceil(n_items / chunk_size))\n\n   \
+      \ for chunk in range(0, n_chunks):\n        chunk_start = start + (chunk * chunk_size)\n        chunk_stop = min(chunk_start\
+      \ + chunk_size, stop)\n        yield np.arange(chunk_start, chunk_stop, step)"
+    - "ConfigSpace/nx/classes/digraph.py/DiGraph/subgraph\nclass DiGraph:    def subgraph(self, nbunch):\n        \"\"\"Return\
+      \ the subgraph induced on nodes in nbunch.\n\n        The induced subgraph of the graph contains the nodes in nbunch\n\
+      \        and the edges between those nodes.\n\n        Parameters\n        ----------\n        nbunch : list, iterable\n\
+      \            A container of nodes which will be iterated through once.\n\n        Returns\n        -------\n       \
+      \ G : Graph\n            A subgraph of the graph with the same edge attributes.\n\n        Notes\n        -----\n  \
+      \      The graph, edge or node attributes just point to the original graph.\n        So changes to the node or edge\
+      \ structure will not be reflected in\n        the original graph while changes to the attributes will.\n\n        To\
+      \ create a subgraph with its own copy of the edge/node attributes use:\n        nx.Graph(G.subgraph(nbunch))\n\n   \
+      \     If edge attributes are containers, a deep copy can be obtained using:\n        G.subgraph(nbunch).copy()\n\n \
+      \       For an inplace reduction of a graph to a subgraph you can remove nodes:\n        G.remove_nodes_from([ n in\
+      \ G if n not in set(nbunch)])\n\n        Examples\n        --------\n        >>> G = nx.Graph()   # or DiGraph, MultiGraph,\
+      \ MultiDiGraph, etc\n        >>> G.add_path([0,1,2,3])\n        >>> H = G.subgraph([0,1,2])\n        >>> H.edges()\n\
+      \        [(0, 1), (1, 2)]\n        \"\"\"\n        bunch = self.nbunch_iter(nbunch)\n        # create new graph and\
+      \ copy subgraph into it\n        H = self.__class__()\n        # copy node and attribute dictionaries\n        for n\
+      \ in bunch:\n            H.node[n] = self.node[n]\n        # namespace shortcuts for speed\n        H_succ = H.succ\n\
+      \        H_pred = H.pred\n        self_succ = self.succ\n        # add nodes\n        for n in H:\n            H_succ[n]\
+      \ = collections.OrderedDict()\n            H_pred[n] = collections.OrderedDict()\n        # add edges\n        for u\
+      \ in H_succ:\n            Hnbrs = H_succ[u]\n            for v, datadict in self_succ[u].items():\n                if\
+      \ v in H_succ:\n                    # add both representations of edge: u-v and v-u\n                    Hnbrs[v] =\
+      \ datadict\n                    H_pred[v][u] = datadict\n        H.graph = self.graph\n        return H"
+    - "ConfigSpace/nx/classes/digraph.py/DiGraph/add_nodes_from\nclass DiGraph:    def add_nodes_from(self, nodes, **attr):\n\
+      \        \"\"\"Add multiple nodes.\n\n        Parameters\n        ----------\n        nodes : iterable container\n \
+      \           A container of nodes (list, dict, set, etc.).\n            OR\n            A container of (node, attribute\
+      \ dict) tuples.\n            Node attributes are updated using the attribute dict.\n        attr : keyword arguments,\
+      \ optional (default= no attributes)\n            Update attributes for all nodes in nodes.\n            Node attributes\
+      \ specified in nodes as a tuple\n            take precedence over attributes specified generally.\n\n        See Also\n\
+      \        --------\n        add_node\n\n        Examples\n        --------\n        >>> G = nx.Graph()   # or DiGraph,\
+      \ MultiGraph, MultiDiGraph, etc\n        >>> G.add_nodes_from('Hello')\n        >>> K3 = nx.Graph([(0,1),(1,2),(2,0)])\n\
+      \        >>> G.add_nodes_from(K3)\n        >>> sorted(G.nodes(),key=str)\n        [0, 1, 2, 'H', 'e', 'l', 'o']\n\n\
+      \        Use keywords to update specific node attributes for every node.\n\n        >>> G.add_nodes_from([1,2], size=10)\n\
+      \        >>> G.add_nodes_from([3,4], weight=0.4)\n\n        Use (node, attrdict) tuples to update attributes for specific\n\
+      \        nodes.\n\n        >>> G.add_nodes_from([(1,dict(size=11)), (2,{'color':'blue'})])\n        >>> G.node[1]['size']\n\
+      \        11\n        >>> H = nx.Graph()\n        >>> H.add_nodes_from(G.nodes(data=True))\n        >>> H.node[1]['size']\n\
+      \        11\n\n        \"\"\"\n        for n in nodes:\n            try:\n                newnode = n not in self.succ\n\
+      \            except TypeError:\n                nn, ndict = n\n                if nn not in self.succ:\n           \
+      \         self.succ[nn] = collections.OrderedDict()\n                    self.pred[nn] = collections.OrderedDict()\n\
+      \                    newdict = attr.copy()\n                    newdict.update(ndict)\n                    self.node[nn]\
+      \ = newdict\n                else:\n                    olddict = self.node[nn]\n                    olddict.update(attr)\n\
+      \                    olddict.update(ndict)\n                continue\n            if newnode:\n                self.succ[n]\
+      \ = collections.OrderedDict()\n                self.pred[n] = collections.OrderedDict()\n                self.node[n]\
+      \ = attr.copy()\n            else:\n                self.node[n].update(attr)"
+    - "ConfigSpace/nx/classes/graph.py/Graph/has_edge\nclass Graph:    def has_edge(self, u, v):\n        \"\"\"Return True\
+      \ if the edge (u,v) is in the graph.\n\n        Parameters\n        ----------\n        u,v : nodes\n            Nodes\
+      \ can be, for example, strings or numbers.\n            Nodes must be hashable (and not None) Python objects.\n\n  \
+      \      Returns\n        -------\n        edge_ind : bool\n            True if edge is in the graph, False otherwise.\n\
+      \n        Examples\n        --------\n        Can be called either using two nodes u,v or edge tuple (u,v)\n\n     \
+      \   >>> G = nx.Graph()   # or DiGraph, MultiGraph, MultiDiGraph, etc\n        >>> G.add_path([0,1,2,3])\n        >>>\
+      \ G.has_edge(0,1)  # using two nodes\n        True\n        >>> e = (0,1)\n        >>> G.has_edge(*e)  #  e is a 2-tuple\
+      \ (u,v)\n        True\n        >>> e = (0,1,{'weight':7})\n        >>> G.has_edge(*e[:2])  # e is a 3-tuple (u,v,data_dictionary)\n\
+      \        True\n\n        The following syntax are all equivalent:\n\n        >>> G.has_edge(0,1)\n        True\n   \
+      \     >>> 1 in G[0]  # though this gives KeyError if 0 not in G\n        True\n\n        \"\"\"\n        try:\n    \
+      \        return v in self.adj[u]\n        except KeyError:\n            return False"
+  - source_sentence: 'Represent this query for searching relevant code: Marian-converter support pre-norm?
+
+      When I use ct2-marian-converter marian pre-norm model, the set_layer_norm function seems not match the key (encoder_l9_ffn_ffn_ln_scale_pre).
+      Can I just simply change the string?
+
+      '
+    sentences:
+    - "python/ctranslate2/converters/opennmt_tf.py/set_layer_norm_from_wrapper\n    def set_layer_norm_from_wrapper(spec,\
+      \ module):\n        set_layer_norm(\n            spec,\n            module.output_layer_norm\n            if module.input_layer_norm\
+      \ is None\n            else module.input_layer_norm,\n        )"
+    - "python/ctranslate2/converters/fairseq.py/set_layer_norm\ndef set_layer_norm(spec, module):\n    spec.gamma = module.weight.numpy()\n\
+      \    spec.beta = module.bias.numpy()"
+    - "python/ctranslate2/converters/opennmt_tf.py/set_ffn\n    def set_ffn(spec, module):\n        set_linear(spec.linear_0,\
+      \ module.layer.inner)\n        set_linear(spec.linear_1, module.layer.outer)\n        set_layer_norm_from_wrapper(spec.layer_norm,\
+      \ module)"
+    - "python/ctranslate2/converters/opennmt_py.py/set_ffn\ndef set_ffn(spec, variables, scope):\n    set_layer_norm(spec.layer_norm,\
+      \ variables, \"%s.layer_norm\" % scope)\n    set_linear(spec.linear_0, variables, \"%s.w_1\" % scope)\n    set_linear(spec.linear_1,\
+      \ variables, \"%s.w_2\" % scope)"
+    - "python/ctranslate2/converters/opennmt_py.py/set_layer_norm\ndef set_layer_norm(spec, variables, scope):\n    try:\n\
+      \        spec.gamma = _get_variable(variables, \"%s.weight\" % scope)\n        spec.beta = _get_variable(variables,\
+      \ \"%s.bias\" % scope)\n    except KeyError:\n        # Compatibility with older models using a custom LayerNorm module.\n\
+      \        spec.gamma = _get_variable(variables, \"%s.a_2\" % scope)\n        spec.beta = _get_variable(variables, \"\
+      %s.b_2\" % scope)"
+    - "python/ctranslate2/converters/fairseq.py/set_ffn\ndef set_ffn(spec, module):\n    set_layer_norm(spec.layer_norm, module.final_layer_norm)\n\
+      \    set_linear(spec.linear_0, module.fc1)\n    set_linear(spec.linear_1, module.fc2)"
+    - "python/ctranslate2/converters/openai_gpt2.py/set_layer_norm\ndef set_layer_norm(spec, weights, scope):\n    spec.gamma\
+      \ = weights[\"%s/g\" % scope]\n    spec.beta = weights[\"%s/b\" % scope]"
+    - "python/ctranslate2/converters/opennmt_tf.py/set_ffn_v2\ndef set_ffn_v2(spec, variables, scope):\n    try:\n       \
+      \ set_layer_norm(spec.layer_norm, variables, \"%s/input_layer_norm\" % scope)\n    except KeyError:\n        set_layer_norm(spec.layer_norm,\
+      \ variables, \"%s/output_layer_norm\" % scope)\n    set_linear(spec.linear_0, variables, \"%s/layer/inner\" % scope)\n\
+      \    set_linear(spec.linear_1, variables, \"%s/layer/outer\" % scope)"
+    - "python/ctranslate2/converters/marian.py/set_layer_norm\ndef set_layer_norm(spec, weights, scope):\n    spec.gamma =\
+      \ weights[\"%s_ln_scale\" % scope].squeeze()\n    spec.beta = weights[\"%s_ln_bias\" % scope].squeeze()"
+  - source_sentence: "Represent this query for searching relevant code: --excludeDirRegex does not work when source is B2\n\
+      The new filtering that lets you exclude an entire directory works in the `LocalFolder` class, but not the `B2Folder`\
+      \ class.\r\n\r\nI think there are two possible approaches to fixing it: (1) change B2Folder to simulate the existence\
+      \ of directories, and check them for exclusion, or (2) extend `ScanPoliciesManager.should_exclude_file` to also test\
+      \ whether any of the directories in the path are excluded.  I like #2, but I think it would need optimization to avoid\
+      \ checking every parent directory of every file.\n"
+    sentences:
+    - "b2/sync/sync.py/sync_folders\ndef sync_folders(\n    source_folder,\n    dest_folder,\n    args,\n    now_millis,\n\
+      \    stdout,\n    no_progress,\n    max_workers,\n    policies_manager=DEFAULT_SCAN_MANAGER,\n    dry_run=False,\n \
+      \   allow_empty_source=False\n):\n    \"\"\"\n    Syncs two folders.  Always ensures that every file in the\n    source\
+      \ is also in the destination.  Deletes any file versions\n    in the destination older than history_days.\n    \"\"\"\
+      \n\n    # For downloads, make sure that the target directory is there.\n    if dest_folder.folder_type() == 'local'\
+      \ and not dry_run:\n        dest_folder.ensure_present()\n\n    if source_folder.folder_type() == 'local' and not allow_empty_source:\n\
+      \        source_folder.ensure_non_empty()\n\n    # Make a reporter to report progress.\n    with SyncReport(stdout,\
+      \ no_progress) as reporter:\n\n        # Make an executor to count files and run all of the actions.  This is\n    \
+      \    # not the same as the executor in the API object, which is used for\n        # uploads.  The tasks in this executor\
+      \ wait for uploads.  Putting them\n        # in the same thread pool could lead to deadlock.\n        #\n        # We\
+      \ use an executor with a bounded queue to avoid using up lots of memory\n        # when syncing lots of files.\n   \
+      \     unbounded_executor = futures.ThreadPoolExecutor(max_workers=max_workers)\n        queue_limit = max_workers +\
+      \ 1000\n        sync_executor = BoundedQueueExecutor(unbounded_executor, queue_limit=queue_limit)\n\n        # First,\
+      \ start the thread that counts the local files.  That's the operation\n        # that should be fastest, and it provides\
+      \ scale for the progress reporting.\n        local_folder = None\n        if source_folder.folder_type() == 'local':\n\
+      \            local_folder = source_folder\n        if dest_folder.folder_type() == 'local':\n            local_folder\
+      \ = dest_folder\n        if local_folder is None:\n            raise ValueError('neither folder is a local folder')\n\
+      \        sync_executor.submit(count_files, local_folder, reporter)\n\n        # Schedule each of the actions\n     \
+      \   bucket = None\n        if source_folder.folder_type() == 'b2':\n            bucket = source_folder.bucket\n    \
+      \    if dest_folder.folder_type() == 'b2':\n            bucket = dest_folder.bucket\n        if bucket is None:\n  \
+      \          raise ValueError('neither folder is a b2 folder')\n        total_files = 0\n        total_bytes = 0\n   \
+      \     for action in make_folder_sync_actions(\n            source_folder, dest_folder, args, now_millis, reporter, policies_manager\n\
+      \        ):\n            logging.debug('scheduling action %s on bucket %s', action, bucket)\n            sync_executor.submit(action.run,\
+      \ bucket, reporter, dry_run)\n            total_files += 1\n            total_bytes += action.get_bytes()\n        reporter.end_compare(total_files,\
+      \ total_bytes)\n        # Wait for everything to finish\n        sync_executor.shutdown()\n        if sync_executor.get_num_exceptions()\
+      \ != 0:\n            raise CommandError('sync is incomplete')"
+    - "b2/console_tool.py/local_path_to_b2_path\ndef local_path_to_b2_path(path):\n    \"\"\"\n    Ensures that the separator\
+      \ in the path is '/', not '\\'.\n\n    :param path: A path from the local file system\n    :return: A path that uses\
+      \ '/' as the separator.\n    \"\"\"\n    return path.replace(os.path.sep, '/')"
+    - "b2/sync/policy.py/make_b2_delete_actions\ndef make_b2_delete_actions(source_file, dest_file, dest_folder, transferred):\n\
+      \    \"\"\"\n    Creates the actions to delete files stored on B2, which are not present locally.\n    \"\"\"\n    if\
+      \ dest_file is None:\n        # B2 does not really store folders, so there is no need to hide\n        # them or delete\
+      \ them\n        raise StopIteration()\n    for version_index, version in enumerate(dest_file.versions):\n        keep\
+      \ = (version_index == 0) and (source_file is not None) and not transferred\n        if not keep:\n            yield\
+      \ B2DeleteAction(\n                dest_file.name,\n                dest_folder.make_full_path(dest_file.name),\n  \
+      \              version.id_,\n                make_b2_delete_note(version, version_index, transferred),\n           \
+      \ )"
+    - "b2/sync/folder.py/LocalFolder/_handle_non_unicode_file_name\nclass LocalFolder:    def _handle_non_unicode_file_name(self,\
+      \ name):\n        \"\"\"\n        Decide what to do with a name returned from os.listdir()\n        that isn't unicode.\
+      \  We think that this only happens when\n        the file name can't be decoded using the file system\n        encoding.\
+      \  Just in case that's not true, we'll allow all-ascii\n        names.\n        \"\"\"\n        # if it's all ascii,\
+      \ allow it\n        if six.PY2:\n            if all(ord(c) <= 127 for c in name):\n                return name\n   \
+      \     else:\n            if all(b <= 127 for b in name):\n                return name\n        raise EnvironmentEncodingError(repr(name),\
+      \ sys.getfilesystemencoding())"
+    - "b2/sync/folder.py/B2Folder/all_files\nclass B2Folder:    def all_files(self, reporter, policies_manager=DEFAULT_SCAN_MANAGER):\n\
+      \        current_name = None\n        current_versions = []\n        for (file_version_info, folder_name) in self.bucket.ls(\n\
+      \            self.folder_name, show_versions=True, recursive=True, fetch_count=1000\n        ):\n            assert\
+      \ file_version_info.file_name.startswith(self.prefix)\n            if file_version_info.action == 'start':\n       \
+      \         continue\n            file_name = file_version_info.file_name[len(self.prefix):]\n\n            if policies_manager.should_exclude_file(file_name):\n\
+      \                continue\n\n            if current_name != file_name and current_name is not None:\n              \
+      \  yield File(current_name, current_versions)\n                current_versions = []\n            file_info = file_version_info.file_info\n\
+      \            if SRC_LAST_MODIFIED_MILLIS in file_info:\n                mod_time_millis = int(file_info[SRC_LAST_MODIFIED_MILLIS])\n\
+      \            else:\n                mod_time_millis = file_version_info.upload_timestamp\n            assert file_version_info.size\
+      \ is not None\n            file_version = FileVersion(\n                file_version_info.id_, file_version_info.file_name,\
+      \ mod_time_millis,\n                file_version_info.action, file_version_info.size\n            )\n            current_versions.append(file_version)\n\
+      \            current_name = file_name\n        if current_name is not None:\n            yield File(current_name, current_versions)"
+    - "b2/sync/scan_policies.py/ScanPoliciesManager/__init__\nclass ScanPoliciesManager:    def __init__(\n        self,\n\
+      \        exclude_dir_regexes=tuple(),\n        exclude_file_regexes=tuple(),\n        include_file_regexes=tuple(),\n\
+      \    ):\n        self._exclude_dir_set = RegexSet(exclude_dir_regexes)\n        self._exclude_file_set = RegexSet(exclude_file_regexes)\n\
+      \        self._include_file_set = RegexSet(include_file_regexes)"
+    - "b2/sync/folder.py/LocalFolder/all_files\nclass LocalFolder:    def all_files(self, reporter, policies_manager=DEFAULT_SCAN_MANAGER):\n\
+      \        for file_object in self._walk_relative_paths(self.root, '', reporter, policies_manager):\n            yield\
+      \ file_object"
+    - "b2/sync/scan_policies.py/ScanPoliciesManager/should_exclude_file\nclass ScanPoliciesManager:    def should_exclude_file(self,\
+      \ file_path):\n        \"\"\"\n        Given the full path of a file, should it be excluded from the scan?\n\n     \
+      \   :param file_path: The path of the file, relative to the root directory\n                          being scanned.\n\
+      \        :return: True iff excluded.\n        \"\"\"\n        return self._exclude_file_set.matches(file_path) and \\\
+      \n               not self._include_file_set.matches(file_path)"
+    - "b2/sync/folder.py/AbstractFolder/all_files\nclass AbstractFolder:    def all_files(self, reporter, policies_manager):\n\
+      \        \"\"\"\n        Returns an iterator over all of the files in the folder, in\n        the order that B2 uses.\n\
+      \n        It also performs filtering using policies manager.\n\n        No matter what the folder separator on the local\
+      \ file system\n        is, \"/\" is used in the returned file names.\n\n        If a file is found, but does not exist\
+      \ (for example due to\n        a broken symlink or a race), reporter will be informed about\n        each such problem.\n\
+      \        \"\"\""
+  pipeline_tag: sentence-similarity
+  library_name: sentence-transformers
+siblings:
+- rfilename: .gitattributes
+- rfilename: 1_Pooling/config.json
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: config_sentence_transformers.json
+- rfilename: model.safetensors
+- rfilename: modules.json
+- rfilename: optimizer.pt
+- rfilename: rng_state.pth
+- rfilename: scheduler.pt
+- rfilename: sentence_bert_config.json
+- rfilename: special_tokens_map.json
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+- rfilename: trainer_state.json
+- rfilename: training_args.bin
+- rfilename: vocab.txt
+spaces: []
+createdAt: '2026-12-07T08:23:32.000Z'
+safetensors:
+  parameters:
+    F32: 136731648
+  total: 136731648
+usedStorage: 1640906486
+downloadsAllTime: 7
+inferenceProviderMapping: {}
+configJson:
+  activation_function: swiglu
+  architectures:
+  - NomicBertModel
+  attn_pdrop: 0.0
+  auto_map:
+    AutoConfig: nomic-ai/CodeRankEmbed--configuration_hf_nomic_bert.NomicBertConfig
+    AutoModel: nomic-ai/CodeRankEmbed--modeling_hf_nomic_bert.NomicBertModel
+  bos_token_id: null
+  causal: false
+  dense_seq_output: true
+  embd_pdrop: 0.1
+  eos_token_id: null
+  fused_bias_fc: true
+  fused_dropout_add_ln: true
+  initializer_range: 0.02
+  layer_norm_epsilon: 1.0e-12
+  max_trained_positions: 2048
+  mlp_fc1_bias: false
+  mlp_fc2_bias: false
+  model_type: nomic_bert
+  n_embd: 768
+  n_head: 12
+  n_inner: 3072
+  n_layer: 12
+  n_positions: 8192
+  pad_vocab_size_multiple: 64
+  parallel_block: false
+  parallel_block_tied_norm: false
+  prenorm: false
+  qkv_proj_bias: false
+  reorder_and_upcast_attn: false
+  resid_pdrop: 0.1
+  rotary_emb_base: 1000
+  rotary_emb_fraction: 1.0
+  rotary_emb_interleaved: false
+  rotary_emb_scale_base: null
+  rotary_scaling_factor: null
+  scale_attn_by_inverse_layer_idx: false
+  scale_attn_weights: true
+  summary_activation: null
+  summary_first_dropout: 0.1
+  summary_proj_to_labels: true
+  summary_type: cls_index
+  summary_use_proj: true
+  torch_dtype: float32
+  transformers_version: 4.51.3
+  type_vocab_size: 2
+  use_cache: true
+  use_flash_attn: true
+  use_rms_norm: false
+  use_xentropy: true
+  vocab_size: 30528
+onnxFiles: {}
+safetensorsSizeMb: 546.9
+approxSizeMb: 546.9
+fetchedAt: '2026-12-08T14:10:25.000Z'

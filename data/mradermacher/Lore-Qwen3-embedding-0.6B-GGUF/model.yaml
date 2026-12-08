@@ -18,8 +18,7 @@ tags:
 - license:apache-2.0
 - endpoints_compatible
 - region:us
-- conversational
-downloads: 136
+downloads: 166
 likes: 0
 modelId: mradermacher/Lore-Qwen3-embedding-0.6B-GGUF
 author: mradermacher
@@ -89,6 +88,7 @@ gguf:
     \ is false %}\n        {{- '<think>\\n\\n</think>\\n\\n' }}\n    {%- endif %}\n{%- endif %}"
   bos_token: <|endoftext|>
   eos_token: <|endoftext|>
+  pooling_type: 3
   totalFileSize: 1197630176
 siblings:
 - rfilename: .gitattributes
@@ -108,10 +108,10 @@ siblings:
 spaces: []
 createdAt: '2026-04-03T23:38:36.000Z'
 usedStorage: 5694806976
-downloadsAllTime: 1041
+downloadsAllTime: 2146
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

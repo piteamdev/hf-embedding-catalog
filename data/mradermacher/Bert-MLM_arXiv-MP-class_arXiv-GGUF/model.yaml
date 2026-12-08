@@ -14,7 +14,7 @@ tags:
 - base_model:quantized:math-similarity/Bert-MLM_arXiv-MP-class_arXiv
 - endpoints_compatible
 - region:us
-downloads: 40
+downloads: 149
 likes: 0
 modelId: mradermacher/Bert-MLM_arXiv-MP-class_arXiv-GGUF
 author: mradermacher
@@ -44,6 +44,7 @@ gguf:
   architecture: bert
   context_length: 512
   causal: false
+  pooling_type: 1
   totalFileSize: 219455008
 siblings:
 - rfilename: .gitattributes
@@ -63,10 +64,10 @@ siblings:
 spaces: []
 createdAt: '2025-04-05T19:05:07.000Z'
 usedStorage: 1050041824
-downloadsAllTime: 130
+downloadsAllTime: 449
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-09T22:07:05.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

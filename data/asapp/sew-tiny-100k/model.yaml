@@ -17,7 +17,7 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 768
+downloads: 1576
 likes: 3
 modelId: asapp/sew-tiny-100k
 author: asapp
@@ -55,8 +55,13 @@ safetensors:
     F32: 40708895
   total: 40708895
 usedStorage: 488690922
-downloadsAllTime: 367729
-inferenceProviderMapping: {}
+downloadsAllTime: 377034
+inferenceProviderMapping:
+  hf-inference:
+    status: error
+    providerId: asapp/sew-tiny-100k
+    task: feature-extraction
+    isModelAuthor: false
 configJson:
   activation_dropout: 0.0
   apply_spec_augment: true
@@ -142,4 +147,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 162.9
 approxSizeMb: 162.8
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

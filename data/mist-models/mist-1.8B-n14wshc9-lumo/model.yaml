@@ -16,22 +16,22 @@ tags:
 - arxiv:2510.18900
 - license:apache-2.0
 - region:us
-downloads: 342
+downloads: 770
 likes: 0
 modelId: mist-models/mist-1.8B-n14wshc9-lumo
 author: mist-models
-sha: 193d1c62a4adc34ab71c94882c4ca8245dbb3d90
-lastModified: '2026-05-11T20:14:51.000Z'
+sha: fe45aa2e129c0994122c9cd38b99b6e9d1f0dc2d
+lastModified: '2026-12-07T18:51:34.000Z'
 gated: false
 disabled: false
 model-index: null
 config:
   architectures:
   - MISTFinetuned
-  model_type: mist_finetuned
   auto_map:
     AutoConfig: modeling_mist_finetuned.MISTFinetunedConfig
     AutoModel: modeling_mist_finetuned.MISTFinetuned
+  model_type: mist_finetuned
 cardData:
   language: en
   library_name: transformers
@@ -46,6 +46,7 @@ transformersInfo:
   pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitattributes
+- rfilename: LICENSE
 - rfilename: README.md
 - rfilename: config.json
 - rfilename: model-00001-of-00002.safetensors
@@ -54,14 +55,15 @@ siblings:
 - rfilename: modeling_mist_finetuned.py
 - rfilename: notebook.ipynb
 - rfilename: requirements.txt
-spaces: []
+spaces:
+- Corollary-Labs/mist-1-8b-lumo-online
 createdAt: '2025-11-19T01:53:26.000Z'
 safetensors:
   parameters:
     F32: 1805513475
   total: 1805513475
 usedStorage: 7222111084
-downloadsAllTime: 342
+downloadsAllTime: 1709
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -108,4 +110,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 7222.1
 approxSizeMb: 7222.1
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

@@ -18,8 +18,8 @@ tags:
 - model-index
 - endpoints_compatible
 - region:us
-- conversational
-downloads: 22
+- feature-extraction
+downloads: 5
 likes: 0
 modelId: miti99/gte-Qwen2-1.5B-instruct-Q4_K_M-GGUF
 author: miti99
@@ -15114,6 +15114,7 @@ gguf:
     '' }}{% endif %}'
   bos_token: <|endoftext|>
   eos_token: <|endoftext|>
+  pooling_type: 3
   totalFileSize: 1116696000
 siblings:
 - rfilename: .gitattributes
@@ -15122,10 +15123,10 @@ siblings:
 spaces: []
 createdAt: '2026-04-03T01:54:07.000Z'
 usedStorage: 1116696000
-downloadsAllTime: 159
+downloadsAllTime: 227
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

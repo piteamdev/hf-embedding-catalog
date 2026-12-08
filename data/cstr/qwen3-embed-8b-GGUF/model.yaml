@@ -16,12 +16,12 @@ tags:
 - license:apache-2.0
 - endpoints_compatible
 - region:us
-downloads: 293
+downloads: 329
 likes: 0
 modelId: cstr/qwen3-embed-8b-GGUF
 author: cstr
-sha: 780e07f99b8f582b67edaf67166bc1676c79d4f3
-lastModified: '2026-05-20T12:03:33.000Z'
+sha: 0da6128abf73ff6a25bda9feffaebf1745d91d4a
+lastModified: '2026-08-02T15:37:55.000Z'
 gated: false
 disabled: false
 model-index: null
@@ -44,21 +44,26 @@ gguf:
   architecture: qwen3
   context_length: 40960
   eos_token: <|im_end|>
-  totalFileSize: 4574219008
+  pooling_type: 3
+  totalFileSize: 4357163776
 siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
+- rfilename: qwen3-embed-8b-imatrix-ab.txt
+- rfilename: qwen3-embed-8b-iq4_xs.gguf
+- rfilename: qwen3-embed-8b-q4_k-imatrix.gguf
 - rfilename: qwen3-embed-8b-q4_k.gguf
 - rfilename: qwen3-embed-8b-q5_k.gguf
 - rfilename: qwen3-embed-8b-q8_0.gguf
 - rfilename: qwen3-embed-8b.gguf
+- rfilename: qwen3-embed-8b.imatrix
 spaces: []
 createdAt: '2026-05-20T11:18:25.000Z'
-usedStorage: 96677778816
-downloadsAllTime: 293
+usedStorage: 105614495360
+downloadsAllTime: 6224
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

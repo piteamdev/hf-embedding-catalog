@@ -8,17 +8,17 @@ tags:
 - safetensors
 - esmfold2
 - feature-extraction
-- biology
-- protein-structure
-- multimodal-protein-model
+- protein-language-model
+- fastplms
 - custom_code
+- license:mit
 - region:us
-downloads: 292
+downloads: 2947
 likes: 0
 modelId: Synthyra/ESMFold2-Fast
 author: Synthyra
-sha: fef6b8fea6f85f7c97f72c8df12b0c4edba24bc7
-lastModified: '2026-05-28T18:00:28.000Z'
+sha: 0aec52b9af1ca49554b0d554dec0e09bb0b2fd95
+lastModified: '2026-12-07T06:01:03.000Z'
 gated: false
 disabled: false
 model-index: null
@@ -26,24 +26,34 @@ config:
   architectures:
   - ESMFold2Model
   auto_map:
-    AutoConfig: configuration_esmfold2.ESMFold2Config
-    AutoModel: modeling_esmfold2.ESMFold2Model
+    AutoConfig: modeling_fastplms.ESMFold2Config
+    AutoModel: modeling_fastplms.ESMFold2Model
+    AutoModelForSequenceClassification: modeling_fastplms.ESMFold2ForSequenceClassification
+    AutoModelForTokenClassification: modeling_fastplms.ESMFold2ForTokenClassification
   model_type: esmfold2
 cardData:
   library_name: transformers
+  license: mit
   tags:
-  - biology
-  - protein-structure
-  - esmfold2
-  - multimodal-protein-model
+  - protein-language-model
+  - fastplms
 transformersInfo:
   auto_model: AutoModel
-  custom_class: modeling_esmfold2.ESMFold2Model
+  custom_class: modeling_fastplms.ESMFold2Model
   pipeline_tag: feature-extraction
+  processor: AutoTokenizer
 siblings:
 - rfilename: .gitattributes
 - rfilename: LICENSE
+- rfilename: LICENSES/FastPLMs-Apache-2.0.txt
+- rfilename: LICENSES/biohub-esm/LICENSE.md
+- rfilename: LICENSES/biohub-esm/THIRD_PARTY_NOTICE.md
+- rfilename: LICENSES/biohub-transformers/LICENSE
+- rfilename: LICENSES/protein-ttt/LICENSE
+- rfilename: LICENSES/protein-ttt/PROVENANCE.md
+- rfilename: LICENSES/protein-ttt/SOURCE_RECORD.md
 - rfilename: README.md
+- rfilename: THIRD_PARTY_NOTICES.md
 - rfilename: __init__.py
 - rfilename: config.json
 - rfilename: configuration_esmc.py
@@ -77,27 +87,122 @@ siblings:
 - rfilename: esmfold2_system.py
 - rfilename: esmfold2_types.py
 - rfilename: esmfold2_utils_types.py
+- rfilename: fastplms/__init__.py
+- rfilename: fastplms/atomic_files.py
+- rfilename: fastplms/attention/__init__.py
+- rfilename: fastplms/attention/_auto.py
+- rfilename: fastplms/attention/_core.py
+- rfilename: fastplms/attention/_kernel_lock.py
+- rfilename: fastplms/attention/interfaces.py
+- rfilename: fastplms/digests.py
+- rfilename: fastplms/embeddings/__init__.py
+- rfilename: fastplms/embeddings/batches.py
+- rfilename: fastplms/embeddings/feature_runs.py
+- rfilename: fastplms/embeddings/identity.py
+- rfilename: fastplms/embeddings/inputs.py
+- rfilename: fastplms/embeddings/output.py
+- rfilename: fastplms/embeddings/pooling.py
+- rfilename: fastplms/embeddings/runner.py
+- rfilename: fastplms/embeddings/storage.py
+- rfilename: fastplms/embeddings/taps.py
+- rfilename: fastplms/embeddings/token_batches.py
+- rfilename: fastplms/embeddings/token_runs.py
+- rfilename: fastplms/embeddings/tokens.py
+- rfilename: fastplms/embeddings/types.py
+- rfilename: fastplms/features/__init__.py
+- rfilename: fastplms/features/async_writer.py
+- rfilename: fastplms/features/conversion.py
+- rfilename: fastplms/features/digests.py
+- rfilename: fastplms/features/json_files.py
+- rfilename: fastplms/features/layouts.py
+- rfilename: fastplms/features/reader.py
+- rfilename: fastplms/features/receipts.py
+- rfilename: fastplms/features/store.py
+- rfilename: fastplms/features/transactions.py
+- rfilename: fastplms/features/writing.py
+- rfilename: fastplms/json_files.py
+- rfilename: fastplms/models.toml
+- rfilename: fastplms/models/__init__.py
+- rfilename: fastplms/models/_esm_rotary.py
+- rfilename: fastplms/models/classification_probe.py
+- rfilename: fastplms/models/esm_plusplus/__init__.py
+- rfilename: fastplms/models/esm_plusplus/modeling_esm_plusplus.py
+- rfilename: fastplms/models/esm_plusplus/modeling_esm_plusplus_sae.py
+- rfilename: fastplms/models/esmfold2/__init__.py
+- rfilename: fastplms/models/esmfold2/attention.py
+- rfilename: fastplms/models/esmfold2/confidence_checkpoint.py
+- rfilename: fastplms/models/esmfold2/configuration_esmfold2.py
+- rfilename: fastplms/models/esmfold2/embedding.py
+- rfilename: fastplms/models/esmfold2/esmfold2_affine3d.py
+- rfilename: fastplms/models/esmfold2/esmfold2_aligner.py
+- rfilename: fastplms/models/esmfold2/esmfold2_atom_indexer.py
+- rfilename: fastplms/models/esmfold2/esmfold2_checkpoint_layout.py
+- rfilename: fastplms/models/esmfold2/esmfold2_conformers.py
+- rfilename: fastplms/models/esmfold2/esmfold2_constants.py
+- rfilename: fastplms/models/esmfold2/esmfold2_constants_esm3.py
+- rfilename: fastplms/models/esmfold2/esmfold2_input_builder.py
+- rfilename: fastplms/models/esmfold2/esmfold2_kernels_diffusion.py
+- rfilename: fastplms/models/esmfold2/esmfold2_kernels_pair.py
+- rfilename: fastplms/models/esmfold2/esmfold2_metrics.py
+- rfilename: fastplms/models/esmfold2/esmfold2_misc.py
+- rfilename: fastplms/models/esmfold2/esmfold2_mmcif_parsing.py
+- rfilename: fastplms/models/esmfold2/esmfold2_molecular_complex.py
+- rfilename: fastplms/models/esmfold2/esmfold2_msa.py
+- rfilename: fastplms/models/esmfold2/esmfold2_msa_filter_sequences.py
+- rfilename: fastplms/models/esmfold2/esmfold2_normalize_coordinates.py
+- rfilename: fastplms/models/esmfold2/esmfold2_output.py
+- rfilename: fastplms/models/esmfold2/esmfold2_paired_msa.py
+- rfilename: fastplms/models/esmfold2/esmfold2_parsing.py
+- rfilename: fastplms/models/esmfold2/esmfold2_predicted_aligned_error.py
+- rfilename: fastplms/models/esmfold2/esmfold2_prepare_input.py
+- rfilename: fastplms/models/esmfold2/esmfold2_processor.py
+- rfilename: fastplms/models/esmfold2/esmfold2_protein_chain.py
+- rfilename: fastplms/models/esmfold2/esmfold2_protein_complex.py
+- rfilename: fastplms/models/esmfold2/esmfold2_protein_structure.py
+- rfilename: fastplms/models/esmfold2/esmfold2_residue_constants.py
+- rfilename: fastplms/models/esmfold2/esmfold2_sequential_dataclass.py
+- rfilename: fastplms/models/esmfold2/esmfold2_system.py
+- rfilename: fastplms/models/esmfold2/esmfold2_types.py
+- rfilename: fastplms/models/esmfold2/esmfold2_utils_types.py
+- rfilename: fastplms/models/esmfold2/modeling_esmfold2.py
+- rfilename: fastplms/models/esmfold2/modeling_esmfold2_classification.py
+- rfilename: fastplms/models/esmfold2/modeling_esmfold2_common.py
+- rfilename: fastplms/models/esmfold2/modeling_esmfold2_experimental.py
+- rfilename: fastplms/models/esmfold2/protein_reference_geometry.json
+- rfilename: fastplms/models/esmfold2/protein_utils.py
+- rfilename: fastplms/models/esmfold2/reproducibility.py
+- rfilename: fastplms/models/ttt.py
+- rfilename: fastplms/registry.py
+- rfilename: fastplms/runtime.py
+- rfilename: fastplms_bundle.py
 - rfilename: model.safetensors
+- rfilename: modeling_esm_plusplus.py
 - rfilename: modeling_esmc.py
 - rfilename: modeling_esmc_sae.py
 - rfilename: modeling_esmfold2.py
 - rfilename: modeling_esmfold2_common.py
+- rfilename: modeling_esmfold2_experimental.py
+- rfilename: modeling_fastplms.py
 - rfilename: protein_utils.py
+- rfilename: requirements.txt
+- rfilename: test_time_training.py
 spaces: []
 createdAt: '2026-05-28T17:31:33.000Z'
 safetensors:
   parameters:
-    F32: 188819011
-  total: 188819011
-usedStorage: 755416924
-downloadsAllTime: 292
+    F32: 188471875
+  total: 188471875
+usedStorage: 1509444888
+downloadsAllTime: 14327
 inferenceProviderMapping: {}
 configJson:
   architectures:
   - ESMFold2Model
   auto_map:
-    AutoConfig: configuration_esmfold2.ESMFold2Config
-    AutoModel: modeling_esmfold2.ESMFold2Model
+    AutoConfig: modeling_fastplms.ESMFold2Config
+    AutoModel: modeling_fastplms.ESMFold2Model
+    AutoModelForSequenceClassification: modeling_fastplms.ESMFold2ForSequenceClassification
+    AutoModelForTokenClassification: modeling_fastplms.ESMFold2ForTokenClassification
   confidence_head:
     distogram_bins: 39
     enabled: true
@@ -112,9 +217,17 @@ configJson:
     num_plddt_bins: 50
   d_pair: 256
   d_single: 384
-  disable_msa_features: false
+  disable_msa_features: true
   dtype: float32
   esmc_id: biohub/ESMC-6B
+  fastplms_checkpoint_hash: 833be4df60fd454b9a0cfee1701293504a147e34641fab9ce79603f83628c575
+  fastplms_checkpoint_repo_id: biohub/ESMFold2.1-Fast
+  fastplms_checkpoint_revision: 73e24c78cc3e437bb9b151a80abd375f24030c60
+  fastplms_model_id: esmfold2_fast
+  fastplms_runtime_bundle_sha256: 745227556223adbdba7c32755d32cc813639c6d5abb13b2cee6ab3ad0171695b
+  fastplms_runtime_revision: 9ce4efa0effef0926616da605bfbecb68385dfef
+  fastplms_source_tree_sha256: ac59052657c087cbc93c28cd128801787be738c5f059940929323a2b8ed3f241
+  fastplms_weights_revision: 73e24c78cc3e437bb9b151a80abd375f24030c60
   folding_trunk:
     dropout: 0.25
     n_heads: 8
@@ -140,8 +253,10 @@ configJson:
     lm_dropout: 0.25
     n_layers: 4
     per_loop_lm_dropout: true
+  lm_mask_pct: 0.0
   lm_num_layers: 80
   model_type: esmfold2
+  msa_conditioning: false
   msa_encoder:
     d_hidden: 32
     d_msa: 128
@@ -153,7 +268,7 @@ configJson:
   n_relative_chain_bins: 2
   n_relative_residx_bins: 32
   num_diffusion_samples: 32
-  num_loops: 3
+  num_loops: 20
   parcae:
     coda_n_layers: 2
     enabled: true
@@ -178,7 +293,7 @@ configJson:
     distogram_bins: 64
     gamma_0: 0.8
     gamma_min: 1.0
-    inference_num_steps: 14
+    inference_num_steps: 68
     inference_p: 7.0
     inference_s_max: 160.0
     inference_s_min: 0.0004
@@ -186,9 +301,8 @@ configJson:
     step_scale: 1.5
     train_noise_log_mean: -1.2
     train_noise_log_std: 1.5
-  transformers_version: 4.57.6
   type: release
 onnxFiles: {}
-safetensorsSizeMb: 755.4
-approxSizeMb: 755.3
-fetchedAt: '2026-06-08T13:32:59.000Z'
+safetensorsSizeMb: 754.0
+approxSizeMb: 753.9
+fetchedAt: '2026-12-08T14:10:25.000Z'

@@ -18,8 +18,8 @@ tags:
 - model-index
 - endpoints_compatible
 - region:us
-downloads: 3144
-likes: 253
+downloads: 4144
+likes: 117
 modelId: openbmb/MiniCPM-Embedding
 author: openbmb
 sha: dc0f82b4466b254dddc25787bf7b1cbc28f755b0
@@ -315,11 +315,11 @@ config:
     AutoModelForSeq2SeqLM: modeling_minicpm.MiniCPMForCausalLM
     AutoModelForSequenceClassification: modeling_minicpm.MiniCPMForSequenceClassification
   tokenizer_config:
+    use_default_system_prompt: false
     bos_token: <s>
     eos_token: </s>
-    pad_token: <unk>
     unk_token: <unk>
-    use_default_system_prompt: false
+    pad_token: <unk>
 cardData:
   language:
   - zh
@@ -629,25 +629,17 @@ siblings:
 - rfilename: tokenizer.model
 - rfilename: tokenizer_config.json
 spaces:
-- mteb/leaderboard
-- eduagarcia/multilingual-tokenizer-leaderboard
-- maxpar1/leaderboard
+- build-small-hackathon/FinSightAI
 - ArnoChen/openbmb-MiniCPM-Embedding
 - huchenchat/openbmb-MiniCPM-Embedding
-- kiedistv/leaderboard
-- malyvena/leaderboard
-- HuggingLLM/leaderboard
-- wangsh0111/leaderboard
-- kaotd/leaderboard
-- qiaosong88/leaderboard
-- ArtemBolgov/leaderboard
+- Aniket2003333333/FinaceQA
 createdAt: '2024-09-04T13:43:40.000Z'
 safetensors:
   parameters:
     BF16: 2724880896
   total: 2724880896
 usedStorage: 5451796439
-downloadsAllTime: 394834
+downloadsAllTime: 426294
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: openbmb/MiniCPM-Embedding
@@ -682,4 +674,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 5449.8
 approxSizeMb: 5449.8
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

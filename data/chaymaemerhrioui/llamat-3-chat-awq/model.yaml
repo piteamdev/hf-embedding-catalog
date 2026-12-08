@@ -18,7 +18,7 @@ tags:
 - endpoints_compatible
 - compressed-tensors
 - region:us
-downloads: 3
+downloads: 142
 likes: 0
 modelId: chaymaemerhrioui/llamat-3-chat-awq
 author: chaymaemerhrioui
@@ -32,6 +32,14 @@ config:
   - LlamaForCausalLM
   model_type: llama
   quantization_config:
+    config_groups:
+      group_0:
+        format: pack-quantized
+        targets:
+        - Linear
+        weights:
+          num_bits: 4
+    format: pack-quantized
     quant_method: compressed-tensors
   tokenizer_config:
     bos_token: <|begin_of_text|>
@@ -54,7 +62,7 @@ cardData:
   - m3rg-iitd/llamat-3-chat
   pipeline_tag: feature-extraction
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModelForCausalLM
   pipeline_tag: text-generation
   processor: AutoTokenizer
 siblings:
@@ -79,7 +87,7 @@ safetensors:
     I32: 6979321856
   total: 1978929600
 usedStorage: 5719985315
-downloadsAllTime: 61
+downloadsAllTime: 253
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -142,4 +150,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 5702.8
 approxSizeMb: 30130.3
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

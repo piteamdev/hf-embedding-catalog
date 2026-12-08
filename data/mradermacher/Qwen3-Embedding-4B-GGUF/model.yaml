@@ -16,9 +16,8 @@ tags:
 - license:apache-2.0
 - endpoints_compatible
 - region:us
-- conversational
-downloads: 1137
-likes: 0
+downloads: 569
+likes: 1
 modelId: mradermacher/Qwen3-Embedding-4B-GGUF
 author: mradermacher
 sha: 5734a26f9fc25939ba8cec2465ae79c5cef527d9
@@ -72,6 +71,7 @@ gguf:
     \ %}\n    {{- '<|im_start|>assistant\\n' }}\n{%- endif %}\n"
   bos_token: <|endoftext|>
   eos_token: <|endoftext|>
+  pooling_type: 3
   totalFileSize: 8049890272
 siblings:
 - rfilename: .gitattributes
@@ -91,10 +91,10 @@ siblings:
 spaces: []
 createdAt: '2026-04-23T04:01:45.000Z'
 usedStorage: 36382079264
-downloadsAllTime: 2276
+downloadsAllTime: 7661
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

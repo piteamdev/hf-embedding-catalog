@@ -12,7 +12,7 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 4
+downloads: 115
 likes: 0
 modelId: hanmaroo/xlm_roberta_large_korquad_v1
 author: hanmaroo
@@ -40,7 +40,7 @@ config:
       normalized: true
       __type: AddedToken
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -54,7 +54,7 @@ siblings:
 spaces: []
 createdAt: '2022-03-02T23:29:05.000Z'
 usedStorage: 4484402970
-downloadsAllTime: 1051
+downloadsAllTime: 1224
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: /opt/ml/pycharm/korquad_outputs/xlmroberta0512/8_1e-05_1_384
@@ -84,4 +84,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

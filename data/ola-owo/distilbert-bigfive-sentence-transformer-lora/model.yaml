@@ -23,38 +23,38 @@ downloads: 0
 likes: 0
 modelId: ola-owo/distilbert-bigfive-sentence-transformer-lora
 author: ola-owo
-sha: 95d52ccbb06a3ac257ee1dd8435883dc470ba63a
-lastModified: '2026-06-09T01:43:28.000Z'
+sha: d5e235bd34b77119ab0edab7b92b498a747cc500
+lastModified: '2026-06-13T02:55:56.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
-- source_sentence: Appreciates creativity and novel experiences in measured doses without needing constant stimulation.
+- source_sentence: Is competitive, antagonistic, and often expresses hostility toward others.
   sentences:
-  - Experimenta ocasionalmente ansiedad o un estado de ánimo bajo, pero generalmente gestiona sus emociones de manera efectiva.
-  - They volunteer to emcee events, dominate brainstorming sessions, and recharge best through lively social activities.
-  - They follow the news, appreciate art, and occasionally question assumptions without pushing boundaries too far.
-- source_sentence: Muestra una gran sensibilidad emocional y reacciona con intensidad ante los desafíos.
+  - Values simplicity and clarity, often preferring straightforward solutions over complex or innovative approaches.
+  - Shows strong interest in creative and intellectual pursuits, often engaging with art, philosophy, or complex theories.
+  - Busca activamente nuevas conexiones sociales y disfruta estando constantemente rodeado de gente.
+- source_sentence: Rarely offers help or sympathy unprompted and may appear indifferent to others' difficulties or emotions.
   sentences:
-  - Maintains a fair level of responsibility.
-  - Experimentan episodios repentinos de palpitaciones, tienen miedo a los peores escenarios posibles y se preparan excesivamente
-    para riesgos improbables.
-  - Equilibra la estructura con la flexibilidad, manteniendo la organización cuando sea necesario, pero sin perder la capacidad
-    de adaptación.
-- source_sentence: Muestra una notable amabilidad y generosidad.
+  - Feels comfortable in various social settings without being the most outgoing or the most reserved person.
+  - Occasionally feels anxious or upset but recovers quickly.
+  - Finds excessive niceness suspicious and values toughness over gentle compromise.
+- source_sentence: Tiende a ser escéptico, competitivo y dispuesto a priorizar sus propios intereses sobre la armonía del
+    grupo.
   sentences:
-  - Demuestra una gran atención al detalle y se enorgullece de producir un trabajo completo y de alta calidad.
-  - Shows average reliability and generally meets obligations with reasonable effort.
-  - Rara vez muestra empatía o compasión.
-- source_sentence: They often experience intense emotional distress, struggling with anxiety or insecurity.
+  - Shows some curiosity but usually relies on familiar ways of doing things.
+  - Prefers independence and may come across as competitive or guarded.
+  - Shows limited warmth and may come across as critical or detached in relationships.
+- source_sentence: Rarely speaks up in a group and is uncomfortable being the center of attention.
   sentences:
-  - Rara vez se desvía de los planes o de las rutinas establecidas.
-  - Participates in social events occasionally but generally prefers small groups.
-  - Se siente más cómodo en entornos familiares y con poca estimulación, con mínimas exigencias sociales.
-- source_sentence: Occasionally tries new foods, hobbies, or ideas but does not actively seek them out.
+  - Enjoys some variety and creativity in life while not actively seeking constant novelty.
+  - Remains remarkably calm and composed even in stressful situations, rarely experiencing anxiety or worry.
+  - Strongly prefers familiar routines and traditional ideas while avoiding anything abstract or unconventional.
+- source_sentence: Can be organized but not rigidly so.
   sentences:
-  - Extremely organized, meticulous, and driven to excel in all tasks.
-  - Can be both assertive and compassionate, depending on the situation.
-  - Evitan salir de casa, lloran de forma repentina e inexplicable, y experimentan síntomas físicos intensos de ansiedad.
+  - Se adapta bien a nuevas ideas, sin renunciar a la practicidad.
+  - Valora las relaciones y se esfuerza por ser considerado.
+  - Prefiere encarecidamente la soledad y los ambientes tranquilos, y encuentra las interacciones sociales agotadoras y abrumadoras.
 model-index: null
 config:
   tokenizer_config:
@@ -74,33 +74,33 @@ cardData:
   - loss:MultiLabelBCEWithLogitsLoss
   base_model: distilbert/distilbert-base-multilingual-cased
   widget:
-  - source_sentence: Appreciates creativity and novel experiences in measured doses without needing constant stimulation.
+  - source_sentence: Is competitive, antagonistic, and often expresses hostility toward others.
     sentences:
-    - Experimenta ocasionalmente ansiedad o un estado de ánimo bajo, pero generalmente gestiona sus emociones de manera efectiva.
-    - They volunteer to emcee events, dominate brainstorming sessions, and recharge best through lively social activities.
-    - They follow the news, appreciate art, and occasionally question assumptions without pushing boundaries too far.
-  - source_sentence: Muestra una gran sensibilidad emocional y reacciona con intensidad ante los desafíos.
+    - Values simplicity and clarity, often preferring straightforward solutions over complex or innovative approaches.
+    - Shows strong interest in creative and intellectual pursuits, often engaging with art, philosophy, or complex theories.
+    - Busca activamente nuevas conexiones sociales y disfruta estando constantemente rodeado de gente.
+  - source_sentence: Rarely offers help or sympathy unprompted and may appear indifferent to others' difficulties or emotions.
     sentences:
-    - Maintains a fair level of responsibility.
-    - Experimentan episodios repentinos de palpitaciones, tienen miedo a los peores escenarios posibles y se preparan excesivamente
-      para riesgos improbables.
-    - Equilibra la estructura con la flexibilidad, manteniendo la organización cuando sea necesario, pero sin perder la capacidad
-      de adaptación.
-  - source_sentence: Muestra una notable amabilidad y generosidad.
+    - Feels comfortable in various social settings without being the most outgoing or the most reserved person.
+    - Occasionally feels anxious or upset but recovers quickly.
+    - Finds excessive niceness suspicious and values toughness over gentle compromise.
+  - source_sentence: Tiende a ser escéptico, competitivo y dispuesto a priorizar sus propios intereses sobre la armonía del
+      grupo.
     sentences:
-    - Demuestra una gran atención al detalle y se enorgullece de producir un trabajo completo y de alta calidad.
-    - Shows average reliability and generally meets obligations with reasonable effort.
-    - Rara vez muestra empatía o compasión.
-  - source_sentence: They often experience intense emotional distress, struggling with anxiety or insecurity.
+    - Shows some curiosity but usually relies on familiar ways of doing things.
+    - Prefers independence and may come across as competitive or guarded.
+    - Shows limited warmth and may come across as critical or detached in relationships.
+  - source_sentence: Rarely speaks up in a group and is uncomfortable being the center of attention.
     sentences:
-    - Rara vez se desvía de los planes o de las rutinas establecidas.
-    - Participates in social events occasionally but generally prefers small groups.
-    - Se siente más cómodo en entornos familiares y con poca estimulación, con mínimas exigencias sociales.
-  - source_sentence: Occasionally tries new foods, hobbies, or ideas but does not actively seek them out.
+    - Enjoys some variety and creativity in life while not actively seeking constant novelty.
+    - Remains remarkably calm and composed even in stressful situations, rarely experiencing anxiety or worry.
+    - Strongly prefers familiar routines and traditional ideas while avoiding anything abstract or unconventional.
+  - source_sentence: Can be organized but not rigidly so.
     sentences:
-    - Extremely organized, meticulous, and driven to excel in all tasks.
-    - Can be both assertive and compassionate, depending on the situation.
-    - Evitan salir de casa, lloran de forma repentina e inexplicable, y experimentan síntomas físicos intensos de ansiedad.
+    - Se adapta bien a nuevas ideas, sin renunciar a la practicidad.
+    - Valora las relaciones y se esfuerza por ser considerado.
+    - Prefiere encarecidamente la soledad y los ambientes tranquilos, y encuentra las interacciones sociales agotadoras y
+      abrumadoras.
   datasets:
   - ola-owo/big-five-personality-traits
   pipeline_tag: sentence-similarity
@@ -121,11 +121,11 @@ siblings:
 - rfilename: training_args.bin
 spaces: []
 createdAt: '2026-06-06T23:48:00.000Z'
-usedStorage: 75668559
+usedStorage: 118166740
 downloadsAllTime: 0
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
-safetensorsSizeMb: 18.9
+safetensorsSizeMb: 42.5
 approxSizeMb: 0.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

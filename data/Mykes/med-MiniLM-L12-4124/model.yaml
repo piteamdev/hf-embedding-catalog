@@ -19,7 +19,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 3
+downloads: 20
 likes: 0
 modelId: Mykes/med-MiniLM-L12-4124
 author: Mykes
@@ -27,7 +27,7 @@ sha: e7834bd01af99cdf49047f29f0ebaabeba70f185
 lastModified: '2024-08-31T15:11:51.000Z'
 gated: false
 disabled: false
-mask_token: '[MASK]'
+mask_token: <mask>
 widgetData:
 - source_sentence: Мне поставили диагноз псориаз.  Какой препарат мне может помочь справиться с этим заболеванием?  Какие
     побочные эффекты могут быть у этого препарата? Я слышала о препарате **Ксеомин**, он подходит для лечения псориаза?
@@ -355,7 +355,7 @@ safetensors:
     F32: 117653760
   total: 117653760
 usedStorage: 502483663
-downloadsAllTime: 4
+downloadsAllTime: 124
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: Mykes/med-MiniLM-L12-3059
@@ -384,4 +384,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 470.6
 approxSizeMb: 470.6
-fetchedAt: '2026-06-09T06:55:53.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

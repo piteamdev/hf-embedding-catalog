@@ -10,7 +10,7 @@ tags:
 - license:bigscience-bloom-rail-1.0
 - endpoints_compatible
 - region:us
-downloads: 10
+downloads: 134
 likes: 28
 modelId: microsoft/bloom-deepspeed-inference-int8
 author: microsoft
@@ -24,9 +24,9 @@ config:
   - BloomModel
   model_type: bloom
   tokenizer_config:
-    unk_token: <unk>
-    eos_token: </s>
     bos_token: <s>
+    eos_token: </s>
+    unk_token: <unk>
     pad_token: <pad>
 cardData:
   license: bigscience-bloom-rail-1.0
@@ -79,7 +79,7 @@ spaces:
 - geroge/microsoft-bloom-deepspeed-inference-int8
 createdAt: '2022-08-18T18:26:43.000Z'
 usedStorage: 185049217688
-downloadsAllTime: 36502
+downloadsAllTime: 37076
 inferenceProviderMapping: {}
 configJson:
   apply_residual_connection_post_layernorm: false
@@ -106,4 +106,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

@@ -15,8 +15,8 @@ tags:
 - license:apache-2.0
 - endpoints_compatible
 - region:us
-downloads: 962
-likes: 14
+downloads: 2108
+likes: 16
 modelId: LCO-Embedding/LCO-Embedding-Omni-3B
 author: LCO-Embedding
 sha: 73434565c33d032551639362f7fc91fa3c6f065f
@@ -105,7 +105,7 @@ cardData:
   - feature-extraction
   - multimodal-embedding
 transformersInfo:
-  auto_model: AutoModelForImageTextToText
+  auto_model: AutoModelForMultimodalLM
   pipeline_tag: image-text-to-text
   processor: AutoTokenizer
 siblings:
@@ -131,21 +131,15 @@ siblings:
 - rfilename: tokenizer_config.json
 - rfilename: vocab.json
 spaces:
-- mteb/leaderboard
-- maxpar1/leaderboard
-- kiedistv/leaderboard
-- malyvena/leaderboard
-- HuggingLLM/leaderboard
-- wangsh0111/leaderboard
-- kaotd/leaderboard
-- qiaosong88/leaderboard
-- ArtemBolgov/leaderboard
+- huggingface-mic/mic-coverage
 createdAt: '2025-10-23T04:15:32.000Z'
 safetensors:
   parameters:
     BF16: 4703464448
   total: 4703464448
 usedStorage: 9418772166
+downloadsAllTime: 38845
+inferenceProviderMapping: {}
 configJson:
   _attn_implementation_autoset: true
   architectures:
@@ -285,4 +279,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 9407.1
 approxSizeMb: 9406.9
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

@@ -11,7 +11,7 @@ tags:
 - base_model:sentence-transformers/paraphrase-mpnet-base-v2
 - base_model:quantized:sentence-transformers/paraphrase-mpnet-base-v2
 - region:us
-downloads: 43
+downloads: 139
 likes: 0
 modelId: Xenova/paraphrase-mpnet-base-v2
 author: Xenova
@@ -19,6 +19,7 @@ sha: c90a3e18aeef047469aebb51383c79146983f2bd
 lastModified: '2025-07-22T00:06:45.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -78,7 +79,7 @@ cardData:
   base_model: sentence-transformers/paraphrase-mpnet-base-v2
   library_name: transformers.js
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -100,7 +101,7 @@ siblings:
 spaces: []
 createdAt: '2023-05-23T14:31:34.000Z'
 usedStorage: 1482056110
-downloadsAllTime: 1635
+downloadsAllTime: 2653
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: sentence-transformers/paraphrase-mpnet-base-v2
@@ -134,4 +135,4 @@ onnxFiles:
   onnx/model_uint8.onnx: 109.6
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-09T22:07:05.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

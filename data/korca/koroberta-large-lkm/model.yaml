@@ -11,7 +11,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 3
+downloads: 98
 likes: 0
 modelId: korca/koroberta-large-lkm
 author: korca
@@ -19,7 +19,7 @@ sha: ddc855ec94e3d8c619358c9f970772502577881e
 lastModified: '2022-10-31T00:39:37.000Z'
 gated: false
 disabled: false
-mask_token: <mask>
+mask_token: '[MASK]'
 config:
   architectures:
   - RobertaModel
@@ -33,7 +33,7 @@ config:
     sep_token: '[SEP]'
     unk_token: '[UNK]'
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -47,7 +47,7 @@ siblings:
 spaces: []
 createdAt: '2022-10-31T00:17:42.000Z'
 usedStorage: 2685030517
-downloadsAllTime: 361
+downloadsAllTime: 495
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: klue/roberta-large
@@ -79,4 +79,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

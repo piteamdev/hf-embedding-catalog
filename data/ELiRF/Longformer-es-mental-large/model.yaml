@@ -17,7 +17,7 @@ tags:
 - base_model:finetune:ELiRF/RoBERTa-es-mental-large
 - endpoints_compatible
 - region:us
-downloads: 20
+downloads: 113
 likes: 0
 modelId: ELiRF/Longformer-es-mental-large
 author: ELiRF
@@ -52,7 +52,7 @@ cardData:
   base_model:
   - ELiRF/RoBERTa-es-mental-large
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -72,7 +72,7 @@ safetensors:
     F32: 434597888
   total: 434597888
 usedStorage: 1738454360
-downloadsAllTime: 63
+downloadsAllTime: 2645
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -128,4 +128,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1738.5
 approxSizeMb: 1738.4
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

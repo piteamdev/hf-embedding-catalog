@@ -14,7 +14,7 @@ tags:
 - base_model:quantized:mchochlov/codebert-base-cd-ft
 - endpoints_compatible
 - region:us
-downloads: 53
+downloads: 228
 likes: 0
 modelId: mradermacher/codebert-base-cd-ft-GGUF
 author: mradermacher
@@ -46,6 +46,7 @@ gguf:
   causal: false
   bos_token: <s>
   eos_token: </s>
+  pooling_type: 1
   totalFileSize: 250917056
 siblings:
 - rfilename: .gitattributes
@@ -65,10 +66,10 @@ siblings:
 spaces: []
 createdAt: '2025-03-31T17:02:24.000Z'
 usedStorage: 1234500096
-downloadsAllTime: 1564
+downloadsAllTime: 1984
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-09T22:07:05.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

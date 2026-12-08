@@ -21,7 +21,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 2
+downloads: 5
 likes: 0
 modelId: jeffreylimnardy/sensor-e5-finetuned
 author: jeffreylimnardy
@@ -29,7 +29,7 @@ sha: adfaebf638052c812725634325d18c99d0f2b780
 lastModified: '2026-02-27T21:49:38.000Z'
 gated: false
 disabled: false
-mask_token: '[MASK]'
+mask_token: <mask>
 widgetData:
 - source_sentence: 'passage: name: Parkplatz Stadthaus oben 01, description: Parkplatz (Standort: Stadthaus oben 01), datastream:
     [{''name'': ''Belegtstatus an dem Parkplatz Stadthaus oben 01'', ''description'': ''Belegtstatus''}, {''name'': ''Temperatur
@@ -337,7 +337,7 @@ safetensors:
     F32: 117653760
   total: 117653760
 usedStorage: 487720445
-downloadsAllTime: 26
+downloadsAllTime: 345
 inferenceProviderMapping: {}
 configJson:
   add_cross_attention: false
@@ -370,4 +370,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 470.6
 approxSizeMb: 470.6
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

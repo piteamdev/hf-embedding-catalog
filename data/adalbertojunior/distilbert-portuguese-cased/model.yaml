@@ -14,8 +14,8 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 1050
-likes: 21
+downloads: 3678
+likes: 22
 modelId: adalbertojunior/distilbert-portuguese-cased
 author: adalbertojunior
 sha: 517a1012c1b7a36b1660ecac4ec27b6c294a5077
@@ -59,9 +59,15 @@ safetensors:
     I64: 512
     F32: 66395904
   total: 66396416
+inference: warm
 usedStorage: 531228704
-downloadsAllTime: 86129
-inferenceProviderMapping: {}
+downloadsAllTime: 107227
+inferenceProviderMapping:
+  hf-inference:
+    status: live
+    providerId: adalbertojunior/distilbert-portuguese-cased
+    task: feature-extraction
+    isModelAuthor: false
 configJson:
   _name_or_path: adalbertojunior/distilbert-portuguese-cased
   architectures:
@@ -87,4 +93,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 265.6
 approxSizeMb: 265.6
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

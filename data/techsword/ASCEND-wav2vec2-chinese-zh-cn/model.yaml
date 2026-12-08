@@ -5,17 +5,17 @@ pipeline_tag: feature-extraction
 library_name: transformers
 tags:
 - transformers
-- pytorch
+- safetensors
 - wav2vec2
 - feature-extraction
 - endpoints_compatible
 - region:us
-downloads: 2
+downloads: 136
 likes: 0
 modelId: techsword/ASCEND-wav2vec2-chinese-zh-cn
 author: techsword
-sha: 3f0297278ad56380d678480e921985b0f1957b91
-lastModified: '2022-07-23T20:11:41.000Z'
+sha: 76a13cb31782abcadd178a244a8463443c461224
+lastModified: '2026-09-07T14:14:47.000Z'
 gated: false
 disabled: false
 config:
@@ -23,17 +23,22 @@ config:
   - Wav2Vec2Model
   model_type: wav2vec2
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoProcessor
 siblings:
 - rfilename: .gitattributes
 - rfilename: config.json
-- rfilename: pytorch_model.bin
+- rfilename: model.safetensors
+- rfilename: preprocessor_config.json
 spaces: []
 createdAt: '2022-07-23T20:11:25.000Z'
+safetensors:
+  parameters:
+    F32: 315438720
+  total: 315438720
 usedStorage: 2523691909
-downloadsAllTime: 345
+downloadsAllTime: 774
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: /scratch/s4920155/ASCEND/save/jonatasgrosman/wav2vec2-large-xlsr-53-chinese-zh-cn/checkpoint-15425
@@ -143,6 +148,6 @@ configJson:
   vocab_size: 3592
   xvector_output_dim: 512
 onnxFiles: {}
-safetensorsSizeMb: 0.0
-approxSizeMb: 0.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+safetensorsSizeMb: 1261.8
+approxSizeMb: 1261.8
+fetchedAt: '2026-12-08T14:10:25.000Z'

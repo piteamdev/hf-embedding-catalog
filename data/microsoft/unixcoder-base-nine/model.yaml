@@ -14,8 +14,8 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 4777
-likes: 22
+downloads: 1899
+likes: 23
 modelId: microsoft/unixcoder-base-nine
 author: microsoft
 sha: 5f0dc256eb0904af496d427451da5d7f90261676
@@ -29,55 +29,55 @@ config:
   - RobertaModel
   model_type: roberta
   tokenizer_config:
-    unk_token:
-      content: <unk>
-      single_word: false
-      lstrip: false
-      rstrip: false
-      normalized: true
-      __type: AddedToken
     bos_token:
-      content: <s>
-      single_word: false
-      lstrip: false
-      rstrip: false
-      normalized: true
       __type: AddedToken
+      content: <s>
+      lstrip: false
+      normalized: true
+      rstrip: false
+      single_word: false
     eos_token:
-      content: </s>
-      single_word: false
-      lstrip: false
-      rstrip: false
-      normalized: true
       __type: AddedToken
+      content: </s>
+      lstrip: false
+      normalized: true
+      rstrip: false
+      single_word: false
+    unk_token:
+      __type: AddedToken
+      content: <unk>
+      lstrip: false
+      normalized: true
+      rstrip: false
+      single_word: false
     sep_token:
+      __type: AddedToken
       content: </s>
-      single_word: false
       lstrip: false
-      rstrip: false
       normalized: true
-      __type: AddedToken
-    cls_token:
-      content: <s>
+      rstrip: false
       single_word: false
-      lstrip: false
-      rstrip: false
-      normalized: true
-      __type: AddedToken
     pad_token:
+      __type: AddedToken
       content: <pad>
-      single_word: false
       lstrip: false
-      rstrip: false
       normalized: true
-      __type: AddedToken
-    mask_token:
-      content: <mask>
+      rstrip: false
       single_word: false
-      lstrip: true
-      rstrip: false
-      normalized: true
+    cls_token:
       __type: AddedToken
+      content: <s>
+      lstrip: false
+      normalized: true
+      rstrip: false
+      single_word: false
+    mask_token:
+      __type: AddedToken
+      content: <mask>
+      lstrip: true
+      normalized: true
+      rstrip: false
+      single_word: false
 cardData:
   language:
   - en
@@ -101,7 +101,7 @@ spaces:
 createdAt: '2022-04-02T05:33:27.000Z'
 inference: warm
 usedStorage: 1637820453
-downloadsAllTime: 662226
+downloadsAllTime: 695402
 inferenceProviderMapping:
   hf-inference:
     status: live
@@ -137,4 +137,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

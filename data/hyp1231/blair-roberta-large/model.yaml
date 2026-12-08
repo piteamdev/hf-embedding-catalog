@@ -21,7 +21,7 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 551
+downloads: 285
 likes: 2
 modelId: hyp1231/blair-roberta-large
 author: hyp1231
@@ -68,14 +68,15 @@ siblings:
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
 - rfilename: vocab.json
-spaces: []
+spaces:
+- XenderYang/shopping-copilot-demo
 createdAt: '2024-03-31T08:05:25.000Z'
 safetensors:
   parameters:
     F32: 355359744
   total: 355359744
 usedStorage: 1421483904
-downloadsAllTime: 38639
+downloadsAllTime: 42272
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: /home/yupeng/amazon-2023/checkpoints/contextcl-roberta-large
@@ -106,4 +107,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1421.5
 approxSizeMb: 1421.4
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

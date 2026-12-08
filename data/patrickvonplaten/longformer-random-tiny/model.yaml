@@ -13,7 +13,7 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 8559
+downloads: 2072
 likes: 0
 modelId: patrickvonplaten/longformer-random-tiny
 author: patrickvonplaten
@@ -36,14 +36,15 @@ siblings:
 - rfilename: model.safetensors
 - rfilename: pytorch_model.bin
 - rfilename: tf_model.h5
-spaces: []
+spaces:
+- hf-internal-testing/trf-rules-tests-models
 createdAt: '2022-03-02T23:29:05.000Z'
 safetensors:
   parameters:
     F32: 3048
   total: 3048
 usedStorage: 106933
-downloadsAllTime: 907744
+downloadsAllTime: 939261
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -72,4 +73,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

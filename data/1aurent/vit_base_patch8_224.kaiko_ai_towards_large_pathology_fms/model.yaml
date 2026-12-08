@@ -12,12 +12,12 @@ tags:
 - license:other
 - model-index
 - region:us
-downloads: 587
+downloads: 1394
 likes: 0
 modelId: 1aurent/vit_base_patch8_224.kaiko_ai_towards_large_pathology_fms
 author: 1aurent
-sha: a4eb74de76274a5f3fe8260841a1b07a90930f43
-lastModified: '2024-06-07T21:12:13.000Z'
+sha: 4830a53292a91a14e7c88e79ca1e1551e4e9f2bd
+lastModified: '2026-11-23T07:52:53.000Z'
 gated: false
 disabled: false
 model-index:
@@ -182,7 +182,7 @@ safetensors:
     F32: 85807872
   total: 85807872
 usedStorage: 343245416
-downloadsAllTime: 7642
+downloadsAllTime: 13723
 inferenceProviderMapping: {}
 configJson:
   architecture: vit_base_patch8_224
@@ -197,8 +197,8 @@ configJson:
     - 224
     - 224
     fixed_input_size: true
-    interpolation: bicubic
-    crop_pct: 0.9
+    interpolation: bilinear
+    crop_pct: 1.0
     crop_mode: center
     mean:
     - 0.5
@@ -208,11 +208,11 @@ configJson:
     - 0.5
     - 0.5
     - 0.5
-    num_classes: 1000
+    num_classes: 0
     pool_size: null
     first_conv: patch_embed.proj
     classifier: head
 onnxFiles: {}
 safetensorsSizeMb: 343.2
 approxSizeMb: 343.2
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

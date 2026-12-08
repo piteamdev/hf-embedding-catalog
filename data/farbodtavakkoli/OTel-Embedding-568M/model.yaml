@@ -8,19 +8,23 @@ tags:
 - telecom
 - telecommunications
 - gsma
+- rag
+- full-parameter-fine-tuning
 - fine-tuned
 - feature-extraction
 - en
+- dataset:farbodtavakkoli/OTel-Embedding
+- arxiv:2610.07766
 - base_model:BAAI/bge-m3
 - base_model:finetune:BAAI/bge-m3
 - license:apache-2.0
 - region:us
-downloads: 133
+downloads: 158
 likes: 0
 modelId: farbodtavakkoli/OTel-Embedding-568M
 author: farbodtavakkoli
-sha: c0b2a19f4301baa7941db34688cdd5e7e2545ace
-lastModified: '2026-05-07T09:50:25.000Z'
+sha: 577408286f88fb57e5845c6673d58831a2e8a480
+lastModified: '2026-11-01T12:41:45.000Z'
 gated: false
 disabled: false
 mask_token: <mask>
@@ -31,22 +35,26 @@ config:
   model_type: xlm-roberta
   tokenizer_config:
     bos_token: <s>
-    cls_token: <s>
     eos_token: </s>
-    mask_token: <mask>
-    pad_token: <pad>
-    sep_token: </s>
     unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
+    mask_token: <mask>
 cardData:
   license: apache-2.0
   language:
   - en
   base_model:
   - BAAI/bge-m3
+  datasets:
+  - farbodtavakkoli/OTel-Embedding
   tags:
   - telecom
   - telecommunications
   - gsma
+  - rag
+  - full-parameter-fine-tuning
   - fine-tuned
   pipeline_tag: feature-extraction
 siblings:
@@ -60,14 +68,15 @@ siblings:
 - rfilename: sentence_bert_config.json
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
-spaces: []
+spaces:
+- chinthave/clausefinder
 createdAt: '2026-02-02T10:22:26.000Z'
 safetensors:
   parameters:
     BF16: 567754752
   total: 567754752
 usedStorage: 1152336427
-downloadsAllTime: 333129
+downloadsAllTime: 335382
 inferenceProviderMapping: {}
 configJson:
   add_cross_attention: false
@@ -100,4 +109,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1135.6
 approxSizeMb: 1135.5
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

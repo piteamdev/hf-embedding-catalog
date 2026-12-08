@@ -7,18 +7,17 @@ tags:
 - transformers
 - safetensors
 - custom-clip-model
-- image-feature-extraction
+- feature-extraction
 - clip
 - ja
 - japanese
 - japanese-clip
-- feature-extraction
 - custom_code
 - arxiv:2103.00020
 - arxiv:2111.07991
 - license:cc-by-nc-sa-4.0
 - region:us
-downloads: 12
+downloads: 221
 likes: 1
 modelId: hakuhodo-tech/japanese-clip-vit-h-14-bert-wider
 author: hakuhodo-tech
@@ -26,6 +25,7 @@ sha: 05244bcabf9883135742ddef53f061844ec52aea
 lastModified: '2024-03-06T07:09:54.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -55,7 +55,7 @@ cardData:
 transformersInfo:
   auto_model: AutoModel
   custom_class: modeling_custom_clip.CustomCLIPModel
-  pipeline_tag: image-feature-extraction
+  pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitattributes
 - rfilename: LICENSE
@@ -78,7 +78,7 @@ safetensors:
     F32: 910289408
   total: 910289408
 usedStorage: 3642059358
-downloadsAllTime: 1615
+downloadsAllTime: 2098
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -254,4 +254,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 3641.3
 approxSizeMb: 3641.2
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

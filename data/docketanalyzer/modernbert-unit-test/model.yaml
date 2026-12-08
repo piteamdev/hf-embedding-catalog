@@ -12,7 +12,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 17
+downloads: 455
 likes: 0
 modelId: docketanalyzer/modernbert-unit-test
 author: docketanalyzer
@@ -20,6 +20,7 @@ sha: 2eeeb24072eb85f632949d4f6133fe5b1539d67d
 lastModified: '2025-06-29T14:30:52.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -35,7 +36,7 @@ cardData:
   library_name: transformers
   tags: []
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -53,7 +54,7 @@ safetensors:
     F32: 811088
   total: 811088
 usedStorage: 3245648
-downloadsAllTime: 743
+downloadsAllTime: 2675
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -101,4 +102,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 3.2
 approxSizeMb: 3.2
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

@@ -13,7 +13,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 1
+downloads: 4
 likes: 0
 modelId: Sungeun/sts-roberta-base
 author: Sungeun
@@ -21,7 +21,7 @@ sha: 650c18ba672cdb4bdad00a2ede35d2d4b16b8ab7
 lastModified: '2025-10-29T07:25:52.000Z'
 gated: false
 disabled: false
-mask_token: <mask>
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: That is a happy person
   sentences:
@@ -50,7 +50,7 @@ cardData:
   - sentence-similarity
   - transformers
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -74,7 +74,7 @@ safetensors:
     F32: 110618112
   total: 110618112
 usedStorage: 884989632
-downloadsAllTime: 32
+downloadsAllTime: 117
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: klue/roberta-base
@@ -106,4 +106,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 442.5
 approxSizeMb: 442.5
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-08T14:10:25.000Z'

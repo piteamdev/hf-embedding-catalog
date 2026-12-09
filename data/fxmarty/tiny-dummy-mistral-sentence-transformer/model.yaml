@@ -11,7 +11,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 2
+downloads: 16
 likes: 0
 modelId: fxmarty/tiny-dummy-mistral-sentence-transformer
 author: fxmarty
@@ -30,7 +30,7 @@ config:
     unk_token: <unk>
     use_default_system_prompt: true
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -48,7 +48,7 @@ siblings:
 spaces: []
 createdAt: '2024-02-28T09:47:09.000Z'
 usedStorage: 10596183
-downloadsAllTime: 12
+downloadsAllTime: 168
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -79,4 +79,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

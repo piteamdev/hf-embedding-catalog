@@ -12,7 +12,7 @@ tags:
 - arxiv:1910.09700
 - endpoints_compatible
 - region:us
-downloads: 13
+downloads: 12
 likes: 0
 modelId: nhatminh/jinna-add-token
 author: nhatminh
@@ -20,6 +20,7 @@ sha: a0784fd2b24ecfb3273749a0ed6e892b392fe12e
 lastModified: '2024-11-11T09:18:03.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -40,7 +41,7 @@ cardData:
   library_name: transformers
   tags: []
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitattributes
@@ -73,7 +74,7 @@ safetensors:
     BF16: 86435328
   total: 283927296
 usedStorage: 5824438169
-downloadsAllTime: 341
+downloadsAllTime: 415
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: nhatminh/jinna-add-token
@@ -128,4 +129,4 @@ onnxFiles:
   onnx/model_uint8.onnx: 279.6
 safetensorsSizeMb: 962.9
 approxSizeMb: 962.8
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

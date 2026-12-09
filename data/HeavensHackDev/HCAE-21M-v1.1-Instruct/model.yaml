@@ -8,16 +8,15 @@ tags:
 - onnx
 - safetensors
 - hcae
-- image-feature-extraction
-- sentence-transformers
 - feature-extraction
+- sentence-transformers
 - sentence-similarity
 - mteb
 - text-embeddings
 - custom_code
 - license:apache-2.0
 - region:us
-downloads: 2
+downloads: 43
 likes: 0
 modelId: HeavensHackDev/HCAE-21M-v1.1-Instruct
 author: HeavensHackDev
@@ -25,6 +24,7 @@ sha: b4968592c4cc426358a84b5842ad1010d4313934
 lastModified: '2026-04-09T18:43:45.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -53,7 +53,7 @@ cardData:
 transformersInfo:
   auto_model: AutoModel
   custom_class: modeling_hcae.HCAEModel
-  pipeline_tag: image-feature-extraction
+  pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitattributes
 - rfilename: LICENSE
@@ -74,7 +74,7 @@ safetensors:
     F32: 24355840
   total: 24355840
 usedStorage: 195300138
-downloadsAllTime: 45
+downloadsAllTime: 320
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -97,4 +97,4 @@ onnxFiles:
   model.onnx: 0.4
 safetensorsSizeMb: 97.4
 approxSizeMb: 97.4
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

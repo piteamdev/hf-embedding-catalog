@@ -6,21 +6,29 @@ library_name: transformers
 tags:
 - transformers
 - pytorch
-- bert
+- safetensors
+- dpr
+- dense-passage-retrieval
+- retrieval
+- question-answering
 - feature-extraction
 - id
-- dataset:squad_v2
-- dataset:natural_questions
+- dataset:rajpurkar/squad_v2
+- dataset:google-research-datasets/natural_questions
+- dataset:firqaaa/indo-biencoder-nq-train
+- dataset:firqaaa/indo-biencoder-nq-dev
+- arxiv:2004.04906
+- base_model:cahya/bert-base-indonesian-1.5G
+- base_model:finetune:cahya/bert-base-indonesian-1.5G
 - license:apache-2.0
-- text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 3
+downloads: 58
 likes: 0
 modelId: firqaaa/indo-dpr-ctx_encoder-multiset-base
 author: firqaaa
-sha: b8ab306d95f20f434102cd94a9b6fe98e836f8ab
-lastModified: '2023-03-30T08:39:35.000Z'
+sha: 01c1f980cf8b62a70ebe3482b08c8d6b8ff2364c
+lastModified: '2026-12-06T09:01:16.000Z'
 gated: false
 disabled: false
 mask_token: '[MASK]'
@@ -28,29 +36,34 @@ model-index: null
 config:
   architectures:
   - DPRContextEncoder
-  model_type: bert
+  model_type: dpr
   tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
     cls_token: '[CLS]'
     mask_token: '[MASK]'
-    pad_token: '[PAD]'
-    sep_token: '[SEP]'
-    unk_token: '[UNK]'
 cardData:
-  pipeline_tag: feature-extraction
-  tags:
-  - feature-extraction
-  - transformers
-  license: apache-2.0
   language:
   - id
+  license: apache-2.0
+  library_name: transformers
+  pipeline_tag: feature-extraction
+  tags:
+  - dpr
+  - dense-passage-retrieval
+  - retrieval
+  - question-answering
+  - feature-extraction
+  base_model: cahya/bert-base-indonesian-1.5G
+  datasets:
+  - rajpurkar/squad_v2
+  - google-research-datasets/natural_questions
+  - firqaaa/indo-biencoder-nq-train
+  - firqaaa/indo-biencoder-nq-dev
   metrics:
   - accuracy
   - f1
-  - precision
-  - recall
-  datasets:
-  - squad_v2
-  - natural_questions
 transformersInfo:
   auto_model: DPRContextEncoder
   processor: AutoTokenizer
@@ -58,6 +71,7 @@ siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
 - rfilename: config.json
+- rfilename: model.safetensors
 - rfilename: pytorch_model.bin
 - rfilename: special_tokens_map.json
 - rfilename: tokenizer.json
@@ -65,8 +79,12 @@ siblings:
 - rfilename: vocab.txt
 spaces: []
 createdAt: '2023-02-26T13:15:50.000Z'
-usedStorage: 885054831
-downloadsAllTime: 505
+safetensors:
+  parameters:
+    F32: 110026752
+  total: 110026752
+usedStorage: 1325188559
+downloadsAllTime: 604
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -82,7 +100,7 @@ configJson:
   language: english
   layer_norm_eps: 1.0e-12
   max_position_embeddings: 512
-  model_type: bert
+  model_type: dpr
   name: DPRContextEncoder
   num_attention_heads: 12
   num_hidden_layers: 12
@@ -95,5 +113,5 @@ configJson:
   vocab_size: 32000
 onnxFiles: {}
 safetensorsSizeMb: 0.0
-approxSizeMb: 0.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+approxSizeMb: 440.1
+fetchedAt: '2026-12-09T16:19:24.000Z'

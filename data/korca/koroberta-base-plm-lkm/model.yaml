@@ -19,7 +19,7 @@ sha: 0d30c8da756c55d6319f09a146a71c42087792f6
 lastModified: '2022-10-11T10:35:16.000Z'
 gated: false
 disabled: false
-mask_token: <mask>
+mask_token: '[MASK]'
 config:
   architectures:
   - RobertaModel
@@ -33,7 +33,7 @@ config:
     sep_token: '[SEP]'
     unk_token: '[UNK]'
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -47,7 +47,7 @@ siblings:
 spaces: []
 createdAt: '2022-10-11T10:29:15.000Z'
 usedStorage: 885038137
-downloadsAllTime: 1312
+downloadsAllTime: 1359
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: klue/roberta-base
@@ -79,4 +79,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

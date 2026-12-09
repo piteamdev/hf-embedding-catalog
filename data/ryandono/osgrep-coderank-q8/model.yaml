@@ -14,7 +14,7 @@ tags:
 - base_model:quantized:nomic-ai/CodeRankEmbed
 - license:mit
 - region:us
-downloads: 7
+downloads: 11
 likes: 0
 modelId: ryandono/osgrep-coderank-q8
 author: ryandono
@@ -22,6 +22,7 @@ sha: 4c393eab6b19f16a1e49612881de53e95b3fad86
 lastModified: '2025-11-24T19:50:11.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -45,7 +46,7 @@ cardData:
   - onnx
   - quantization
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -61,7 +62,7 @@ siblings:
 spaces: []
 createdAt: '2025-11-24T19:21:40.000Z'
 usedStorage: 137995119
-downloadsAllTime: 49
+downloadsAllTime: 117
 inferenceProviderMapping: {}
 configJson:
   _attn_implementation_autoset: true
@@ -123,4 +124,4 @@ onnxFiles:
   onnx/model_int8.onnx: 138.0
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

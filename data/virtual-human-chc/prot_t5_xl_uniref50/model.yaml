@@ -23,15 +23,15 @@ tags:
 - feature-extraction
 - en
 - dataset:UniRef50
-- license:apache-2.0
+- license:afl-3.0
 - endpoints_compatible
 - region:us
-downloads: 62
+downloads: 49
 likes: 0
 modelId: virtual-human-chc/prot_t5_xl_uniref50
 author: virtual-human-chc
-sha: 167966d0626d11110e00a3e26c1cd6c171b42e12
-lastModified: '2026-02-19T10:22:37.000Z'
+sha: 517ae494306fbba8db16b9b49d9f69cbc5b9861c
+lastModified: '2026-11-19T11:00:32.000Z'
 gated: false
 disabled: false
 model-index: null
@@ -55,7 +55,7 @@ cardData:
   - virtual-human-chc
   datasets:
   - UniRef50
-  license: apache-2.0
+  license: afl-3.0
   language:
   - en
   pipeline_tag: feature-extraction
@@ -64,9 +64,12 @@ cardData:
     \ and Yu, Wang and Jones, Llion and Gibbs, Tom and Feher, Tamas and Angerer, Christoph and Steinegger, Martin and Bhowmik,\
     \ Debsindhu and Rost, Burkhard},\n  journal={IEEE Transactions on Pattern Analysis and Machine Intelligence},\n  title={ProtTrans:\
     \ Towards Cracking the Language of Lifes Code Through Self-Supervised Deep Learning and High Performance Computing},\n\
-    \  year={2021},\n  volume={},\n  number={},\n  pages={1-1},\n  doi={10.1109/TPAMI.2021.3095381}\n}\n"
+    \  year={2021},\n  volume={},\n  number={},\n  pages={1-1},\n  doi={10.1109/TPAMI.2021.3095381}\n}"
+  vh_modality: proteins
+  vh_citation: https://doi.org/10.1109/TPAMI.2021.3095381
+  vh_developer: Elnaggar et al. (Rostlab, TUM)
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModelForSeq2SeqLM
   pipeline_tag: text2text-generation
   processor: AutoTokenizer
 siblings:
@@ -89,7 +92,7 @@ safetensors:
     F32: 2818830336
   total: 2818830336
 usedStorage: 45102310130
-downloadsAllTime: 328
+downloadsAllTime: 466
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -117,4 +120,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 11275.4
 approxSizeMb: 11275.3
-fetchedAt: '2026-06-09T22:07:05.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

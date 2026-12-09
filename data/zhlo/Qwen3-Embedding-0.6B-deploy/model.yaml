@@ -19,7 +19,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 7
+downloads: 54
 likes: 0
 modelId: zhlo/Qwen3-Embedding-0.6B-deploy
 author: zhlo
@@ -83,7 +83,7 @@ cardData:
   - sentence-similarity
   - feature-extraction
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModelForCausalLM
   pipeline_tag: text-generation
   processor: AutoTokenizer
 siblings:
@@ -110,7 +110,7 @@ safetensors:
     BF16: 595776512
   total: 595776512
 usedStorage: 3587665161
-downloadsAllTime: 66
+downloadsAllTime: 751
 inferenceProviderMapping: {}
 configJson:
   _attn_implementation_autoset: true
@@ -146,4 +146,4 @@ onnxFiles:
   model.onnx: 1.6
 safetensorsSizeMb: 1191.6
 approxSizeMb: 1191.6
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

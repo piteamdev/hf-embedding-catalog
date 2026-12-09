@@ -12,7 +12,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 3
+downloads: 5
 likes: 0
 modelId: idopinto/ot-aspire-biomed-specter2
 author: idopinto
@@ -20,6 +20,7 @@ sha: b673eaa26261960aa71805611823a268cd21deab
 lastModified: '2025-03-08T20:43:44.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -35,7 +36,7 @@ cardData:
   library_name: transformers
   tags: []
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -53,7 +54,7 @@ safetensors:
     BF16: 149014272
   total: 149014272
 usedStorage: 298041696
-downloadsAllTime: 4
+downloadsAllTime: 43
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: Alibaba-NLP/gte-modernbert-base
@@ -104,4 +105,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 298.0
 approxSizeMb: 298.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

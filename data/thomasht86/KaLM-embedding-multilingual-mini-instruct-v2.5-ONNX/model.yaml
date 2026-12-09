@@ -25,7 +25,7 @@ tags:
 - base_model:quantized:KaLM-Embedding/KaLM-embedding-multilingual-mini-instruct-v2.5
 - license:apache-2.0
 - region:us
-downloads: 8
+downloads: 29
 likes: 2
 modelId: thomasht86/KaLM-embedding-multilingual-mini-instruct-v2.5-ONNX
 author: thomasht86
@@ -76,7 +76,7 @@ cardData:
   - Reranking
   - vllm
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -102,7 +102,7 @@ siblings:
 spaces: []
 createdAt: '2025-10-24T11:14:18.000Z'
 usedStorage: 6361011788
-downloadsAllTime: 61
+downloadsAllTime: 154
 inferenceProviderMapping: {}
 configJson:
   _attn_implementation_autoset: true
@@ -147,4 +147,4 @@ onnxFiles:
   onnx/model_uint8.onnx: 562.3
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

@@ -15,14 +15,15 @@ tags:
 - arxiv:2502.19587
 - license:mit
 - region:us
-downloads: 5363
-likes: 197
+downloads: 103472
+likes: 200
 modelId: chandar-lab/NeoBERT
 author: chandar-lab
 sha: 5424c8efeea6491b151d62dee55a752165407430
 lastModified: '2025-03-25T13:40:50.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -63,14 +64,15 @@ siblings:
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
 - rfilename: vocab.txt
-spaces: []
+spaces:
+- kazutab/mindmap-studio
 createdAt: '2025-02-28T03:54:11.000Z'
 safetensors:
   parameters:
     F32: 245136954
   total: 245136954
 usedStorage: 19611495713
-downloadsAllTime: 119461
+downloadsAllTime: 453059
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -104,4 +106,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 980.6
 approxSizeMb: 980.5
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

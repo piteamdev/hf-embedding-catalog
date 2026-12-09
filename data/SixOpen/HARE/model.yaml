@@ -6,7 +6,7 @@ library_name: transformers
 tags:
 - transformers
 - hare
-- image-feature-extraction
+- feature-extraction
 - embeddings
 - text-retrieval
 - long-context
@@ -15,14 +15,13 @@ tags:
 - streaming
 - semantic-search
 - retrieval
-- feature-extraction
 - custom_code
 - en
 - base_model:Alibaba-NLP/gte-modernbert-base
 - base_model:finetune:Alibaba-NLP/gte-modernbert-base
 - license:apache-2.0
 - region:us
-downloads: 26
+downloads: 36
 likes: 2
 modelId: SixOpen/HARE
 author: SixOpen
@@ -30,6 +29,7 @@ sha: fed4d3d6fdb0a04f3344e1b53938cbfc2c6ef930
 lastModified: '2026-03-09T00:09:46.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -62,7 +62,7 @@ cardData:
 transformersInfo:
   auto_model: AutoModel
   custom_class: modeling_hare.HareModel
-  pipeline_tag: image-feature-extraction
+  pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
@@ -80,7 +80,7 @@ spaces:
 - SixOpen/HARE
 createdAt: '2026-03-06T09:26:58.000Z'
 usedStorage: 695588290
-downloadsAllTime: 194
+downloadsAllTime: 350
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -159,4 +159,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

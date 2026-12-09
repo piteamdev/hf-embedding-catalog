@@ -10,7 +10,7 @@ tags:
 - feature-extraction
 - endpoints_compatible
 - region:us
-downloads: 5
+downloads: 29
 likes: 0
 modelId: clda/graphcodebert-python
 author: clda
@@ -24,7 +24,7 @@ config:
   - RobertaModel
   model_type: roberta
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -34,7 +34,7 @@ siblings:
 spaces: []
 createdAt: '2023-07-31T18:52:12.000Z'
 usedStorage: 997275399
-downloadsAllTime: 361
+downloadsAllTime: 455
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: microsoft/codebert-base
@@ -62,4 +62,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

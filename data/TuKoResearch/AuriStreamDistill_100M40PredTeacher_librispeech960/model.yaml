@@ -7,17 +7,16 @@ tags:
 - transformers
 - pytorch
 - distilled_speech
-- image-feature-extraction
+- feature-extraction
 - speech
 - audio
 - data2vec
 - distillation
-- feature-extraction
 - custom_code
 - en
 - license:apache-2.0
 - region:us
-downloads: 4
+downloads: 16
 likes: 0
 modelId: TuKoResearch/AuriStreamDistill_100M40PredTeacher_librispeech960
 author: TuKoResearch
@@ -48,7 +47,7 @@ cardData:
 transformersInfo:
   auto_model: AutoModel
   custom_class: modeling_distilled_speech.DistilledSpeechModel
-  pipeline_tag: image-feature-extraction
+  pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
@@ -64,7 +63,7 @@ siblings:
 spaces: []
 createdAt: '2026-01-04T17:51:07.000Z'
 usedStorage: 717355062
-downloadsAllTime: 82
+downloadsAllTime: 145
 inferenceProviderMapping: {}
 configJson:
   hidden_size: 768
@@ -118,4 +117,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

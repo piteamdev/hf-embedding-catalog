@@ -23,7 +23,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 6
+downloads: 62
 likes: 0
 modelId: LocalDoc/mmBERT-small-en-az
 author: LocalDoc
@@ -31,6 +31,7 @@ sha: 7544d8a27d4910792edb709e908daeebc64b5a95
 lastModified: '2026-03-15T05:38:39.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -62,7 +63,7 @@ cardData:
   - english
   pipeline_tag: feature-extraction
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -79,7 +80,7 @@ safetensors:
     F32: 69742080
   total: 69742080
 usedStorage: 278981368
-downloadsAllTime: 95
+downloadsAllTime: 1019
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -156,4 +157,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 279.0
 approxSizeMb: 279.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

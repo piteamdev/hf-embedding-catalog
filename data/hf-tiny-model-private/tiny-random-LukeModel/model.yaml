@@ -10,7 +10,7 @@ tags:
 - feature-extraction
 - endpoints_compatible
 - region:us
-downloads: 3
+downloads: 7
 likes: 0
 modelId: hf-tiny-model-private/tiny-random-LukeModel
 author: hf-tiny-model-private
@@ -18,6 +18,7 @@ sha: 2e54460d246312aa05964a4c7a9d1f2f89b5b0ba
 lastModified: '2023-03-29T19:04:17.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 config:
   architectures:
   - LukeModel
@@ -73,7 +74,7 @@ config:
       rstrip: false
       single_word: false
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -89,7 +90,7 @@ siblings:
 spaces: []
 createdAt: '2023-03-29T19:04:12.000Z'
 usedStorage: 29761815
-downloadsAllTime: 260
+downloadsAllTime: 314
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -119,4 +120,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

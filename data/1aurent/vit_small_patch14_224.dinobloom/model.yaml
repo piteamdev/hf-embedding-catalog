@@ -11,12 +11,12 @@ tags:
 - arxiv:2404.05022
 - license:apache-2.0
 - region:us
-downloads: 314
+downloads: 1520
 likes: 1
 modelId: 1aurent/vit_small_patch14_224.dinobloom
 author: 1aurent
-sha: 081273a56d4512d90ddafcc47b28e8b21b29ce01
-lastModified: '2024-05-20T18:38:08.000Z'
+sha: 7e41a5fb47917ea5cf4fe35b3403421fec146f15
+lastModified: '2026-11-23T08:51:39.000Z'
 gated: false
 disabled: false
 model-index: null
@@ -28,36 +28,40 @@ cardData:
   - image-classification
   library_name: timm
   license: apache-2.0
+  new_version: MarrLab/DinoBloom
 siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
 - rfilename: config.json
 - rfilename: model.safetensors
-spaces: []
+spaces:
+- jia-jing-zhang-dev/AI-Vision-Biomedical-Analytics
 createdAt: '2024-05-20T17:47:52.000Z'
 safetensors:
   parameters:
     F32: 21628800
   total: 21628800
 usedStorage: 86530944
-downloadsAllTime: 7023
+downloadsAllTime: 11675
 inferenceProviderMapping: {}
 configJson:
   architecture: vit_small_patch14_dinov2
   num_classes: 0
   num_features: 384
   global_pool: token
+  model_args:
+    img_size: 224
   pretrained_cfg:
     tag: lvd142m
     custom_load: false
     input_size:
     - 3
-    - 518
-    - 518
+    - 224
+    - 224
     fixed_input_size: true
-    interpolation: bicubic
+    interpolation: bilinear
     crop_pct: 1.0
-    crop_mode: center
+    crop_mode: squash
     mean:
     - 0.485
     - 0.456
@@ -74,4 +78,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 86.5
 approxSizeMb: 86.5
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

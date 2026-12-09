@@ -10,7 +10,7 @@ tags:
 - feature-extraction
 - endpoints_compatible
 - region:us
-downloads: 17
+downloads: 6
 likes: 0
 modelId: Lakoc/fisher_conformer_enc_14_layers_smaller_hidden
 author: Lakoc
@@ -23,7 +23,7 @@ config:
   - Wav2Vec2ConformerModel
   model_type: wav2vec2-conformer
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoProcessor
 siblings:
@@ -33,7 +33,7 @@ siblings:
 spaces: []
 createdAt: '2023-10-01T10:59:04.000Z'
 usedStorage: 459040430
-downloadsAllTime: 40
+downloadsAllTime: 79
 inferenceProviderMapping: {}
 configJson:
   activation_dropout: 0.1
@@ -125,4 +125,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

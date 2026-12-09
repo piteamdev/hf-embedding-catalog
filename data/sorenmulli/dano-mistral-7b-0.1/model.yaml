@@ -17,7 +17,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 6
+downloads: 12
 likes: 1
 modelId: sorenmulli/dano-mistral-7b-0.1
 author: sorenmulli
@@ -45,7 +45,7 @@ cardData:
   - da
   base_model: mistralai/Mistral-7B-v0.1
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -69,7 +69,7 @@ safetensors:
     F32: 7110660096
   total: 7110660096
 usedStorage: 28442672184
-downloadsAllTime: 179
+downloadsAllTime: 237
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: .
@@ -98,4 +98,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 28442.7
 approxSizeMb: 28442.6
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

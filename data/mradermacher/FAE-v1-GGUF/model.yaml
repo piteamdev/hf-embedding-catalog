@@ -15,7 +15,7 @@ tags:
 - base_model:quantized:qinxianliu/FAE-v1
 - endpoints_compatible
 - region:us
-downloads: 53
+downloads: 108
 likes: 0
 modelId: mradermacher/FAE-v1-GGUF
 author: mradermacher
@@ -42,6 +42,7 @@ gguf:
   architecture: bert
   context_length: 512
   causal: false
+  pooling_type: 1
   totalFileSize: 670530880
 siblings:
 - rfilename: .gitattributes
@@ -61,10 +62,10 @@ siblings:
 spaces: []
 createdAt: '2025-03-01T18:49:42.000Z'
 usedStorage: 3080701248
-downloadsAllTime: 771
+downloadsAllTime: 1198
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-09T22:07:05.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

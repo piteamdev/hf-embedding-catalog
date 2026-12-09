@@ -11,7 +11,7 @@ tags:
 - arxiv:1910.09700
 - endpoints_compatible
 - region:us
-downloads: 3
+downloads: 25
 likes: 0
 modelId: bolu61/codebert-base-mlm-finetune-logchunks
 author: bolu61
@@ -37,7 +37,7 @@ cardData:
   library_name: transformers
   tags: []
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -56,7 +56,7 @@ safetensors:
     F32: 124645632
   total: 124645632
 usedStorage: 498604904
-downloadsAllTime: 5
+downloadsAllTime: 70
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: models/codebert-base-mlm-finetune-logchunks
@@ -87,4 +87,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 498.6
 approxSizeMb: 498.6
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

@@ -13,7 +13,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 7
+downloads: 9
 likes: 1
 modelId: kangqi-ni/Mistral-7B-Instruct-v0.1_bio-tutor_dpo
 author: kangqi-ni
@@ -43,7 +43,7 @@ cardData:
   - mistral
   library_name: transformers
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -65,7 +65,7 @@ safetensors:
     F16: 7110660096
   total: 7110660096
 usedStorage: 14221845331
-downloadsAllTime: 11601
+downloadsAllTime: 11655
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: /data/kn22/spock_bio/spock_bio_mistral-instruct_r10/
@@ -93,4 +93,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 14221.4
 approxSizeMb: 14221.3
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

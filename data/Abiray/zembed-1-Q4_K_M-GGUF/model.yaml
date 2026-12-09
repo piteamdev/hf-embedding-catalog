@@ -16,9 +16,8 @@ tags:
 - license:cc-by-nc-4.0
 - endpoints_compatible
 - region:us
-- conversational
-downloads: 229
-likes: 3
+downloads: 64
+likes: 5
 modelId: Abiray/zembed-1-Q4_K_M-GGUF
 author: Abiray
 sha: c1fed1b47f407fdf5ceb25d6919ac7e5237151c9
@@ -80,6 +79,7 @@ gguf:
     \ is false %}\n        {{- '<think>\\n\\n</think>\\n\\n' }}\n    {%- endif %}\n{%- endif %}"
   bos_token: <|endoftext|>
   eos_token: <|im_end|>
+  pooling_type: 3
   totalFileSize: 2497280960
 siblings:
 - rfilename: .gitattributes
@@ -88,10 +88,10 @@ siblings:
 spaces: []
 createdAt: '2026-03-11T16:31:34.000Z'
 usedStorage: 2497280960
-downloadsAllTime: 788
+downloadsAllTime: 2962
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

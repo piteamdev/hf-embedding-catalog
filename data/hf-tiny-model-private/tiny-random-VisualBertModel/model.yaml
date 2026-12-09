@@ -10,7 +10,7 @@ tags:
 - feature-extraction
 - endpoints_compatible
 - region:us
-downloads: 3
+downloads: 38
 likes: 0
 modelId: hf-tiny-model-private/tiny-random-VisualBertModel
 author: hf-tiny-model-private
@@ -18,6 +18,7 @@ sha: 18fe973d3677eb673fb664d866e1a2810295c2f0
 lastModified: '2023-03-29T19:32:24.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 config:
   architectures:
   - VisualBertModel
@@ -29,7 +30,7 @@ config:
     sep_token: '[SEP]'
     unk_token: '[UNK]'
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -43,7 +44,7 @@ siblings:
 spaces: []
 createdAt: '2023-03-29T19:32:20.000Z'
 usedStorage: 890657
-downloadsAllTime: 393
+downloadsAllTime: 488
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -80,4 +81,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

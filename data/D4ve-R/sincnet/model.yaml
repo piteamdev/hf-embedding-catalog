@@ -7,18 +7,17 @@ tags:
 - transformers
 - safetensors
 - sincnet
-- image-feature-extraction
+- feature-extraction
 - audio
 - voice-activity-detection
 - speaker-recognition
 - speaker-segmentation
-- feature-extraction
 - arxiv:1808.00158
 - custom_code
 - arxiv:1910.09700
 - license:mit
 - region:us
-downloads: 17
+downloads: 32
 likes: 0
 modelId: D4ve-R/sincnet
 author: D4ve-R
@@ -47,7 +46,7 @@ cardData:
 transformersInfo:
   auto_model: AutoModel
   custom_class: model_hf.SincNetModel
-  pipeline_tag: image-feature-extraction
+  pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
@@ -63,7 +62,7 @@ safetensors:
     F32: 42852
   total: 42852
 usedStorage: 345536
-downloadsAllTime: 655
+downloadsAllTime: 751
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -92,4 +91,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.2
 approxSizeMb: 0.2
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

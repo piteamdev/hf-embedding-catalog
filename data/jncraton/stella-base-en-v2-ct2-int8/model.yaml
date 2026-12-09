@@ -14,7 +14,7 @@ tags:
 - model-index
 - endpoints_compatible
 - region:us
-downloads: 19
+downloads: 7
 likes: 0
 modelId: jncraton/stella-base-en-v2-ct2-int8
 author: jncraton
@@ -22,6 +22,7 @@ sha: 2ac4ffab285455484014d127daf2aab79d83b696
 lastModified: '2024-04-20T18:02:00.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index:
 - name: stella-base-en-v2
   results:
@@ -7217,21 +7218,10 @@ siblings:
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
 - rfilename: vocabulary.json
-spaces:
-- mteb/leaderboard_legacy
-- SmileXing/leaderboard
-- sq66/leaderboard_legacy
-- q275343119/leaderboard
-- Chengyanci/11
-- yanciyuyu/1
-- n8n-1/8
-- reader-1/1
-- lake-synctv/leaderboard
-- shiwan7788/leaderboard-uni
-- hhyz/Leaderboard
+spaces: []
 createdAt: '2024-04-20T18:01:20.000Z'
 usedStorage: 110465909
-downloadsAllTime: 69
+downloadsAllTime: 159
 inferenceProviderMapping: {}
 configJson:
   bos_token: <s>
@@ -7242,4 +7232,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

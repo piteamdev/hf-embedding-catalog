@@ -10,15 +10,15 @@ tags:
 - feature-extraction
 - protein-language-model
 - en
-- license:mit
+- license:afl-3.0
 - endpoints_compatible
 - region:us
-downloads: 5
+downloads: 35
 likes: 0
 modelId: virtual-human-chc/prot_t5_xxl_bfd
 author: virtual-human-chc
-sha: 408959f980750da7d3b4ae78db8ed289f7d7966e
-lastModified: '2025-10-22T18:37:35.000Z'
+sha: ab123564ac58466d7dda645d779e34c0445b2fcc
+lastModified: '2026-11-19T11:00:34.000Z'
 gated: false
 disabled: false
 model-index: null
@@ -28,15 +28,18 @@ config:
   model_type: t5
   tokenizer_config: {}
 cardData:
-  license: mit
+  license: afl-3.0
   language:
   - en
   pipeline_tag: feature-extraction
   tags:
   - protein-language-model
   library_name: transformers
+  vh_modality: proteins
+  vh_citation: https://doi.org/10.1109/TPAMI.2021.3095381
+  vh_developer: Elnaggar et al. (Rostlab, TUM)
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -51,8 +54,8 @@ siblings:
 - rfilename: tokenizer_config.json
 spaces: []
 createdAt: '2025-10-21T19:24:22.000Z'
-usedStorage: 45098694290
-downloadsAllTime: 9
+usedStorage: 90196971474
+downloadsAllTime: 124
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -78,4 +81,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

@@ -11,7 +11,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 1
+downloads: 10
 likes: 0
 modelId: smallsuper/Mistral-7B-v0.1-4bit-32rank
 author: smallsuper
@@ -33,7 +33,7 @@ config:
 cardData:
   pipeline_tag: feature-extraction
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -59,7 +59,7 @@ safetensors:
     BF16: 7110660096
   total: 7110660096
 usedStorage: 14557600685
-downloadsAllTime: 25
+downloadsAllTime: 65
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: mistralai/Mistral-7B-v0.1
@@ -88,4 +88,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 14389.2
 approxSizeMb: 14221.3
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

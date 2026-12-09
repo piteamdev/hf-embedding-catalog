@@ -11,7 +11,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 3
+downloads: 5
 likes: 0
 modelId: Abe13/juniper-all-mpnet-base-v2
 author: Abe13
@@ -19,6 +19,7 @@ sha: 6b0841781e9ab38f6c5202152e00910521063c95
 lastModified: '2024-02-16T02:44:00.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 config:
   architectures:
   - MPNetModel
@@ -32,7 +33,7 @@ config:
     sep_token: </s>
     unk_token: '[UNK]'
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -50,7 +51,7 @@ safetensors:
     F32: 109486464
   total: 109486464
 usedStorage: 437967672
-downloadsAllTime: 10
+downloadsAllTime: 47
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: models/all-mpnet-base-v2
@@ -77,4 +78,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 438.0
 approxSizeMb: 437.9
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

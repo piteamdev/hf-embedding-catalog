@@ -11,7 +11,6 @@ tags:
 - kl3m
 - legal
 - financial
-- mlm
 - long-context
 - en
 - arxiv:2503.17247
@@ -20,15 +19,15 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 8
+downloads: 108
 likes: 0
 modelId: alea-institute/kl3m-doc-pico-long-001
 author: alea-institute
-sha: 3e70a271121ceb7c519989fab18498da85510b2e
-lastModified: '2025-04-11T01:27:28.000Z'
+sha: dae92d7f34447fb47aebe7ee1c62876334c75c5c
+lastModified: '2026-09-28T14:41:49.000Z'
 gated: false
 disabled: false
-mask_token: <mask>
+mask_token: <|mask|>
 widgetData:
 - text: <|cls|> This Credit Agreement is made and entered into as of [DATE], by and between [BORROWER NAME], a Delaware corporation
     with its principal place of business at [ADDRESS] (the "<|mask|>"), and [LENDER NAME], a national banking association
@@ -60,7 +59,6 @@ cardData:
   - kl3m
   - legal
   - financial
-  - mlm
   - roberta
   - long-context
   pipeline_tag: feature-extraction
@@ -75,7 +73,7 @@ cardData:
   - do_sample: true
   date: '2025-02-28T00:00:00.000Z'
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -86,15 +84,14 @@ siblings:
 - rfilename: special_tokens_map.json
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
-spaces:
-- eduagarcia/multilingual-tokenizer-leaderboard
+spaces: []
 createdAt: '2025-02-28T17:08:09.000Z'
 safetensors:
   parameters:
     F32: 40987648
   total: 40987648
 usedStorage: 175685312
-downloadsAllTime: 184
+downloadsAllTime: 437
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: models/kl3m-doc-pico-long-001
@@ -124,4 +121,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 164.0
 approxSizeMb: 164.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

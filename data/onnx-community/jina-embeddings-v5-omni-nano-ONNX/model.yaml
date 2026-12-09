@@ -7,7 +7,6 @@ tags:
 - transformers.js
 - onnx
 - jina_embeddings_v5_omni
-- image-feature-extraction
 - feature-extraction
 - sentence-similarity
 - multimodal
@@ -21,14 +20,15 @@ tags:
 - base_model:quantized:jinaai/jina-embeddings-v5-omni-nano
 - license:cc-by-nc-4.0
 - region:us
-downloads: 41
-likes: 2
+downloads: 37
+likes: 8
 modelId: onnx-community/jina-embeddings-v5-omni-nano-ONNX
 author: onnx-community
 sha: e3bbd1a1da40fd3ef586d4ed18e53123724fd832
 lastModified: '2026-05-12T19:40:02.000Z'
 gated: false
 disabled: false
+mask_token: <|mask|>
 model-index: null
 config:
   architectures:
@@ -130,7 +130,7 @@ cardData:
 transformersInfo:
   auto_model: AutoModel
   custom_class: modeling_jina_embeddings_v5_omni.JinaEmbeddingsV5OmniModel
-  pipeline_tag: image-feature-extraction
+  pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
@@ -165,7 +165,7 @@ spaces:
 - shreyask/jina-omni-webgpu
 createdAt: '2026-05-12T18:28:17.000Z'
 usedStorage: 10448399741
-downloadsAllTime: 41
+downloadsAllTime: 504
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -270,4 +270,4 @@ onnxFiles:
   onnx/vision_model_q4f16.onnx: 0.5
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-09T22:07:05.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

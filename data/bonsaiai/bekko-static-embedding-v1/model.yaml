@@ -1,0 +1,72 @@
+_id: 6b1817c7f7a7e1f1848a98da
+id: bonsaiai/bekko-static-embedding-v1
+private: false
+pipeline_tag: feature-extraction
+library_name: bonsaiai
+tags:
+- bonsaiai
+- safetensors
+- npu
+- feature-extraction
+- base_model:hotchpotch/bekko-static-embedding-v1
+- base_model:quantized:hotchpotch/bekko-static-embedding-v1
+- license:mit
+- region:us
+downloads: 19
+likes: 0
+modelId: bonsaiai/bekko-static-embedding-v1
+author: bonsaiai
+sha: 488beb6a527cba165315ea6a272faaa774e629c6
+lastModified: '2026-12-08T18:17:05.000Z'
+gated: false
+disabled: false
+model-index: null
+config: {}
+cardData:
+  license: mit
+  base_model: hotchpotch/bekko-static-embedding-v1
+  base_model_relation: quantized
+  library_name: bonsaiai
+  pipeline_tag: feature-extraction
+  tags:
+  - bonsaiai
+  - npu
+siblings:
+- rfilename: .gitattributes
+- rfilename: README.md
+- rfilename: any/bekko-static-embedding-v1/v0-90c7a702/entry.json
+- rfilename: any/bekko-static-embedding-v1/v0-90c7a702/model.safetensors
+- rfilename: any/tokenizer/v0-ace33226/entry.json
+- rfilename: any/tokenizer/v0-ace33226/tokenizer.tok
+- rfilename: config.json
+- rfilename: original/hotchpotch/bekko-static-embedding-v1/bonsaiai-lock.json
+- rfilename: original/hotchpotch/bekko-static-embedding-v1/tokenizer.json
+spaces: []
+createdAt: '2026-12-08T14:44:23.000Z'
+usedStorage: 414911688
+downloadsAllTime: 19
+inferenceProviderMapping: {}
+configJson:
+  bonsaiai:
+    format: 1
+    model: bekko-static-embedding-v1
+    source:
+      repo: hotchpotch/bekko-static-embedding-v1
+      commit: c18167b8f244c1bc6de21ce9b710bac8a29c4615
+    entries:
+    - path: any/bekko-static-embedding-v1/v0-90c7a702
+      kind: static
+      target: any
+      key: 90c7a702667c27f78144611279b2ba76d7258316a5cf096c59968fe9a55d97e5
+      bytes: 409600096
+      made: '2026-12-05T04:04:43Z'
+    - path: any/tokenizer/v0-ace33226
+      kind: tokenizer
+      target: any
+      key: ace332267558d07f69a8812027837d18479909359a8086c219859f655cb46079
+      bytes: 5311592
+      made: '2026-12-04T12:51:56Z'
+onnxFiles: {}
+safetensorsSizeMb: 409.6
+approxSizeMb: 0.0
+fetchedAt: '2026-12-09T16:19:24.000Z'

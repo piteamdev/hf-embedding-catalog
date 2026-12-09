@@ -7,7 +7,6 @@ tags:
 - transformers
 - pytorch
 - jina_clip
-- image-feature-extraction
 - feature-extraction
 - sentence-similarity
 - mteb
@@ -27,6 +26,7 @@ sha: aafb6f065f66244f997599c6180fc08d9be7d6c0
 lastModified: '2024-06-24T08:54:15.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -56,7 +56,7 @@ cardData:
 transformersInfo:
   auto_model: AutoModel
   custom_class: modeling_clip.JinaCLIPModel
-  pipeline_tag: image-feature-extraction
+  pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
@@ -78,21 +78,10 @@ siblings:
 - rfilename: tokenizer_config.json
 - rfilename: transform.py
 - rfilename: vocab.txt
-spaces:
-- mteb/leaderboard_legacy
-- SmileXing/leaderboard
-- sq66/leaderboard_legacy
-- q275343119/leaderboard
-- Chengyanci/11
-- yanciyuyu/1
-- n8n-1/8
-- reader-1/1
-- lake-synctv/leaderboard
-- shiwan7788/leaderboard-uni
-- hhyz/Leaderboard
+spaces: []
 createdAt: '2024-06-21T14:11:50.000Z'
 usedStorage: 890826430
-downloadsAllTime: 219
+downloadsAllTime: 374
 inferenceProviderMapping: {}
 configJson:
   _commit_hash: null
@@ -263,4 +252,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

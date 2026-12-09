@@ -17,7 +17,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 17
+downloads: 16
 likes: 3
 modelId: selfconstruct3d/AttackGroup-MPNET
 author: selfconstruct3d
@@ -25,6 +25,7 @@ sha: 944949c494af9d510f9000d49c2b7ca94c589710
 lastModified: '2025-11-06T09:28:06.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -50,7 +51,7 @@ cardData:
   base_model:
   - sentence-transformers/all-mpnet-base-v2
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -71,7 +72,7 @@ safetensors:
     F32: 109654656
   total: 109654656
 usedStorage: 877280880
-downloadsAllTime: 344
+downloadsAllTime: 471
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: mpnet_classification_finetuned_v2
@@ -98,4 +99,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 438.6
 approxSizeMb: 438.6
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

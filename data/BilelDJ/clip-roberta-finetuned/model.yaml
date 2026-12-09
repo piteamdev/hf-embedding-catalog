@@ -12,7 +12,7 @@ tags:
 - generated_from_trainer
 - endpoints_compatible
 - region:us
-downloads: 4
+downloads: 6
 likes: 0
 modelId: BilelDJ/clip-roberta-finetuned
 author: BilelDJ
@@ -20,6 +20,7 @@ sha: d97542af1a6f2ce19823747e2dc92a2c21823515
 lastModified: '2024-04-24T21:22:57.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index:
 - name: clip-roberta-finetuned
   results: []
@@ -42,7 +43,7 @@ cardData:
   - name: clip-roberta-finetuned
     results: []
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoProcessor
 siblings:
@@ -89,7 +90,7 @@ safetensors:
     F32: 212888064
   total: 212888064
 usedStorage: 4258201395
-downloadsAllTime: 14
+downloadsAllTime: 46
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: ./clip-roberta
@@ -253,4 +254,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 851.6
 approxSizeMb: 851.6
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

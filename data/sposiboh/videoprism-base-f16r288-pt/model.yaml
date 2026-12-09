@@ -7,14 +7,13 @@ tags:
 - transformers
 - safetensors
 - videoprism
-- image-feature-extraction
+- feature-extraction
 - video
 - vision
-- feature-extraction
 - custom_code
 - license:apache-2.0
 - region:us
-downloads: 17
+downloads: 48
 likes: 0
 modelId: sposiboh/videoprism-base-f16r288-pt
 author: sposiboh
@@ -42,7 +41,8 @@ cardData:
 transformersInfo:
   auto_model: AutoModel
   custom_class: modeling_videoprism.VideoPrismModel
-  pipeline_tag: image-feature-extraction
+  pipeline_tag: feature-extraction
+  processor: AutoProcessor
 siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
@@ -59,7 +59,7 @@ safetensors:
     F32: 114365184
   total: 114365184
 usedStorage: 457495776
-downloadsAllTime: 30
+downloadsAllTime: 1867
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -83,4 +83,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 457.5
 approxSizeMb: 457.5
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

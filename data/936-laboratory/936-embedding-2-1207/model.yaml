@@ -1,0 +1,79 @@
+_id: 6b16a6b42b3f8d00f4544a6d
+id: 936-laboratory/936-embedding-2-1207
+private: false
+pipeline_tag: feature-extraction
+library_name: pytorch
+tags:
+- pytorch
+- safetensors
+- sentence-similarity
+- text-embeddings-inference
+- chinese
+- retrieval
+- research-preview
+- feature-extraction
+- zh
+- license:mit
+- region:us
+downloads: 57
+likes: 1
+modelId: 936-laboratory/936-embedding-2-1207
+author: 936-laboratory
+sha: 53840e386bc556fd0f8e56c9ff1ca9e90a00925a
+lastModified: '2026-12-07T14:06:46.000Z'
+gated: false
+disabled: false
+model-index: null
+config: {}
+cardData:
+  license: mit
+  language:
+  - zh
+  library_name: pytorch
+  pipeline_tag: feature-extraction
+  tags:
+  - sentence-similarity
+  - text-embeddings-inference
+  - chinese
+  - retrieval
+  - research-preview
+siblings:
+- rfilename: .gitattributes
+- rfilename: 936-embedding-2-1207.zip
+- rfilename: LICENSE
+- rfilename: NOTICE
+- rfilename: README.md
+- rfilename: SHA256SUMS.txt
+- rfilename: config.json
+- rfilename: example.py
+- rfilename: inference.py
+- rfilename: model.py
+- rfilename: model.safetensors
+- rfilename: release.json
+- rfilename: requirements.txt
+- rfilename: tokenizer.json
+spaces: []
+createdAt: '2026-12-07T12:29:40.000Z'
+safetensors:
+  parameters:
+    F32: 13222790
+  total: 13222790
+usedStorage: 102066462
+downloadsAllTime: 57
+inferenceProviderMapping: {}
+configJson:
+  vocab_size: 32000
+  hidden: 256
+  layers: 6
+  heads: 4
+  ffn: 1024
+  max_pos: 384
+  dropout: 0.1
+  out_dim: 384
+  eps: 1.0e-06
+  layer_pool: true
+  center: true
+onnxFiles: {}
+safetensorsSizeMb: 52.9
+approxSizeMb: 52.9
+fetchedAt: '2026-12-09T16:19:24.000Z'

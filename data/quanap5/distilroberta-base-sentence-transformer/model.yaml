@@ -6,6 +6,7 @@ library_name: sentence-transformers
 tags:
 - sentence-transformers
 - safetensors
+- roberta
 - sentence-similarity
 - feature-extraction
 - generated_from_trainer
@@ -15,9 +16,10 @@ tags:
 - arxiv:1703.07737
 - base_model:distilbert/distilroberta-base
 - base_model:finetune:distilbert/distilroberta-base
+- text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 1
+downloads: 4
 likes: 0
 modelId: quanap5/distilroberta-base-sentence-transformer
 author: quanap5
@@ -25,6 +27,7 @@ sha: aa41c9288595a7dc37898685dd7f9a619c5b0ac5
 lastModified: '2025-07-31T08:50:47.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 widgetData:
 - source_sentence: If you had a time machine with one-way travel, would you go to the past or the future, and why?
   sentences:
@@ -52,7 +55,18 @@ widgetData:
   - What is the probability of winning the lottery?
   - What does color mean to a blind person?
 model-index: null
-config: {}
+config:
+  architectures:
+  - RobertaModel
+  model_type: roberta
+  tokenizer_config:
+    bos_token: <s>
+    cls_token: <s>
+    eos_token: </s>
+    mask_token: <mask>
+    pad_token: <pad>
+    sep_token: </s>
+    unk_token: <unk>
 cardData:
   tags:
   - sentence-transformers
@@ -112,7 +126,7 @@ safetensors:
     F32: 82118400
   total: 82118400
 usedStorage: 328600520
-downloadsAllTime: 33
+downloadsAllTime: 359
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -141,4 +155,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 328.5
 approxSizeMb: 328.5
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

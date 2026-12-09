@@ -11,7 +11,7 @@ tags:
 - feature-extraction
 - endpoints_compatible
 - region:us
-downloads: 3
+downloads: 70
 likes: 0
 modelId: leoh/roberta-base-8196
 author: leoh
@@ -75,7 +75,7 @@ config:
       rstrip: false
       single_word: false
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -95,7 +95,7 @@ safetensors:
     F32: 130566912
   total: 130575136
 usedStorage: 1044753653
-downloadsAllTime: 285
+downloadsAllTime: 719
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: leoh/roberta-base-8196
@@ -125,4 +125,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 522.4
 approxSizeMb: 522.3
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

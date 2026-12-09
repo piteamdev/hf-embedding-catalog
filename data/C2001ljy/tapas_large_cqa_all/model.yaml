@@ -10,7 +10,7 @@ tags:
 - feature-extraction
 - endpoints_compatible
 - region:us
-downloads: 5
+downloads: 19
 likes: 0
 modelId: C2001ljy/tapas_large_cqa_all
 author: C2001ljy
@@ -18,6 +18,7 @@ sha: 1a1deeeb38905d1880a377a52ea2da8e33c7f1cb
 lastModified: '2024-07-31T15:59:16.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 config:
   architectures:
   - TapasModel
@@ -29,7 +30,7 @@ config:
     sep_token: '[SEP]'
     unk_token: '[UNK]'
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -46,7 +47,7 @@ safetensors:
     F32: 336730112
   total: 336730112
 usedStorage: 1346968688
-downloadsAllTime: 860
+downloadsAllTime: 922
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: google/tapas-large
@@ -110,4 +111,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1347.0
 approxSizeMb: 1346.9
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

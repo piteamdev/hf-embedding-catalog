@@ -11,7 +11,7 @@ tags:
 - arxiv:1910.09700
 - endpoints_compatible
 - region:us
-downloads: 4
+downloads: 6
 likes: 0
 modelId: ljnlonoljpiljm/webssl-dino300m-full2b-224-xlm-roberta-base
 author: ljnlonoljpiljm
@@ -19,6 +19,7 @@ sha: 275106653736b03fd2ae35bffd62c072c1fb43c1
 lastModified: '2025-05-18T13:47:37.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -36,7 +37,7 @@ cardData:
   library_name: transformers
   tags: []
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoProcessor
 siblings:
@@ -56,7 +57,7 @@ safetensors:
     F32: 582616320
   total: 582616320
 usedStorage: 2352697565
-downloadsAllTime: 19
+downloadsAllTime: 59
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -260,4 +261,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 2330.5
 approxSizeMb: 2330.5
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

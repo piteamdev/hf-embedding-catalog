@@ -1,7 +1,7 @@
 _id: 69e4b11ec3f0c38f761b49bd
 id: AbteeXAILab/lumynax-embed-bge-m3
 private: false
-pipeline_tag: feature-extraction
+pipeline_tag: sentence-similarity
 library_name: sentence-transformers
 tags:
 - sentence-transformers
@@ -13,9 +13,13 @@ tags:
 - new-zealand
 - sovereign-ai
 - text
-- feature-extraction
+- legacy
+- outdated
+- sentence-similarity
 - en
 - mi
+- base_model:BAAI/bge-m3
+- base_model:finetune:BAAI/bge-m3
 - license:mit
 - endpoints_compatible
 - region:us
@@ -23,16 +27,22 @@ downloads: 0
 likes: 0
 modelId: AbteeXAILab/lumynax-embed-bge-m3
 author: AbteeXAILab
-sha: 1e0e4d46935b6a0d95b506178fd81722a3bae1e2
-lastModified: '2026-06-05T22:15:51.000Z'
+sha: f82224a1495e1d4044e1d862999e5cad6c27ce7d
+lastModified: '2026-09-03T02:31:38.000Z'
 gated: false
 disabled: false
+widgetData:
+- source_sentence: That is a happy person
+  sentences:
+  - That is a happy dog
+  - That is a very happy person
+  - Today is a sunny day
 model-index: null
 config: {}
 cardData:
   license: mit
   library_name: sentence-transformers
-  pipeline_tag: feature-extraction
+  pipeline_tag: sentence-similarity
   language:
   - en
   - mi
@@ -45,6 +55,9 @@ cardData:
   - new-zealand
   - sovereign-ai
   - text
+  - legacy
+  - outdated
+  base_model: BAAI/bge-m3
 siblings:
 - rfilename: .gitattributes
 - rfilename: LICENSE.txt
@@ -52,11 +65,6 @@ siblings:
 - rfilename: VERSION.txt
 - rfilename: artifacts/release_training_summary.json
 - rfilename: checksums.sha256
-- rfilename: docs/lumynax-capability.svg
-- rfilename: docs/lumynax-overview.svg
-- rfilename: docs/lumynax-release-map.svg
-- rfilename: docs/lumynax-release-overview.svg
-- rfilename: docs/lumynax-runtime-flow.svg
 - rfilename: hf_space/README.md
 - rfilename: hf_space/app.py
 - rfilename: hf_space/requirements.txt
@@ -92,4 +100,4 @@ configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

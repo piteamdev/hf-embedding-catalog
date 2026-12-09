@@ -20,7 +20,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 27
+downloads: 11
 likes: 0
 modelId: rlsChapters/Chapters-SFR-Embedding-Mistral
 author: rlsChapters
@@ -9341,7 +9341,7 @@ cardData:
   - en
   license: cc-by-nc-4.0
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -9364,25 +9364,14 @@ siblings:
 - rfilename: tokenizer.json
 - rfilename: tokenizer.model
 - rfilename: tokenizer_config.json
-spaces:
-- mteb/leaderboard_legacy
-- SmileXing/leaderboard
-- sq66/leaderboard_legacy
-- q275343119/leaderboard
-- Chengyanci/11
-- yanciyuyu/1
-- n8n-1/8
-- reader-1/1
-- lake-synctv/leaderboard
-- shiwan7788/leaderboard-uni
-- hhyz/Leaderboard
+spaces: []
 createdAt: '2024-02-23T21:51:49.000Z'
 safetensors:
   parameters:
     F32: 7110660096
   total: 7110660096
 usedStorage: 28443165627
-downloadsAllTime: 669
+downloadsAllTime: 874
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: Salesforce/SFR-Embedding-Mistral
@@ -9412,4 +9401,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 28442.7
 approxSizeMb: 28442.6
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

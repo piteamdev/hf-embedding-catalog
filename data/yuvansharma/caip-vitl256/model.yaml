@@ -7,20 +7,20 @@ tags:
 - transformers
 - safetensors
 - caip
-- image-feature-extraction
+- feature-extraction
 - clip
 - siglip
 - vision-language
-- feature-extraction
 - custom_code
+- arxiv:2606.17256
 - license:mit
 - region:us
-downloads: 22
+downloads: 32
 likes: 1
 modelId: yuvansharma/caip-vitl256
 author: yuvansharma
-sha: 0806bd5078b6da1dab37e440e6ca697be4cc5496
-lastModified: '2026-06-07T18:13:10.000Z'
+sha: 614a7ea79c3c3ec9d992aa74824c036d1ce69a48
+lastModified: '2026-07-26T18:44:11.000Z'
 gated: false
 disabled: false
 model-index: null
@@ -48,13 +48,14 @@ cardData:
 transformersInfo:
   auto_model: AutoModel
   custom_class: modeling_caip.CaipModel
-  pipeline_tag: image-feature-extraction
+  pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitattributes
 - rfilename: BUILD_VERSIONS.txt
 - rfilename: LICENSE
 - rfilename: README.md
 - rfilename: __init__.py
+- rfilename: action_stats.json
 - rfilename: config.json
 - rfilename: configuration_caip.py
 - rfilename: image_processing_caip.py
@@ -71,12 +72,17 @@ spaces: []
 createdAt: '2026-06-07T17:54:21.000Z'
 safetensors:
   parameters:
-    F32: 877341696
-  total: 877341696
-usedStorage: 5298554032
-downloadsAllTime: 22
+    F32: 929233920
+  total: 929233920
+usedStorage: 10874111900
+downloadsAllTime: 1315
 inferenceProviderMapping: {}
 configJson:
+  action_dim: 378
+  action_dropout: 0.1
+  action_max_seq_len: 64
+  action_num_heads: 8
+  action_num_layers: 4
   architectures:
   - CaipModel
   auto_map:
@@ -85,6 +91,7 @@ configJson:
   context_length: 64
   cross_attn_num_heads: 16
   cross_attn_use_text_tokens: true
+  dtype: float32
   embed_cls: true
   embed_dim: 1024
   eos_id: 2
@@ -112,11 +119,10 @@ configJson:
   text_mlp_ratio: 4.0
   text_width: 1024
   timm_model_name: vit_large_patch16_siglip_256
-  torch_dtype: float32
-  transformers_version: 4.51.3
+  transformers_version: 4.57.1
   vision_width: 1024
   vocab_size: 256000
 onnxFiles: {}
-safetensorsSizeMb: 3509.4
-approxSizeMb: 3509.4
-fetchedAt: '2026-06-10T07:15:01.000Z'
+safetensorsSizeMb: 0.0
+approxSizeMb: 3716.9
+fetchedAt: '2026-12-09T16:19:24.000Z'

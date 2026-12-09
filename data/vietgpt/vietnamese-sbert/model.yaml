@@ -11,7 +11,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 4
+downloads: 12
 likes: 1
 modelId: vietgpt/vietnamese-sbert
 author: vietgpt
@@ -33,7 +33,7 @@ config:
     sep_token: </s>
     unk_token: <unk>
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -53,7 +53,7 @@ safetensors:
     F32: 134998272
   total: 134998272
 usedStorage: 540015464
-downloadsAllTime: 395
+downloadsAllTime: 474
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: keepitreal/vietnamese-sbert
@@ -85,4 +85,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 540.0
 approxSizeMb: 540.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

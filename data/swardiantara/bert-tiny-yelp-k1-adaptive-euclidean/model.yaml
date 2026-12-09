@@ -1,4 +1,4 @@
-_id: 6a2ac580ef0dcdec67c3262a
+_id: 6a2c9f7bd14d91be95b0ae07
 id: swardiantara/bert-tiny-yelp-k1-adaptive-euclidean
 private: false
 pipeline_tag: sentence-similarity
@@ -10,7 +10,7 @@ tags:
 - sentence-similarity
 - feature-extraction
 - generated_from_trainer
-- dataset_size:2925000
+- dataset_size:2925010
 - loss:OrdinalProxyContrastiveLoss
 - arxiv:1908.10084
 - base_model:google/bert_uncased_L-2_H-128_A-2
@@ -18,12 +18,12 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 0
+downloads: 10
 likes: 0
 modelId: swardiantara/bert-tiny-yelp-k1-adaptive-euclidean
 author: swardiantara
-sha: 4634d554c1567fe1b87e5febbad6a6f9ceab5f66
-lastModified: '2026-06-11T14:26:20.000Z'
+sha: c3445552183c9590f26618c8f66f0f2ed5d54a9b
+lastModified: '2026-06-13T00:08:39.000Z'
 gated: false
 disabled: false
 mask_token: '[MASK]'
@@ -215,7 +215,7 @@ cardData:
   - sentence-similarity
   - feature-extraction
   - generated_from_trainer
-  - dataset_size:2925000
+  - dataset_size:2925010
   - loss:OrdinalProxyContrastiveLoss
   base_model: google/bert_uncased_L-2_H-128_A-2
   widget:
@@ -406,13 +406,13 @@ siblings:
 - rfilename: tokenizer_config.json
 - rfilename: tsne_validation.pdf
 spaces: []
-createdAt: '2026-06-11T14:26:08.000Z'
+createdAt: '2026-06-13T00:08:27.000Z'
 safetensors:
   parameters:
     F32: 4385920
   total: 4385920
 usedStorage: 17547912
-downloadsAllTime: 0
+downloadsAllTime: 447
 inferenceProviderMapping: {}
 configJson:
   add_cross_attention: false
@@ -443,4 +443,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 17.5
 approxSizeMb: 17.5
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

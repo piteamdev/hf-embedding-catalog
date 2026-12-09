@@ -12,7 +12,7 @@ tags:
 - dataset:MP
 - endpoints_compatible
 - region:us
-downloads: 4
+downloads: 7
 likes: 0
 modelId: kengamd/clip-roberta-finetuned
 author: kengamd
@@ -20,6 +20,7 @@ sha: 1424aecaecc7a5a4c2fb2d63d5d316c3dd341d20
 lastModified: '2023-08-02T08:19:09.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index:
 - name: clip-roberta-finetuned
   results: []
@@ -44,7 +45,7 @@ cardData:
   - name: clip-roberta-finetuned
     results: []
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoProcessor
 siblings:
@@ -70,7 +71,7 @@ siblings:
 spaces: []
 createdAt: '2023-07-24T17:13:25.000Z'
 usedStorage: 36622744634
-downloadsAllTime: 227
+downloadsAllTime: 271
 inferenceProviderMapping: {}
 configJson:
   _commit_hash: null
@@ -237,4 +238,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

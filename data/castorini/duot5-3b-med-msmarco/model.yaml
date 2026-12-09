@@ -11,7 +11,7 @@ tags:
 - arxiv:2101.05667
 - endpoints_compatible
 - region:us
-downloads: 9
+downloads: 12
 likes: 0
 modelId: castorini/duot5-3b-med-msmarco
 author: castorini
@@ -28,7 +28,7 @@ config:
     unk_token: <unk>
     pad_token: <pad>
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -43,7 +43,7 @@ siblings:
 spaces: []
 createdAt: '2022-03-02T23:29:05.000Z'
 usedStorage: 22813876965
-downloadsAllTime: 1319
+downloadsAllTime: 1626
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: /store/share/gstorage/med-duot5/3B/model.ckpt-1011000.index
@@ -98,4 +98,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

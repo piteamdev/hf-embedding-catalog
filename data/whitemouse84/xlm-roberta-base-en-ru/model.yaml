@@ -17,7 +17,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 5
+downloads: 15
 likes: 0
 modelId: whitemouse84/xlm-roberta-base-en-ru
 author: whitemouse84
@@ -48,7 +48,7 @@ cardData:
   base_model:
   - FacebookAI/xlm-roberta-base
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -67,7 +67,7 @@ safetensors:
     F32: 123142656
   total: 123142656
 usedStorage: 497662051
-downloadsAllTime: 11
+downloadsAllTime: 70
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: xlm_roberta_base_en_ru
@@ -98,4 +98,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 492.6
 approxSizeMb: 492.6
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

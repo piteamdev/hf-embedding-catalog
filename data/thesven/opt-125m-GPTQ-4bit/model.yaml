@@ -13,7 +13,7 @@ tags:
 - 4-bit
 - gptq
 - region:us
-downloads: 3
+downloads: 8
 likes: 0
 modelId: thesven/opt-125m-GPTQ-4bit
 author: thesven
@@ -38,7 +38,7 @@ cardData:
   library_name: transformers
   tags: []
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -59,7 +59,7 @@ safetensors:
     F16: 40304640
   total: 125239296
 usedStorage: 125111112
-downloadsAllTime: 180
+downloadsAllTime: 224
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: facebook/opt-125m
@@ -103,4 +103,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 125.1
 approxSizeMb: 420.3
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

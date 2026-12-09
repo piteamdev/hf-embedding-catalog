@@ -11,7 +11,7 @@ tags:
 - feature-extraction
 - endpoints_compatible
 - region:us
-downloads: 5
+downloads: 63
 likes: 0
 modelId: hf-tiny-model-private/tiny-random-RoFormerModel
 author: hf-tiny-model-private
@@ -19,6 +19,7 @@ sha: ec46f157fb18f2e7cf7270be2415b4b46450747d
 lastModified: '2023-03-29T19:24:13.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 config:
   architectures:
   - RoFormerModel
@@ -30,7 +31,7 @@ config:
     sep_token: '[SEP]'
     unk_token: '[UNK]'
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -45,7 +46,7 @@ siblings:
 spaces: []
 createdAt: '2023-03-29T19:24:08.000Z'
 usedStorage: 19817460
-downloadsAllTime: 1446
+downloadsAllTime: 1951
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: tiny_models/roformer/RoFormerModel
@@ -73,4 +74,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

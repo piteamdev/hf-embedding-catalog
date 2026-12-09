@@ -11,7 +11,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 4
+downloads: 9
 likes: 0
 modelId: FaithLLM/rlhf_mistral_ablation7_top5
 author: FaithLLM
@@ -35,7 +35,7 @@ config:
     unk_token: <unk>
     use_default_system_prompt: true
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -59,7 +59,7 @@ safetensors:
     F32: 7110660096
   total: 7110660096
 usedStorage: 28443165627
-downloadsAllTime: 195
+downloadsAllTime: 232
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: /dccstor/multi-parse/transformer-simulator-tuning/all_top5mix/rlhf_mistral_ablation7_top5
@@ -88,4 +88,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 28442.7
 approxSizeMb: 28442.6
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

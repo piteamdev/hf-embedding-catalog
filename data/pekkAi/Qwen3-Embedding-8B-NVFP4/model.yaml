@@ -20,7 +20,7 @@ tags:
 - 8-bit
 - compressed-tensors
 - region:us
-downloads: 37
+downloads: 41
 likes: 0
 modelId: pekkAi/Qwen3-Embedding-8B-NVFP4
 author: pekkAi
@@ -34,6 +34,14 @@ config:
   - Qwen3Model
   model_type: qwen3
   quantization_config:
+    config_groups:
+      group_0:
+        format: nvfp4-pack-quantized
+        targets:
+        - Linear
+        weights:
+          num_bits: 4
+    format: nvfp4-pack-quantized
     quant_method: compressed-tensors
   tokenizer_config:
     bos_token: null
@@ -75,7 +83,7 @@ cardData:
   datasets:
   - CohereLabs/aya_dataset
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -103,7 +111,7 @@ safetensors:
     U8: 3472883712
   total: 4528522744
 usedStorage: 5161600475
-downloadsAllTime: 37
+downloadsAllTime: 398
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -215,4 +223,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 5150.2
 approxSizeMb: 6452.4
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

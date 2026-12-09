@@ -12,7 +12,7 @@ tags:
 - dataset:ydshieh/coco_dataset_script
 - endpoints_compatible
 - region:us
-downloads: 3
+downloads: 7
 likes: 0
 modelId: sticksword/clip-roberta-finetuned
 author: sticksword
@@ -20,6 +20,7 @@ sha: e97b7087546d31861bbdb8d54a782689c5929443
 lastModified: '2023-11-08T10:40:23.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index:
 - name: clip-roberta-finetuned
   results: []
@@ -44,7 +45,7 @@ cardData:
   - name: clip-roberta-finetuned
     results: []
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoProcessor
 siblings:
@@ -70,7 +71,7 @@ safetensors:
     F32: 212888064
   total: 212888064
 usedStorage: 24696508652
-downloadsAllTime: 10
+downloadsAllTime: 52
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: ./clip-roberta
@@ -234,4 +235,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 851.6
 approxSizeMb: 851.6
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

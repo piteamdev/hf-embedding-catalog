@@ -1,4 +1,4 @@
-_id: 6a2acbc465c23137c163d7c0
+_id: 6a2fe35b45e646329778fa16
 id: swardiantara/bert-tiny-snli-k3-fixed-cosine
 private: false
 pipeline_tag: sentence-similarity
@@ -10,7 +10,7 @@ tags:
 - sentence-similarity
 - feature-extraction
 - generated_from_trainer
-- dataset_size:3845587
+- dataset_size:549412
 - loss:OrdinalProxyContrastiveLoss
 - arxiv:1908.10084
 - base_model:google/bert_uncased_L-2_H-128_A-2
@@ -18,48 +18,51 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 0
+downloads: 10
 likes: 0
 modelId: swardiantara/bert-tiny-snli-k3-fixed-cosine
 author: swardiantara
-sha: 3b04f2a509a65eb35f60f5c38f34b27a436e9f50
-lastModified: '2026-06-11T14:53:04.000Z'
+sha: 78e95cda3dc059f4d61f1a695ebf16106c87649e
+lastModified: '2026-06-15T11:35:03.000Z'
 gated: false
 disabled: false
 mask_token: '[MASK]'
 widgetData:
-- source_sentence: Woman in white in foreground and a man slightly behind walking with a sign for John's Pizza and Gyro in
-    the background. [SEP] A woman ordering pizza.
+- source_sentence: A woman is walking across the street eating a banana, while a man is following with his briefcase. [SEP]
+    The woman and man are playing baseball together.
   sentences:
-  - Two small girls are walking in a field and one of them has a stone in her hands. [SEP] The people are outside.
-  - A room full of girls raising their hands. [SEP] The boys are jumping on the trampoline.
-  - A little girl in a red shirt is suspended in midair on a contraption, as a man wearing white shorts looks up at her. [SEP]
-    A little girl and a man are looking at each other.
-- source_sentence: An older man is drinking orange juice at a restaurant. [SEP] A man is drinking juice.
-  sentences:
+  - A woman with a panda hat and headphones is in front of a man outside in the snow. [SEP] The man is on the beach.
+  - A woman with a panda hat and headphones is in front of a man outside in the snow. [SEP] The man is on the beach.
   - Male standing in the roadway, he is wearing a light colored shirt and holding a backpack. [SEP] A male is watching his
     dogs play.
-  - There is a young man on a skateboard in front of a food booth. [SEP] The man falls
+- source_sentence: A lady is kneeling wearing a blue shirt. [SEP] The woman is doing jumping jacks outside.
+  sentences:
   - A man in goggles and a hat is sitting in the street holding something and wearing white gloves. [SEP] The man is a performance
     artist.
-- source_sentence: A farmer fertilizing his garden with manure with a horse and wagon. [SEP] The man is in an open field with
-    a horse and wagon.
-  sentences:
-  - A woman with a panda hat and headphones is in front of a man outside in the snow. [SEP] The man is on the beach.
   - A room full of girls raising their hands. [SEP] The boys are jumping on the trampoline.
-  - A woman with a panda hat and headphones is in front of a man outside in the snow. [SEP] The man is on the beach.
-- source_sentence: A couple play in the tide with their young son. [SEP] The family is on vacation.
+  - Male standing in the roadway, he is wearing a light colored shirt and holding a backpack. [SEP] A male is watching his
+    dogs play.
+- source_sentence: A man on a street in a bright t-shirt holds some sort of tablet towards a woman in a pink t-shirt and shades.
+    [SEP] The tablet is turned on.
   sentences:
   - Two small girls are walking in a field and one of them has a stone in her hands. [SEP] The people are outside.
-  - A woman with a panda hat and headphones is in front of a man outside in the snow. [SEP] The man is on the beach.
-  - A woman with a panda hat and headphones is in front of a man outside in the snow. [SEP] The man is on the beach.
-- source_sentence: A man and a woman cross the street in front of a pizza and gyro restaurant. [SEP] The couple are walking
-    across the street together.
+  - A man in goggles and a hat is sitting in the street holding something and wearing white gloves. [SEP] The man is a performance
+    artist.
+  - A man in goggles and a hat is sitting in the street holding something and wearing white gloves. [SEP] The man is a performance
+    artist.
+- source_sentence: Young blond woman putting her foot into a water fountain [SEP] A young blond woman is sitting down on a
+    beach chair.
   sentences:
   - A woman with a panda hat and headphones is in front of a man outside in the snow. [SEP] The man is on the beach.
+  - A woman with a panda hat and headphones is in front of a man outside in the snow. [SEP] The man is on the beach.
+  - There is a young man on a skateboard in front of a food booth. [SEP] The man falls
+- source_sentence: Two dogs playfully bite a third dog, which has its tongue sticking out. [SEP] Two puppies bite their mother,
+    while she pants.
+  sentences:
+  - a little boy is running on the beach with a red bucket in his hand. [SEP] A boy is outside.
+  - a little boy is running on the beach with a red bucket in his hand. [SEP] A boy is outside.
   - Four men and one woman in blue outfits are standing together in a street with onlookers in the background. [SEP] The men
     are eating food.
-  - a little boy is running on the beach with a red bucket in his hand. [SEP] A boy is outside.
 model-index: null
 config:
   architectures:
@@ -77,42 +80,45 @@ cardData:
   - sentence-similarity
   - feature-extraction
   - generated_from_trainer
-  - dataset_size:3845587
+  - dataset_size:549412
   - loss:OrdinalProxyContrastiveLoss
   base_model: google/bert_uncased_L-2_H-128_A-2
   widget:
-  - source_sentence: Woman in white in foreground and a man slightly behind walking with a sign for John's Pizza and Gyro
-      in the background. [SEP] A woman ordering pizza.
+  - source_sentence: A woman is walking across the street eating a banana, while a man is following with his briefcase. [SEP]
+      The woman and man are playing baseball together.
     sentences:
-    - Two small girls are walking in a field and one of them has a stone in her hands. [SEP] The people are outside.
-    - A room full of girls raising their hands. [SEP] The boys are jumping on the trampoline.
-    - A little girl in a red shirt is suspended in midair on a contraption, as a man wearing white shorts looks up at her.
-      [SEP] A little girl and a man are looking at each other.
-  - source_sentence: An older man is drinking orange juice at a restaurant. [SEP] A man is drinking juice.
-    sentences:
+    - A woman with a panda hat and headphones is in front of a man outside in the snow. [SEP] The man is on the beach.
+    - A woman with a panda hat and headphones is in front of a man outside in the snow. [SEP] The man is on the beach.
     - Male standing in the roadway, he is wearing a light colored shirt and holding a backpack. [SEP] A male is watching his
       dogs play.
-    - There is a young man on a skateboard in front of a food booth. [SEP] The man falls
+  - source_sentence: A lady is kneeling wearing a blue shirt. [SEP] The woman is doing jumping jacks outside.
+    sentences:
     - A man in goggles and a hat is sitting in the street holding something and wearing white gloves. [SEP] The man is a performance
       artist.
-  - source_sentence: A farmer fertilizing his garden with manure with a horse and wagon. [SEP] The man is in an open field
-      with a horse and wagon.
-    sentences:
-    - A woman with a panda hat and headphones is in front of a man outside in the snow. [SEP] The man is on the beach.
     - A room full of girls raising their hands. [SEP] The boys are jumping on the trampoline.
-    - A woman with a panda hat and headphones is in front of a man outside in the snow. [SEP] The man is on the beach.
-  - source_sentence: A couple play in the tide with their young son. [SEP] The family is on vacation.
+    - Male standing in the roadway, he is wearing a light colored shirt and holding a backpack. [SEP] A male is watching his
+      dogs play.
+  - source_sentence: A man on a street in a bright t-shirt holds some sort of tablet towards a woman in a pink t-shirt and
+      shades. [SEP] The tablet is turned on.
     sentences:
     - Two small girls are walking in a field and one of them has a stone in her hands. [SEP] The people are outside.
-    - A woman with a panda hat and headphones is in front of a man outside in the snow. [SEP] The man is on the beach.
-    - A woman with a panda hat and headphones is in front of a man outside in the snow. [SEP] The man is on the beach.
-  - source_sentence: A man and a woman cross the street in front of a pizza and gyro restaurant. [SEP] The couple are walking
-      across the street together.
+    - A man in goggles and a hat is sitting in the street holding something and wearing white gloves. [SEP] The man is a performance
+      artist.
+    - A man in goggles and a hat is sitting in the street holding something and wearing white gloves. [SEP] The man is a performance
+      artist.
+  - source_sentence: Young blond woman putting her foot into a water fountain [SEP] A young blond woman is sitting down on
+      a beach chair.
     sentences:
     - A woman with a panda hat and headphones is in front of a man outside in the snow. [SEP] The man is on the beach.
+    - A woman with a panda hat and headphones is in front of a man outside in the snow. [SEP] The man is on the beach.
+    - There is a young man on a skateboard in front of a food booth. [SEP] The man falls
+  - source_sentence: Two dogs playfully bite a third dog, which has its tongue sticking out. [SEP] Two puppies bite their
+      mother, while she pants.
+    sentences:
+    - a little boy is running on the beach with a red bucket in his hand. [SEP] A boy is outside.
+    - a little boy is running on the beach with a red bucket in his hand. [SEP] A boy is outside.
     - Four men and one woman in blue outfits are standing together in a street with onlookers in the background. [SEP] The
       men are eating food.
-    - a little boy is running on the beach with a red bucket in his hand. [SEP] A boy is outside.
   pipeline_tag: sentence-similarity
   library_name: sentence-transformers
 siblings:
@@ -129,13 +135,13 @@ siblings:
 - rfilename: tokenizer_config.json
 - rfilename: tsne_validation.pdf
 spaces: []
-createdAt: '2026-06-11T14:52:52.000Z'
+createdAt: '2026-06-15T11:34:51.000Z'
 safetensors:
   parameters:
     F32: 4385920
   total: 4385920
 usedStorage: 17547912
-downloadsAllTime: 0
+downloadsAllTime: 456
 inferenceProviderMapping: {}
 configJson:
   add_cross_attention: false
@@ -166,4 +172,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 17.5
 approxSizeMb: 17.5
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

@@ -12,7 +12,7 @@ tags:
 - generated_from_trainer
 - endpoints_compatible
 - region:us
-downloads: 2
+downloads: 16
 likes: 0
 modelId: Sarmst/siglip2-bert
 author: Sarmst
@@ -20,6 +20,7 @@ sha: 67c653a340cc84a917bb965fa175ade0bea924ec
 lastModified: '2025-06-12T18:57:40.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index:
 - name: siglip2-bert
   results: []
@@ -41,7 +42,7 @@ cardData:
   - name: siglip2-bert
     results: []
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoProcessor
 siblings:
@@ -75,7 +76,7 @@ safetensors:
     F32: 203152896
   total: 203152896
 usedStorage: 22515981421
-downloadsAllTime: 3
+downloadsAllTime: 64
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -123,4 +124,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 812.7
 approxSizeMb: 812.6
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

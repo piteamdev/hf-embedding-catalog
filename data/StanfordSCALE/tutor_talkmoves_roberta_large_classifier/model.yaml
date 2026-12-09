@@ -11,7 +11,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 2
+downloads: 8
 likes: 0
 modelId: StanfordSCALE/tutor_talkmoves_roberta_large_classifier
 author: StanfordSCALE
@@ -37,7 +37,7 @@ cardData:
   library_name: transformers
   tags: []
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -58,7 +58,7 @@ safetensors:
     F32: 355361792
   total: 355361792
 usedStorage: 2842984192
-downloadsAllTime: 11
+downloadsAllTime: 122
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -98,4 +98,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1421.5
 approxSizeMb: 1421.4
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

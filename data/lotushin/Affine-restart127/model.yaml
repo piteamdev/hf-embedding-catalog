@@ -12,7 +12,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 1
+downloads: 7
 likes: 0
 modelId: lotushin/Affine-restart127
 author: lotushin
@@ -69,7 +69,7 @@ cardData:
   library_name: transformers
   tags: []
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -90,8 +90,12 @@ siblings:
 - rfilename: vocab.json
 spaces: []
 createdAt: '2025-12-04T17:54:16.000Z'
+safetensors:
+  parameters:
+    F32: 4022468096
+  total: 4022468096
 usedStorage: 16101338301
-downloadsAllTime: 16
+downloadsAllTime: 42
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -161,5 +165,5 @@ configJson:
   vocab_size: 151936
 onnxFiles: {}
 safetensorsSizeMb: 16089.9
-approxSizeMb: 0.0
-fetchedAt: '2026-06-12T07:58:51.000Z'
+approxSizeMb: 16089.9
+fetchedAt: '2026-12-09T16:19:24.000Z'

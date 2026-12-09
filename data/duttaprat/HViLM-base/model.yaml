@@ -12,31 +12,32 @@ tags:
 - dnabert
 - foundation-model
 - hvilm
+- viral-genomics
 - pathogenicity
 - transmissibility
 - host-tropism
-- viral-genomics
+- hvue
 - feature-extraction
 - custom_code
 - en
-- dataset:VIRION
-- dataset:BV-BRC
-- dataset:VHDB
 - dataset:duttaprat/HVUE
+- base_model:zhihan1996/DNABERT-2-117M
+- base_model:finetune:zhihan1996/DNABERT-2-117M
 - license:apache-2.0
 - endpoints_compatible
 - region:us
-downloads: 134
+downloads: 85
 likes: 0
 modelId: duttaprat/HViLM-base
 author: duttaprat
-sha: 3fe8f586449032407d0babab177b8e276d2bcf15
-lastModified: '2025-11-26T19:14:41.000Z'
+sha: 1c98d7e82a7463a0f8340d49ad40f244f124baff
+lastModified: '2026-10-13T15:46:12.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - text: ATGCGTACGTTAGCCGATCG
-  example_title: Viral Sequence Example
+  example_title: Virus sequence example
 model-index: null
 config:
   architectures:
@@ -57,25 +58,24 @@ cardData:
   - en
   license: apache-2.0
   library_name: transformers
+  base_model: zhihan1996/DNABERT-2-117M
   tags:
   - genomics
   - virology
   - dnabert
   - foundation-model
   - hvilm
+  - viral-genomics
   - pathogenicity
   - transmissibility
   - host-tropism
-  - viral-genomics
+  - hvue
   datasets:
-  - VIRION
-  - BV-BRC
-  - VHDB
   - duttaprat/HVUE
   pipeline_tag: feature-extraction
   widget:
   - text: ATGCGTACGTTAGCCGATCG
-    example_title: Viral Sequence Example
+    example_title: Virus sequence example
 transformersInfo:
   auto_model: AutoModelForMaskedLM
   pipeline_tag: fill-mask
@@ -96,7 +96,7 @@ siblings:
 spaces: []
 createdAt: '2025-11-05T18:22:47.000Z'
 usedStorage: 468344385
-downloadsAllTime: 475
+downloadsAllTime: 1075
 inferenceProviderMapping: {}
 configJson:
   trust_remote_code: true
@@ -130,4 +130,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

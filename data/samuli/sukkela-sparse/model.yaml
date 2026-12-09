@@ -1,0 +1,307 @@
+_id: 6b1437311bdcb8bbbf405b48
+id: samuli/sukkela-sparse
+private: false
+pipeline_tag: feature-extraction
+library_name: model2vec
+tags:
+- model2vec
+- safetensors
+- sparse
+- sparse-encoder
+- sentence-transformers
+- static-embeddings
+- retrieval
+- bm25
+- finnish
+- feature-extraction
+- fi
+- en
+- base_model:samuli/sukkela-33M
+- base_model:finetune:samuli/sukkela-33M
+- license:mit
+- model-index
+- region:us
+downloads: 22
+likes: 0
+modelId: samuli/sukkela-sparse
+author: samuli
+sha: f892b59a4445246a84a8d55975fe8f3dbcdd054c
+lastModified: '2026-12-06T18:58:07.000Z'
+gated: false
+disabled: false
+model-index:
+- name: sukkela-sparse
+  results:
+  - task:
+      type: retrieval
+    dataset:
+      name: Belebele fi (question → passage)
+      type: facebook/belebele
+      config: fin_Latn
+      split: test
+    metrics:
+    - type: ndcg_at_10
+      value: 0.942
+      name: nDCG@10
+      verified: false
+  - task:
+      type: retrieval
+    dataset:
+      name: Belebele en→fi (English question → Finnish passage)
+      type: facebook/belebele
+      config: fin_Latn
+      split: test
+    metrics:
+    - type: ndcg_at_10
+      value: 0.837
+      name: nDCG@10
+      verified: false
+  - task:
+      type: retrieval
+    dataset:
+      name: Belebele fi→en (Finnish question → English passage)
+      type: facebook/belebele
+      config: eng_Latn
+      split: test
+    metrics:
+    - type: ndcg_at_10
+      value: 0.846
+      name: nDCG@10
+      verified: false
+  - task:
+      type: retrieval
+    dataset:
+      name: WebFAQ fi
+      type: PaDaS-Lab/webfaq-retrieval
+      config: fin
+      split: test
+    metrics:
+    - type: ndcg_at_10
+      value: 0.696
+      name: nDCG@10
+      verified: false
+  - task:
+      type: retrieval
+    dataset:
+      name: MIRACL fi (reduced corpus)
+      type: miracl/miracl
+      config: fi
+      split: dev
+    metrics:
+    - type: ndcg_at_10
+      value: 0.576
+      name: nDCG@10
+      verified: false
+  - task:
+      type: retrieval
+    dataset:
+      name: FSLDR fi (dev queries, 10k distractors, whole documents, first 2,048 tokens read)
+      type: TurkuNLP/FSLDR
+      config: fin
+      split: dev
+    metrics:
+    - type: ndcg_at_10
+      value: 0.533
+      name: nDCG@10
+      verified: false
+  - task:
+      type: retrieval
+    dataset:
+      name: sukkela-questions (natural)
+      type: samuli/sukkela-questions
+      config: default
+      split: test
+    metrics:
+    - type: ndcg_at_10
+      value: 0.97
+      name: nDCG@10
+      verified: false
+  - task:
+      type: retrieval
+    dataset:
+      name: sukkela-questions (keywords)
+      type: samuli/sukkela-questions
+      config: default
+      split: test
+    metrics:
+    - type: ndcg_at_10
+      value: 0.959
+      name: nDCG@10
+      verified: false
+  - task:
+      type: retrieval
+    dataset:
+      name: finna-keywords
+      type: samuli/finna-keywords
+      config: default
+      split: test
+    metrics:
+    - type: ndcg_at_10
+      value: 0.211
+      name: nDCG@10
+      verified: false
+config: {}
+cardData:
+  library_name: model2vec
+  license: mit
+  language:
+  - fi
+  - en
+  tags:
+  - sparse
+  - sparse-encoder
+  - sentence-transformers
+  - static-embeddings
+  - retrieval
+  - bm25
+  - finnish
+  pipeline_tag: feature-extraction
+  base_model: samuli/sukkela-33M
+  model-index:
+  - name: sukkela-sparse
+    results:
+    - task:
+        type: retrieval
+      dataset:
+        name: Belebele fi (question → passage)
+        type: facebook/belebele
+        config: fin_Latn
+        split: test
+      metrics:
+      - type: ndcg_at_10
+        value: 0.942
+        name: nDCG@10
+        verified: false
+    - task:
+        type: retrieval
+      dataset:
+        name: Belebele en→fi (English question → Finnish passage)
+        type: facebook/belebele
+        config: fin_Latn
+        split: test
+      metrics:
+      - type: ndcg_at_10
+        value: 0.837
+        name: nDCG@10
+        verified: false
+    - task:
+        type: retrieval
+      dataset:
+        name: Belebele fi→en (Finnish question → English passage)
+        type: facebook/belebele
+        config: eng_Latn
+        split: test
+      metrics:
+      - type: ndcg_at_10
+        value: 0.846
+        name: nDCG@10
+        verified: false
+    - task:
+        type: retrieval
+      dataset:
+        name: WebFAQ fi
+        type: PaDaS-Lab/webfaq-retrieval
+        config: fin
+        split: test
+      metrics:
+      - type: ndcg_at_10
+        value: 0.696
+        name: nDCG@10
+        verified: false
+    - task:
+        type: retrieval
+      dataset:
+        name: MIRACL fi (reduced corpus)
+        type: miracl/miracl
+        config: fi
+        split: dev
+      metrics:
+      - type: ndcg_at_10
+        value: 0.576
+        name: nDCG@10
+        verified: false
+    - task:
+        type: retrieval
+      dataset:
+        name: FSLDR fi (dev queries, 10k distractors, whole documents, first 2,048 tokens read)
+        type: TurkuNLP/FSLDR
+        config: fin
+        split: dev
+      metrics:
+      - type: ndcg_at_10
+        value: 0.533
+        name: nDCG@10
+        verified: false
+    - task:
+        type: retrieval
+      dataset:
+        name: sukkela-questions (natural)
+        type: samuli/sukkela-questions
+        config: default
+        split: test
+      metrics:
+      - type: ndcg_at_10
+        value: 0.97
+        name: nDCG@10
+        verified: false
+    - task:
+        type: retrieval
+      dataset:
+        name: sukkela-questions (keywords)
+        type: samuli/sukkela-questions
+        config: default
+        split: test
+      metrics:
+      - type: ndcg_at_10
+        value: 0.959
+        name: nDCG@10
+        verified: false
+    - task:
+        type: retrieval
+      dataset:
+        name: finna-keywords
+        type: samuli/finna-keywords
+        config: default
+        split: test
+      metrics:
+      - type: ndcg_at_10
+        value: 0.211
+        name: nDCG@10
+        verified: false
+siblings:
+- rfilename: .gitattributes
+- rfilename: README.md
+- rfilename: choose_cut.py
+- rfilename: config.json
+- rfilename: config_sentence_transformers.json
+- rfilename: model.safetensors
+- rfilename: modules.json
+- rfilename: sparse_encoder.py
+- rfilename: tokenizer.json
+spaces: []
+createdAt: '2026-12-05T16:09:21.000Z'
+safetensors:
+  parameters:
+    I64: 64001
+    F32: 840264
+    I32: 840264
+  total: 1744529
+usedStorage: 7234432
+downloadsAllTime: 22
+inferenceProviderMapping: {}
+configJson:
+  codebook:
+    n_neighbours: 80
+    neighbour_weight: 1.0
+    min_similarity: 0.4
+    norm_scale: 68.21346282958984
+  normalize: false
+  max_length: 2048
+  k1: 0.05
+  norm_coefficient: 1.5
+  length_exponent: 0.5
+  embedding_dtype: float32
+onnxFiles: {}
+safetensorsSizeMb: 7.2
+approxSizeMb: 7.0
+fetchedAt: '2026-12-09T16:19:24.000Z'

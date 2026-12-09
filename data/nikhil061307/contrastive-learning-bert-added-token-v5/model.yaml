@@ -7,7 +7,7 @@ tags:
 - transformers
 - pytorch
 - contrastive_clinical
-- image-feature-extraction
+- feature-extraction
 - contrastive-learning
 - clinical-text
 - medical-nlp
@@ -15,14 +15,13 @@ tags:
 - triplet-loss
 - clinical-modernbert
 - sentence-embeddings
-- feature-extraction
 - custom_code
 - en
 - dataset:clinical-notes
 - license:apache-2.0
 - model-index
 - region:us
-downloads: 5
+downloads: 9
 likes: 0
 modelId: nikhil061307/contrastive-learning-bert-added-token-v5
 author: nikhil061307
@@ -30,6 +29,7 @@ sha: c97cc90833b9cf1d60bc955509f6767b1bbe89ac
 lastModified: '2025-09-06T14:02:31.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index:
 - name: Clinical Contrastive ModernBERT with Entity Support
   results:
@@ -100,7 +100,7 @@ cardData:
 transformersInfo:
   auto_model: AutoModel
   custom_class: modeling_contrastive.ContrastiveClinicalModel
-  pipeline_tag: image-feature-extraction
+  pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
@@ -115,7 +115,7 @@ spaces:
 - nikhil061307/contrastive-learning-bert
 createdAt: '2025-08-07T19:18:48.000Z'
 usedStorage: 1092825950
-downloadsAllTime: 1971
+downloadsAllTime: 2034
 inferenceProviderMapping: {}
 configJson:
   model_type: contrastive_clinical
@@ -138,4 +138,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

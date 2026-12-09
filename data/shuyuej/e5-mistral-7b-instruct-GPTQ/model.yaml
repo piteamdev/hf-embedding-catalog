@@ -14,7 +14,7 @@ tags:
 - 4-bit
 - gptq
 - region:us
-downloads: 5
+downloads: 21
 likes: 0
 modelId: shuyuej/e5-mistral-7b-instruct-GPTQ
 author: shuyuej
@@ -39,7 +39,7 @@ config:
 cardData:
   license: apache-2.0
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -64,7 +64,7 @@ safetensors:
     F16: 262410240
   total: 7241732096
 usedStorage: 4156378923
-downloadsAllTime: 35
+downloadsAllTime: 114
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: shuyuej/e5-mistral-7b-instruct-GPTQ
@@ -107,4 +107,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 4155.9
 approxSizeMb: 28442.1
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

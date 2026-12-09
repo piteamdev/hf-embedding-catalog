@@ -16,13 +16,12 @@ tags:
 - license:apache-2.0
 - endpoints_compatible
 - region:us
-- conversational
-downloads: 30
+downloads: 20
 likes: 0
 modelId: majentik/Qwen3-Embedding-4B-GGUF-Q5_K_M
 author: majentik
-sha: 92097c347bf74be9c64734c30fce92b520492a90
-lastModified: '2026-04-17T17:22:27.000Z'
+sha: 456a9ff0c17c64123a309379e295c1053174e9c6
+lastModified: '2026-07-20T16:14:43.000Z'
 gated: false
 disabled: false
 model-index: null
@@ -68,6 +67,7 @@ gguf:
     \ %}\n    {{- '<|im_start|>assistant\\n' }}\n{%- endif %}\n"
   bos_token: <|endoftext|>
   eos_token: <|endoftext|>
+  pooling_type: 3
   totalFileSize: 2888936800
 siblings:
 - rfilename: .gitattributes
@@ -76,10 +76,10 @@ siblings:
 spaces: []
 createdAt: '2026-04-17T17:20:10.000Z'
 usedStorage: 2888936800
-downloadsAllTime: 171
+downloadsAllTime: 571
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

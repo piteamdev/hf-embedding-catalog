@@ -12,7 +12,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 3
+downloads: 6
 likes: 0
 modelId: test-gen/qwen3-1.7b-unique_lr1e-6
 author: test-gen
@@ -69,7 +69,7 @@ cardData:
   library_name: transformers
   tags: []
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -93,7 +93,7 @@ safetensors:
     F32: 1720574976
   total: 1720574976
 usedStorage: 6893756046
-downloadsAllTime: 19
+downloadsAllTime: 55
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -126,4 +126,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 6882.3
 approxSizeMb: 6882.3
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

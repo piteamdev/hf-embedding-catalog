@@ -8,19 +8,23 @@ tags:
 - telecom
 - telecommunications
 - gsma
+- rag
+- full-parameter-fine-tuning
 - fine-tuned
 - feature-extraction
 - en
+- dataset:farbodtavakkoli/OTel-Embedding
+- arxiv:2610.07766
 - base_model:Qwen/Qwen3-Embedding-4B
 - base_model:finetune:Qwen/Qwen3-Embedding-4B
 - license:apache-2.0
 - region:us
-downloads: 873
+downloads: 73
 likes: 0
 modelId: farbodtavakkoli/OTel-Embedding-4B
 author: farbodtavakkoli
-sha: e8ab7c5f5f88b08aa00cad7a8bfa5fa7871b66ed
-lastModified: '2026-05-07T09:50:28.000Z'
+sha: 9e51c08ee65bc4f4cb22f41dba661f54e4831882
+lastModified: '2026-11-01T12:41:54.000Z'
 gated: false
 disabled: false
 model-index: null
@@ -31,18 +35,22 @@ config:
   tokenizer_config:
     bos_token: null
     eos_token: <|im_end|>
-    pad_token: <|endoftext|>
     unk_token: null
+    pad_token: <|endoftext|>
 cardData:
   license: apache-2.0
   language:
   - en
   base_model:
   - Qwen/Qwen3-Embedding-4B
+  datasets:
+  - farbodtavakkoli/OTel-Embedding
   tags:
   - telecom
   - telecommunications
   - gsma
+  - rag
+  - full-parameter-fine-tuning
   - fine-tuned
   pipeline_tag: feature-extraction
 siblings:
@@ -63,7 +71,7 @@ safetensors:
     BF16: 4021774336
   total: 4021774336
 usedStorage: 8055015377
-downloadsAllTime: 335766
+downloadsAllTime: 336234
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -135,4 +143,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 8043.6
 approxSizeMb: 8043.5
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

@@ -12,7 +12,7 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 3
+downloads: 17
 likes: 0
 modelId: dkleczek/Polish_RoBERTa_v2_base_OPI
 author: dkleczek
@@ -27,7 +27,7 @@ config:
   model_type: roberta
   tokenizer_config: {}
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -37,11 +37,10 @@ siblings:
 - rfilename: special_tokens_map.json
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
-spaces:
-- eduagarcia/multilingual-tokenizer-leaderboard
+spaces: []
 createdAt: '2022-03-02T23:29:05.000Z'
 usedStorage: 995648257
-downloadsAllTime: 807
+downloadsAllTime: 883
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: roberta_base_transformers
@@ -71,4 +70,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

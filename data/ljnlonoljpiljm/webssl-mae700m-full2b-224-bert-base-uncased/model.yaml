@@ -11,7 +11,7 @@ tags:
 - arxiv:1910.09700
 - endpoints_compatible
 - region:us
-downloads: 2
+downloads: 10
 likes: 0
 modelId: ljnlonoljpiljm/webssl-mae700m-full2b-224-bert-base-uncased
 author: ljnlonoljpiljm
@@ -19,6 +19,7 @@ sha: 1dde9977fd0d6cb2164752cb1ce99f4adfb8ba67
 lastModified: '2025-06-07T17:00:22.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -34,7 +35,7 @@ cardData:
   library_name: transformers
   tags: []
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoProcessor
 siblings:
@@ -54,7 +55,7 @@ safetensors:
     F32: 742935296
   total: 742935296
 usedStorage: 2971833276
-downloadsAllTime: 3
+downloadsAllTime: 44
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -114,4 +115,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 2971.8
 approxSizeMb: 2971.7
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

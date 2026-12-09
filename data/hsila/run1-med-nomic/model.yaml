@@ -12,7 +12,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 10
+downloads: 17
 likes: 0
 modelId: hsila/run1-med-nomic
 author: hsila
@@ -20,6 +20,7 @@ sha: cf29a4a15007247b7c8dd951ef311d92aa9eb9a5
 lastModified: '2025-04-04T14:02:57.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -39,7 +40,7 @@ cardData:
   library_name: transformers
   tags: []
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -63,7 +64,7 @@ safetensors:
     F32: 136731648
   total: 136731648
 usedStorage: 546938168
-downloadsAllTime: 896
+downloadsAllTime: 956
 inferenceProviderMapping: {}
 configJson:
   activation_function: swiglu
@@ -122,4 +123,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 546.9
 approxSizeMb: 546.9
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

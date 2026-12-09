@@ -12,8 +12,8 @@ tags:
 - base_model:quantized:ibm-granite/granite-embedding-278m-multilingual
 - license:apache-2.0
 - region:us
-downloads: 3
-likes: 0
+downloads: 19
+likes: 1
 modelId: sirasagi62/granite-embedding-278m-multilingual-ONNX
 author: sirasagi62
 sha: 69e99943fcb201fe569ca297cec42b1242c5b7dd
@@ -40,7 +40,7 @@ cardData:
   - ibm-granite/granite-embedding-278m-multilingual
   license: apache-2.0
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -62,7 +62,7 @@ siblings:
 spaces: []
 createdAt: '2025-09-19T03:17:57.000Z'
 usedStorage: 4314754533
-downloadsAllTime: 72
+downloadsAllTime: 169
 inferenceProviderMapping: {}
 configJson:
   _attn_implementation_autoset: true
@@ -102,4 +102,4 @@ onnxFiles:
   onnx/model_uint8.onnx: 278.7
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

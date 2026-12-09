@@ -10,7 +10,7 @@ tags:
 - feature-extraction
 - endpoints_compatible
 - region:us
-downloads: 10
+downloads: 43
 likes: 0
 modelId: cambridgeltl/mirrorwic-roberta-base
 author: cambridgeltl
@@ -32,7 +32,7 @@ config:
     pad_token: <pad>
     mask_token: <mask>
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -46,7 +46,7 @@ siblings:
 spaces: []
 createdAt: '2022-03-02T23:29:05.000Z'
 usedStorage: 997278151
-downloadsAllTime: 440
+downloadsAllTime: 545
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: roberta-base
@@ -75,4 +75,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

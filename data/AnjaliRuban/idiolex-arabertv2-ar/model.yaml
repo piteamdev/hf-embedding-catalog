@@ -7,10 +7,9 @@ tags:
 - transformers
 - safetensors
 - idiolex
-- image-feature-extraction
+- feature-extraction
 - sentence-transformers
 - sentence-similarity
-- feature-extraction
 - stylometry
 - dialect
 - idiolect
@@ -21,7 +20,7 @@ tags:
 - base_model:finetune:aubmindlab/bert-base-arabertv2
 - license:mit
 - region:us
-downloads: 9
+downloads: 54
 likes: 0
 modelId: AnjaliRuban/idiolex-arabertv2-ar
 author: AnjaliRuban
@@ -29,6 +28,7 @@ sha: 9011c28be0b69b2b0b90c105c6e1159383aa82c9
 lastModified: '2026-04-15T19:13:05.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -61,7 +61,7 @@ cardData:
 transformersInfo:
   auto_model: AutoModel
   custom_class: modeling_idiolex.IdioleXModel
-  pipeline_tag: image-feature-extraction
+  pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
@@ -83,7 +83,7 @@ safetensors:
     F32: 135194126
   total: 135194126
 usedStorage: 540802104
-downloadsAllTime: 77
+downloadsAllTime: 313
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -105,4 +105,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 540.8
 approxSizeMb: 540.8
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

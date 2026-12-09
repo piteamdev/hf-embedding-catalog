@@ -19,13 +19,12 @@ tags:
 - license:mit
 - endpoints_compatible
 - region:us
-- conversational
-downloads: 14
+downloads: 71
 likes: 0
 modelId: majentik/harrier-oss-v1-0.6b-GGUF-Q8_0
 author: majentik
-sha: 87bdd18ad555cb44b96205b4e1aaed1312da946e
-lastModified: '2026-04-17T17:31:11.000Z'
+sha: 2c3cf5907bf9da958359da1cb40577fbdecf8b5e
+lastModified: '2026-07-20T16:29:54.000Z'
 gated: false
 disabled: false
 model-index: null
@@ -86,6 +85,7 @@ gguf:
     {%- if add_generation_prompt %}\n    {{- '<|im_start|>assistant\\n' }}\n    {%- if enable_thinking is defined and enable_thinking\
     \ is false %}\n        {{- '<think>\\n\\n</think>\\n\\n' }}\n    {%- endif %}\n{%- endif %}"
   eos_token: <|endoftext|>
+  pooling_type: 3
   totalFileSize: 639447840
 siblings:
 - rfilename: .gitattributes
@@ -94,10 +94,10 @@ siblings:
 spaces: []
 createdAt: '2026-04-17T17:29:59.000Z'
 usedStorage: 639447840
-downloadsAllTime: 64
+downloadsAllTime: 403
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

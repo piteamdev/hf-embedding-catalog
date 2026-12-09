@@ -11,7 +11,7 @@ tags:
 - custom_code
 - endpoints_compatible
 - region:us
-downloads: 8
+downloads: 17
 likes: 0
 modelId: HelloWorld2307/pho_gpt_config_change
 author: HelloWorld2307
@@ -32,7 +32,7 @@ config:
     pad_token: <pad>
     unk_token: <unk>
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -56,7 +56,7 @@ safetensors:
     F32: 7470321664
   total: 7470321664
 usedStorage: 29895807279
-downloadsAllTime: 131
+downloadsAllTime: 196
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: vinai/PhoGPT-7B5-Instruct
@@ -102,4 +102,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 29881.3
 approxSizeMb: 29881.3
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

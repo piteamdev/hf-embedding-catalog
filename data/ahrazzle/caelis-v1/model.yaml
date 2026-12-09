@@ -1,0 +1,116 @@
+_id: 6b15ac1f60e2f62b3313c879
+id: ahrazzle/caelis-v1
+private: false
+pipeline_tag: feature-extraction
+library_name: transformers
+tags:
+- transformers
+- safetensors
+- caelis
+- feature-extraction
+- hyperspherical
+- cayley-menger
+- gauge-invariance
+- relational-reasoning
+- custom_code
+- lean4
+- en
+- license:apache-2.0
+- region:us
+downloads: 57
+likes: 1
+modelId: ahrazzle/caelis-v1
+author: ahrazzle
+sha: 06d2c5704303c56f9362f2d28f0cb3bcd1c2918b
+lastModified: '2026-12-06T19:10:54.000Z'
+gated: false
+disabled: false
+model-index: null
+config:
+  architectures:
+  - CaelisModel
+  auto_map:
+    AutoConfig: configuration_caelis.CaelisConfig
+    AutoModel: modeling_caelis.CaelisModel
+  model_type: caelis
+cardData:
+  library_name: transformers
+  license: apache-2.0
+  pipeline_tag: feature-extraction
+  language:
+  - en
+  tags:
+  - caelis
+  - hyperspherical
+  - cayley-menger
+  - gauge-invariance
+  - relational-reasoning
+  - safetensors
+  - custom_code
+  - lean4
+transformersInfo:
+  auto_model: AutoModel
+  custom_class: modeling_caelis.CaelisModel
+  pipeline_tag: feature-extraction
+siblings:
+- rfilename: .gitattributes
+- rfilename: LICENSE
+- rfilename: README.md
+- rfilename: SHA256SUMS
+- rfilename: caelis_interpose.py
+- rfilename: config.json
+- rfilename: configuration_caelis.py
+- rfilename: eval_report.json
+- rfilename: model.safetensors
+- rfilename: modeling_caelis.py
+- rfilename: nvml_telemetry.json
+- rfilename: verification_receipt.json
+spaces: []
+createdAt: '2026-12-06T18:40:31.000Z'
+safetensors:
+  parameters:
+    F32: 190345
+  total: 190345
+usedStorage: 771604
+downloadsAllTime: 57
+inferenceProviderMapping: {}
+configJson:
+  architectures:
+  - CaelisModel
+  auto_map:
+    AutoConfig: configuration_caelis.CaelisConfig
+    AutoModel: modeling_caelis.CaelisModel
+  cayley_alpha: 0.5
+  cayley_rank: 4
+  cls_scale_init: 6.0
+  d_edge: 32
+  d_ff: 128
+  d_model: 64
+  dropout: 0.0
+  edge_input_dim: 9
+  id2label:
+    '0': LABEL_0
+    '1': LABEL_1
+    '2': LABEL_2
+    '3': LABEL_3
+  label2id:
+    LABEL_0: 0
+    LABEL_1: 1
+    LABEL_2: 2
+    LABEL_3: 3
+  logit_scale_init: 4.0
+  model_type: caelis
+  n_heads: 4
+  n_layers: 2
+  node_input_dim: 12
+  norm_eps: 1.0e-06
+  transformers_version: 5.26.0
+  use_bidirectional_triangles: true
+  use_existential_2hop_lift: true
+  use_geometric_cayley_menger: true
+  use_node_readout: true
+  use_triangle_lift: true
+onnxFiles: {}
+safetensorsSizeMb: 0.8
+approxSizeMb: 0.8
+fetchedAt: '2026-12-09T16:19:24.000Z'

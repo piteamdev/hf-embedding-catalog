@@ -12,7 +12,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 6
+downloads: 10
 likes: 0
 modelId: StyrbjornKall/EC50_algae
 author: StyrbjornKall
@@ -79,7 +79,7 @@ config:
 cardData:
   license: mit
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -97,7 +97,7 @@ siblings:
 spaces: []
 createdAt: '2022-12-19T09:38:06.000Z'
 usedStorage: 1339487234
-downloadsAllTime: 544
+downloadsAllTime: 680
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: seyonec/PubChem10M_SMILES_BPE_450k
@@ -128,4 +128,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

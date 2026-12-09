@@ -13,7 +13,7 @@ tags:
 - base_model:quantized:mixedbread-ai/mxbai-edge-colbert-v0-17m
 - license:apache-2.0
 - region:us
-downloads: 7
+downloads: 8
 likes: 1
 modelId: ryandono/osgrep-colbert-q8
 author: ryandono
@@ -21,6 +21,7 @@ sha: 71faf235dbef86e17e7adbe5d015155e540ccd45
 lastModified: '2025-11-24T19:48:45.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -41,7 +42,7 @@ cardData:
   - onnx
   - quantization
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -55,7 +56,7 @@ siblings:
 spaces: []
 createdAt: '2025-11-24T19:30:19.000Z'
 usedStorage: 17303829
-downloadsAllTime: 800
+downloadsAllTime: 904
 inferenceProviderMapping: {}
 configJson:
   _attn_implementation_autoset: true
@@ -111,4 +112,4 @@ onnxFiles:
   onnx/model_quantized.onnx: 17.3
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

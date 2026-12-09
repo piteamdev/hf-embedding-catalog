@@ -12,7 +12,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 4
+downloads: 5
 likes: 0
 modelId: hippoleveque/dummy-model2
 author: hippoleveque
@@ -20,7 +20,7 @@ sha: 5903eba58685b65c230c57390630c95e31134a3e
 lastModified: '2024-11-13T15:56:23.000Z'
 gated: false
 disabled: false
-mask_token: '[MASK]'
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -56,7 +56,7 @@ safetensors:
     F32: 110655493
   total: 110655493
 usedStorage: 442646188
-downloadsAllTime: 7
+downloadsAllTime: 32
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: bert-base-cased
@@ -85,4 +85,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 442.6
 approxSizeMb: 442.6
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

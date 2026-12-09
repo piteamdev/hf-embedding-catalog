@@ -12,7 +12,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 6
+downloads: 10
 likes: 0
 modelId: jspringer/echo-mistral-7b-instruct-meantoken
 author: jspringer
@@ -39,7 +39,7 @@ config:
 cardData:
   license: apache-2.0
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -60,7 +60,7 @@ safetensors:
     F16: 7110660096
   total: 7110660096
 usedStorage: 14221351888
-downloadsAllTime: 13
+downloadsAllTime: 55
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: /data/user_data/jspringe/mistral-7b-instruct-v0.1
@@ -89,4 +89,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 14221.4
 approxSizeMb: 14221.3
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

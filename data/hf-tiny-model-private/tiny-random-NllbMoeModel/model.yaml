@@ -10,18 +10,20 @@ tags:
 - feature-extraction
 - endpoints_compatible
 - region:us
-downloads: 2
-likes: 0
+downloads: 19
+likes: 1
 modelId: hf-tiny-model-private/tiny-random-NllbMoeModel
 author: hf-tiny-model-private
 sha: 7cdd8ef8e5e65a5120938d469ce354b866575b77
 lastModified: '2023-03-29T19:14:06.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 config:
   architectures:
   - NllbMoeModel
   model_type: nllb_moe
+  num_experts: 4
   tokenizer_config:
     bos_token: <s>
     cls_token: <s>
@@ -37,7 +39,7 @@ config:
     sep_token: </s>
     unk_token: <unk>
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitattributes
@@ -50,7 +52,7 @@ siblings:
 spaces: []
 createdAt: '2023-03-29T19:14:01.000Z'
 usedStorage: 38736238
-downloadsAllTime: 243
+downloadsAllTime: 324
 inferenceProviderMapping: {}
 configJson:
   activation_dropout: 0.0
@@ -101,4 +103,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

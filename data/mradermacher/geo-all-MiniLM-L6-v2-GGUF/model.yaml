@@ -14,7 +14,7 @@ tags:
 - base_model:quantized:dguzh/geo-all-MiniLM-L6-v2
 - endpoints_compatible
 - region:us
-downloads: 31
+downloads: 51
 likes: 0
 modelId: mradermacher/geo-all-MiniLM-L6-v2-GGUF
 author: mradermacher
@@ -43,6 +43,7 @@ gguf:
   architecture: bert
   context_length: 512
   causal: false
+  pooling_type: 1
   totalFileSize: 46221088
 siblings:
 - rfilename: .gitattributes
@@ -62,10 +63,10 @@ siblings:
 spaces: []
 createdAt: '2025-06-07T22:04:16.000Z'
 usedStorage: 281639168
-downloadsAllTime: 821
+downloadsAllTime: 1007
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

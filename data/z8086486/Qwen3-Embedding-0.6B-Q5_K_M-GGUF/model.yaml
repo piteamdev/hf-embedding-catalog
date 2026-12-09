@@ -17,8 +17,7 @@ tags:
 - license:apache-2.0
 - endpoints_compatible
 - region:us
-- conversational
-downloads: 16
+downloads: 30
 likes: 0
 modelId: z8086486/Qwen3-Embedding-0.6B-Q5_K_M-GGUF
 author: z8086486
@@ -82,6 +81,7 @@ gguf:
     \ is false %}\n        {{- '<think>\\n\\n</think>\\n\\n' }}\n    {%- endif %}\n{%- endif %}"
   bos_token: <|endoftext|>
   eos_token: <|endoftext|>
+  pooling_type: 3
   totalFileSize: 444184768
 siblings:
 - rfilename: .gitattributes
@@ -90,10 +90,10 @@ siblings:
 spaces: []
 createdAt: '2026-01-21T05:04:26.000Z'
 usedStorage: 444184768
-downloadsAllTime: 190
+downloadsAllTime: 376
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

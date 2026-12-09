@@ -1,0 +1,700 @@
+_id: 6b193290f7055cadf65bb821
+id: donggcao18/swerankembed-small-neg4-v100x4
+private: false
+pipeline_tag: sentence-similarity
+library_name: sentence-transformers
+tags:
+- sentence-transformers
+- safetensors
+- nomic_bert
+- sentence-similarity
+- feature-extraction
+- generated_from_trainer
+- dataset_size:211863
+- loss:CachedMultipleNegativesRankingLoss
+- custom_code
+- arxiv:1908.10084
+- arxiv:2101.06983
+- base_model:nomic-ai/CodeRankEmbed
+- base_model:finetune:nomic-ai/CodeRankEmbed
+- text-embeddings-inference
+- endpoints_compatible
+- region:us
+downloads: 0
+likes: 0
+modelId: donggcao18/swerankembed-small-neg4-v100x4
+author: donggcao18
+sha: bfa20cf2d5337b05f53316166f185cb8aac00743
+lastModified: '2026-12-09T10:52:44.000Z'
+gated: false
+disabled: false
+mask_token: '[MASK]'
+widgetData:
+- source_sentence: "Represent this query for searching relevant code: Get approximate_distribution Error\nHello @MaartenGr\
+    \ i got issue after trying to get multiple topic for each document,\r\ni running this script,\r\n`topic_distr, topic_token_distr\
+    \ = topic_model.approximate_distribution(news_content[:3], calculate_tokens=True)`\r\nand i got this error\r\n\r\n```\r\
+    \n[/usr/local/lib/python3.8/dist-packages/bertopic/_bertopic.py](https://localhost:8080/#) in approximate_distribution(self,\
+    \ documents, window, stride, min_similarity, batch_size, padding, use_embedding_model, calculate_tokens, separator)\r\n\
+    \   1096                 sentences = [separator.join(token) for token in token_sets]\r\n   1097                 all_sentences.extend(sentences)\r\
+    \n-> 1098                 all_token_sets_ids.extend(token_sets_ids)\r\n   1099                 all_indices.append(all_indices[-1]\
+    \ + len(sentences))\r\n   1100 \r\n\r\nUnboundLocalError: local variable 'token_sets_ids' referenced before assignment\r\
+    \n\r\n```\r\n\r\nnews_content contained list of long sentences.\nHeatmap visualization is shifted because of outliers\
+    \ topic\nI was generating the heatmap using `self.model.visualize_heatmap()` method and have noticed that the visualization\
+    \ doesn't match the distance values. \r\nI think, the issue is that you are including `-1` topic when getting `self.topic_embeddings_`\
+    \ [code](https://github.com/MaartenGr/BERTopic/blob/09c1732997f838050c263ad00ad3c9474e816863/bertopic/_bertopic.py#L2495),\
+    \ but remove it during the `vusualize_heatmap()` [function](https://github.com/MaartenGr/BERTopic/blob/6293bf1fc7af8f926f3ecbfc7347e67ce5beb257/bertopic/plotting/_heatmap.py#L63)\r\
+    \n\r\nCould you check, please?\r\nhttps://github.com/MaartenGr/BERTopic/blob/09c1732997f838050c263ad00ad3c9474e816863/bertopic/plotting/_heatmap.py#L93\r\
+    \nI guest this provides correct results.\r\n```\r\n    embeddings = embeddings[1:][indices]\r\n```\r\n\n"
+  sentences:
+  - "bertopic/plotting/_documents.py/visualize_documents\ndef visualize_documents(topic_model,\n                        docs:\
+    \ List[str],\n                        topics: List[int] = None,\n                        embeddings: np.ndarray = None,\n\
+    \                        reduced_embeddings: np.ndarray = None,\n                        sample: float = None,\n     \
+    \                   hide_annotations: bool = False,\n                        hide_document_hover: bool = False,\n    \
+    \                    custom_labels: bool = False,\n                        width: int = 1200,\n                      \
+    \  height: int = 750):\n    \"\"\" Visualize documents and their topics in 2D\n\n    Arguments:\n        topic_model:\
+    \ A fitted BERTopic instance.\n        docs: The documents you used when calling either `fit` or `fit_transform`\n   \
+    \     topics: A selection of topics to visualize.\n                Not to be confused with the topics that you get from\
+    \ `.fit_transform`.\n                For example, if you want to visualize only topics 1 through 5:\n                `topics\
+    \ = [1, 2, 3, 4, 5]`.\n        embeddings: The embeddings of all documents in `docs`.\n        reduced_embeddings: The\
+    \ 2D reduced embeddings of all documents in `docs`.\n        sample: The percentage of documents in each topic that you\
+    \ would like to keep.\n                Value can be between 0 and 1. Setting this value to, for example,\n           \
+    \     0.1 (10% of documents in each topic) makes it easier to visualize\n                millions of documents as a subset\
+    \ is chosen.\n        hide_annotations: Hide the names of the traces on top of each cluster.\n        hide_document_hover:\
+    \ Hide the content of the documents when hovering over\n                             specific points. Helps to speed up\
+    \ generation of visualization.\n        custom_labels: Whether to use custom topic labels that were defined using \n \
+    \                      `topic_model.set_topic_labels`.\n        width: The width of the figure.\n        height: The height\
+    \ of the figure.\n\n    Examples:\n\n    To visualize the topics simply run:\n\n    ```python\n    topic_model.visualize_documents(docs)\n\
+    \    ```\n\n    Do note that this re-calculates the embeddings and reduces them to 2D.\n    The advised and prefered pipeline\
+    \ for using this function is as follows:\n\n    ```python\n    from sklearn.datasets import fetch_20newsgroups\n    from\
+    \ sentence_transformers import SentenceTransformer\n    from bertopic import BERTopic\n    from umap import UMAP\n\n \
+    \   # Prepare embeddings\n    docs = fetch_20newsgroups(subset='all',  remove=('headers', 'footers', 'quotes'))['data']\n\
+    \    sentence_model = SentenceTransformer(\"all-MiniLM-L6-v2\")\n    embeddings = sentence_model.encode(docs, show_progress_bar=False)\n\
+    \n    # Train BERTopic\n    topic_model = BERTopic().fit(docs, embeddings)\n\n    # Reduce dimensionality of embeddings,\
+    \ this step is optional\n    # reduced_embeddings = UMAP(n_neighbors=10, n_components=2, min_dist=0.0, metric='cosine').fit_transform(embeddings)\n\
+    \n    # Run the visualization with the original embeddings\n    topic_model.visualize_documents(docs, embeddings=embeddings)\n\
+    \n    # Or, if you have reduced the original embeddings already:\n    topic_model.visualize_documents(docs, reduced_embeddings=reduced_embeddings)\n\
+    \    ```\n\n    Or if you want to save the resulting figure:\n\n    ```python\n    fig = topic_model.visualize_documents(docs,\
+    \ reduced_embeddings=reduced_embeddings)\n    fig.write_html(\"path/to/file.html\")\n    ```\n\n    <iframe src=\"../../getting_started/visualization/documents.html\"\
+    \n    style=\"width:1000px; height: 800px; border: 0px;\"\"></iframe>\n    \"\"\"\n    topic_per_doc = topic_model.topics_\n\
+    \n    # Sample the data to optimize for visualization and dimensionality reduction\n    if sample is None or sample >\
+    \ 1:\n        sample = 1\n\n    indices = []\n    for topic in set(topic_per_doc):\n        s = np.where(np.array(topic_per_doc)\
+    \ == topic)[0]\n        size = len(s) if len(s) < 100 else int(len(s) * sample)\n        indices.extend(np.random.choice(s,\
+    \ size=size, replace=False))\n    indices = np.array(indices)\n\n    df = pd.DataFrame({\"topic\": np.array(topic_per_doc)[indices]})\n\
+    \    df[\"doc\"] = [docs[index] for index in indices]\n    df[\"topic\"] = [topic_per_doc[index] for index in indices]\n\
+    \n    # Extract embeddings if not already done\n    if sample is None:\n        if embeddings is None and reduced_embeddings\
+    \ is None:\n            embeddings_to_reduce = topic_model._extract_embeddings(df.doc.to_list(), method=\"document\")\n\
+    \        else:\n            embeddings_to_reduce = embeddings\n    else:\n        if embeddings is not None:\n       \
+    \     embeddings_to_reduce = embeddings[indices]\n        elif embeddings is None and reduced_embeddings is None:\n  \
+    \          embeddings_to_reduce = topic_model._extract_embeddings(df.doc.to_list(), method=\"document\")\n\n    # Reduce\
+    \ input embeddings\n    if reduced_embeddings is None:\n        umap_model = UMAP(n_neighbors=10, n_components=2, min_dist=0.0,\
+    \ metric='cosine').fit(embeddings_to_reduce)\n        embeddings_2d = umap_model.embedding_\n    elif sample is not None\
+    \ and reduced_embeddings is not None:\n        embeddings_2d = reduced_embeddings[indices]\n    elif sample is None and\
+    \ reduced_embeddings is not None:\n        embeddings_2d = reduced_embeddings\n\n    unique_topics = set(topic_per_doc)\n\
+    \    if topics is None:\n        topics = unique_topics\n\n    # Combine data\n    df[\"x\"] = embeddings_2d[:, 0]\n \
+    \   df[\"y\"] = embeddings_2d[:, 1]\n\n    # Prepare text and names\n    if topic_model.custom_labels_ is not None and\
+    \ custom_labels:\n        names = [topic_model.custom_labels_[topic + topic_model._outliers] for topic in unique_topics]\n\
+    \    else:\n        names = [f\"{topic}_\" + \"_\".join([word for word, value in topic_model.get_topic(topic)][:3]) for\
+    \ topic in unique_topics]\n\n    # Visualize\n    fig = go.Figure()\n\n    # Outliers and non-selected topics\n    non_selected_topics\
+    \ = set(unique_topics).difference(topics)\n    if len(non_selected_topics) == 0:\n        non_selected_topics = [-1]\n\
+    \n    selection = df.loc[df.topic.isin(non_selected_topics), :]\n    selection[\"text\"] = \"\"\n    selection.loc[len(selection),\
+    \ :] = [None, None, selection.x.mean(), selection.y.mean(), \"Other documents\"]\n\n    fig.add_trace(\n        go.Scattergl(\n\
+    \            x=selection.x,\n            y=selection.y,\n            hovertext=selection.doc if not hide_document_hover\
+    \ else None,\n            hoverinfo=\"text\",\n            mode='markers+text',\n            name=\"other\",\n       \
+    \     showlegend=False,\n            marker=dict(color='#CFD8DC', size=5, opacity=0.5)\n        )\n    )\n\n    # Selected\
+    \ topics\n    for name, topic in zip(names, unique_topics):\n        if topic in topics and topic != -1:\n           \
+    \ selection = df.loc[df.topic == topic, :]\n            selection[\"text\"] = \"\"\n\n            if not hide_annotations:\n\
+    \                selection.loc[len(selection), :] = [None, None, selection.x.mean(), selection.y.mean(), name]\n\n   \
+    \         fig.add_trace(\n                go.Scattergl(\n                    x=selection.x,\n                    y=selection.y,\n\
+    \                    hovertext=selection.doc if not hide_document_hover else None,\n                    hoverinfo=\"text\"\
+    ,\n                    text=selection.text,\n                    mode='markers+text',\n                    name=name,\n\
+    \                    textfont=dict(\n                        size=12,\n                    ),\n                    marker=dict(size=5,\
+    \ opacity=0.5)\n                )\n            )\n\n    # Add grid in a 'plus' shape\n    x_range = (df.x.min() - abs((df.x.min())\
+    \ * .15), df.x.max() + abs((df.x.max()) * .15))\n    y_range = (df.y.min() - abs((df.y.min()) * .15), df.y.max() + abs((df.y.max())\
+    \ * .15))\n    fig.add_shape(type=\"line\",\n                  x0=sum(x_range) / 2, y0=y_range[0], x1=sum(x_range) / 2,\
+    \ y1=y_range[1],\n                  line=dict(color=\"#CFD8DC\", width=2))\n    fig.add_shape(type=\"line\",\n       \
+    \           x0=x_range[0], y0=sum(y_range) / 2, x1=x_range[1], y1=sum(y_range) / 2,\n                  line=dict(color=\"\
+    #9E9E9E\", width=2))\n    fig.add_annotation(x=x_range[0], y=sum(y_range) / 2, text=\"D1\", showarrow=False, yshift=10)\n\
+    \    fig.add_annotation(y=y_range[1], x=sum(x_range) / 2, text=\"D2\", showarrow=False, xshift=10)\n\n    # Stylize layout\n\
+    \    fig.update_layout(\n        template=\"simple_white\",\n        title={\n            'text': \"<b>Documents and Topics\"\
+    ,\n            'x': 0.5,\n            'xanchor': 'center',\n            'yanchor': 'top',\n            'font': dict(\n\
+    \                size=22,\n                color=\"Black\")\n        },\n        width=width,\n        height=height\n\
+    \    )\n\n    fig.update_xaxes(visible=False)\n    fig.update_yaxes(visible=False)\n    return fig"
+  - "bertopic/_bertopic.py/BERTopic/visualize_distribution\nclass BERTopic:    def visualize_distribution(self,\n        \
+    \                       probabilities: np.ndarray,\n                               min_probability: float = 0.015,\n \
+    \                              custom_labels: bool = False,\n                               width: int = 800,\n      \
+    \                         height: int = 600) -> go.Figure:\n        \"\"\" Visualize the distribution of topic probabilities\n\
+    \n        Arguments:\n            probabilities: An array of probability scores\n            min_probability: The minimum\
+    \ probability score to visualize.\n                             All others are ignored.\n            custom_labels: Whether\
+    \ to use custom topic labels that were defined using\n                           `topic_model.set_topic_labels`.\n   \
+    \         width: The width of the figure.\n            height: The height of the figure.\n\n        Examples:\n\n    \
+    \    Make sure to fit the model before and only input the\n        probabilities of a single document:\n\n        ```python\n\
+    \        topic_model.visualize_distribution(topic_model.probabilities_[0])\n        ```\n\n        Or if you want to save\
+    \ the resulting figure:\n\n        ```python\n        fig = topic_model.visualize_distribution(topic_model.probabilities_[0])\n\
+    \        fig.write_html(\"path/to/file.html\")\n        ```\n        \"\"\"\n        check_is_fitted(self)\n        return\
+    \ plotting.visualize_distribution(self,\n                                               probabilities=probabilities,\n\
+    \                                               min_probability=min_probability,\n                                   \
+    \            custom_labels=custom_labels,\n                                               width=width,\n             \
+    \                                  height=height)"
+  - "bertopic/plotting/_heatmap.py/visualize_heatmap\ndef visualize_heatmap(topic_model,\n                      topics: List[int]\
+    \ = None,\n                      top_n_topics: int = None,\n                      n_clusters: int = None,\n          \
+    \            custom_labels: bool = False,\n                      width: int = 800,\n                      height: int\
+    \ = 800) -> go.Figure:\n    \"\"\" Visualize a heatmap of the topic's similarity matrix\n\n    Based on the cosine similarity\
+    \ matrix between topic embeddings,\n    a heatmap is created showing the similarity between topics.\n\n    Arguments:\n\
+    \        topic_model: A fitted BERTopic instance.\n        topics: A selection of topics to visualize.\n        top_n_topics:\
+    \ Only select the top n most frequent topics.\n        n_clusters: Create n clusters and order the similarity\n      \
+    \              matrix by those clusters.\n        custom_labels: Whether to use custom topic labels that were defined\
+    \ using \n                       `topic_model.set_topic_labels`.\n        width: The width of the figure.\n        height:\
+    \ The height of the figure.\n\n    Returns:\n        fig: A plotly figure\n\n    Examples:\n\n    To visualize the similarity\
+    \ matrix of\n    topics simply run:\n\n    ```python\n    topic_model.visualize_heatmap()\n    ```\n\n    Or if you want\
+    \ to save the resulting figure:\n\n    ```python\n    fig = topic_model.visualize_heatmap()\n    fig.write_html(\"path/to/file.html\"\
+    )\n    ```\n    <iframe src=\"../../getting_started/visualization/heatmap.html\"\n    style=\"width:1000px; height: 720px;\
+    \ border: 0px;\"\"></iframe>\n    \"\"\"\n\n    # Select topic embeddings\n    if topic_model.topic_embeddings_ is not\
+    \ None:\n        embeddings = np.array(topic_model.topic_embeddings_)\n    else:\n        embeddings = topic_model.c_tf_idf_\n\
+    \n    # Select topics based on top_n and topics args\n    freq_df = topic_model.get_topic_freq()\n    freq_df = freq_df.loc[freq_df.Topic\
+    \ != -1, :]\n    if topics is not None:\n        topics = list(topics)\n    elif top_n_topics is not None:\n        topics\
+    \ = sorted(freq_df.Topic.to_list()[:top_n_topics])\n    else:\n        topics = sorted(freq_df.Topic.to_list())\n\n  \
+    \  # Order heatmap by similar clusters of topics\n    if n_clusters:\n        if n_clusters >= len(set(topics)):\n   \
+    \         raise ValueError(\"Make sure to set `n_clusters` lower than \"\n                             \"the total number\
+    \ of unique topics.\")\n\n        embeddings = embeddings[[topic + topic_model._outliers for topic in topics]]\n     \
+    \   distance_matrix = cosine_similarity(embeddings)\n        Z = linkage(distance_matrix, 'ward')\n        clusters =\
+    \ fcluster(Z, t=n_clusters, criterion='maxclust')\n\n        # Extract new order of topics\n        mapping = {cluster:\
+    \ [] for cluster in clusters}\n        for topic, cluster in zip(topics, clusters):\n            mapping[cluster].append(topic)\n\
+    \        mapping = [cluster for cluster in mapping.values()]\n        sorted_topics = [topic for cluster in mapping for\
+    \ topic in cluster]\n    else:\n        sorted_topics = topics\n\n    # Select embeddings\n    indices = np.array([topics.index(topic)\
+    \ for topic in sorted_topics])\n    embeddings = embeddings[indices]\n    distance_matrix = cosine_similarity(embeddings)\n\
+    \n    # Create labels\n    if topic_model.custom_labels_ is not None and custom_labels:\n        new_labels = [topic_model.custom_labels_[topic\
+    \ + topic_model._outliers] for topic in sorted_topics]\n    else:\n        new_labels = [[[str(topic), None]] + topic_model.get_topic(topic)\
+    \ for topic in sorted_topics]\n        new_labels = [\"_\".join([label[0] for label in labels[:4]]) for labels in new_labels]\n\
+    \        new_labels = [label if len(label) < 30 else label[:27] + \"...\" for label in new_labels]\n\n    fig = px.imshow(distance_matrix,\n\
+    \                    labels=dict(color=\"Similarity Score\"),\n                    x=new_labels,\n                   \
+    \ y=new_labels,\n                    color_continuous_scale='GnBu'\n                    )\n\n    fig.update_layout(\n\
+    \        title={\n            'text': \"<b>Similarity Matrix\",\n            'y': .95,\n            'x': 0.55,\n     \
+    \       'xanchor': 'center',\n            'yanchor': 'top',\n            'font': dict(\n                size=22,\n   \
+    \             color=\"Black\")\n        },\n        width=width,\n        height=height,\n        hoverlabel=dict(\n \
+    \           bgcolor=\"white\",\n            font_size=16,\n            font_family=\"Rockwell\"\n        ),\n    )\n \
+    \   fig.update_layout(showlegend=True)\n    fig.update_layout(legend_title_text='Trend')\n\n    return fig"
+- source_sentence: "Represent this query for searching relevant code: Type Hints: XPathContext\n### What should we change\
+    \ and why?\r\n\r\nWe should add type hints to the [XPathContext module](https://github.com/Arelle/Arelle/blob/master/arelle/XPathContext.py)\
+    \ prior to refactoring to minimize the potential for regressions.\n"
+  sentences:
+  - "arelle/XPathContext.py/FunctionArgType/__init__\nclass FunctionArgType:    def __init__(self, argIndex, expectedType,\
+    \ foundObject='', errCode='err:XPTY0004'):\n        self.errCode = errCode\n        self.argNum = (argIndex + 1) if isinstance(argIndex,\
+    \ Number) else argIndex # may be string\n        self.expectedType = expectedType\n        self.foundObject = foundObject\n\
+    \        self.args = ( self.__repr__(), )"
+  - "arelle/FunctionFn.py/data\ndef data(xc, p, contextItem, args):\n    if len(args) != 1: raise XPathContext.FunctionNumArgs()\n\
+    \    return xc.atomize(p, args[0])"
+  - "arelle/plugin/sphinx/SphinxContext.py/SphinxContext/__init__\nclass SphinxContext:    def __init__(self, sphinxProgs,\
+    \ modelXbrl=None):\n        self.modelXbrl = modelXbrl  # the DTS and input instance (if any)\n        self.sphinxProgs\
+    \ = sphinxProgs\n        self.rules = []\n        self.transformQnames = {}\n        self.transformNamespaces = {}\n \
+    \       self.constants = {}\n        self.taggedConstants = {}\n        self.functions = {}\n        self.preconditions\
+    \ = {}\n        self.localVariables = {}\n        self.tags = {}\n        self.hyperspaceBindings = None\n        self.staticSeverity\
+    \ = None\n        self.dynamicSeverity = None\n        self.dimensionIsExplicit = {}  # qname of dimension (axis), True\
+    \ if explicit, False if typed\n        if modelXbrl is not None:\n            self.formulaOptions = modelXbrl.modelManager.formulaOptions\n\
+    \            self.defaultDimensionAspects = set(modelXbrl.qnameDimensionDefaults.keys())"
+- source_sentence: "Represent this query for searching relevant code: Update Documentation\nIn order to make project easy\
+    \ to use for new users, we should have:\r\n- An updated  and complete `README` ( Showing examples of Vines, listing all\
+    \ the copula types, ...)\r\n- Docstrings on methods showing expected parameters and types, and usage examples.\r\n- A\
+    \ contribution guide\n"
+  sentences:
+  - "copulas/multivariate/tree.py/Tree/save\nclass Tree:    def save(self, filename):\n        \"\"\"Save the internal state\
+    \ of a copula in the specified filename.\"\"\"\n        content = self.to_dict()\n        with open(filename, 'w') as\
+    \ f:\n            json.dump(content, f)"
+  - "copulas/multivariate/tree.py/Edge/__init__\nclass Edge:    def __init__(self, left, right, copula_name, copula_theta):\n\
+    \        \"\"\"Initialize an Edge object\n\n        Args:\n            :param left: left_node index (smaller)\n      \
+    \      :param right: right_node index (larger)\n            :param copula_name: name of the fitted copula class\n    \
+    \        :param copula_theta: parameters of the fitted copula class\n\n        \"\"\"\n        self.L = left\n       \
+    \ self.R = right\n        self.D = set()  # dependence_set\n        self.parents = None\n        self.neighbors = []\n\
+    \n        self.name = copula_name\n        self.theta = copula_theta\n        self.tau = None\n        self.U = None\n\
+    \        self.likelihood = None"
+  - "copulas/univariate/base.py/Univariate/__init__\nclass Univariate:    def __init__(self):\n        pass"
+- source_sentence: "Represent this query for searching relevant code: UnicodeEncodeError when printing B2_DESTINATION_SSE_C_KEY_ID\
+    \ utf-8 value on a less than utf-8 capable terminal\nIf a user of b2cli powered by b2sdk>=1.15.0 provides `B2_DESTINATION_SSE_C_KEY_ID`\
+    \ env variable with utf-8 value, downloading an encrypted file might fail if the terminal can't print utf-8. This was\
+    \ observed now because b2sdk 1.15.0 fixed an issue where the file info values have not been decoded properly. So far the\
+    \ only environment that seems to exhibit this behavior is Github Actions CI running on Windows 2022. OSX and Linux, as\
+    \ well as Windows 10 (running on native Windows terminal or on git bash) seem not to be affected.\r\n\r\nThe observed\
+    \ stacktrace had this form:\r\n```py\r\ntest\\integration\\test_b2_command_line.py:2337: \r\n_ _ _ _ _ _ _ _ _ _ _ _ _\
+    \ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _\r\ntest\\integration\\test_b2_command_line.py:2289: in main\r\n\
+    \    test_fcn(b2_tool, bucket_name)\r\ntest\\integration\\test_b2_command_line.py:1600: in sse_c_test\r\n    b2_tool.should_succeed(\r\
+    \ntest\\integration\\test_b2_command_line.py:409: in should_succeed\r\n    status, stdout, stderr = run_command(self.command,\
+    \ args, additional_env)\r\ntest\\integration\\test_b2_command_line.py:212: in run_command\r\n    print_output(p.returncode,\
+    \ stdout_decoded, stderr_decoded)\r\ntest\\integration\\test_b2_command_line.py:241: in print_output\r\n    print_text_indented(stdout)\r\
+    \ntest\\integration\\test_b2_command_line.py:221: in print_text_indented\r\n    print('   ', repr(line)[1:-1])\r\n_ _\
+    \ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _\r\n\r\nself = <encodings.cp1252.IncrementalEncoder\
+    \ object at 0x000001EB57698550>\r\ninput = '\\u0105\\xf3\\u017a\\u0107\\u017c', final = False\r\n\r\n    def encode(self,\
+    \ input, final=False):\r\n>       return codecs.charmap_encode(input,self.errors,encoding_table)[0]\r\nE       UnicodeEncodeError:\
+    \ 'charmap' codec can't encode character '\\u0105' in position 0: character maps to <undefined>\r\n\r\nC:\\hostedtoolcache\\\
+    windows\\Python\\3.10.4\\x64\\lib\\encodings\\cp1252.py:19: UnicodeEncodeError\r\n```\nUnicodeEncodeError when printing\
+    \ B2_DESTINATION_SSE_C_KEY_ID utf-8 value on a less than utf-8 capable terminal\nIf a user of b2cli powered by b2sdk>=1.15.0\
+    \ provides `B2_DESTINATION_SSE_C_KEY_ID` env variable with utf-8 value, downloading an encrypted file might fail if the\
+    \ terminal can't print utf-8. This was observed now because b2sdk 1.15.0 fixed an issue where the file info values have\
+    \ not been decoded properly. So far the only environment that seems to exhibit this behavior is Github Actions CI running\
+    \ on Windows 2022. OSX and Linux, as well as Windows 10 (running on native Windows terminal or on git bash) seem not to\
+    \ be affected.\r\n\r\nThe observed stacktrace had this form:\r\n```py\r\ntest\\integration\\test_b2_command_line.py:2337:\
+    \ \r\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _\r\ntest\\integration\\test_b2_command_line.py:2289:\
+    \ in main\r\n    test_fcn(b2_tool, bucket_name)\r\ntest\\integration\\test_b2_command_line.py:1600: in sse_c_test\r\n\
+    \    b2_tool.should_succeed(\r\ntest\\integration\\test_b2_command_line.py:409: in should_succeed\r\n    status, stdout,\
+    \ stderr = run_command(self.command, args, additional_env)\r\ntest\\integration\\test_b2_command_line.py:212: in run_command\r\
+    \n    print_output(p.returncode, stdout_decoded, stderr_decoded)\r\ntest\\integration\\test_b2_command_line.py:241: in\
+    \ print_output\r\n    print_text_indented(stdout)\r\ntest\\integration\\test_b2_command_line.py:221: in print_text_indented\r\
+    \n    print('   ', repr(line)[1:-1])\r\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _\
+    \ _\r\n\r\nself = <encodings.cp1252.IncrementalEncoder object at 0x000001EB57698550>\r\ninput = '\\u0105\\xf3\\u017a\\\
+    u0107\\u017c', final = False\r\n\r\n    def encode(self, input, final=False):\r\n>       return codecs.charmap_encode(input,self.errors,encoding_table)[0]\r\
+    \nE       UnicodeEncodeError: 'charmap' codec can't encode character '\\u0105' in position 0: character maps to <undefined>\r\
+    \n\r\nC:\\hostedtoolcache\\windows\\Python\\3.10.4\\x64\\lib\\encodings\\cp1252.py:19: UnicodeEncodeError\r\n```\n"
+  sentences:
+  - "b2/console_tool.py/DownloadFileByName/run\nclass DownloadFileByName:    def run(self, args):\n        bucket = self.api.get_bucket_by_name(args.bucketName)\n\
+    \        progress_listener = make_progress_listener(args.localFileName, args.noProgress)\n        encryption_setting =\
+    \ self._get_source_sse_setting(args)\n        downloaded_file = bucket.download_file_by_name(\n            args.b2FileName,\
+    \ progress_listener, encryption=encryption_setting\n        )\n        self.console_tool._print_download_info(downloaded_file)\n\
+    \        downloaded_file.save_to(args.localFileName)\n        self._print('Download finished')\n        return 0"
+  - "b2/console_tool.py/CopyFileById/_is_ssec\nclass CopyFileById:    def _is_ssec(self, encryption: Optional[EncryptionSetting]):\n\
+    \        if encryption is not None and encryption.mode == EncryptionMode.SSE_C:\n            return True\n        return\
+    \ False"
+  - "b2/console_tool.py/UploadFile/run\nclass UploadFile:    def run(self, args):\n        file_infos = self._parse_file_infos(args.info)\n\
+    \n        if SRC_LAST_MODIFIED_MILLIS not in file_infos:\n            file_infos[SRC_LAST_MODIFIED_MILLIS] = str(\n  \
+    \              int(os.path.getmtime(args.localFilePath) * 1000)\n            )\n\n        self.api.services.upload_manager.set_thread_pool_size(args.threads)\n\
+    \n        bucket = self.api.get_bucket_by_name(args.bucketName)\n        encryption_setting = self._get_destination_sse_setting(args)\n\
+    \        legal_hold = self._get_legal_hold_setting(args)\n        file_retention = self._get_file_retention_setting(args)\n\
+    \        file_info = bucket.upload_local_file(\n            local_file=args.localFilePath,\n            file_name=args.b2FileName,\n\
+    \            content_type=args.contentType,\n            file_infos=file_infos,\n            sha1_sum=args.sha1,\n   \
+    \         min_part_size=args.minPartSize,\n            progress_listener=make_progress_listener(args.localFilePath, args.noProgress),\n\
+    \            encryption=encryption_setting,\n            file_retention=file_retention,\n            legal_hold=legal_hold,\n\
+    \        )\n        if not args.quiet:\n            self._print(\"URL by file name: \" + bucket.get_download_url(args.b2FileName))\n\
+    \            self._print(\"URL by fileId: \" + self.api.get_download_url_for_fileid(file_info.id_))\n        self._print_json(file_info)\n\
+    \        return 0"
+- source_sentence: "Represent this query for searching relevant code: settle on a docstring format and update all docstrings\n\
+    As discussed in #425.\r\n\r\nSuggest using the numpy format, and integrating [pydocstyle](https://numpydoc.readthedocs.io/en/latest/)\
+    \ into test framework\r\n\r\nTODO:\r\n- [x] Update `constraint.py` #440 \r\n- [x] Update `logger.py` #435 \r\n- [x] Update\
+    \ `util.py` #435 \r\n- [x] Update `domain_reduction.py` #441 \r\n- [x] Update `observer.py` #445 \r\n- [x] Update `bayesian_optimization.py`#445\r\
+    \n- [x] Update `event.py` #445 \r\n- [x] Update `target_space.py` #440 \r\n- [x] Integrate `pydocstyle` into testing.\
+    \ #445 \r\n- [x] Use `numpydoc`\r\n\n"
+  sentences:
+  - "bayes_opt/bayesian_optimization.py/BayesianOptimization/probe\nclass BayesianOptimization:    def probe(self, params,\
+    \ lazy=True):\n        \"\"\"\n        Evaluates the function on the given points. Useful to guide the optimizer.\n\n\
+    \        Parameters\n        ----------\n        params: dict or list\n            The parameters where the optimizer\
+    \ will evaluate the function.\n\n        lazy: bool, optional(default=True)\n            If True, the optimizer will evaluate\
+    \ the points when calling\n            maximize(). Otherwise it will evaluate it at the moment.\n        \"\"\"\n\n  \
+    \      if lazy:\n            self._queue.add(params)\n        else:\n            self._space.probe(params)\n         \
+    \   self.dispatch(Events.OPTIMIZATION_STEP)"
+  - "examples/sklearn_example.py/optimize_svc\ndef optimize_svc(data, targets):\n    \"\"\"Apply Bayesian Optimization to\
+    \ SVC parameters.\"\"\"\n    def svc_crossval(expC, expGamma):\n        \"\"\"Wrapper of SVC cross validation.\n\n   \
+    \     Notice how we transform between regular and log scale. While this\n        is not technically necessary, it greatly\
+    \ improves the performance\n        of the optimizer.\n        \"\"\"\n        C = 10 ** expC\n        gamma = 10 ** expGamma\n\
+    \        return svc_cv(C=C, gamma=gamma, data=data, targets=targets)\n\n    optimizer = BayesianOptimization(\n      \
+    \  f=svc_crossval,\n        pbounds={\"expC\": (-3, 2), \"expGamma\": (-4, -1)},\n        random_state=1234,\n       \
+    \ verbose=2\n    )\n    optimizer.maximize(n_iter=10)\n\n    print(\"Final result:\", optimizer.max)"
+  - "examples/async_optimization.py/BayesianOptimizationHandler/post\nclass BayesianOptimizationHandler:    def post(self):\n\
+    \        \"\"\"Deal with incoming requests.\"\"\"\n        body = tornado.escape.json_decode(self.request.body)\n\n  \
+    \      try:\n            self._bo.register(\n                params=body[\"params\"],\n                target=body[\"\
+    target\"],\n            )\n            print(\"BO has registered: {} points.\".format(len(self._bo.space)), end=\"\\n\\\
+    n\")\n        except KeyError:\n            pass\n        finally:\n            suggested_params = self._bo.suggest(self._uf)\n\
+    \n        self.write(json.dumps(suggested_params))"
+model-index: null
+config:
+  architectures:
+  - NomicBertModel
+  auto_map:
+    AutoConfig: nomic-ai/CodeRankEmbed--configuration_hf_nomic_bert.NomicBertConfig
+    AutoModel: nomic-ai/CodeRankEmbed--modeling_hf_nomic_bert.NomicBertModel
+  model_type: nomic_bert
+  tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
+    cls_token: '[CLS]'
+    mask_token: '[MASK]'
+cardData:
+  tags:
+  - sentence-transformers
+  - sentence-similarity
+  - feature-extraction
+  - generated_from_trainer
+  - dataset_size:211863
+  - loss:CachedMultipleNegativesRankingLoss
+  base_model: nomic-ai/CodeRankEmbed
+  widget:
+  - source_sentence: "Represent this query for searching relevant code: Get approximate_distribution Error\nHello @MaartenGr\
+      \ i got issue after trying to get multiple topic for each document,\r\ni running this script,\r\n`topic_distr, topic_token_distr\
+      \ = topic_model.approximate_distribution(news_content[:3], calculate_tokens=True)`\r\nand i got this error\r\n\r\n```\r\
+      \n[/usr/local/lib/python3.8/dist-packages/bertopic/_bertopic.py](https://localhost:8080/#) in approximate_distribution(self,\
+      \ documents, window, stride, min_similarity, batch_size, padding, use_embedding_model, calculate_tokens, separator)\r\
+      \n   1096                 sentences = [separator.join(token) for token in token_sets]\r\n   1097                 all_sentences.extend(sentences)\r\
+      \n-> 1098                 all_token_sets_ids.extend(token_sets_ids)\r\n   1099                 all_indices.append(all_indices[-1]\
+      \ + len(sentences))\r\n   1100 \r\n\r\nUnboundLocalError: local variable 'token_sets_ids' referenced before assignment\r\
+      \n\r\n```\r\n\r\nnews_content contained list of long sentences.\nHeatmap visualization is shifted because of outliers\
+      \ topic\nI was generating the heatmap using `self.model.visualize_heatmap()` method and have noticed that the visualization\
+      \ doesn't match the distance values. \r\nI think, the issue is that you are including `-1` topic when getting `self.topic_embeddings_`\
+      \ [code](https://github.com/MaartenGr/BERTopic/blob/09c1732997f838050c263ad00ad3c9474e816863/bertopic/_bertopic.py#L2495),\
+      \ but remove it during the `vusualize_heatmap()` [function](https://github.com/MaartenGr/BERTopic/blob/6293bf1fc7af8f926f3ecbfc7347e67ce5beb257/bertopic/plotting/_heatmap.py#L63)\r\
+      \n\r\nCould you check, please?\r\nhttps://github.com/MaartenGr/BERTopic/blob/09c1732997f838050c263ad00ad3c9474e816863/bertopic/plotting/_heatmap.py#L93\r\
+      \nI guest this provides correct results.\r\n```\r\n    embeddings = embeddings[1:][indices]\r\n```\r\n\n"
+    sentences:
+    - "bertopic/plotting/_documents.py/visualize_documents\ndef visualize_documents(topic_model,\n                       \
+      \ docs: List[str],\n                        topics: List[int] = None,\n                        embeddings: np.ndarray\
+      \ = None,\n                        reduced_embeddings: np.ndarray = None,\n                        sample: float = None,\n\
+      \                        hide_annotations: bool = False,\n                        hide_document_hover: bool = False,\n\
+      \                        custom_labels: bool = False,\n                        width: int = 1200,\n                \
+      \        height: int = 750):\n    \"\"\" Visualize documents and their topics in 2D\n\n    Arguments:\n        topic_model:\
+      \ A fitted BERTopic instance.\n        docs: The documents you used when calling either `fit` or `fit_transform`\n \
+      \       topics: A selection of topics to visualize.\n                Not to be confused with the topics that you get\
+      \ from `.fit_transform`.\n                For example, if you want to visualize only topics 1 through 5:\n         \
+      \       `topics = [1, 2, 3, 4, 5]`.\n        embeddings: The embeddings of all documents in `docs`.\n        reduced_embeddings:\
+      \ The 2D reduced embeddings of all documents in `docs`.\n        sample: The percentage of documents in each topic that\
+      \ you would like to keep.\n                Value can be between 0 and 1. Setting this value to, for example,\n     \
+      \           0.1 (10% of documents in each topic) makes it easier to visualize\n                millions of documents\
+      \ as a subset is chosen.\n        hide_annotations: Hide the names of the traces on top of each cluster.\n        hide_document_hover:\
+      \ Hide the content of the documents when hovering over\n                             specific points. Helps to speed\
+      \ up generation of visualization.\n        custom_labels: Whether to use custom topic labels that were defined using\
+      \ \n                       `topic_model.set_topic_labels`.\n        width: The width of the figure.\n        height:\
+      \ The height of the figure.\n\n    Examples:\n\n    To visualize the topics simply run:\n\n    ```python\n    topic_model.visualize_documents(docs)\n\
+      \    ```\n\n    Do note that this re-calculates the embeddings and reduces them to 2D.\n    The advised and prefered\
+      \ pipeline for using this function is as follows:\n\n    ```python\n    from sklearn.datasets import fetch_20newsgroups\n\
+      \    from sentence_transformers import SentenceTransformer\n    from bertopic import BERTopic\n    from umap import\
+      \ UMAP\n\n    # Prepare embeddings\n    docs = fetch_20newsgroups(subset='all',  remove=('headers', 'footers', 'quotes'))['data']\n\
+      \    sentence_model = SentenceTransformer(\"all-MiniLM-L6-v2\")\n    embeddings = sentence_model.encode(docs, show_progress_bar=False)\n\
+      \n    # Train BERTopic\n    topic_model = BERTopic().fit(docs, embeddings)\n\n    # Reduce dimensionality of embeddings,\
+      \ this step is optional\n    # reduced_embeddings = UMAP(n_neighbors=10, n_components=2, min_dist=0.0, metric='cosine').fit_transform(embeddings)\n\
+      \n    # Run the visualization with the original embeddings\n    topic_model.visualize_documents(docs, embeddings=embeddings)\n\
+      \n    # Or, if you have reduced the original embeddings already:\n    topic_model.visualize_documents(docs, reduced_embeddings=reduced_embeddings)\n\
+      \    ```\n\n    Or if you want to save the resulting figure:\n\n    ```python\n    fig = topic_model.visualize_documents(docs,\
+      \ reduced_embeddings=reduced_embeddings)\n    fig.write_html(\"path/to/file.html\")\n    ```\n\n    <iframe src=\"../../getting_started/visualization/documents.html\"\
+      \n    style=\"width:1000px; height: 800px; border: 0px;\"\"></iframe>\n    \"\"\"\n    topic_per_doc = topic_model.topics_\n\
+      \n    # Sample the data to optimize for visualization and dimensionality reduction\n    if sample is None or sample\
+      \ > 1:\n        sample = 1\n\n    indices = []\n    for topic in set(topic_per_doc):\n        s = np.where(np.array(topic_per_doc)\
+      \ == topic)[0]\n        size = len(s) if len(s) < 100 else int(len(s) * sample)\n        indices.extend(np.random.choice(s,\
+      \ size=size, replace=False))\n    indices = np.array(indices)\n\n    df = pd.DataFrame({\"topic\": np.array(topic_per_doc)[indices]})\n\
+      \    df[\"doc\"] = [docs[index] for index in indices]\n    df[\"topic\"] = [topic_per_doc[index] for index in indices]\n\
+      \n    # Extract embeddings if not already done\n    if sample is None:\n        if embeddings is None and reduced_embeddings\
+      \ is None:\n            embeddings_to_reduce = topic_model._extract_embeddings(df.doc.to_list(), method=\"document\"\
+      )\n        else:\n            embeddings_to_reduce = embeddings\n    else:\n        if embeddings is not None:\n   \
+      \         embeddings_to_reduce = embeddings[indices]\n        elif embeddings is None and reduced_embeddings is None:\n\
+      \            embeddings_to_reduce = topic_model._extract_embeddings(df.doc.to_list(), method=\"document\")\n\n    #\
+      \ Reduce input embeddings\n    if reduced_embeddings is None:\n        umap_model = UMAP(n_neighbors=10, n_components=2,\
+      \ min_dist=0.0, metric='cosine').fit(embeddings_to_reduce)\n        embeddings_2d = umap_model.embedding_\n    elif\
+      \ sample is not None and reduced_embeddings is not None:\n        embeddings_2d = reduced_embeddings[indices]\n    elif\
+      \ sample is None and reduced_embeddings is not None:\n        embeddings_2d = reduced_embeddings\n\n    unique_topics\
+      \ = set(topic_per_doc)\n    if topics is None:\n        topics = unique_topics\n\n    # Combine data\n    df[\"x\"]\
+      \ = embeddings_2d[:, 0]\n    df[\"y\"] = embeddings_2d[:, 1]\n\n    # Prepare text and names\n    if topic_model.custom_labels_\
+      \ is not None and custom_labels:\n        names = [topic_model.custom_labels_[topic + topic_model._outliers] for topic\
+      \ in unique_topics]\n    else:\n        names = [f\"{topic}_\" + \"_\".join([word for word, value in topic_model.get_topic(topic)][:3])\
+      \ for topic in unique_topics]\n\n    # Visualize\n    fig = go.Figure()\n\n    # Outliers and non-selected topics\n\
+      \    non_selected_topics = set(unique_topics).difference(topics)\n    if len(non_selected_topics) == 0:\n        non_selected_topics\
+      \ = [-1]\n\n    selection = df.loc[df.topic.isin(non_selected_topics), :]\n    selection[\"text\"] = \"\"\n    selection.loc[len(selection),\
+      \ :] = [None, None, selection.x.mean(), selection.y.mean(), \"Other documents\"]\n\n    fig.add_trace(\n        go.Scattergl(\n\
+      \            x=selection.x,\n            y=selection.y,\n            hovertext=selection.doc if not hide_document_hover\
+      \ else None,\n            hoverinfo=\"text\",\n            mode='markers+text',\n            name=\"other\",\n     \
+      \       showlegend=False,\n            marker=dict(color='#CFD8DC', size=5, opacity=0.5)\n        )\n    )\n\n    #\
+      \ Selected topics\n    for name, topic in zip(names, unique_topics):\n        if topic in topics and topic != -1:\n\
+      \            selection = df.loc[df.topic == topic, :]\n            selection[\"text\"] = \"\"\n\n            if not\
+      \ hide_annotations:\n                selection.loc[len(selection), :] = [None, None, selection.x.mean(), selection.y.mean(),\
+      \ name]\n\n            fig.add_trace(\n                go.Scattergl(\n                    x=selection.x,\n         \
+      \           y=selection.y,\n                    hovertext=selection.doc if not hide_document_hover else None,\n    \
+      \                hoverinfo=\"text\",\n                    text=selection.text,\n                    mode='markers+text',\n\
+      \                    name=name,\n                    textfont=dict(\n                        size=12,\n            \
+      \        ),\n                    marker=dict(size=5, opacity=0.5)\n                )\n            )\n\n    # Add grid\
+      \ in a 'plus' shape\n    x_range = (df.x.min() - abs((df.x.min()) * .15), df.x.max() + abs((df.x.max()) * .15))\n  \
+      \  y_range = (df.y.min() - abs((df.y.min()) * .15), df.y.max() + abs((df.y.max()) * .15))\n    fig.add_shape(type=\"\
+      line\",\n                  x0=sum(x_range) / 2, y0=y_range[0], x1=sum(x_range) / 2, y1=y_range[1],\n               \
+      \   line=dict(color=\"#CFD8DC\", width=2))\n    fig.add_shape(type=\"line\",\n                  x0=x_range[0], y0=sum(y_range)\
+      \ / 2, x1=x_range[1], y1=sum(y_range) / 2,\n                  line=dict(color=\"#9E9E9E\", width=2))\n    fig.add_annotation(x=x_range[0],\
+      \ y=sum(y_range) / 2, text=\"D1\", showarrow=False, yshift=10)\n    fig.add_annotation(y=y_range[1], x=sum(x_range)\
+      \ / 2, text=\"D2\", showarrow=False, xshift=10)\n\n    # Stylize layout\n    fig.update_layout(\n        template=\"\
+      simple_white\",\n        title={\n            'text': \"<b>Documents and Topics\",\n            'x': 0.5,\n        \
+      \    'xanchor': 'center',\n            'yanchor': 'top',\n            'font': dict(\n                size=22,\n    \
+      \            color=\"Black\")\n        },\n        width=width,\n        height=height\n    )\n\n    fig.update_xaxes(visible=False)\n\
+      \    fig.update_yaxes(visible=False)\n    return fig"
+    - "bertopic/_bertopic.py/BERTopic/visualize_distribution\nclass BERTopic:    def visualize_distribution(self,\n      \
+      \                         probabilities: np.ndarray,\n                               min_probability: float = 0.015,\n\
+      \                               custom_labels: bool = False,\n                               width: int = 800,\n   \
+      \                            height: int = 600) -> go.Figure:\n        \"\"\" Visualize the distribution of topic probabilities\n\
+      \n        Arguments:\n            probabilities: An array of probability scores\n            min_probability: The minimum\
+      \ probability score to visualize.\n                             All others are ignored.\n            custom_labels:\
+      \ Whether to use custom topic labels that were defined using\n                           `topic_model.set_topic_labels`.\n\
+      \            width: The width of the figure.\n            height: The height of the figure.\n\n        Examples:\n\n\
+      \        Make sure to fit the model before and only input the\n        probabilities of a single document:\n\n     \
+      \   ```python\n        topic_model.visualize_distribution(topic_model.probabilities_[0])\n        ```\n\n        Or\
+      \ if you want to save the resulting figure:\n\n        ```python\n        fig = topic_model.visualize_distribution(topic_model.probabilities_[0])\n\
+      \        fig.write_html(\"path/to/file.html\")\n        ```\n        \"\"\"\n        check_is_fitted(self)\n       \
+      \ return plotting.visualize_distribution(self,\n                                               probabilities=probabilities,\n\
+      \                                               min_probability=min_probability,\n                                 \
+      \              custom_labels=custom_labels,\n                                               width=width,\n         \
+      \                                      height=height)"
+    - "bertopic/plotting/_heatmap.py/visualize_heatmap\ndef visualize_heatmap(topic_model,\n                      topics:\
+      \ List[int] = None,\n                      top_n_topics: int = None,\n                      n_clusters: int = None,\n\
+      \                      custom_labels: bool = False,\n                      width: int = 800,\n                     \
+      \ height: int = 800) -> go.Figure:\n    \"\"\" Visualize a heatmap of the topic's similarity matrix\n\n    Based on\
+      \ the cosine similarity matrix between topic embeddings,\n    a heatmap is created showing the similarity between topics.\n\
+      \n    Arguments:\n        topic_model: A fitted BERTopic instance.\n        topics: A selection of topics to visualize.\n\
+      \        top_n_topics: Only select the top n most frequent topics.\n        n_clusters: Create n clusters and order\
+      \ the similarity\n                    matrix by those clusters.\n        custom_labels: Whether to use custom topic\
+      \ labels that were defined using \n                       `topic_model.set_topic_labels`.\n        width: The width\
+      \ of the figure.\n        height: The height of the figure.\n\n    Returns:\n        fig: A plotly figure\n\n    Examples:\n\
+      \n    To visualize the similarity matrix of\n    topics simply run:\n\n    ```python\n    topic_model.visualize_heatmap()\n\
+      \    ```\n\n    Or if you want to save the resulting figure:\n\n    ```python\n    fig = topic_model.visualize_heatmap()\n\
+      \    fig.write_html(\"path/to/file.html\")\n    ```\n    <iframe src=\"../../getting_started/visualization/heatmap.html\"\
+      \n    style=\"width:1000px; height: 720px; border: 0px;\"\"></iframe>\n    \"\"\"\n\n    # Select topic embeddings\n\
+      \    if topic_model.topic_embeddings_ is not None:\n        embeddings = np.array(topic_model.topic_embeddings_)\n \
+      \   else:\n        embeddings = topic_model.c_tf_idf_\n\n    # Select topics based on top_n and topics args\n    freq_df\
+      \ = topic_model.get_topic_freq()\n    freq_df = freq_df.loc[freq_df.Topic != -1, :]\n    if topics is not None:\n  \
+      \      topics = list(topics)\n    elif top_n_topics is not None:\n        topics = sorted(freq_df.Topic.to_list()[:top_n_topics])\n\
+      \    else:\n        topics = sorted(freq_df.Topic.to_list())\n\n    # Order heatmap by similar clusters of topics\n\
+      \    if n_clusters:\n        if n_clusters >= len(set(topics)):\n            raise ValueError(\"Make sure to set `n_clusters`\
+      \ lower than \"\n                             \"the total number of unique topics.\")\n\n        embeddings = embeddings[[topic\
+      \ + topic_model._outliers for topic in topics]]\n        distance_matrix = cosine_similarity(embeddings)\n        Z\
+      \ = linkage(distance_matrix, 'ward')\n        clusters = fcluster(Z, t=n_clusters, criterion='maxclust')\n\n       \
+      \ # Extract new order of topics\n        mapping = {cluster: [] for cluster in clusters}\n        for topic, cluster\
+      \ in zip(topics, clusters):\n            mapping[cluster].append(topic)\n        mapping = [cluster for cluster in mapping.values()]\n\
+      \        sorted_topics = [topic for cluster in mapping for topic in cluster]\n    else:\n        sorted_topics = topics\n\
+      \n    # Select embeddings\n    indices = np.array([topics.index(topic) for topic in sorted_topics])\n    embeddings\
+      \ = embeddings[indices]\n    distance_matrix = cosine_similarity(embeddings)\n\n    # Create labels\n    if topic_model.custom_labels_\
+      \ is not None and custom_labels:\n        new_labels = [topic_model.custom_labels_[topic + topic_model._outliers] for\
+      \ topic in sorted_topics]\n    else:\n        new_labels = [[[str(topic), None]] + topic_model.get_topic(topic) for\
+      \ topic in sorted_topics]\n        new_labels = [\"_\".join([label[0] for label in labels[:4]]) for labels in new_labels]\n\
+      \        new_labels = [label if len(label) < 30 else label[:27] + \"...\" for label in new_labels]\n\n    fig = px.imshow(distance_matrix,\n\
+      \                    labels=dict(color=\"Similarity Score\"),\n                    x=new_labels,\n                 \
+      \   y=new_labels,\n                    color_continuous_scale='GnBu'\n                    )\n\n    fig.update_layout(\n\
+      \        title={\n            'text': \"<b>Similarity Matrix\",\n            'y': .95,\n            'x': 0.55,\n   \
+      \         'xanchor': 'center',\n            'yanchor': 'top',\n            'font': dict(\n                size=22,\n\
+      \                color=\"Black\")\n        },\n        width=width,\n        height=height,\n        hoverlabel=dict(\n\
+      \            bgcolor=\"white\",\n            font_size=16,\n            font_family=\"Rockwell\"\n        ),\n    )\n\
+      \    fig.update_layout(showlegend=True)\n    fig.update_layout(legend_title_text='Trend')\n\n    return fig"
+  - source_sentence: "Represent this query for searching relevant code: Type Hints: XPathContext\n### What should we change\
+      \ and why?\r\n\r\nWe should add type hints to the [XPathContext module](https://github.com/Arelle/Arelle/blob/master/arelle/XPathContext.py)\
+      \ prior to refactoring to minimize the potential for regressions.\n"
+    sentences:
+    - "arelle/XPathContext.py/FunctionArgType/__init__\nclass FunctionArgType:    def __init__(self, argIndex, expectedType,\
+      \ foundObject='', errCode='err:XPTY0004'):\n        self.errCode = errCode\n        self.argNum = (argIndex + 1) if\
+      \ isinstance(argIndex, Number) else argIndex # may be string\n        self.expectedType = expectedType\n        self.foundObject\
+      \ = foundObject\n        self.args = ( self.__repr__(), )"
+    - "arelle/FunctionFn.py/data\ndef data(xc, p, contextItem, args):\n    if len(args) != 1: raise XPathContext.FunctionNumArgs()\n\
+      \    return xc.atomize(p, args[0])"
+    - "arelle/plugin/sphinx/SphinxContext.py/SphinxContext/__init__\nclass SphinxContext:    def __init__(self, sphinxProgs,\
+      \ modelXbrl=None):\n        self.modelXbrl = modelXbrl  # the DTS and input instance (if any)\n        self.sphinxProgs\
+      \ = sphinxProgs\n        self.rules = []\n        self.transformQnames = {}\n        self.transformNamespaces = {}\n\
+      \        self.constants = {}\n        self.taggedConstants = {}\n        self.functions = {}\n        self.preconditions\
+      \ = {}\n        self.localVariables = {}\n        self.tags = {}\n        self.hyperspaceBindings = None\n        self.staticSeverity\
+      \ = None\n        self.dynamicSeverity = None\n        self.dimensionIsExplicit = {}  # qname of dimension (axis), True\
+      \ if explicit, False if typed\n        if modelXbrl is not None:\n            self.formulaOptions = modelXbrl.modelManager.formulaOptions\n\
+      \            self.defaultDimensionAspects = set(modelXbrl.qnameDimensionDefaults.keys())"
+  - source_sentence: "Represent this query for searching relevant code: Update Documentation\nIn order to make project easy\
+      \ to use for new users, we should have:\r\n- An updated  and complete `README` ( Showing examples of Vines, listing\
+      \ all the copula types, ...)\r\n- Docstrings on methods showing expected parameters and types, and usage examples.\r\
+      \n- A contribution guide\n"
+    sentences:
+    - "copulas/multivariate/tree.py/Tree/save\nclass Tree:    def save(self, filename):\n        \"\"\"Save the internal state\
+      \ of a copula in the specified filename.\"\"\"\n        content = self.to_dict()\n        with open(filename, 'w') as\
+      \ f:\n            json.dump(content, f)"
+    - "copulas/multivariate/tree.py/Edge/__init__\nclass Edge:    def __init__(self, left, right, copula_name, copula_theta):\n\
+      \        \"\"\"Initialize an Edge object\n\n        Args:\n            :param left: left_node index (smaller)\n    \
+      \        :param right: right_node index (larger)\n            :param copula_name: name of the fitted copula class\n\
+      \            :param copula_theta: parameters of the fitted copula class\n\n        \"\"\"\n        self.L = left\n \
+      \       self.R = right\n        self.D = set()  # dependence_set\n        self.parents = None\n        self.neighbors\
+      \ = []\n\n        self.name = copula_name\n        self.theta = copula_theta\n        self.tau = None\n        self.U\
+      \ = None\n        self.likelihood = None"
+    - "copulas/univariate/base.py/Univariate/__init__\nclass Univariate:    def __init__(self):\n        pass"
+  - source_sentence: "Represent this query for searching relevant code: UnicodeEncodeError when printing B2_DESTINATION_SSE_C_KEY_ID\
+      \ utf-8 value on a less than utf-8 capable terminal\nIf a user of b2cli powered by b2sdk>=1.15.0 provides `B2_DESTINATION_SSE_C_KEY_ID`\
+      \ env variable with utf-8 value, downloading an encrypted file might fail if the terminal can't print utf-8. This was\
+      \ observed now because b2sdk 1.15.0 fixed an issue where the file info values have not been decoded properly. So far\
+      \ the only environment that seems to exhibit this behavior is Github Actions CI running on Windows 2022. OSX and Linux,\
+      \ as well as Windows 10 (running on native Windows terminal or on git bash) seem not to be affected.\r\n\r\nThe observed\
+      \ stacktrace had this form:\r\n```py\r\ntest\\integration\\test_b2_command_line.py:2337: \r\n_ _ _ _ _ _ _ _ _ _ _ _\
+      \ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _\r\ntest\\integration\\test_b2_command_line.py:2289: in main\r\
+      \n    test_fcn(b2_tool, bucket_name)\r\ntest\\integration\\test_b2_command_line.py:1600: in sse_c_test\r\n    b2_tool.should_succeed(\r\
+      \ntest\\integration\\test_b2_command_line.py:409: in should_succeed\r\n    status, stdout, stderr = run_command(self.command,\
+      \ args, additional_env)\r\ntest\\integration\\test_b2_command_line.py:212: in run_command\r\n    print_output(p.returncode,\
+      \ stdout_decoded, stderr_decoded)\r\ntest\\integration\\test_b2_command_line.py:241: in print_output\r\n    print_text_indented(stdout)\r\
+      \ntest\\integration\\test_b2_command_line.py:221: in print_text_indented\r\n    print('   ', repr(line)[1:-1])\r\n_\
+      \ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _\r\n\r\nself = <encodings.cp1252.IncrementalEncoder\
+      \ object at 0x000001EB57698550>\r\ninput = '\\u0105\\xf3\\u017a\\u0107\\u017c', final = False\r\n\r\n    def encode(self,\
+      \ input, final=False):\r\n>       return codecs.charmap_encode(input,self.errors,encoding_table)[0]\r\nE       UnicodeEncodeError:\
+      \ 'charmap' codec can't encode character '\\u0105' in position 0: character maps to <undefined>\r\n\r\nC:\\hostedtoolcache\\\
+      windows\\Python\\3.10.4\\x64\\lib\\encodings\\cp1252.py:19: UnicodeEncodeError\r\n```\nUnicodeEncodeError when printing\
+      \ B2_DESTINATION_SSE_C_KEY_ID utf-8 value on a less than utf-8 capable terminal\nIf a user of b2cli powered by b2sdk>=1.15.0\
+      \ provides `B2_DESTINATION_SSE_C_KEY_ID` env variable with utf-8 value, downloading an encrypted file might fail if\
+      \ the terminal can't print utf-8. This was observed now because b2sdk 1.15.0 fixed an issue where the file info values\
+      \ have not been decoded properly. So far the only environment that seems to exhibit this behavior is Github Actions\
+      \ CI running on Windows 2022. OSX and Linux, as well as Windows 10 (running on native Windows terminal or on git bash)\
+      \ seem not to be affected.\r\n\r\nThe observed stacktrace had this form:\r\n```py\r\ntest\\integration\\test_b2_command_line.py:2337:\
+      \ \r\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _\r\ntest\\integration\\test_b2_command_line.py:2289:\
+      \ in main\r\n    test_fcn(b2_tool, bucket_name)\r\ntest\\integration\\test_b2_command_line.py:1600: in sse_c_test\r\n\
+      \    b2_tool.should_succeed(\r\ntest\\integration\\test_b2_command_line.py:409: in should_succeed\r\n    status, stdout,\
+      \ stderr = run_command(self.command, args, additional_env)\r\ntest\\integration\\test_b2_command_line.py:212: in run_command\r\
+      \n    print_output(p.returncode, stdout_decoded, stderr_decoded)\r\ntest\\integration\\test_b2_command_line.py:241:\
+      \ in print_output\r\n    print_text_indented(stdout)\r\ntest\\integration\\test_b2_command_line.py:221: in print_text_indented\r\
+      \n    print('   ', repr(line)[1:-1])\r\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _\
+      \ _ _\r\n\r\nself = <encodings.cp1252.IncrementalEncoder object at 0x000001EB57698550>\r\ninput = '\\u0105\\xf3\\u017a\\\
+      u0107\\u017c', final = False\r\n\r\n    def encode(self, input, final=False):\r\n>       return codecs.charmap_encode(input,self.errors,encoding_table)[0]\r\
+      \nE       UnicodeEncodeError: 'charmap' codec can't encode character '\\u0105' in position 0: character maps to <undefined>\r\
+      \n\r\nC:\\hostedtoolcache\\windows\\Python\\3.10.4\\x64\\lib\\encodings\\cp1252.py:19: UnicodeEncodeError\r\n```\n"
+    sentences:
+    - "b2/console_tool.py/DownloadFileByName/run\nclass DownloadFileByName:    def run(self, args):\n        bucket = self.api.get_bucket_by_name(args.bucketName)\n\
+      \        progress_listener = make_progress_listener(args.localFileName, args.noProgress)\n        encryption_setting\
+      \ = self._get_source_sse_setting(args)\n        downloaded_file = bucket.download_file_by_name(\n            args.b2FileName,\
+      \ progress_listener, encryption=encryption_setting\n        )\n        self.console_tool._print_download_info(downloaded_file)\n\
+      \        downloaded_file.save_to(args.localFileName)\n        self._print('Download finished')\n        return 0"
+    - "b2/console_tool.py/CopyFileById/_is_ssec\nclass CopyFileById:    def _is_ssec(self, encryption: Optional[EncryptionSetting]):\n\
+      \        if encryption is not None and encryption.mode == EncryptionMode.SSE_C:\n            return True\n        return\
+      \ False"
+    - "b2/console_tool.py/UploadFile/run\nclass UploadFile:    def run(self, args):\n        file_infos = self._parse_file_infos(args.info)\n\
+      \n        if SRC_LAST_MODIFIED_MILLIS not in file_infos:\n            file_infos[SRC_LAST_MODIFIED_MILLIS] = str(\n\
+      \                int(os.path.getmtime(args.localFilePath) * 1000)\n            )\n\n        self.api.services.upload_manager.set_thread_pool_size(args.threads)\n\
+      \n        bucket = self.api.get_bucket_by_name(args.bucketName)\n        encryption_setting = self._get_destination_sse_setting(args)\n\
+      \        legal_hold = self._get_legal_hold_setting(args)\n        file_retention = self._get_file_retention_setting(args)\n\
+      \        file_info = bucket.upload_local_file(\n            local_file=args.localFilePath,\n            file_name=args.b2FileName,\n\
+      \            content_type=args.contentType,\n            file_infos=file_infos,\n            sha1_sum=args.sha1,\n \
+      \           min_part_size=args.minPartSize,\n            progress_listener=make_progress_listener(args.localFilePath,\
+      \ args.noProgress),\n            encryption=encryption_setting,\n            file_retention=file_retention,\n      \
+      \      legal_hold=legal_hold,\n        )\n        if not args.quiet:\n            self._print(\"URL by file name: \"\
+      \ + bucket.get_download_url(args.b2FileName))\n            self._print(\"URL by fileId: \" + self.api.get_download_url_for_fileid(file_info.id_))\n\
+      \        self._print_json(file_info)\n        return 0"
+  - source_sentence: "Represent this query for searching relevant code: settle on a docstring format and update all docstrings\n\
+      As discussed in #425.\r\n\r\nSuggest using the numpy format, and integrating [pydocstyle](https://numpydoc.readthedocs.io/en/latest/)\
+      \ into test framework\r\n\r\nTODO:\r\n- [x] Update `constraint.py` #440 \r\n- [x] Update `logger.py` #435 \r\n- [x]\
+      \ Update `util.py` #435 \r\n- [x] Update `domain_reduction.py` #441 \r\n- [x] Update `observer.py` #445 \r\n- [x] Update\
+      \ `bayesian_optimization.py`#445\r\n- [x] Update `event.py` #445 \r\n- [x] Update `target_space.py` #440 \r\n- [x] Integrate\
+      \ `pydocstyle` into testing. #445 \r\n- [x] Use `numpydoc`\r\n\n"
+    sentences:
+    - "bayes_opt/bayesian_optimization.py/BayesianOptimization/probe\nclass BayesianOptimization:    def probe(self, params,\
+      \ lazy=True):\n        \"\"\"\n        Evaluates the function on the given points. Useful to guide the optimizer.\n\n\
+      \        Parameters\n        ----------\n        params: dict or list\n            The parameters where the optimizer\
+      \ will evaluate the function.\n\n        lazy: bool, optional(default=True)\n            If True, the optimizer will\
+      \ evaluate the points when calling\n            maximize(). Otherwise it will evaluate it at the moment.\n        \"\
+      \"\"\n\n        if lazy:\n            self._queue.add(params)\n        else:\n            self._space.probe(params)\n\
+      \            self.dispatch(Events.OPTIMIZATION_STEP)"
+    - "examples/sklearn_example.py/optimize_svc\ndef optimize_svc(data, targets):\n    \"\"\"Apply Bayesian Optimization to\
+      \ SVC parameters.\"\"\"\n    def svc_crossval(expC, expGamma):\n        \"\"\"Wrapper of SVC cross validation.\n\n \
+      \       Notice how we transform between regular and log scale. While this\n        is not technically necessary, it\
+      \ greatly improves the performance\n        of the optimizer.\n        \"\"\"\n        C = 10 ** expC\n        gamma\
+      \ = 10 ** expGamma\n        return svc_cv(C=C, gamma=gamma, data=data, targets=targets)\n\n    optimizer = BayesianOptimization(\n\
+      \        f=svc_crossval,\n        pbounds={\"expC\": (-3, 2), \"expGamma\": (-4, -1)},\n        random_state=1234,\n\
+      \        verbose=2\n    )\n    optimizer.maximize(n_iter=10)\n\n    print(\"Final result:\", optimizer.max)"
+    - "examples/async_optimization.py/BayesianOptimizationHandler/post\nclass BayesianOptimizationHandler:    def post(self):\n\
+      \        \"\"\"Deal with incoming requests.\"\"\"\n        body = tornado.escape.json_decode(self.request.body)\n\n\
+      \        try:\n            self._bo.register(\n                params=body[\"params\"],\n                target=body[\"\
+      target\"],\n            )\n            print(\"BO has registered: {} points.\".format(len(self._bo.space)), end=\"\\\
+      n\\n\")\n        except KeyError:\n            pass\n        finally:\n            suggested_params = self._bo.suggest(self._uf)\n\
+      \n        self.write(json.dumps(suggested_params))"
+  pipeline_tag: sentence-similarity
+  library_name: sentence-transformers
+siblings:
+- rfilename: .gitattributes
+- rfilename: 1_Pooling/config.json
+- rfilename: README.md
+- rfilename: checkpoint-3295/1_Pooling/config.json
+- rfilename: checkpoint-3295/README.md
+- rfilename: checkpoint-3295/config.json
+- rfilename: checkpoint-3295/config_sentence_transformers.json
+- rfilename: checkpoint-3295/model.safetensors
+- rfilename: checkpoint-3295/modules.json
+- rfilename: checkpoint-3295/optimizer.pt
+- rfilename: checkpoint-3295/rng_state_0.pth
+- rfilename: checkpoint-3295/rng_state_1.pth
+- rfilename: checkpoint-3295/rng_state_2.pth
+- rfilename: checkpoint-3295/rng_state_3.pth
+- rfilename: checkpoint-3295/scaler.pt
+- rfilename: checkpoint-3295/scheduler.pt
+- rfilename: checkpoint-3295/sentence_bert_config.json
+- rfilename: checkpoint-3295/special_tokens_map.json
+- rfilename: checkpoint-3295/tokenizer.json
+- rfilename: checkpoint-3295/tokenizer_config.json
+- rfilename: checkpoint-3295/trainer_state.json
+- rfilename: checkpoint-3295/training_args.bin
+- rfilename: checkpoint-3295/vocab.txt
+- rfilename: checkpoint-6590/1_Pooling/config.json
+- rfilename: checkpoint-6590/README.md
+- rfilename: checkpoint-6590/config.json
+- rfilename: checkpoint-6590/config_sentence_transformers.json
+- rfilename: checkpoint-6590/model.safetensors
+- rfilename: checkpoint-6590/modules.json
+- rfilename: checkpoint-6590/optimizer.pt
+- rfilename: checkpoint-6590/rng_state_0.pth
+- rfilename: checkpoint-6590/rng_state_1.pth
+- rfilename: checkpoint-6590/rng_state_2.pth
+- rfilename: checkpoint-6590/rng_state_3.pth
+- rfilename: checkpoint-6590/scaler.pt
+- rfilename: checkpoint-6590/scheduler.pt
+- rfilename: checkpoint-6590/sentence_bert_config.json
+- rfilename: checkpoint-6590/special_tokens_map.json
+- rfilename: checkpoint-6590/tokenizer.json
+- rfilename: checkpoint-6590/tokenizer_config.json
+- rfilename: checkpoint-6590/trainer_state.json
+- rfilename: checkpoint-6590/training_args.bin
+- rfilename: checkpoint-6590/vocab.txt
+- rfilename: config.json
+- rfilename: config_sentence_transformers.json
+- rfilename: model.safetensors
+- rfilename: modules.json
+- rfilename: sentence_bert_config.json
+- rfilename: special_tokens_map.json
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+- rfilename: training_args.bin
+- rfilename: vocab.txt
+spaces: []
+createdAt: '2026-12-09T10:50:56.000Z'
+safetensors:
+  parameters:
+    F32: 136731648
+  total: 136731648
+usedStorage: 3281900708
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson:
+  activation_function: swiglu
+  architectures:
+  - NomicBertModel
+  attn_pdrop: 0.0
+  auto_map:
+    AutoConfig: nomic-ai/CodeRankEmbed--configuration_hf_nomic_bert.NomicBertConfig
+    AutoModel: nomic-ai/CodeRankEmbed--modeling_hf_nomic_bert.NomicBertModel
+  bos_token_id: null
+  causal: false
+  dense_seq_output: true
+  embd_pdrop: 0.1
+  eos_token_id: null
+  fused_bias_fc: true
+  fused_dropout_add_ln: true
+  initializer_range: 0.02
+  layer_norm_epsilon: 1.0e-12
+  max_trained_positions: 2048
+  mlp_fc1_bias: false
+  mlp_fc2_bias: false
+  model_type: nomic_bert
+  n_embd: 768
+  n_head: 12
+  n_inner: 3072
+  n_layer: 12
+  n_positions: 8192
+  pad_vocab_size_multiple: 64
+  parallel_block: false
+  parallel_block_tied_norm: false
+  prenorm: false
+  qkv_proj_bias: false
+  reorder_and_upcast_attn: false
+  resid_pdrop: 0.1
+  rotary_emb_base: 1000
+  rotary_emb_fraction: 1.0
+  rotary_emb_interleaved: false
+  rotary_emb_scale_base: null
+  rotary_scaling_factor: null
+  scale_attn_by_inverse_layer_idx: false
+  scale_attn_weights: true
+  summary_activation: null
+  summary_first_dropout: 0.1
+  summary_proj_to_labels: true
+  summary_type: cls_index
+  summary_use_proj: true
+  torch_dtype: float32
+  transformers_version: 4.51.3
+  type_vocab_size: 2
+  use_cache: true
+  use_flash_attn: true
+  use_rms_norm: false
+  use_xentropy: true
+  vocab_size: 30528
+onnxFiles: {}
+safetensorsSizeMb: 1640.8
+approxSizeMb: 546.9
+fetchedAt: '2026-12-09T16:19:24.000Z'

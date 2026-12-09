@@ -13,7 +13,7 @@ tags:
 - dataset:ydshieh/coco_dataset_script
 - endpoints_compatible
 - region:us
-downloads: 4
+downloads: 12
 likes: 0
 modelId: pavement/clip-roberta-finetuned
 author: pavement
@@ -21,6 +21,7 @@ sha: cf80b784cb45073f32a3bf9bb0f0f48b50fa92ba
 lastModified: '2024-06-06T03:07:58.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index:
 - name: clip-roberta-finetuned
   results: []
@@ -45,7 +46,7 @@ cardData:
   - name: clip-roberta-finetuned
     results: []
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoProcessor
 siblings:
@@ -79,7 +80,7 @@ safetensors:
     F32: 212888064
   total: 212888064
 usedStorage: 851671721
-downloadsAllTime: 214
+downloadsAllTime: 264
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: ./clip-roberta
@@ -243,4 +244,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 851.6
 approxSizeMb: 851.6
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

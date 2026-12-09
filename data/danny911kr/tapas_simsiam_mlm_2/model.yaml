@@ -10,7 +10,7 @@ tags:
 - feature-extraction
 - endpoints_compatible
 - region:us
-downloads: 4
+downloads: 9
 likes: 0
 modelId: danny911kr/tapas_simsiam_mlm_2
 author: danny911kr
@@ -18,6 +18,7 @@ sha: 1d9b75a0a248494944afb1ff9d1f787d1e33aa13
 lastModified: '2022-02-28T03:10:18.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 config:
   architectures:
   - TapasModel
@@ -29,7 +30,7 @@ config:
     cls_token: '[CLS]'
     mask_token: '[MASK]'
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -42,7 +43,7 @@ siblings:
 spaces: []
 createdAt: '2022-03-02T23:29:05.000Z'
 usedStorage: 885479788
-downloadsAllTime: 371
+downloadsAllTime: 446
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: google/tapas-base
@@ -106,4 +107,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

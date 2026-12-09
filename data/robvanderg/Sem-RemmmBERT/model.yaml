@@ -14,7 +14,7 @@ tags:
 - multilingual
 - endpoints_compatible
 - region:us
-downloads: 2
+downloads: 17
 likes: 0
 modelId: robvanderg/Sem-RemmmBERT
 author: robvanderg
@@ -22,6 +22,7 @@ sha: 3aaf8a8348c7d0cb549fc590443bfb169a226339
 lastModified: '2022-03-28T11:29:41.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -49,7 +50,7 @@ cardData:
   - retraining
   - multi-task learning
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -64,7 +65,7 @@ siblings:
 spaces: []
 createdAt: '2022-03-28T11:20:13.000Z'
 usedStorage: 4612325836
-downloadsAllTime: 344
+downloadsAllTime: 437
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: google/rembert
@@ -98,4 +99,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

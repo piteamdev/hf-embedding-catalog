@@ -17,7 +17,7 @@ tags:
 - base_model:quantized:microsoft/unixcoder-base
 - license:apache-2.0
 - region:us
-downloads: 5
+downloads: 15
 likes: 0
 modelId: sailesh27/unixcoder-base-onnx
 author: sailesh27
@@ -55,7 +55,7 @@ cardData:
   pipeline_tag: feature-extraction
   base_model: microsoft/unixcoder-base
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -71,7 +71,7 @@ siblings:
 spaces: []
 createdAt: '2025-12-07T10:36:54.000Z'
 usedStorage: 501599488
-downloadsAllTime: 39
+downloadsAllTime: 95
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -103,4 +103,4 @@ onnxFiles:
   model.onnx: 501.6
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

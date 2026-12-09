@@ -8,7 +8,6 @@ tags:
 - pytorch
 - safetensors
 - bert
-- image-feature-extraction
 - feature-extraction
 - custom_code
 - he
@@ -16,7 +15,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 3
+downloads: 36
 likes: 0
 modelId: Hiveurban/dictabert-joint-handler
 author: Hiveurban
@@ -46,7 +45,7 @@ cardData:
 transformersInfo:
   auto_model: AutoModel
   custom_class: BertForJointParsing.BertForJointParsing
-  pipeline_tag: image-feature-extraction
+  pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
 - rfilename: .gitattributes
@@ -71,7 +70,7 @@ safetensors:
     F32: 186012926
   total: 186012926
 usedStorage: 1489731266
-downloadsAllTime: 15
+downloadsAllTime: 113
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -164,4 +163,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 744.1
 approxSizeMb: 744.1
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

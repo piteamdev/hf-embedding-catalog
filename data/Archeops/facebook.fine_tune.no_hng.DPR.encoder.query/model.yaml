@@ -10,7 +10,7 @@ tags:
 - feature-extraction
 - endpoints_compatible
 - region:us
-downloads: 4
+downloads: 13
 likes: 0
 modelId: Archeops/facebook.fine_tune.no_hng.DPR.encoder.query
 author: Archeops
@@ -18,6 +18,7 @@ sha: 50d2b50edde87ed7fc2573784d20a68894f9723f
 lastModified: '2023-10-25T08:37:31.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 config:
   architectures:
   - DPRQuestionEncoder
@@ -43,7 +44,7 @@ siblings:
 spaces: []
 createdAt: '2023-10-25T08:33:28.000Z'
 usedStorage: 871236457
-downloadsAllTime: 18
+downloadsAllTime: 59
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: dpr/haystack/saved_models/fine-tuned-fbDPR/query_encoder/language_model.bin
@@ -73,4 +74,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

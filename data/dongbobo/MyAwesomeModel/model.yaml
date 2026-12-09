@@ -9,14 +9,15 @@ tags:
 - bert
 - feature-extraction
 - license:mit
+- text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 1070
+downloads: 27
 likes: 0
 modelId: dongbobo/MyAwesomeModel
 author: dongbobo
-sha: e785a9e2a61b2e603fa8560bee6428b3ecbd240d
-lastModified: '2026-05-27T18:51:05.000Z'
+sha: 83d5fa8a587b0e638b168cb80a169e9bc6ffae9c
+lastModified: '2026-09-02T13:43:42.000Z'
 gated: false
 disabled: false
 mask_token: '[MASK]'
@@ -25,6 +26,12 @@ config:
   model_type: bert
   architectures:
   - BertModel
+  tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
+    cls_token: '[CLS]'
+    mask_token: '[MASK]'
 cardData:
   license: mit
   library_name: transformers
@@ -34,9 +41,8 @@ transformersInfo:
   processor: AutoTokenizer
 siblings:
 - rfilename: .gitattributes
+- rfilename: LICENSE
 - rfilename: README.md
-- rfilename: assets/plots/pr.png
-- rfilename: assets/plots/roc.png
 - rfilename: checkpoints/step_100/config.json
 - rfilename: checkpoints/step_100/pytorch_model.bin
 - rfilename: checkpoints/step_1000/config.json
@@ -58,7 +64,6 @@ siblings:
 - rfilename: checkpoints/step_900/config.json
 - rfilename: checkpoints/step_900/pytorch_model.bin
 - rfilename: config.json
-- rfilename: evaluation/.setup.py.swp
 - rfilename: evaluation/benchmarks/code_generation/eval.py
 - rfilename: evaluation/benchmarks/common_sense/eval.py
 - rfilename: evaluation/benchmarks/creative_writing/eval.py
@@ -84,19 +89,19 @@ siblings:
 - rfilename: evaluation/utils/__init__.cpython-313-x86_64-linux-gnu.so
 - rfilename: evaluation/utils/benchmark_utils.c
 - rfilename: evaluation/utils/benchmark_utils.cpython-313-x86_64-linux-gnu.so
+- rfilename: evaluation_results.json
 - rfilename: figures/fig1.png
 - rfilename: figures/fig2.png
 - rfilename: figures/fig3.png
-- rfilename: figures/main/latency.png
-- rfilename: figures/main/overview.png
-- rfilename: figures/supp/ablation.png
-- rfilename: media/logo.png
 - rfilename: pytorch_model.bin
-- rfilename: tokenizer_files/special_tokens/map.json
+- rfilename: special_tokens_map.json
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+- rfilename: vocab.txt
 spaces: []
 createdAt: '2026-03-26T16:13:16.000Z'
-usedStorage: 2099312
-downloadsAllTime: 5519
+usedStorage: 2350824
+downloadsAllTime: 5963
 inferenceProviderMapping: {}
 configJson:
   model_type: bert
@@ -105,4 +110,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

@@ -14,7 +14,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 6
+downloads: 8
 likes: 0
 modelId: thearod5/pl-bert-siamese-encoder
 author: thearod5
@@ -41,7 +41,7 @@ cardData:
   license: mit
   model_name: tbert-siamese-encoder
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -65,7 +65,7 @@ safetensors:
     F32: 124645632
   total: 124645632
 usedStorage: 498604904
-downloadsAllTime: 45
+downloadsAllTime: 83
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: microsoft/codebert-base
@@ -96,4 +96,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 498.6
 approxSizeMb: 498.6
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

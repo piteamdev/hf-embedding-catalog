@@ -13,7 +13,7 @@ tags:
 - license:mit
 - endpoints_compatible
 - region:us
-downloads: 5
+downloads: 7
 likes: 0
 modelId: climb-mao/climb-roberta_pre_layer_norm-model
 author: climb-mao
@@ -21,6 +21,7 @@ sha: f95011aabeb27377f973e7ca4f5fdba07a640b3b
 lastModified: '2024-04-23T13:31:30.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -47,7 +48,7 @@ cardData:
   language:
   - en
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -65,11 +66,10 @@ siblings:
 - rfilename: tokenizer_config.json
 - rfilename: training_args.bin
 - rfilename: vocab.json
-spaces:
-- eduagarcia/multilingual-tokenizer-leaderboard
+spaces: []
 createdAt: '2024-04-22T03:55:19.000Z'
 usedStorage: 1150354855
-downloadsAllTime: 287
+downloadsAllTime: 334
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -99,4 +99,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

@@ -7,15 +7,14 @@ tags:
 - sentence-transformers
 - safetensors
 - biqwen3
-- image-feature-extraction
+- feature-extraction
 - transformers
 - sentence-similarity
-- feature-extraction
 - custom_code
 - license:apache-2.0
 - endpoints_compatible
 - region:us
-downloads: 9
+downloads: 13
 likes: 1
 modelId: Tarka-AIR/Tarka-Embedding-300M-V1-Preview
 author: Tarka-AIR
@@ -46,7 +45,7 @@ cardData:
 transformersInfo:
   auto_model: AutoModel
   custom_class: custom_qwen3.BiQwen3Model
-  pipeline_tag: image-feature-extraction
+  pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitattributes
 - rfilename: 1_Pooling/config.json
@@ -70,7 +69,7 @@ safetensors:
     BF16: 312619520
   total: 312619520
 usedStorage: 636674689
-downloadsAllTime: 49
+downloadsAllTime: 188
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -117,4 +116,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 625.3
 approxSizeMb: 625.2
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

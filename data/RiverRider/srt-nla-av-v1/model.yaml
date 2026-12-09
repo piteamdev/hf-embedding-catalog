@@ -2,26 +2,32 @@ _id: 6a0b1626b2819365b83b588f
 id: RiverRider/srt-nla-av-v1
 private: false
 pipeline_tag: feature-extraction
-library_name: pytorch
+library_name: srt-adapter
 tags:
-- pytorch
+- srt-adapter
 - interpretability
 - activation-verbalization
 - prefix-tuning
 - nla
 - frozen-backbone
+- srt
+- semiotic-reflexive-transformer
+- introspection
+- adapter
+- custom_code
 - feature-extraction
 - en
 - base_model:Qwen/Qwen2.5-7B
-- base_model:finetune:Qwen/Qwen2.5-7B
+- base_model:adapter:Qwen/Qwen2.5-7B
+- doi:10.57967/hf/9537
 - license:apache-2.0
 - region:us
-downloads: 161
-likes: 3
+downloads: 18
+likes: 4
 modelId: RiverRider/srt-nla-av-v1
 author: RiverRider
-sha: 01351d1ddb770303ede449c491d43af70ec5a917
-lastModified: '2026-05-18T14:16:18.000Z'
+sha: 0ee9ef9e35a577a62e557dd7c22c31b517250654
+lastModified: '2026-06-18T17:49:57.000Z'
 gated: false
 disabled: false
 model-index: null
@@ -38,8 +44,14 @@ cardData:
   - prefix-tuning
   - nla
   - frozen-backbone
-  library_name: pytorch
+  - srt
+  - semiotic-reflexive-transformer
+  - introspection
+  - adapter
+  - custom_code
+  library_name: srt-adapter
   pipeline_tag: feature-extraction
+  base_model_relation: adapter
 siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
@@ -52,10 +64,11 @@ siblings:
 spaces:
 - RiverRider/srt-introspect
 - RiverRider/srt-nla-demo
+- RiverRider/srt-showcase
 - RiverRider/srt-nla-av-v1-demo
 createdAt: '2026-05-18T13:37:42.000Z'
 usedStorage: 51628359
-downloadsAllTime: 161
+downloadsAllTime: 463
 inferenceProviderMapping: {}
 configJson:
   backbone_id: Qwen/Qwen2.5-7B
@@ -79,4 +92,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

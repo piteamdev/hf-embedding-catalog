@@ -7,11 +7,10 @@ tags:
 - transformers
 - safetensors
 - semcsemulti
-- image-feature-extraction
+- feature-extraction
 - embedding
 - scientific
 - abstract
-- feature-extraction
 - custom_code
 - en
 - arxiv:2510.11599
@@ -19,7 +18,7 @@ tags:
 - base_model:finetune:KISTI-AI/Scideberta-full
 - license:mit
 - region:us
-downloads: 11
+downloads: 18
 likes: 0
 modelId: CLAUSE-Bielefeld/SemCSE-Multi-Invasion-Biology
 author: CLAUSE-Bielefeld
@@ -27,6 +26,7 @@ sha: 703ab549ba99b6b1e8ccd9274ceb39b805f4b9ba
 lastModified: '2025-10-14T13:05:51.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -58,7 +58,7 @@ cardData:
 transformersInfo:
   auto_model: AutoModel
   custom_class: modeling_semcsemulti.SemCSEMulti
-  pipeline_tag: image-feature-extraction
+  pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
@@ -78,7 +78,7 @@ safetensors:
     F32: 184522752
   total: 184522752
 usedStorage: 740580512
-downloadsAllTime: 128
+downloadsAllTime: 220
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -102,4 +102,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 738.1
 approxSizeMb: 738.1
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

@@ -75,7 +75,7 @@ tags:
 - endpoints_compatible
 - 8-bit
 - region:us
-downloads: 6
+downloads: 28
 likes: 0
 modelId: beaupi/granite-embedding-311m-multilingual-r2-oQ8
 author: beaupi
@@ -83,6 +83,7 @@ sha: e0b3c484d2897406c438ba888a948874aaefc940
 lastModified: '2026-04-29T22:19:21.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -166,7 +167,7 @@ cardData:
   - onnx
   - openvino
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -185,7 +186,7 @@ safetensors:
     U32: 77907456
   total: 87680448
 usedStorage: 364590650
-downloadsAllTime: 23
+downloadsAllTime: 219
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -241,4 +242,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 331.2
 approxSizeMb: 331.2
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

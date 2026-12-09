@@ -14,7 +14,7 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 53
+downloads: 63
 likes: 6
 modelId: DeepPavlov/xlm-roberta-large-en-ru
 author: DeepPavlov
@@ -47,7 +47,7 @@ cardData:
   - en
   - ru
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -59,11 +59,10 @@ siblings:
 - rfilename: special_tokens_map.json
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
-spaces:
-- eduagarcia/multilingual-tokenizer-leaderboard
+spaces: []
 createdAt: '2022-03-02T23:29:04.000Z'
 usedStorage: 2719413871
-downloadsAllTime: 13433
+downloadsAllTime: 13822
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: AlekseyDorkin/xlm-roberta-large-en-ru
@@ -94,4 +93,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-09T22:07:05.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

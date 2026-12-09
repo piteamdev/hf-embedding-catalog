@@ -20,12 +20,12 @@ tags:
 - license:cc-by-4.0
 - endpoints_compatible
 - region:us
-downloads: 12
+downloads: 45
 likes: 3
 modelId: VoiceNet/voiceclap-large
 author: VoiceNet
-sha: 361141a44121a924b4ecc3c165c65c28c5b7df26
-lastModified: '2026-05-06T14:05:23.000Z'
+sha: ae7e1d0430d131ff1c07fdaecb813637f4c0c8b0
+lastModified: '2026-11-11T10:37:51.000Z'
 gated: false
 disabled: false
 model-index: null
@@ -36,8 +36,28 @@ config:
   tokenizer_config:
     bos_token: null
     eos_token: <|im_end|>
-    pad_token: <|endoftext|>
     unk_token: null
+    pad_token: <|endoftext|>
+    chat_template: '{% set audio_count = namespace(value=0) %}{% set image_count = namespace(value=0) %}{% set video_count
+      = namespace(value=0) %}{% for message in messages %}{% if loop.first and message[''role''] != ''system'' %}<|im_start|>system
+
+      You are a helpful assistant.<|im_end|>
+
+      {% endif %}<|im_start|>{{ message[''role''] }}
+
+      {% if message[''content''] is string %}{{ message[''content''] }}<|im_end|>
+
+      {% else %}{% for content in message[''content''] %}{% if content[''type''] == ''image'' or ''image'' in content or ''image_url''
+      in content %}{% set image_count.value = image_count.value + 1 %}{% if add_vision_id %}Picture {{ image_count.value }}:
+      {% endif %}<|vision_bos|><|IMAGE|><|vision_eos|>{% elif content[''type''] == ''audio'' or ''audio'' in content or ''audio_url''
+      in content %}{% set audio_count.value = audio_count.value + 1 %}{% if add_audio_id %}Audio {{ audio_count.value }}:
+      {% endif %}<|audio_bos|><|AUDIO|><|audio_eos|>{% elif content[''type''] == ''video'' or ''video'' in content %}{% set
+      video_count.value = video_count.value + 1 %}{% if add_vision_id %}Video {{ video_count.value }}: {% endif %}<|vision_bos|><|VIDEO|><|vision_eos|>{%
+      elif ''text'' in content %}{{ content[''text''] }}{% endif %}{% endfor %}<|im_end|>
+
+      {% endif %}{% endfor %}{% if add_generation_prompt %}<|im_start|>assistant
+
+      {% endif %}'
   chat_template_jinja: '{% set audio_count = namespace(value=0) %}{% set image_count = namespace(value=0) %}{% set video_count
     = namespace(value=0) %}{% for message in messages %}{% if loop.first and message[''role''] != ''system'' %}<|im_start|>system
 
@@ -58,6 +78,28 @@ config:
     {% endif %}{% endfor %}{% if add_generation_prompt %}<|im_start|>assistant
 
     {% endif %}'
+  additional_chat_templates:
+    sentence_transformers: "{%- set audio_count = namespace(value=0) -%}\n{%- set image_count = namespace(value=0) -%}\n{%-\
+      \ set video_count = namespace(value=0) -%}\n<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n{% for message\
+      \ in messages -%}\n    {%- if message['role'] == 'system' -%}\n        {#- skip: the fixed system prompt above was already\
+      \ emitted. Any input system\n            message is only present to silence Qwen2.5-Omni's default-prompt warning. -#}\n\
+      \    {%- else -%}\n        <|im_start|>{{ message['role'] }}\n{% if message['content'] is string -%}\n        {{- message['content']\
+      \ -}}<|im_end|>\n{% else -%}\n        {%- set seen = namespace(image=false, audio=false, video=false) -%}\n        {%-\
+      \ for content in message['content'] -%}\n            {%- if content['type'] == 'image' or 'image' in content or 'image_url'\
+      \ in content -%}\n                {%- set image_count.value = image_count.value + 1 -%}\n                {%- set seen.image\
+      \ = true -%}\n                {%- if add_vision_id -%}Picture {{ image_count.value }}: {% endif -%}\n              \
+      \  <|vision_bos|><|IMAGE|><|vision_eos|>\n            {%- elif content['type'] == 'audio' or 'audio' in content or 'audio_url'\
+      \ in content -%}\n                {%- set audio_count.value = audio_count.value + 1 -%}\n                {%- set seen.audio\
+      \ = true -%}\n                {%- if add_audio_id -%}Audio {{ audio_count.value }}: {% endif -%}\n                <|audio_bos|><|AUDIO|><|audio_eos|>\n\
+      \            {%- elif content['type'] == 'video' or 'video' in content -%}\n                {%- set video_count.value\
+      \ = video_count.value + 1 -%}\n                {%- set seen.video = true -%}\n                {%- if add_vision_id -%}Video\
+      \ {{ video_count.value }}: {% endif -%}\n                <|vision_bos|><|VIDEO|><|vision_eos|>\n            {%- elif\
+      \ 'text' in content -%}\n                {{- content['text'] -}}\n            {%- endif -%}\n        {%- endfor -%}\n\
+      \        {%- if seen.image -%}\n{{ '\\n' }}Summarize the above image in one word:\n        {%- elif seen.video -%}\n\
+      {{ '\\n' }}Summarize the above video in one word:\n        {%- elif seen.audio -%}\n{{ '\\n' }}Summarize the above audio\
+      \ in one word:\n        {%- else -%}\n{{ '\\n' }}Summarize the above text in one word:\n        {%- endif -%}\n    \
+      \    <|im_end|>\n{% endif -%}\n    {%- endif -%}\n{%- endfor -%}\n{%- if add_generation_prompt -%}\n    <|im_start|>assistant\n\
+      {% endif -%}\n"
 cardData:
   license: cc-by-4.0
   language:
@@ -75,27 +117,31 @@ cardData:
   - sentence-transformers
 siblings:
 - rfilename: .gitattributes
+- rfilename: 1_Pooling/config.json
 - rfilename: README.md
+- rfilename: added_tokens.json
+- rfilename: additional_chat_templates/sentence_transformers.jinja
 - rfilename: chat_template.jinja
 - rfilename: config.json
 - rfilename: config_sentence_transformers.json
 - rfilename: generation_config.json
+- rfilename: merges.txt
 - rfilename: model.safetensors
 - rfilename: modules.json
 - rfilename: preprocessor_config.json
-- rfilename: processor_config.json
 - rfilename: sentence_bert_config.json
+- rfilename: special_tokens_map.json
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
+- rfilename: vocab.json
 spaces: []
 createdAt: '2026-05-06T11:57:34.000Z'
 safetensors:
   parameters:
-    F32: 67500032
     BF16: 8931813888
-  total: 8999313920
-usedStorage: 18145368089
-downloadsAllTime: 51
+  total: 8931813888
+usedStorage: 36020569935
+downloadsAllTime: 306
 inferenceProviderMapping: {}
 configJson:
   _attn_implementation_autoset: true
@@ -108,7 +154,6 @@ configJson:
     attention_dropout: 0.0
     d_model: 1280
     dropout: 0.0
-    dtype: bfloat16
     encoder_attention_heads: 20
     encoder_ffn_dim: 5120
     encoder_layerdrop: 0.0
@@ -140,9 +185,6 @@ configJson:
   seconds_per_chunk: 2
   text_config:
     attention_dropout: 0.0
-    bos_token_id: null
-    dtype: bfloat16
-    eos_token_id: null
     hidden_act: silu
     hidden_size: 3584
     init_std: 0.02
@@ -183,28 +225,25 @@ configJson:
     num_attention_heads: 28
     num_hidden_layers: 28
     num_key_value_heads: 4
-    pad_token_id: null
     rms_norm_eps: 1.0e-06
-    rope_parameters:
+    rope_scaling:
       mrope_section:
       - 16
       - 24
       - 24
-      rope_theta: 1000000.0
       rope_type: default
       type: default
+    rope_theta: 1000000.0
     sliding_window: null
     use_cache: true
     use_sliding_window: false
     vocab_size: 152064
-  tie_word_embeddings: false
-  transformers_version: 5.1.0
+  transformers_version: 4.57.0.dev0
   user_token_id: 872
   video_token_index: 151656
   vision_config:
     _attn_implementation_autoset: true
     depth: 32
-    dtype: bfloat16
     embed_dim: 1280
     fullatt_block_indexes:
     - 7
@@ -233,6 +272,6 @@ configJson:
   vision_start_token_id: 151652
   vision_token_id: 151654
 onnxFiles: {}
-safetensorsSizeMb: 18133.9
-approxSizeMb: 18133.6
-fetchedAt: '2026-06-10T07:15:01.000Z'
+safetensorsSizeMb: 17863.8
+approxSizeMb: 17863.6
+fetchedAt: '2026-12-09T16:19:24.000Z'

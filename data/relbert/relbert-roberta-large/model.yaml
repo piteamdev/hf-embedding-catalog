@@ -12,7 +12,7 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 30
+downloads: 20
 likes: 2
 modelId: relbert/relbert-roberta-large
 author: relbert
@@ -34,7 +34,7 @@ config:
     sep_token: </s>
     unk_token: <unk>
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -79,7 +79,7 @@ spaces:
 - relbert/Analogy
 createdAt: '2022-08-01T14:09:25.000Z'
 usedStorage: 5696989028
-downloadsAllTime: 5621
+downloadsAllTime: 6319
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: roberta-large
@@ -112,4 +112,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

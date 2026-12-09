@@ -17,7 +17,7 @@ tags:
 - base_model:microsoft/wavlm-large
 - base_model:quantized:microsoft/wavlm-large
 - region:us
-downloads: 2
+downloads: 14
 likes: 0
 modelId: onnx-community/wavlm-large-ONNX
 author: onnx-community
@@ -41,7 +41,7 @@ cardData:
   - microsoft/wavlm-large
   pipeline_tag: feature-extraction
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoProcessor
 siblings:
@@ -57,7 +57,7 @@ siblings:
 spaces: []
 createdAt: '2026-04-10T08:47:45.000Z'
 usedStorage: 2455167946
-downloadsAllTime: 21
+downloadsAllTime: 90
 inferenceProviderMapping: {}
 configJson:
   activation_dropout: 0.0
@@ -179,4 +179,4 @@ onnxFiles:
   onnx/model_q4f16.onnx: 233.5
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

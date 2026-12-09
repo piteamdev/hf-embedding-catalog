@@ -13,7 +13,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 53
+downloads: 76
 likes: 1
 modelId: arentz/spambutcher_mistral_7b-v0.1
 author: arentz
@@ -35,9 +35,16 @@ config:
 cardData:
   license: mit
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
+gguf:
+  total: 7241732096
+  architecture: llama
+  context_length: 32768
+  bos_token: <s>
+  eos_token: </s>
+  totalFileSize: 4108916480
 siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
@@ -58,8 +65,12 @@ siblings:
 - rfilename: tokenizer_config.json
 spaces: []
 createdAt: '2024-02-25T14:17:27.000Z'
+safetensors:
+  parameters:
+    F32: 7110660096
+  total: 7110660096
 usedStorage: 45245655163
-downloadsAllTime: 1485
+downloadsAllTime: 1940
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: arentz/spambutcher_v.0.1_mistral_7b
@@ -87,5 +98,5 @@ configJson:
   vocab_size: 32000
 onnxFiles: {}
 safetensorsSizeMb: 28442.7
-approxSizeMb: 0.0
-fetchedAt: '2026-06-09T22:07:05.000Z'
+approxSizeMb: 28442.6
+fetchedAt: '2026-12-09T16:19:24.000Z'

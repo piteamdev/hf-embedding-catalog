@@ -11,7 +11,7 @@ tags:
 - arxiv:1910.09700
 - endpoints_compatible
 - region:us
-downloads: 1
+downloads: 7
 likes: 0
 modelId: WuJiang5/clip-roberta-finetuned
 author: WuJiang5
@@ -19,6 +19,7 @@ sha: 9dea74bab9d22065d6255e5591a8ac454afb2854
 lastModified: '2025-12-04T07:52:22.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -36,7 +37,7 @@ cardData:
   library_name: transformers
   tags: []
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoProcessor
 siblings:
@@ -52,8 +53,12 @@ siblings:
 - rfilename: vocab.json
 spaces: []
 createdAt: '2025-12-04T07:50:09.000Z'
+safetensors:
+  parameters:
+    F32: 212888064
+  total: 212888064
 usedStorage: 851603588
-downloadsAllTime: 19
+downloadsAllTime: 47
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -104,5 +109,5 @@ configJson:
     projection_dim: 512
 onnxFiles: {}
 safetensorsSizeMb: 851.6
-approxSizeMb: 0.0
-fetchedAt: '2026-06-12T07:58:51.000Z'
+approxSizeMb: 851.6
+fetchedAt: '2026-12-09T16:19:24.000Z'

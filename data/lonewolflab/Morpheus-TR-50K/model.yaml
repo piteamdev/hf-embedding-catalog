@@ -11,49 +11,70 @@ tags:
 - morphology
 - morpheme-aware
 - neural-tokenizer
+- word-embeddings
 - agglutinative-language
 - turkish-nlp
 - feature-extraction
 - tr
+- dataset:lonewolflab/Morpheus-TR-corpus
+- arxiv:2606.18717
 - license:mit
 - model-index
 - region:us
-downloads: 58
-likes: 1
+downloads: 49
+likes: 2
 modelId: lonewolflab/Morpheus-TR-50K
 author: lonewolflab
-sha: d5a591d50a518bf6c409591231efbe06e5db1384
-lastModified: '2026-06-06T13:24:33.000Z'
+sha: 499d32795c3e029e7e68977df3319b79a90a32ca
+lastModified: '2026-10-02T14:26:19.000Z'
 gated: false
 disabled: false
 model-index:
-- name: morpheus-tr-50k
+- name: Morpheus-TR-50K
   results:
   - task:
-      type: language-modeling
-      name: Character-level Language Modeling
+      type: text-reconstruction
+      name: Raw-text roundtrip (decode(encode(x)) == x)
     dataset:
-      type: custom
-      name: Turkish curated corpus
+      type: lonewolflab/Morpheus-TR-corpus
+      name: Morpheus-TR corpus, test split (5,000 raw lines)
     metrics:
-    - type: bits-per-character
-      value: 1.64
-      name: BPC (lower is better)
+    - type: exact_match
+      value: 100
+      name: Exact reconstruction (%)
       verified: false
   - task:
       type: morphological-segmentation
-      name: Morphological Boundary Detection
+      name: Gold Morphological Segmentation
     dataset:
       type: custom
-      name: Held-out Turkish OOV stratum
+      name: UD_Turkish-Kenet (MorphScore)
     metrics:
     - type: f1
-      value: 0.916
-      name: Boundary F1 (vs Morfessor)
+      value: 0.608
+      name: MorphScore macro-F1
       verified: false
-    - type: agreement
-      value: 92.4
-      name: Morphological Alignment Score % (OOV)
+  - task:
+      type: feature-extraction
+      name: Root-family Lexical Retrieval
+    dataset:
+      type: custom
+      name: UD_Turkish-Kenet gold root families (120 families, 1,664 words)
+    metrics:
+    - type: map
+      value: 0.891
+      name: Retrieval MAP (vs BGE-M3 0.72, BERTurk 0.38)
+      verified: false
+  - task:
+      type: language-modeling
+      name: Character-level Language Modeling (param-equalized 58M GPT)
+    dataset:
+      type: lonewolflab/Morpheus-TR-corpus
+      name: Morpheus-TR corpus (author corpus + Turkish Wikipedia)
+    metrics:
+    - type: bits-per-character
+      value: 1.451
+      name: BPC (equal 10K steps, single seed)
       verified: false
 config:
   model_type: morpheus
@@ -63,43 +84,64 @@ cardData:
   language: tr
   license: mit
   library_name: pytorch
+  datasets:
+  - lonewolflab/Morpheus-TR-corpus
   tags:
   - tokenizer
   - turkish
   - morphology
   - morpheme-aware
   - neural-tokenizer
+  - word-embeddings
   - agglutinative-language
   - turkish-nlp
   pipeline_tag: feature-extraction
   model-index:
-  - name: morpheus-tr-50k
+  - name: Morpheus-TR-50K
     results:
     - task:
-        type: language-modeling
-        name: Character-level Language Modeling
+        type: text-reconstruction
+        name: Raw-text roundtrip (decode(encode(x)) == x)
       dataset:
-        type: custom
-        name: Turkish curated corpus
+        type: lonewolflab/Morpheus-TR-corpus
+        name: Morpheus-TR corpus, test split (5,000 raw lines)
       metrics:
-      - type: bits-per-character
-        value: 1.64
-        name: BPC (lower is better)
+      - type: exact_match
+        value: 100
+        name: Exact reconstruction (%)
         verified: false
     - task:
         type: morphological-segmentation
-        name: Morphological Boundary Detection
+        name: Gold Morphological Segmentation
       dataset:
         type: custom
-        name: Held-out Turkish OOV stratum
+        name: UD_Turkish-Kenet (MorphScore)
       metrics:
       - type: f1
-        value: 0.916
-        name: Boundary F1 (vs Morfessor)
+        value: 0.608
+        name: MorphScore macro-F1
         verified: false
-      - type: agreement
-        value: 92.4
-        name: Morphological Alignment Score % (OOV)
+    - task:
+        type: feature-extraction
+        name: Root-family Lexical Retrieval
+      dataset:
+        type: custom
+        name: UD_Turkish-Kenet gold root families (120 families, 1,664 words)
+      metrics:
+      - type: map
+        value: 0.891
+        name: Retrieval MAP (vs BGE-M3 0.72, BERTurk 0.38)
+        verified: false
+    - task:
+        type: language-modeling
+        name: Character-level Language Modeling (param-equalized 58M GPT)
+      dataset:
+        type: lonewolflab/Morpheus-TR-corpus
+        name: Morpheus-TR corpus (author corpus + Turkish Wikipedia)
+      metrics:
+      - type: bits-per-character
+        value: 1.451
+        name: BPC (equal 10K steps, single seed)
         verified: false
 siblings:
 - rfilename: .gitattributes
@@ -108,12 +150,13 @@ siblings:
 - rfilename: corpus.txt
 - rfilename: morpheus_50k/tokenizer_config.json
 - rfilename: morpheus_50k/vocab.json
-- rfilename: turkish_morpheus_a100_v3_final.pt
+- rfilename: turkish_morpheus_a100_v3_best.pt
+- rfilename: turkish_morpheus_a100_v3_inference.pt
 spaces:
 - lonewolflab/morpheus-tr-demo
 createdAt: '2026-06-05T12:03:09.000Z'
-usedStorage: 757963951
-downloadsAllTime: 58
+usedStorage: 1425338784
+downloadsAllTime: 308
 inferenceProviderMapping: {}
 configJson:
   model_type: morpheus
@@ -126,4 +169,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-09T22:07:05.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

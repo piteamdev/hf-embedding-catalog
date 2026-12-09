@@ -2,17 +2,17 @@ _id: 6a1b455401ce7316f1f9f0af
 id: zenlm/zen-embedding-8B
 private: false
 pipeline_tag: feature-extraction
-library_name: transformers
+library_name: sentence-transformers
 tags:
-- transformers
+- sentence-transformers
 - safetensors
 - qwen3
-- text-generation
 - zen
 - zen-embedding
 - zenlm
 - hanzo
 - embedding
+- retrieval
 - feature-extraction
 - en
 - zh
@@ -22,12 +22,12 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 26
+downloads: 16
 likes: 0
 modelId: zenlm/zen-embedding-8B
 author: zenlm
-sha: ae77c4f1b12f8af1e299ecec4c1acf6cb505d7e2
-lastModified: '2026-05-30T20:15:20.000Z'
+sha: 92d3d0e8636bd4a281a657b1b42f7cb1de648cdb
+lastModified: '2026-07-14T09:03:38.000Z'
 gated: false
 disabled: false
 model-index: null
@@ -64,8 +64,8 @@ config:
     unk_token: null
 cardData:
   license: apache-2.0
-  library_name: transformers
   base_model: Qwen/Qwen3-Embedding-8B
+  library_name: sentence-transformers
   pipeline_tag: feature-extraction
   language:
   - en
@@ -76,13 +76,13 @@ cardData:
   - zenlm
   - hanzo
   - embedding
-transformersInfo:
-  auto_model: AutoModelForMultimodalLM
-  pipeline_tag: text-generation
-  processor: AutoTokenizer
+  - sentence-transformers
+  - retrieval
 siblings:
 - rfilename: .gitattributes
 - rfilename: 1_Pooling/config.json
+- rfilename: LICENSE
+- rfilename: NOTICE
 - rfilename: README.md
 - rfilename: config.json
 - rfilename: config_sentence_transformers.json
@@ -104,7 +104,7 @@ safetensors:
     BF16: 7567295488
   total: 7567295488
 usedStorage: 15146057515
-downloadsAllTime: 26
+downloadsAllTime: 466
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -137,4 +137,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 15134.6
 approxSizeMb: 15134.6
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

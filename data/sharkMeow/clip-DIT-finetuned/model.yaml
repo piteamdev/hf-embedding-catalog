@@ -14,7 +14,7 @@ tags:
 - license:gpl-3.0
 - endpoints_compatible
 - region:us
-downloads: 5
+downloads: 9
 likes: 0
 modelId: sharkMeow/clip-DIT-finetuned
 author: sharkMeow
@@ -22,6 +22,7 @@ sha: 11dd81524774a52098505ef8d426df965f963e30
 lastModified: '2024-08-01T18:39:31.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index:
 - name: clip-DIT-finetuned
   results: []
@@ -44,7 +45,7 @@ cardData:
   - name: clip-DIT-finetuned
     results: []
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoProcessor
 siblings:
@@ -69,7 +70,7 @@ safetensors:
     F32: 188862720
   total: 188862720
 usedStorage: 12088033464
-downloadsAllTime: 8
+downloadsAllTime: 50
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -287,4 +288,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 755.5
 approxSizeMb: 755.5
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

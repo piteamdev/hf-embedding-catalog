@@ -7,13 +7,12 @@ tags:
 - transformers
 - safetensors
 - usad2
-- image-feature-extraction
+- feature-extraction
 - automatic-speech-recognition
 - audio-classification
 - audio
 - speech
 - music
-- feature-extraction
 - custom_code
 - en
 - dataset:openslr/librispeech_asr
@@ -36,12 +35,12 @@ tags:
 - arxiv:2606.06444
 - license:cc-by-nc-sa-4.0
 - region:us
-downloads: 23
+downloads: 69
 likes: 0
 modelId: MIT-SLS/USAD2-Base
 author: MIT-SLS
-sha: 02e03c87903967b8c592b704d49f8aced4e19fb9
-lastModified: '2026-06-05T01:38:00.000Z'
+sha: 087094b41e11f530cb1d897341c2af283ea5fbcf
+lastModified: '2026-07-18T14:50:30.000Z'
 gated: false
 disabled: false
 model-index: null
@@ -82,7 +81,7 @@ cardData:
 transformersInfo:
   auto_model: AutoModel
   custom_class: modeling_usad2.Usad2Model
-  pipeline_tag: image-feature-extraction
+  pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
@@ -100,7 +99,7 @@ safetensors:
     F32: 97240256
   total: 97240256
 usedStorage: 388995168
-downloadsAllTime: 23
+downloadsAllTime: 846
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -144,4 +143,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 389.0
 approxSizeMb: 389.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

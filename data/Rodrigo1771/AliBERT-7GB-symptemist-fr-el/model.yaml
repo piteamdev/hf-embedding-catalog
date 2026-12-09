@@ -11,7 +11,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 3
+downloads: 11
 likes: 0
 modelId: Rodrigo1771/AliBERT-7GB-symptemist-fr-el
 author: Rodrigo1771
@@ -19,7 +19,7 @@ sha: 1194adf8747bacd75b1e093e32a18122d4cdd644
 lastModified: '2024-07-24T11:29:18.000Z'
 gated: false
 disabled: false
-mask_token: <mask>
+mask_token: '[MASK]'
 config:
   architectures:
   - RobertaModel
@@ -33,7 +33,7 @@ config:
     sep_token: '[SEP]'
     unk_token: <unk>
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -43,15 +43,14 @@ siblings:
 - rfilename: special_tokens_map.json
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
-spaces:
-- eduagarcia/multilingual-tokenizer-leaderboard
+spaces: []
 createdAt: '2024-07-23T22:31:49.000Z'
 safetensors:
   parameters:
     F32: 116769024
   total: 116769024
 usedStorage: 467098472
-downloadsAllTime: 21
+downloadsAllTime: 53
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: quinten-datalab/AliBERT-7GB
@@ -81,4 +80,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 467.1
 approxSizeMb: 467.1
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

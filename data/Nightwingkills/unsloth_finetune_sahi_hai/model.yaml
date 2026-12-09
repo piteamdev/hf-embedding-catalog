@@ -16,7 +16,7 @@ tags:
 - base_model:finetune:deepseek-ai/DeepSeek-OCR-2
 - license:apache-2.0
 - region:us
-downloads: 126
+downloads: 26
 likes: 0
 modelId: Nightwingkills/unsloth_finetune_sahi_hai
 author: Nightwingkills
@@ -32,6 +32,7 @@ config:
     AutoConfig: modeling_deepseekocr2.DeepseekOCR2Config
     AutoModel: modeling_deepseekocr2.DeepseekOCR2ForCausalLM
   model_type: deepseek_vl_v2
+  num_experts_per_tok: 6
   tokenizer_config:
     bos_token: <｜begin▁of▁sentence｜>
     eos_token: <｜end▁of▁sentence｜>
@@ -52,6 +53,7 @@ transformersInfo:
   auto_model: AutoModel
   custom_class: modeling_deepseekocr2.DeepseekOCR2ForCausalLM
   pipeline_tag: feature-extraction
+  processor: AutoProcessor
 siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
@@ -71,7 +73,7 @@ safetensors:
     BF16: 3389119360
   total: 3389119360
 usedStorage: 6778573880
-downloadsAllTime: 126
+downloadsAllTime: 193
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: deepseek-ai/DeepSeek-OCR-2
@@ -174,4 +176,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 6778.6
 approxSizeMb: 6778.2
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

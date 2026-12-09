@@ -7,17 +7,16 @@ tags:
 - transformers
 - safetensors
 - autoencoder
-- image-feature-extraction
+- feature-extraction
 - pytorch
 - reconstruction
 - preprocessing
 - normalizing-flow
 - scaler
-- feature-extraction
 - custom_code
 - license:apache-2.0
 - region:us
-downloads: 37
+downloads: 66
 likes: 2
 modelId: amaye15/autoencoder
 author: amaye15
@@ -47,7 +46,7 @@ cardData:
 transformersInfo:
   auto_model: AutoModel
   custom_class: modeling_autoencoder.AutoencoderForReconstruction
-  pipeline_tag: image-feature-extraction
+  pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitignore
 - rfilename: README.md
@@ -68,7 +67,7 @@ safetensors:
     F32: 6380
   total: 6380
 usedStorage: 0
-downloadsAllTime: 1875
+downloadsAllTime: 2282
 inferenceProviderMapping: {}
 configJson:
   activation: gelu
@@ -108,4 +107,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-09T22:07:05.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

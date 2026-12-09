@@ -12,7 +12,7 @@ tags:
 - audio
 - endpoints_compatible
 - region:us
-downloads: 16
+downloads: 25
 likes: 1
 modelId: aadel4/omniASR-W2V-300M
 author: aadel4
@@ -34,7 +34,7 @@ cardData:
   - feature-extraction
   pipeline_tag: feature-extraction
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoProcessor
 siblings:
@@ -50,7 +50,7 @@ safetensors:
     F32: 315438720
   total: 315438720
 usedStorage: 2523607040
-downloadsAllTime: 255
+downloadsAllTime: 642
 inferenceProviderMapping: {}
 configJson:
   activation_dropout: 0.1
@@ -153,4 +153,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1261.8
 approxSizeMb: 1261.8
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

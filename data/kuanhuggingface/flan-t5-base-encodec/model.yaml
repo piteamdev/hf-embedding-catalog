@@ -10,7 +10,7 @@ tags:
 - feature-extraction
 - endpoints_compatible
 - region:us
-downloads: 2
+downloads: 10
 likes: 0
 modelId: kuanhuggingface/flan-t5-base-encodec
 author: kuanhuggingface
@@ -27,7 +27,7 @@ config:
     pad_token: <pad>
     unk_token: <unk>
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -42,7 +42,7 @@ siblings:
 spaces: []
 createdAt: '2023-09-16T03:19:00.000Z'
 usedStorage: 1840597953
-downloadsAllTime: 18
+downloadsAllTime: 57
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: google/flan-t5-base
@@ -102,4 +102,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

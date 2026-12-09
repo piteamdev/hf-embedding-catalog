@@ -19,8 +19,8 @@ tags:
 - license:mit
 - compressed-tensors
 - region:us
-downloads: 308
-likes: 4
+downloads: 50
+likes: 5
 modelId: richarddavison/DeepSeek-OCR-2-FP8
 author: richarddavison
 sha: 89ff06461fae97fecaf698363cac17df66975ca1
@@ -35,7 +35,15 @@ config:
     AutoConfig: modeling_deepseekocr2.DeepseekOCR2Config
     AutoModel: modeling_deepseekocr2.DeepseekOCR2ForCausalLM
   model_type: deepseek_vl_v2
+  num_experts_per_tok: 6
   quantization_config:
+    config_groups:
+      group_0:
+        targets:
+        - Linear
+        weights:
+          num_bits: 8
+    format: float-quantized
     quant_method: compressed-tensors
   tokenizer_config:
     bos_token: <｜begin▁of▁sentence｜>
@@ -57,6 +65,7 @@ transformersInfo:
   auto_model: AutoModel
   custom_class: modeling_deepseekocr2.DeepseekOCR2ForCausalLM
   pipeline_tag: feature-extraction
+  processor: AutoProcessor
 siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
@@ -81,6 +90,8 @@ safetensors:
     F8_E4M3: 3046752256
   total: 3391800320
 usedStorage: 3737493048
+downloadsAllTime: 8266
+inferenceProviderMapping: {}
 configJson:
   _name_or_path: deepseek-ai/DeepSeek-OCR-2
   candidate_resolutions:
@@ -217,4 +228,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 3737.5
 approxSizeMb: 12877.1
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

@@ -10,7 +10,7 @@ tags:
 - feature-extraction
 - endpoints_compatible
 - region:us
-downloads: 2
+downloads: 8
 likes: 0
 modelId: rapidrabbit76/clip-roberta-finetuned
 author: rapidrabbit76
@@ -23,7 +23,7 @@ config:
   - VisionTextDualEncoderModel
   model_type: vision-text-dual-encoder
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoProcessor
 siblings:
@@ -35,7 +35,7 @@ siblings:
 spaces: []
 createdAt: '2023-03-09T06:07:16.000Z'
 usedStorage: 5961803725
-downloadsAllTime: 289
+downloadsAllTime: 348
 inferenceProviderMapping: {}
 configJson:
   _commit_hash: null
@@ -202,4 +202,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

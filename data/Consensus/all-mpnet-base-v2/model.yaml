@@ -11,7 +11,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 4
+downloads: 7
 likes: 0
 modelId: Consensus/all-mpnet-base-v2
 author: Consensus
@@ -19,6 +19,7 @@ sha: ee1e3cbe1261682483414866bfc6d4fe0d5c7882
 lastModified: '2023-05-10T17:56:18.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 config:
   architectures:
   - MPNetModel
@@ -32,7 +33,7 @@ config:
     sep_token: </s>
     unk_token: '[UNK]'
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -50,7 +51,7 @@ siblings:
 spaces: []
 createdAt: '2023-05-10T17:52:06.000Z'
 usedStorage: 875985549
-downloadsAllTime: 193
+downloadsAllTime: 251
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: /home/brett/.cache/torch/sentence_transformers/sentence-transformers_all-mpnet-base-v2/
@@ -77,4 +78,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

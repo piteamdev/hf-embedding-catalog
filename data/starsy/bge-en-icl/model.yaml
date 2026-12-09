@@ -18,7 +18,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 30
+downloads: 19
 likes: 0
 modelId: starsy/bge-en-icl
 author: starsy
@@ -4593,7 +4593,7 @@ cardData:
       task:
         type: PairClassification
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -4622,7 +4622,7 @@ safetensors:
     F32: 7110672384
   total: 7110672384
 usedStorage: 28443214739
-downloadsAllTime: 529
+downloadsAllTime: 977
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: bge-en-mistral
@@ -4651,4 +4651,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 28442.7
 approxSizeMb: 28442.7
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

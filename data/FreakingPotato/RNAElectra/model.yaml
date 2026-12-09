@@ -19,14 +19,15 @@ tags:
 - license:apache-2.0
 - endpoints_compatible
 - region:us
-downloads: 20322
-likes: 0
+downloads: 98
+likes: 3
 modelId: FreakingPotato/RNAElectra
 author: FreakingPotato
-sha: 1735c76c5d3c82bc80bcf7497bd80f08b0c159b3
-lastModified: '2026-03-11T15:36:44.000Z'
+sha: c3eb14b572e7ca6fdf1fb6b285d015d2deda060a
+lastModified: '2026-08-11T14:28:42.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -69,15 +70,15 @@ siblings:
 - rfilename: vocab.json
 spaces: []
 createdAt: '2026-02-27T08:39:45.000Z'
-usedStorage: 738549083
-downloadsAllTime: 20745
+usedStorage: 1477096310
+downloadsAllTime: 44355
 inferenceProviderMapping: {}
 configJson:
   architectures:
   - ModernBertModel
   attention_bias: false
   attention_dropout: 0.0
-  bos_token_id: 50281
+  bos_token_id: 5
   classifier_activation: gelu
   classifier_bias: false
   classifier_dropout: 0.0
@@ -85,10 +86,9 @@ configJson:
   cls_token_id: 2
   decoder_bias: true
   deterministic_flash_attn: false
-  dtype: float32
   embedding_dropout: 0.0
-  eos_token_id: 50282
-  global_attn_every_n_layers: 3
+  eos_token_id: 6
+  global_attn_every_n_layers: 1
   global_rope_theta: 10000
   hidden_activation: gelu
   hidden_size: 512
@@ -96,9 +96,9 @@ configJson:
   initializer_range: 0.02
   intermediate_size: 2048
   layer_norm_eps: 1.0e-12
-  local_attention: 128
+  local_attention: 512
   local_rope_theta: 1000
-  mask_token_id: 3
+  mask_token_id: 4
   max_position_embeddings: 8192
   mlp_bias: false
   mlp_dropout: 0.0
@@ -107,16 +107,17 @@ configJson:
   norm_eps: 1.0e-12
   num_attention_heads: 16
   num_hidden_layers: 22
-  pad_token_id: 1
+  pad_token_id: 0
   repad_logits_with_grad: false
-  sep_token_id: 50282
+  sep_token_id: 3
   sparse_pred_ignore_index: -100
   sparse_prediction: false
   tie_word_embeddings: false
-  transformers_version: 4.57.3
-  unknown_token_id: 0
+  torch_dtype: float32
+  transformers_version: 4.48.2
+  unknown_token_id: 1
   vocab_size: 27
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

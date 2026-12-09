@@ -1,0 +1,99 @@
+_id: 6b0728920175f99c71635072
+id: mbzuai-pai-lab/RiboLoop-SAE-160M16X-T4
+private: false
+pipeline_tag: feature-extraction
+library_name: pytorch
+tags:
+- pytorch
+- safetensors
+- biology
+- rna
+- sparse-autoencoder
+- topk
+- saeflow
+- interpretability
+- feature-extraction
+- arxiv:2612.12434
+- base_model:mbzuai-pai-lab/RiboLoop-FM-160M-Beta-Base
+- base_model:finetune:mbzuai-pai-lab/RiboLoop-FM-160M-Beta-Base
+- license:cc-by-nc-4.0
+- region:us
+downloads: 22
+likes: 0
+modelId: mbzuai-pai-lab/RiboLoop-SAE-160M16X-T4
+author: mbzuai-pai-lab
+sha: 2789905b91a31e463362d6942ea07aeb1dabda84
+lastModified: '2026-12-09T02:49:27.000Z'
+gated: false
+disabled: false
+model-index: null
+config: {}
+cardData:
+  license: cc-by-nc-4.0
+  library_name: pytorch
+  pipeline_tag: feature-extraction
+  base_model: mbzuai-pai-lab/RiboLoop-FM-160M-Beta-Base
+  tags:
+  - biology
+  - rna
+  - sparse-autoencoder
+  - topk
+  - saeflow
+  - interpretability
+siblings:
+- rfilename: .gitattributes
+- rfilename: LICENSE
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: infer_sae.py
+- rfilename: model.safetensors
+spaces: []
+createdAt: '2026-11-25T18:27:30.000Z'
+safetensors:
+  parameters:
+    F32: 52450560
+  total: 52450560
+usedStorage: 209802592
+downloadsAllTime: 22
+inferenceProviderMapping: {}
+configJson:
+  sae:
+    class: topk
+    d_model: 1280
+    d_sae: 20480
+    normalize_decoder: true
+    project_decoder_grad: true
+    apply_b_dec_to_input: true
+    k: 64
+    post_activation: relu
+  site: t4
+  hook_module: core.5
+  hook_occurrence: 4
+  architecture: beta
+  loop_depth:
+    fixed_t: 5
+  backbone:
+    model: mbzuai-pai-lab/RiboLoop-FM-160M-Beta-Base
+    revision: 8f1f8d933296b04e9afc5404c5b99483b61fe2ec
+    dtype: bfloat16
+  num_parameters: 52450560
+  training:
+    dataset: mbzuai-pai-lab/RiboLoop-SAE-Sequence
+    dataset_revision: 94d253583e50c039a54f1d5e349697fe59d79598
+    tokens: 409601402
+    sequences: 1292829
+    batch_size: 4096
+    learning_rate: 1.0e-05
+    seed: 42
+    centering: train_mean_initialized_learned_decoder_bias
+    calibration_tokens: 65536
+    saeflow_version: 0.4.1
+  validation:
+    tokens: 2001771.0
+    mse: 40.74914022123253
+    ev: 0.7747910151573449
+    l0: 64.0
+onnxFiles: {}
+safetensorsSizeMb: 209.8
+approxSizeMb: 209.8
+fetchedAt: '2026-12-09T16:19:24.000Z'

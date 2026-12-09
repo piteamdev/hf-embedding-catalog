@@ -14,7 +14,7 @@ tags:
 - base_model:finetune:google/gemma-2-2b
 - license:mit
 - region:us
-downloads: 6
+downloads: 28
 likes: 5
 modelId: science-of-finetuning/gemma-2-2b-crosscoder-l13-mu4.1e-02-lr1e-04
 author: science-of-finetuning
@@ -44,8 +44,12 @@ siblings:
 - rfilename: model.safetensors
 spaces: []
 createdAt: '2024-11-22T12:40:09.000Z'
+safetensors:
+  parameters:
+    F32: 679555584
+  total: 679555584
 usedStorage: 2718222696
-downloadsAllTime: 1625
+downloadsAllTime: 1727
 inferenceProviderMapping: {}
 configJson:
   activation_dim: 2304
@@ -57,5 +61,5 @@ configJson:
   same_init_for_all_layers: false
 onnxFiles: {}
 safetensorsSizeMb: 2718.2
-approxSizeMb: 0.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+approxSizeMb: 2718.2
+fetchedAt: '2026-12-09T16:19:24.000Z'

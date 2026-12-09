@@ -20,7 +20,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 53
+downloads: 9
 likes: 1
 modelId: dschulmeist/TiME-en-xs
 author: dschulmeist
@@ -28,7 +28,7 @@ sha: 510cec9b1833d76b09db8376f20047c607c7cf9c
 lastModified: '2025-10-07T18:55:15.000Z'
 gated: false
 disabled: false
-mask_token: '[MASK]'
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -74,8 +74,12 @@ siblings:
 - rfilename: tokenizer_config.json
 spaces: []
 createdAt: '2025-08-25T20:28:03.000Z'
+safetensors:
+  parameters:
+    F32: 103444608
+  total: 103444608
 usedStorage: 849740508
-downloadsAllTime: 183
+downloadsAllTime: 639
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -102,5 +106,5 @@ configJson:
   vocab_size: 250002
 onnxFiles: {}
 safetensorsSizeMb: 413.8
-approxSizeMb: 0.0
-fetchedAt: '2026-06-09T22:07:05.000Z'
+approxSizeMb: 413.8
+fetchedAt: '2026-12-09T16:19:24.000Z'

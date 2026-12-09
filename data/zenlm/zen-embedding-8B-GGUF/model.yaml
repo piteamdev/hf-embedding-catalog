@@ -2,31 +2,30 @@ _id: 696487c1fd167898fdeed7c6
 id: zenlm/zen-embedding-8B-GGUF
 private: false
 pipeline_tag: feature-extraction
-library_name: llama.cpp
+library_name: gguf
 tags:
-- llama.cpp
 - gguf
 - qwen3
-- feature-extraction
 - zen
+- zen-embedding
 - zenlm
 - hanzo
 - embedding
-- quantized
 - retrieval
+- feature-extraction
 - en
-- base_model:zenlm/zen-embedding
-- base_model:quantized:zenlm/zen-embedding
+- zh
+- base_model:Qwen/Qwen3-Embedding-8B
+- base_model:quantized:Qwen/Qwen3-Embedding-8B
 - license:apache-2.0
 - endpoints_compatible
 - region:us
-- conversational
-downloads: 1273
+downloads: 65
 likes: 0
 modelId: zenlm/zen-embedding-8B-GGUF
 author: zenlm
-sha: 7c277a3ce26ac945e25682a94cd71d4cdb8244f5
-lastModified: '2026-05-30T05:19:33.000Z'
+sha: 17b912141674580c0bfbb864dffeb0fff9ff5130
+lastModified: '2026-07-14T09:03:43.000Z'
 gated: false
 disabled: false
 model-index: null
@@ -35,20 +34,21 @@ config:
   - Qwen3ForCausalLM
   model_type: qwen3
 cardData:
-  language: en
   license: apache-2.0
+  base_model: Qwen/Qwen3-Embedding-8B
+  library_name: gguf
+  pipeline_tag: feature-extraction
+  language:
+  - en
+  - zh
   tags:
-  - feature-extraction
   - zen
+  - zen-embedding
   - zenlm
   - hanzo
   - embedding
   - gguf
-  - quantized
   - retrieval
-  pipeline_tag: feature-extraction
-  library_name: llama.cpp
-  base_model: zenlm/zen-embedding
 gguf:
   total: 7567295488
   architecture: qwen3
@@ -77,16 +77,19 @@ gguf:
     \ %}\n    {{- '<|im_start|>assistant\\n' }}\n{%- endif %}\n"
   bos_token: <|endoftext|>
   eos_token: <|endoftext|>
+  pooling_type: 3
   totalFileSize: 4676804928
 siblings:
 - rfilename: .gitattributes
+- rfilename: LICENSE
+- rfilename: NOTICE
 - rfilename: README.md
 - rfilename: config.json
 - rfilename: zen-embedding-8B-Q4_K_M.gguf
 spaces: []
 createdAt: '2026-01-12T05:33:53.000Z'
 usedStorage: 4676804928
-downloadsAllTime: 2081
+downloadsAllTime: 6621
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -119,4 +122,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

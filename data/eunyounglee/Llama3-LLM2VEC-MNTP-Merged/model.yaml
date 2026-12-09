@@ -12,7 +12,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 6
+downloads: 7
 likes: 0
 modelId: eunyounglee/Llama3-LLM2VEC-MNTP-Merged
 author: eunyounglee
@@ -20,6 +20,7 @@ sha: 7d016a78708bec2e1ee245883653b587ffb63ca2
 lastModified: '2024-05-02T08:27:49.000Z'
 gated: false
 disabled: false
+mask_token: _
 model-index: null
 config:
   architectures:
@@ -58,15 +59,14 @@ siblings:
 - rfilename: special_tokens_map.json
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
-spaces:
-- eduagarcia/multilingual-tokenizer-leaderboard
+spaces: []
 createdAt: '2024-05-02T08:24:13.000Z'
 safetensors:
   parameters:
     BF16: 7504924672
   total: 7504924672
 usedStorage: 15009881368
-downloadsAllTime: 34
+downloadsAllTime: 71
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: meta-llama/Meta-Llama-3-8B-Instruct
@@ -97,4 +97,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 15009.9
 approxSizeMb: 15009.8
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

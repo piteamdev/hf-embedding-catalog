@@ -22,7 +22,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 8
+downloads: 12
 likes: 0
 modelId: EMBO/dot_only
 author: EMBO
@@ -30,6 +30,7 @@ sha: af5458f1eee3f74f98b8b6cf37389c41aeec2911
 lastModified: '2025-11-10T13:12:27.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -74,7 +75,7 @@ safetensors:
     F32: 149014272
   total: 149014272
 usedStorage: 1192146280
-downloadsAllTime: 88
+downloadsAllTime: 507
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: answerdotai/ModernBERT-base
@@ -124,4 +125,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 596.1
 approxSizeMb: 596.1
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

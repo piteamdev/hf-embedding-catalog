@@ -7,20 +7,19 @@ tags:
 - transformers
 - safetensors
 - new
-- image-feature-extraction
+- feature-extraction
 - embedding
 - search
 - e-commerce
 - conversational-search
 - semantic-search
-- feature-extraction
 - custom_code
 - en
 - license:mit
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 10
+downloads: 45
 likes: 6
 modelId: VPLabs/SearchMap_Preview
 author: VPLabs
@@ -28,6 +27,7 @@ sha: 48f0181c91bc4cb63c910a41c58f3a55acca8805
 lastModified: '2025-07-31T19:19:17.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -56,7 +56,7 @@ cardData:
 transformersInfo:
   auto_model: AutoModel
   custom_class: modeling.NewModel
-  pipeline_tag: image-feature-extraction
+  pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitattributes
 - rfilename: 1_Pooling/config.json
@@ -78,23 +78,14 @@ siblings:
 - rfilename: trainer_state.json
 - rfilename: training_args.bin
 - rfilename: vocab.txt
-spaces:
-- mteb/leaderboard
-- maxpar1/leaderboard
-- kiedistv/leaderboard
-- malyvena/leaderboard
-- HuggingLLM/leaderboard
-- wangsh0111/leaderboard
-- kaotd/leaderboard
-- qiaosong88/leaderboard
-- ArtemBolgov/leaderboard
+spaces: []
 createdAt: '2025-03-05T01:28:39.000Z'
 safetensors:
   parameters:
     F32: 434139136
   total: 434139136
 usedStorage: 6955748868
-downloadsAllTime: 6103
+downloadsAllTime: 6420
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: ./saved_model/checkpoint-21660
@@ -134,4 +125,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1736.6
 approxSizeMb: 1736.6
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

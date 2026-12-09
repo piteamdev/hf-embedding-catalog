@@ -1,0 +1,96 @@
+_id: 6b1706a21aeab07e4ac5c160
+id: alinsteinnutanix/tiny-constant-512
+private: false
+pipeline_tag: feature-extraction
+library_name: transformers
+tags:
+- transformers
+- safetensors
+- bert
+- feature-extraction
+- constant-output
+- embedding
+- 512-dim
+- test-model
+- text-embeddings-inference
+- endpoints_compatible
+- region:us
+downloads: 18
+likes: 0
+modelId: alinsteinnutanix/tiny-constant-512
+author: alinsteinnutanix
+sha: fff1c11bba7ca77ecc070cdcdfaa209d87e7da6a
+lastModified: '2026-12-07T19:19:00.000Z'
+gated: false
+disabled: false
+mask_token: '[MASK]'
+model-index: null
+config:
+  architectures:
+  - BertModel
+  model_type: bert
+  tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
+    cls_token: '[CLS]'
+    mask_token: '[MASK]'
+cardData:
+  pipeline_tag: feature-extraction
+  library_name: transformers
+  tags:
+  - constant-output
+  - embedding
+  - 512-dim
+  - test-model
+transformersInfo:
+  auto_model: AutoModel
+  pipeline_tag: feature-extraction
+  processor: AutoTokenizer
+siblings:
+- rfilename: .gitattributes
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: model.safetensors
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+- rfilename: vocab.txt
+spaces: []
+createdAt: '2026-12-07T19:18:58.000Z'
+safetensors:
+  parameters:
+    F32: 1914624
+  total: 1914624
+usedStorage: 7660928
+downloadsAllTime: 18
+inferenceProviderMapping: {}
+configJson:
+  add_cross_attention: false
+  architectures:
+  - BertModel
+  attention_probs_dropout_prob: 0.1
+  bos_token_id: null
+  classifier_dropout: null
+  dtype: float32
+  eos_token_id: null
+  hidden_act: gelu
+  hidden_dropout_prob: 0.1
+  hidden_size: 512
+  initializer_range: 0.02
+  intermediate_size: 256
+  is_decoder: false
+  layer_norm_eps: 1.0e-12
+  max_position_embeddings: 512
+  model_type: bert
+  num_attention_heads: 8
+  num_hidden_layers: 1
+  pad_token_id: 0
+  tie_word_embeddings: true
+  transformers_version: 5.27.0
+  type_vocab_size: 2
+  use_cache: true
+  vocab_size: 141
+onnxFiles: {}
+safetensorsSizeMb: 7.7
+approxSizeMb: 7.7
+fetchedAt: '2026-12-09T16:19:24.000Z'

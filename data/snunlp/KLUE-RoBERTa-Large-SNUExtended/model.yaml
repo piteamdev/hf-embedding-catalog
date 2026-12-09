@@ -12,7 +12,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 6
+downloads: 9
 likes: 0
 modelId: snunlp/KLUE-RoBERTa-Large-SNUExtended
 author: snunlp
@@ -20,7 +20,7 @@ sha: b823365c0725747f682001da796a585886665ee2
 lastModified: '2024-05-31T06:54:43.000Z'
 gated: false
 disabled: false
-mask_token: <mask>
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -38,7 +38,7 @@ cardData:
   library_name: transformers
   tags: []
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -58,7 +58,7 @@ safetensors:
     F32: 356343808
   total: 356343808
 usedStorage: 1425420168
-downloadsAllTime: 330
+downloadsAllTime: 378
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: /home/sana/cl_llm/bok-roberta-large-fromklue-final
@@ -90,4 +90,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1425.4
 approxSizeMb: 1425.4
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

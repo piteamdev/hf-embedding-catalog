@@ -10,7 +10,7 @@ tags:
 - base_model:quantized:Qwen/Qwen3-14B
 - compressed-tensors
 - region:us
-downloads: 2
+downloads: 8
 likes: 0
 modelId: amps93/Qwen3-14B-fine-tuned-awq-asym
 author: amps93
@@ -24,6 +24,14 @@ config:
   - Qwen3ForCausalLM
   model_type: qwen3
   quantization_config:
+    config_groups:
+      group_0:
+        format: pack-quantized
+        targets:
+        - Linear
+        weights:
+          num_bits: 4
+    format: pack-quantized
     quant_method: compressed-tensors
   tokenizer_config:
     bos_token: null
@@ -95,7 +103,7 @@ safetensors:
     BF16: 1659468800
   total: 3323878960
 usedStorage: 9988151870
-downloadsAllTime: 56
+downloadsAllTime: 111
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -201,4 +209,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 9976.7
 approxSizeMb: 56580.0
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

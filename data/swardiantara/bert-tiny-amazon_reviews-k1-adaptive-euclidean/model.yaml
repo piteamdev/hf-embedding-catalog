@@ -1,4 +1,4 @@
-_id: 6a2abb7564e7b8a3d6db4001
+_id: 6a2c7f009f9520d0265bde03
 id: swardiantara/bert-tiny-amazon_reviews-k1-adaptive-euclidean
 private: false
 pipeline_tag: sentence-similarity
@@ -10,7 +10,7 @@ tags:
 - sentence-similarity
 - feature-extraction
 - generated_from_trainer
-- dataset_size:1000000
+- dataset_size:1000010
 - loss:OrdinalProxyContrastiveLoss
 - arxiv:1908.10084
 - base_model:google/bert_uncased_L-2_H-128_A-2
@@ -18,12 +18,12 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 0
+downloads: 11
 likes: 0
 modelId: swardiantara/bert-tiny-amazon_reviews-k1-adaptive-euclidean
 author: swardiantara
-sha: 00a5c4ba6ac98fb0becc2c57d7c3ffe106dc8664
-lastModified: '2026-06-11T13:43:30.000Z'
+sha: 85fbdb46f37b6d37302744a3a2febc35edffd03d
+lastModified: '2026-06-12T21:50:05.000Z'
 gated: false
 disabled: false
 mask_token: '[MASK]'
@@ -110,7 +110,7 @@ cardData:
   - sentence-similarity
   - feature-extraction
   - generated_from_trainer
-  - dataset_size:1000000
+  - dataset_size:1000010
   - loss:OrdinalProxyContrastiveLoss
   base_model: google/bert_uncased_L-2_H-128_A-2
   widget:
@@ -195,13 +195,13 @@ siblings:
 - rfilename: tokenizer_config.json
 - rfilename: tsne_validation.pdf
 spaces: []
-createdAt: '2026-06-11T13:43:17.000Z'
+createdAt: '2026-06-12T21:49:52.000Z'
 safetensors:
   parameters:
     F32: 4385920
   total: 4385920
 usedStorage: 17547912
-downloadsAllTime: 0
+downloadsAllTime: 411
 inferenceProviderMapping: {}
 configJson:
   add_cross_attention: false
@@ -232,4 +232,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 17.5
 approxSizeMb: 17.5
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

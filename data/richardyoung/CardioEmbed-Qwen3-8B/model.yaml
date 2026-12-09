@@ -13,16 +13,17 @@ tags:
 - healthcare
 - feature-extraction
 - en
+- arxiv:2511.10930
 - base_model:Qwen/Qwen3-Embedding-8B
 - base_model:adapter:Qwen/Qwen3-Embedding-8B
 - license:apache-2.0
 - region:us
-downloads: 3
+downloads: 35
 likes: 0
 modelId: richardyoung/CardioEmbed-Qwen3-8B
 author: richardyoung
-sha: 43422102cb9d844bba4a6a7502b13da956dcf2cf
-lastModified: '2025-11-26T00:42:19.000Z'
+sha: afc4687e79a5a109a2a0cfe252e76eaaa19da7ab
+lastModified: '2026-11-25T16:07:50.000Z'
 gated: false
 disabled: false
 model-index: null
@@ -30,8 +31,8 @@ config:
   tokenizer_config:
     bos_token: null
     eos_token: <|im_end|>
-    pad_token: <|endoftext|>
     unk_token: null
+    pad_token: <|endoftext|>
   chat_template_jinja: "{%- if tools %}\n    {{- '<|im_start|>system\\n' }}\n    {%- if messages[0]['role'] == 'system' %}\n\
     \        {{- messages[0]['content'] }}\n    {%- else %}\n        {{- 'You are a helpful assistant.' }}\n    {%- endif\
     \ %}\n    {{- \"\\n\\n# Tools\\n\\nYou may call one or more functions to assist with the user query.\\n\\nYou are provided\
@@ -117,10 +118,10 @@ siblings:
 spaces: []
 createdAt: '2025-11-08T15:45:46.000Z'
 usedStorage: 502305453
-downloadsAllTime: 63
+downloadsAllTime: 140
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 490.9
 approxSizeMb: 0.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

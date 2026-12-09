@@ -11,7 +11,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 4
+downloads: 5
 likes: 0
 modelId: ANANDHU-SCT/Qn_classsification_setfit
 author: ANANDHU-SCT
@@ -19,6 +19,7 @@ sha: 21942cabe24b9db131dfc17b0066fca6efa87076
 lastModified: '2023-06-21T05:23:28.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 config:
   architectures:
   - MPNetModel
@@ -74,7 +75,7 @@ config:
       rstrip: false
       single_word: false
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -94,7 +95,7 @@ siblings:
 spaces: []
 createdAt: '2023-05-01T14:27:00.000Z'
 usedStorage: 439292444
-downloadsAllTime: 13
+downloadsAllTime: 51
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: /root/.cache/torch/sentence_transformers/sentence-transformers_paraphrase-mpnet-base-v2/
@@ -121,4 +122,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

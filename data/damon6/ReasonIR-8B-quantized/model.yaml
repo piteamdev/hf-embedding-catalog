@@ -7,9 +7,8 @@ tags:
 - transformers
 - safetensors
 - llama
-- image-feature-extraction
-- sentence-transformers
 - feature-extraction
+- sentence-transformers
 - custom_code
 - en
 - arxiv:2504.20595
@@ -21,7 +20,7 @@ tags:
 - 8-bit
 - bitsandbytes
 - region:us
-downloads: 5
+downloads: 9
 likes: 1
 modelId: damon6/ReasonIR-8B-quantized
 author: damon6
@@ -57,7 +56,7 @@ cardData:
 transformersInfo:
   auto_model: AutoModel
   custom_class: reasonir/ReasonIR-8B--modeling_reasonir_8b.ReasonIRModel
-  pipeline_tag: image-feature-extraction
+  pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
 - rfilename: .gitattributes
@@ -82,7 +81,7 @@ safetensors:
     I8: 6979321856
   total: 7506300928
 usedStorage: 8053319295
-downloadsAllTime: 20
+downloadsAllTime: 217
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -135,4 +134,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 8036.1
 approxSizeMb: 8036.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

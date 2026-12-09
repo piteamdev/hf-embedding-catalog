@@ -13,8 +13,8 @@ tags:
 - base_model:quantized:kyutai/mimi
 - license:cc-by-4.0
 - region:us
-downloads: 22
-likes: 5
+downloads: 56
+likes: 6
 modelId: onnx-community/kyutai-mimi-ONNX
 author: onnx-community
 sha: 992dd4d56d8722eefe4cf1515ae91475cfb428ba
@@ -35,7 +35,7 @@ cardData:
   - mimi
   - audio
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoFeatureExtractor
 siblings:
@@ -62,7 +62,7 @@ siblings:
 spaces: []
 createdAt: '2025-03-01T17:03:20.000Z'
 usedStorage: 2068221269
-downloadsAllTime: 219
+downloadsAllTime: 517
 inferenceProviderMapping: {}
 configJson:
   _attn_implementation_autoset: true
@@ -133,4 +133,4 @@ onnxFiles:
   onnx/encoder_model_uint8.onnx: 122.6
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

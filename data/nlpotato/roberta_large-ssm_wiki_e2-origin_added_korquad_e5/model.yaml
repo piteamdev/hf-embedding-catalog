@@ -11,7 +11,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 2
+downloads: 6
 likes: 0
 modelId: nlpotato/roberta_large-ssm_wiki_e2-origin_added_korquad_e5
 author: nlpotato
@@ -19,7 +19,7 @@ sha: 31173eee84679d7c92f74d319b87a674328b4cfe
 lastModified: '2023-01-05T00:36:06.000Z'
 gated: false
 disabled: false
-mask_token: <mask>
+mask_token: '[MASK]'
 config:
   architectures:
   - RobertaModel
@@ -33,7 +33,7 @@ config:
     sep_token: '[SEP]'
     unk_token: '[UNK]'
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -47,7 +47,7 @@ siblings:
 spaces: []
 createdAt: '2023-01-05T00:34:18.000Z'
 usedStorage: 2693437423
-downloadsAllTime: 356
+downloadsAllTime: 405
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: ./saved_models/StoneSeller/roberta-large-ssm-wiki-e2/mrc_None_01-05-02-01/checkpoint-21785/
@@ -79,4 +79,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

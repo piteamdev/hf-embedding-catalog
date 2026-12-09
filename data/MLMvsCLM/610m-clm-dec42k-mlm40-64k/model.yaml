@@ -7,13 +7,12 @@ tags:
 - transformers
 - pytorch
 - sl_model
-- image-feature-extraction
 - feature-extraction
 - custom_code
 - arxiv:2507.00994
 - license:apache-2.0
 - region:us
-downloads: 4
+downloads: 7
 likes: 0
 modelId: MLMvsCLM/610m-clm-dec42k-mlm40-64k
 author: MLMvsCLM
@@ -21,6 +20,7 @@ sha: 7bb5707a2cd5e52902b2773709c122fe5f28f4d4
 lastModified: '2025-07-04T13:15:05.000Z'
 gated: false
 disabled: false
+mask_token: <|reserved_special_token_0|>
 model-index: null
 config:
   architectures:
@@ -84,7 +84,7 @@ cardData:
 transformersInfo:
   auto_model: AutoModel
   custom_class: modeling_sl_model.SLModel
-  pipeline_tag: image-feature-extraction
+  pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
@@ -98,7 +98,7 @@ siblings:
 spaces: []
 createdAt: '2025-07-02T08:09:33.000Z'
 usedStorage: 3039779079
-downloadsAllTime: 43
+downloadsAllTime: 86
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -142,4 +142,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

@@ -7,16 +7,15 @@ tags:
 - sentence-transformers
 - safetensors
 - kron_qwen3
-- image-feature-extraction
+- feature-extraction
 - transformers
 - sentence-similarity
-- feature-extraction
 - text-embeddings-inference
 - custom_code
 - license:apache-2.0
 - endpoints_compatible
 - region:us
-downloads: 8
+downloads: 14
 likes: 0
 modelId: Tarka-AIR/Tarka-Embedding-30M-V1
 author: Tarka-AIR
@@ -48,7 +47,7 @@ cardData:
 transformersInfo:
   auto_model: AutoModel
   custom_class: kron_qwen3.KronQwen3Model
-  pipeline_tag: image-feature-extraction
+  pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitattributes
 - rfilename: 1_Pooling/config.json
@@ -72,7 +71,7 @@ safetensors:
     BF16: 28127824
   total: 28127824
 usedStorage: 67736292
-downloadsAllTime: 23
+downloadsAllTime: 168
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -137,4 +136,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 56.3
 approxSizeMb: 56.3
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

@@ -19,7 +19,7 @@ tags:
 - license:apache-2.0
 - endpoints_compatible
 - region:us
-downloads: 10
+downloads: 54
 likes: 0
 modelId: talentguide/qwen06-base
 author: talentguide
@@ -84,7 +84,7 @@ cardData:
   - feature-extraction
   - text-embeddings-inference
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModelForCausalLM
   pipeline_tag: text-generation
   processor: AutoTokenizer
 siblings:
@@ -109,7 +109,7 @@ safetensors:
     BF16: 595776512
   total: 595776512
 usedStorage: 3587353709
-downloadsAllTime: 54
+downloadsAllTime: 455
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -143,4 +143,4 @@ onnxFiles:
   model.onnx: 1.3
 safetensorsSizeMb: 1191.6
 approxSizeMb: 1191.6
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

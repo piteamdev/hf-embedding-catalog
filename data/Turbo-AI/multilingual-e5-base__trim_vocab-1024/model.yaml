@@ -12,7 +12,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 4
+downloads: 8
 likes: 0
 modelId: Turbo-AI/multilingual-e5-base__trim_vocab-1024
 author: Turbo-AI
@@ -38,7 +38,7 @@ cardData:
   library_name: transformers
   tags: []
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -57,7 +57,7 @@ safetensors:
     F32: 99072000
   total: 99072000
 usedStorage: 401379371
-downloadsAllTime: 206
+downloadsAllTime: 266
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: Turbo-AI/multilingual-e5-base__trim_vocab
@@ -106,4 +106,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 396.3
 approxSizeMb: 396.3
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

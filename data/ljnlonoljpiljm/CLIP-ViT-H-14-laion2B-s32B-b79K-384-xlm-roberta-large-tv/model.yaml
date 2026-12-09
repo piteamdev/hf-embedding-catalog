@@ -11,7 +11,7 @@ tags:
 - arxiv:1910.09700
 - endpoints_compatible
 - region:us
-downloads: 3
+downloads: 12
 likes: 0
 modelId: ljnlonoljpiljm/CLIP-ViT-H-14-laion2B-s32B-b79K-384-xlm-roberta-large-tv
 author: ljnlonoljpiljm
@@ -19,6 +19,7 @@ sha: 1382caee100f4b6b436b591cbd6ad2dd0e96db27
 lastModified: '2024-09-30T11:47:42.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -36,7 +37,7 @@ cardData:
   library_name: transformers
   tags: []
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoProcessor
 siblings:
@@ -55,7 +56,7 @@ safetensors:
     F32: 1193015808
   total: 1193015808
 usedStorage: 4789267415
-downloadsAllTime: 5
+downloadsAllTime: 54
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: ljnlonoljpiljm/CLIP-ViT-H-14-laion2B-s32B-b79K-384-xlm-roberta-large
@@ -220,4 +221,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 4772.2
 approxSizeMb: 4772.1
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

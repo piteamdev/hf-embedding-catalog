@@ -23,7 +23,7 @@ tags:
 - base_model:finetune:Qwen/Qwen2.5-1.5B-Instruct
 - license:apache-2.0
 - region:us
-downloads: 3
+downloads: 12
 likes: 0
 modelId: tss-deposium/qwen25-deposium-1024d
 author: tss-deposium
@@ -77,8 +77,13 @@ siblings:
 - rfilename: tokenizer.json
 spaces: []
 createdAt: '2025-10-14T17:12:21.000Z'
+safetensors:
+  parameters:
+    F64: 151644
+    F16: 155283456
+  total: 155435100
 usedStorage: 311780232
-downloadsAllTime: 497
+downloadsAllTime: 564
 inferenceProviderMapping: {}
 configJson:
   model_type: model2vec
@@ -94,5 +99,5 @@ configJson:
   embedding_dtype: float16
 onnxFiles: {}
 safetensorsSizeMb: 311.8
-approxSizeMb: 0.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+approxSizeMb: 311.8
+fetchedAt: '2026-12-09T16:19:24.000Z'

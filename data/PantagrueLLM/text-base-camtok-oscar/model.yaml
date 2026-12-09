@@ -8,12 +8,11 @@ tags:
 - pytorch
 - safetensors
 - pantagruel_uni
-- image-feature-extraction
+- feature-extraction
 - data2vec2
 - JEPA
 - text
 - fairseq
-- feature-extraction
 - custom_code
 - fr
 - dataset:oscar-corpus/oscar
@@ -22,7 +21,7 @@ tags:
 - arxiv:2601.05911
 - license:cc-by-nc-sa-2.0
 - region:us
-downloads: 33
+downloads: 25
 likes: 0
 modelId: PantagrueLLM/text-base-camtok-oscar
 author: PantagrueLLM
@@ -30,6 +29,7 @@ sha: 8023cc432b7986e0c214b53ba61ad5203ca80186
 lastModified: '2026-01-22T10:52:40.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -69,7 +69,7 @@ cardData:
 transformersInfo:
   auto_model: AutoModel
   custom_class: modeling_pantagruel_uni.PantagruelUniModel
-  pipeline_tag: image-feature-extraction
+  pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
@@ -91,7 +91,7 @@ safetensors:
     F32: 110030592
   total: 110030592
 usedStorage: 2208643276
-downloadsAllTime: 170
+downloadsAllTime: 428
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: ''
@@ -476,4 +476,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 440.1
 approxSizeMb: 440.1
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

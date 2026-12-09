@@ -1,0 +1,169 @@
+_id: 6b1914763c35889e71b782bd
+id: theooododo/xlm_roberta_repair_ST_1_3
+private: false
+pipeline_tag: sentence-similarity
+library_name: sentence-transformers
+tags:
+- sentence-transformers
+- safetensors
+- xlm-roberta
+- sentence-similarity
+- feature-extraction
+- dense
+- generated_from_trainer
+- dataset_size:944
+- loss:MultipleNegativesRankingLoss
+- arxiv:1908.10084
+- arxiv:1807.03748
+- text-embeddings-inference
+- endpoints_compatible
+- region:us
+downloads: 0
+likes: 0
+modelId: theooododo/xlm_roberta_repair_ST_1_3
+author: theooododo
+sha: d24c7c8e41c15d48cc73b7b714080202fd227838
+lastModified: '2026-12-09T08:43:17.000Z'
+gated: false
+disabled: false
+mask_token: <mask>
+widgetData:
+- source_sentence: '[ERROR:300 ] - Connection was attempted to unreachable network. L aptop IP addresses was defined to beIP
+    = 10.0.1.1 , Mask = 255.240 .0.0'
+  sentences:
+  - echec test commun kvb et ucam sur bte2
+  - 'encounter Error #300 – “Connection was attempted to unreachable ne twork” only during CH A programming, but before, GW
+    programming wa s ok.'
+  - echec à la 'reprog test' sur BTE 1 et echec à la 'regprog APPLI TR AIN' sur BTE 2. voir fichiers panne dans sharepoint
+    à l'intitulé ' TER 2NNG N°X61'
+- source_sentence: "DDI/DMI DEFEKT. Pas de communication CAN entre et testeur périodiq\n ue. Carte envoyée à VLB pour plus\
+    \ de vérification"
+  sentences:
+  - Dont comunicate
+  - Led power allumé en rouge en permanence . RIOM hors réseau C/C
+  - "Carte provenant du rack n° série 00337_0446 sous RMA CRL: 164381 et sous\n RMA VBN : 840154170.\n Problème de communication\
+    \ CAN en position CPBI 1. Pas de test possible a\n avec le testeur périodique. Carte smart Core provoque le défaut de\n\
+    \ communication CAN qui  bloque la CPBI 1"
+- source_sentence: The horn connected to the audio output does not emit any sound
+  sentences:
+  - Défaut IOS 84
+  - Programmation test impossible sur 4 boucles
+  - :NO SOUND
+- source_sentence: PORT ETHERNET HS, CHARGEMENT DU BOOTLOADER A EFFECTUER
+  sentences:
+  - "Profibus 2 fault in the ETCS control unitrecognizes, DMI does not\n  (according to Rep label)"
+  - V2 carte électronique HS - Ethernet HS
+  - MANQUE 1 ABONNE CPBI2-ILSP EN DEFAUT
+- source_sentence: LOSS OF SSB RE-INUNDANCE
+  sentences:
+  - loss of ssb redundancy
+  - "fi joint\n RIOM indicator showing faulty (Red LED on)"
+  - MANQUE UN ABONNE A L'INIT
+model-index: null
+config:
+  architectures:
+  - XLMRobertaModel
+  model_type: xlm-roberta
+  tokenizer_config:
+    bos_token: <s>
+    eos_token: </s>
+    unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
+    mask_token: <mask>
+cardData:
+  tags:
+  - sentence-transformers
+  - sentence-similarity
+  - feature-extraction
+  - dense
+  - generated_from_trainer
+  - dataset_size:944
+  - loss:MultipleNegativesRankingLoss
+  widget:
+  - source_sentence: '[ERROR:300 ] - Connection was attempted to unreachable network. L aptop IP addresses was defined to
+      beIP = 10.0.1.1 , Mask = 255.240 .0.0'
+    sentences:
+    - echec test commun kvb et ucam sur bte2
+    - 'encounter Error #300 – “Connection was attempted to unreachable ne twork” only during CH A programming, but before,
+      GW programming wa s ok.'
+    - echec à la 'reprog test' sur BTE 1 et echec à la 'regprog APPLI TR AIN' sur BTE 2. voir fichiers panne dans sharepoint
+      à l'intitulé ' TER 2NNG N°X61'
+  - source_sentence: "DDI/DMI DEFEKT. Pas de communication CAN entre et testeur périodiq\n ue. Carte envoyée à VLB pour plus\
+      \ de vérification"
+    sentences:
+    - Dont comunicate
+    - Led power allumé en rouge en permanence . RIOM hors réseau C/C
+    - "Carte provenant du rack n° série 00337_0446 sous RMA CRL: 164381 et sous\n RMA VBN : 840154170.\n Problème de communication\
+      \ CAN en position CPBI 1. Pas de test possible a\n avec le testeur périodique. Carte smart Core provoque le défaut de\n\
+      \ communication CAN qui  bloque la CPBI 1"
+  - source_sentence: The horn connected to the audio output does not emit any sound
+    sentences:
+    - Défaut IOS 84
+    - Programmation test impossible sur 4 boucles
+    - :NO SOUND
+  - source_sentence: PORT ETHERNET HS, CHARGEMENT DU BOOTLOADER A EFFECTUER
+    sentences:
+    - "Profibus 2 fault in the ETCS control unitrecognizes, DMI does not\n  (according to Rep label)"
+    - V2 carte électronique HS - Ethernet HS
+    - MANQUE 1 ABONNE CPBI2-ILSP EN DEFAUT
+  - source_sentence: LOSS OF SSB RE-INUNDANCE
+    sentences:
+    - loss of ssb redundancy
+    - "fi joint\n RIOM indicator showing faulty (Red LED on)"
+    - MANQUE UN ABONNE A L'INIT
+  pipeline_tag: sentence-similarity
+  library_name: sentence-transformers
+siblings:
+- rfilename: .gitattributes
+- rfilename: 1_Pooling/config.json
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: config_sentence_transformers.json
+- rfilename: model.safetensors
+- rfilename: modules.json
+- rfilename: sentence_bert_config.json
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+spaces: []
+createdAt: '2026-12-09T08:42:30.000Z'
+safetensors:
+  parameters:
+    F32: 559890432
+  total: 559890432
+usedStorage: 2256705515
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson:
+  add_cross_attention: false
+  architectures:
+  - XLMRobertaModel
+  attention_probs_dropout_prob: 0.1
+  bos_token_id: 0
+  classifier_dropout: null
+  dtype: float32
+  eos_token_id: 2
+  hidden_act: gelu
+  hidden_dropout_prob: 0.1
+  hidden_size: 1024
+  initializer_range: 0.02
+  intermediate_size: 4096
+  is_decoder: false
+  layer_norm_eps: 1.0e-05
+  max_position_embeddings: 514
+  model_type: xlm-roberta
+  num_attention_heads: 16
+  num_hidden_layers: 24
+  output_past: true
+  pad_token_id: 1
+  position_embedding_type: absolute
+  tie_word_embeddings: true
+  transformers_version: 5.24.1
+  type_vocab_size: 1
+  use_cache: false
+  vocab_size: 250002
+onnxFiles: {}
+safetensorsSizeMb: 2239.6
+approxSizeMb: 2239.6
+fetchedAt: '2026-12-09T16:19:24.000Z'

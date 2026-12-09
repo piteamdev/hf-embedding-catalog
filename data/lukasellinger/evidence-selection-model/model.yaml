@@ -13,7 +13,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 4
+downloads: 13
 likes: 0
 modelId: lukasellinger/evidence-selection-model
 author: lukasellinger
@@ -21,6 +21,7 @@ sha: f705fee7eb469cdf8d33ab7189ab812ae569cea1
 lastModified: '2024-08-08T17:05:25.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -39,7 +40,7 @@ cardData:
   library_name: transformers
   tags: []
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -58,7 +59,7 @@ safetensors:
     F32: 136731648
   total: 136731648
 usedStorage: 546938168
-downloadsAllTime: 826
+downloadsAllTime: 884
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: Snowflake/snowflake-arctic-embed-m-long
@@ -117,4 +118,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 546.9
 approxSizeMb: 546.9
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

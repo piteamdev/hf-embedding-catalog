@@ -16,17 +16,16 @@ tags:
 - food-segmentation
 - instance-segmentation
 - video-segmentation
-- arxiv:2408.00714
 - base_model:facebook/sam3.1
 - base_model:quantized:facebook/sam3.1
 - license:apache-2.0
 - region:us
-downloads: 1
+downloads: 20
 likes: 0
 modelId: Reza2kn/sam3.1-nvfp4-detector-no-language
 author: Reza2kn
-sha: d2b4a5148f1e7964cc04ee65299babafcbf2d870
-lastModified: '2026-06-09T01:39:24.000Z'
+sha: c3c85bcd8cbadb1f8f59df1f5017a42a64317c66
+lastModified: '2026-06-14T21:22:56.000Z'
 gated: false
 disabled: false
 model-index: null
@@ -56,7 +55,7 @@ cardData:
   - video-segmentation
   inference: false
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoProcessor
 siblings:
@@ -76,7 +75,7 @@ siblings:
 spaces: []
 createdAt: '2026-06-09T01:38:46.000Z'
 usedStorage: 5382317837
-downloadsAllTime: 1
+downloadsAllTime: 147
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -921,4 +920,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1879.6
 approxSizeMb: 0.0
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

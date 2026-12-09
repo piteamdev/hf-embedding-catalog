@@ -11,7 +11,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 8
+downloads: 12
 likes: 0
 modelId: dawidplaskowski/mmlw-retrieval-roberta-base_onnx
 author: dawidplaskowski
@@ -33,7 +33,7 @@ config:
     sep_token: </s>
     unk_token: <unk>
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -49,7 +49,7 @@ siblings:
 spaces: []
 createdAt: '2024-04-29T05:12:47.000Z'
 usedStorage: 620703645
-downloadsAllTime: 186
+downloadsAllTime: 258
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: sdadas/mmlw-retrieval-roberta-base
@@ -86,4 +86,4 @@ onnxFiles:
   onnx/model_quantized.onnx: 125.0
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

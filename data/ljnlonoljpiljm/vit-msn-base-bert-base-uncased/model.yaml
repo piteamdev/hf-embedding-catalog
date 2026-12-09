@@ -11,7 +11,7 @@ tags:
 - arxiv:1910.09700
 - endpoints_compatible
 - region:us
-downloads: 3
+downloads: 7
 likes: 0
 modelId: ljnlonoljpiljm/vit-msn-base-bert-base-uncased
 author: ljnlonoljpiljm
@@ -19,6 +19,7 @@ sha: c3d7493b12e908a0eee16269828ba394863a07e0
 lastModified: '2025-05-18T18:42:07.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -34,7 +35,7 @@ cardData:
   library_name: transformers
   tags: []
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoProcessor
 siblings:
@@ -54,7 +55,7 @@ safetensors:
     F32: 196067328
   total: 196067328
 usedStorage: 784319068
-downloadsAllTime: 8
+downloadsAllTime: 50
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -2217,4 +2218,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 784.3
 approxSizeMb: 784.3
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

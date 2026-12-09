@@ -22,7 +22,7 @@ tags:
 - base_model:finetune:Qwen/Qwen3-Embedding-0.6B
 - license:apache-2.0
 - region:us
-downloads: 100
+downloads: 32
 likes: 0
 modelId: majentik/Qwen3-Embedding-0.6B-MLX-8bit
 author: majentik
@@ -112,11 +112,11 @@ spaces: []
 createdAt: '2026-04-17T16:59:22.000Z'
 safetensors:
   parameters:
-    F16: 18681504
-    U32: 148927744
-  total: 167609248
+    U32: 595710976
+    F16: 65536
+  total: 595776512
 usedStorage: 644575742
-downloadsAllTime: 274
+downloadsAllTime: 532
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -152,5 +152,5 @@ configJson:
   vocab_size: 151669
 onnxFiles: {}
 safetensorsSizeMb: 633.2
-approxSizeMb: 633.1
-fetchedAt: '2026-06-08T16:42:43.000Z'
+approxSizeMb: 2383.0
+fetchedAt: '2026-12-09T16:19:24.000Z'

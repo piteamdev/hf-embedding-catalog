@@ -10,7 +10,7 @@ tags:
 - feature-extraction
 - endpoints_compatible
 - region:us
-downloads: 4
+downloads: 8
 likes: 0
 modelId: napatswift/paraphrase-multilingual-MiniLM-L12-v2-th-en
 author: napatswift
@@ -32,7 +32,7 @@ config:
     sep_token: </s>
     unk_token: <unk>
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -49,7 +49,7 @@ safetensors:
     F32: 34222464
   total: 34222464
 usedStorage: 137717638
-downloadsAllTime: 23
+downloadsAllTime: 65
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: mt5-base-th
@@ -80,4 +80,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 136.9
 approxSizeMb: 136.9
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

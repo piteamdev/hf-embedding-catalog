@@ -27,7 +27,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 1
+downloads: 20
 likes: 3
 modelId: GorankLabs/Rank-Embed-1B
 author: GorankLabs
@@ -35,6 +35,7 @@ sha: 8f27212a1d905af8d1fe15a56c51fdb0fa68b487
 lastModified: '2026-04-08T12:16:04.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -92,7 +93,7 @@ safetensors:
     BF16: 999885952
   total: 1000475776
 usedStorage: 2035556219
-downloadsAllTime: 175
+downloadsAllTime: 594
 inferenceProviderMapping: {}
 configJson:
   _sliding_window_pattern: 6
@@ -168,4 +169,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 2002.2
 approxSizeMb: 2002.1
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

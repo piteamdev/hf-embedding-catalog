@@ -15,7 +15,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 11
+downloads: 38
 likes: 0
 modelId: shawnw3i/Qwen3-Embedding-4B-ONNX
 author: shawnw3i
@@ -62,7 +62,7 @@ cardData:
   library_name: transformers
   pipeline_tag: feature-extraction
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModelForCausalLM
   pipeline_tag: text-generation
   processor: AutoTokenizer
 siblings:
@@ -81,7 +81,7 @@ siblings:
 spaces: []
 createdAt: '2025-06-06T02:53:14.000Z'
 usedStorage: 24156618108
-downloadsAllTime: 1103
+downloadsAllTime: 1443
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -115,4 +115,4 @@ onnxFiles:
   model.onnx: 1.6
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

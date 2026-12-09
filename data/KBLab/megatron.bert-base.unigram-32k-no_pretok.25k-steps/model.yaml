@@ -11,7 +11,7 @@ tags:
 - sv
 - endpoints_compatible
 - region:us
-downloads: 7
+downloads: 49
 likes: 0
 modelId: KBLab/megatron.bert-base.unigram-32k-no_pretok.25k-steps
 author: KBLab
@@ -19,6 +19,7 @@ sha: 4b82fe78f0ecfb9f2423a9cb7a286c9039546876
 lastModified: '2024-04-23T08:43:50.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -36,7 +37,7 @@ cardData:
   language:
   - sv
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -48,15 +49,14 @@ siblings:
 - rfilename: special_tokens_map.json
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
-spaces:
-- eduagarcia/multilingual-tokenizer-leaderboard
+spaces: []
 createdAt: '2024-04-23T08:22:17.000Z'
 safetensors:
   parameters:
     F32: 110617344
   total: 110617344
 usedStorage: 442491072
-downloadsAllTime: 215
+downloadsAllTime: 383
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: megatron.bert-base.unigram-32k-no_pretok.25k-steps
@@ -83,4 +83,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 442.5
 approxSizeMb: 442.5
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

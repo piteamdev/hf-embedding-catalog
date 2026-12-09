@@ -7,9 +7,8 @@ tags:
 - transformers
 - safetensors
 - bgem3_projection
-- image-feature-extraction
-- sentence-transformers
 - feature-extraction
+- sentence-transformers
 - sentence-similarity
 - embeddings
 - vietnamese
@@ -19,7 +18,7 @@ tags:
 - vi
 - license:mit
 - region:us
-downloads: 8
+downloads: 31
 likes: 0
 modelId: lamdx4/bge-m3-vietnamese-rental-projection
 author: lamdx4
@@ -53,7 +52,7 @@ cardData:
 transformersInfo:
   auto_model: AutoModel
   custom_class: modeling_bgem3_projection.BGEM3ProjectionModel
-  pipeline_tag: image-feature-extraction
+  pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
@@ -69,7 +68,7 @@ safetensors:
     F32: 131072
   total: 131072
 usedStorage: 1048936
-downloadsAllTime: 385
+downloadsAllTime: 588
 inferenceProviderMapping: {}
 configJson:
   model_type: bgem3_projection
@@ -89,4 +88,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.5
 approxSizeMb: 0.5
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

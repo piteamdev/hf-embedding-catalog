@@ -19,7 +19,7 @@ tags:
 - endpoints_compatible
 - 4-bit
 - region:us
-downloads: 2
+downloads: 36
 likes: 0
 modelId: anyidea/Qwen3-Embedding-8B
 author: anyidea
@@ -72,7 +72,7 @@ cardData:
   - feature-extraction
   - text-embeddings-inference
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModelForCausalLM
   pipeline_tag: text-generation
   processor: AutoTokenizer
 siblings:
@@ -100,7 +100,7 @@ safetensors:
     BF16: 7567295488
   total: 7567295488
 usedStorage: 15146057515
-downloadsAllTime: 64
+downloadsAllTime: 289
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -139,4 +139,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 15134.6
 approxSizeMb: 15134.6
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

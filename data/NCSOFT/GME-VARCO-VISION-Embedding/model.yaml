@@ -21,7 +21,7 @@ tags:
 - license:cc-by-nc-4.0
 - endpoints_compatible
 - region:us
-downloads: 338
+downloads: 56
 likes: 12
 modelId: NCSOFT/GME-VARCO-VISION-Embedding
 author: NCSOFT
@@ -90,7 +90,7 @@ cardData:
   language:
   - en
 transformersInfo:
-  auto_model: AutoModelForImageTextToText
+  auto_model: AutoModelForMultimodalLM
   pipeline_tag: image-text-to-text
   processor: AutoProcessor
 siblings:
@@ -120,7 +120,7 @@ safetensors:
     F32: 675759104
   total: 8291375616
 usedStorage: 17945769035
-downloadsAllTime: 7340
+downloadsAllTime: 8255
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: Qwen/Qwen2-VL-7B-Instruct
@@ -168,4 +168,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 17934.3
 approxSizeMb: 17934.3
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

@@ -10,19 +10,26 @@ tags:
 - discourse
 - community-detection
 - qwen2
+- srt
+- semiotic-reflexive-transformer
+- introspection
+- interpretability
+- adapter
+- frozen-backbone
+- custom_code
 - feature-extraction
 - en
 - dataset:RiverRider/zoolander-corpus-v23
 - base_model:Qwen/Qwen2.5-7B
-- base_model:finetune:Qwen/Qwen2.5-7B
+- base_model:adapter:Qwen/Qwen2.5-7B
 - license:apache-2.0
 - region:us
-downloads: 6
+downloads: 11
 likes: 0
 modelId: RiverRider/zooL4nD3r-v0.1
 author: RiverRider
-sha: a888b53d42fd17ae2224272be2627cfb96733e75
-lastModified: '2026-05-05T23:07:31.000Z'
+sha: c68cc38824ac4eb2c42134ef8543d0fc538a24d2
+lastModified: '2026-06-18T17:49:56.000Z'
 gated: false
 disabled: false
 model-index: null
@@ -39,10 +46,19 @@ cardData:
   - community-detection
   - srt-adapter
   - qwen2
-  base_model: Qwen/Qwen2.5-7B
+  - srt
+  - semiotic-reflexive-transformer
+  - introspection
+  - interpretability
+  - adapter
+  - frozen-backbone
+  - custom_code
+  base_model:
+  - Qwen/Qwen2.5-7B
   datasets:
   - RiverRider/zoolander-corpus-v23
   pipeline_tag: feature-extraction
+  base_model_relation: adapter
 siblings:
 - rfilename: .gitattributes
 - rfilename: LICENSE
@@ -54,7 +70,7 @@ spaces:
 - RiverRider/zooL4nD3r-demo
 createdAt: '2026-05-05T23:07:25.000Z'
 usedStorage: 58267577
-downloadsAllTime: 24
+downloadsAllTime: 125
 inferenceProviderMapping: {}
 configJson:
   backbone_id: Qwen/Qwen2.5-7B
@@ -111,4 +127,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 29.1
 approxSizeMb: 0.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

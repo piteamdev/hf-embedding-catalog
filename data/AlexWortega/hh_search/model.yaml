@@ -11,7 +11,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 1
+downloads: 5
 likes: 0
 modelId: AlexWortega/hh_search
 author: AlexWortega
@@ -33,7 +33,7 @@ config:
     sep_token: </s>
     unk_token: <unk>
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -51,7 +51,7 @@ safetensors:
     F32: 278043648
   total: 278043648
 usedStorage: 1134349156
-downloadsAllTime: 18
+downloadsAllTime: 59
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: tuned_mp_net
@@ -83,4 +83,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1112.2
 approxSizeMb: 1112.2
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

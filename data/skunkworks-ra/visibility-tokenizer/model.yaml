@@ -1,0 +1,109 @@
+_id: 6b17a8245c63091e37dd211d
+id: skunkworks-ra/visibility-tokenizer
+private: false
+pipeline_tag: feature-extraction
+library_name: visibility-tokenizer
+tags:
+- visibility-tokenizer
+- safetensors
+- radio-astronomy
+- radio-interferometry
+- rfi-flagging
+- pytorch
+- feature-extraction
+- region:us
+downloads: 30
+likes: 0
+modelId: skunkworks-ra/visibility-tokenizer
+author: skunkworks-ra
+sha: da7f7d517f89b2fd7017a114e06a4318ebc1a323
+lastModified: '2026-12-08T06:48:07.000Z'
+gated: false
+disabled: false
+model-index: null
+config: {}
+cardData:
+  library_name: visibility-tokenizer
+  pipeline_tag: feature-extraction
+  tags:
+  - radio-astronomy
+  - radio-interferometry
+  - rfi-flagging
+  - pytorch
+  - safetensors
+siblings:
+- rfilename: .gitattributes
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: model.safetensors
+spaces: []
+createdAt: '2026-12-08T06:48:04.000Z'
+safetensors:
+  parameters:
+    F32: 1339122
+  total: 1339122
+usedStorage: 21477488
+downloadsAllTime: 30
+inferenceProviderMapping: {}
+configJson:
+  format: visibility-tokenizer-v2
+  model_cfg:
+    d_model: 128
+    n_layers: 2
+    n_heads: 4
+    ffn_dim: 256
+    enc_dim: 32
+    dec_dim: 32
+    mask_frac: 0.3
+    nll: true
+    n_pos_freq: 8
+    n_rank_freq: 8
+    rank_period: 32
+    chan_periods:
+    - 2
+    - 4
+    - 8
+    - 16
+    - 32
+    - 64
+    - 128
+    - 256
+    min_chan_period: 8
+    time_axis: true
+    time_periods:
+    - 10.0
+    - 20.0
+    - 40.0
+    - 80.0
+    - 160.0
+    - 320.0
+    meta_rel: true
+    bl_periods:
+    - 100.0
+    - 300.0
+    - 1000.0
+    - 3000.0
+    - 10000.0
+    el_periods:
+    - 0.1
+    - 0.3
+    - 1.0
+    - 3.0
+    dec_meta: true
+    spw_context: true
+    latent_dim: 16
+    grad_ckpt: true
+    amp_mode: continuum_ratio
+    chunk_size: 64
+    time_step: true
+  meta:
+    epoch: 99
+    best_val_mse: 0.13074304271819223
+    time_window: 5
+    chunk_size: 64
+    amp_mode: continuum_ratio
+    commit: d04a77f3cd0df6e577612c98b0e172cd0043abba-dirty
+onnxFiles: {}
+safetensorsSizeMb: 5.4
+approxSizeMb: 5.4
+fetchedAt: '2026-12-09T16:19:24.000Z'

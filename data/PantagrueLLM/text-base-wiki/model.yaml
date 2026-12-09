@@ -8,12 +8,11 @@ tags:
 - pytorch
 - safetensors
 - pantagruel_uni
-- image-feature-extraction
+- feature-extraction
 - data2vec2
 - JEPA
 - text
 - fairseq
-- feature-extraction
 - custom_code
 - fr
 - arxiv:2212.07525
@@ -21,14 +20,15 @@ tags:
 - arxiv:2601.05911
 - license:cc-by-nc-sa-2.0
 - region:us
-downloads: 39
-likes: 0
+downloads: 47
+likes: 1
 modelId: PantagrueLLM/text-base-wiki
 author: PantagrueLLM
 sha: 44fc0e2f217fd6c1026a669304588a8f51df96c4
 lastModified: '2026-01-22T10:51:41.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -66,7 +66,7 @@ cardData:
 transformersInfo:
   auto_model: AutoModel
   custom_class: modeling_pantagruel_uni.PantagruelUniModel
-  pipeline_tag: image-feature-extraction
+  pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
@@ -86,7 +86,7 @@ safetensors:
     F32: 124133376
   total: 124133376
 usedStorage: 1993309266
-downloadsAllTime: 649
+downloadsAllTime: 941
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: ''
@@ -471,4 +471,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 496.5
 approxSizeMb: 496.5
-fetchedAt: '2026-06-09T22:07:05.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

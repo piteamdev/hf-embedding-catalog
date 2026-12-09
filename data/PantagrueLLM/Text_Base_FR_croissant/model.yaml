@@ -6,20 +6,22 @@ library_name: transformers
 tags:
 - transformers
 - safetensors
+- pantagruel_uni
+- fill-mask
 - data2vec2
 - JEPA
 - text
 - fairseq
 - feature-extraction
+- custom_code
 - fr
 - dataset:croissantllm/croissant_dataset
 - arxiv:2212.07525
 - arxiv:2301.08243
 - arxiv:2601.05911
 - license:cc-by-nc-sa-2.0
-- endpoints_compatible
 - region:us
-downloads: 142
+downloads: 47
 likes: 0
 modelId: PantagrueLLM/Text_Base_FR_croissant
 author: PantagrueLLM
@@ -27,8 +29,28 @@ sha: 23ab6c609887a80af83c5eb52f0d3e89c61ed476
 lastModified: '2026-03-09T14:53:23.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
-config: {}
+config:
+  architectures:
+  - PantagruelUniForMaskedLM
+  auto_map:
+    AutoConfig: configuration_pantagruel_uni.PantagruelUniConfig
+    AutoModel: modeling_pantagruel_uni.PantagruelUniModel
+    AutoModelForMaskedLM: modeling_pantagruel_uni.PantagruelUniForMaskedLM
+    AutoModelForMultipleChoice: modeling_pantagruel_uni.PantagruelUniForMultipleChoice
+    AutoModelForQuestionAnswering: modeling_pantagruel_uni.PantagruelUniForQuestionAnswering
+    AutoModelForSequenceClassification: modeling_pantagruel_uni.PantagruelUniForSequenceClassification
+    AutoModelForTokenClassification: modeling_pantagruel_uni.PantagruelUniForTokenClassification
+  model_type: pantagruel_uni
+  tokenizer_config:
+    bos_token: <s>
+    cls_token: <s>
+    eos_token: </s>
+    mask_token: <mask>
+    pad_token: <pad>
+    sep_token: </s>
+    unk_token: <unk>
 cardData:
   license: cc-by-nc-sa-2.0
   datasets:
@@ -43,7 +65,9 @@ cardData:
   - text
   - fairseq
 transformersInfo:
-  auto_model: AutoModel
+  auto_model: AutoModelForMaskedLM
+  custom_class: modeling_pantagruel_uni.PantagruelUniForMaskedLM
+  pipeline_tag: fill-mask
 siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
@@ -62,7 +86,7 @@ safetensors:
     F32: 163458508
   total: 163458508
 usedStorage: 1307701984
-downloadsAllTime: 696
+downloadsAllTime: 1130
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: ''
@@ -409,4 +433,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 653.9
 approxSizeMb: 653.8
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

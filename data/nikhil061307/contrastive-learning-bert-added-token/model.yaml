@@ -22,7 +22,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 6
+downloads: 82
 likes: 0
 modelId: nikhil061307/contrastive-learning-bert-added-token
 author: nikhil061307
@@ -30,6 +30,7 @@ sha: 3fe582d32240957ae585eb8d5e1a430d03824d25
 lastModified: '2025-08-07T18:29:25.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index:
 - name: Clinical Contrastive ModernBERT
   results:
@@ -91,7 +92,7 @@ cardData:
         name: Triplet Accuracy
         verified: false
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -112,7 +113,7 @@ safetensors:
     F32: 136579584
   total: 136579584
 usedStorage: 1092804694
-downloadsAllTime: 96
+downloadsAllTime: 215
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -140,4 +141,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 546.4
 approxSizeMb: 546.3
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

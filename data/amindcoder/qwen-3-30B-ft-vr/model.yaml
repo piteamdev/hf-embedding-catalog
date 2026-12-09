@@ -14,7 +14,7 @@ tags:
 - license:apache-2.0
 - endpoints_compatible
 - region:us
-downloads: 2
+downloads: 10
 likes: 0
 modelId: amindcoder/qwen-3-30B-ft-vr
 author: amindcoder
@@ -27,6 +27,8 @@ config:
   architectures:
   - Qwen3MoeModel
   model_type: qwen3_moe
+  num_experts: 128
+  num_experts_per_tok: 8
   tokenizer_config:
     bos_token: null
     chat_template: "{%- if tools %}\n    {{- '<|im_start|>system\\n' }}\n    {%- if messages[0]['role'] == 'system' %}\n \
@@ -66,7 +68,7 @@ cardData:
   language:
   - en
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -100,7 +102,7 @@ safetensors:
     BF16: 30532122624
   total: 30532122624
 usedStorage: 61078000382
-downloadsAllTime: 4
+downloadsAllTime: 61
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -143,4 +145,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 61066.6
 approxSizeMb: 61064.2
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

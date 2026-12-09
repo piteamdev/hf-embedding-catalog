@@ -20,7 +20,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 33
+downloads: 8
 likes: 0
 modelId: delwinn/stella_en_1.5B_v5
 author: delwinn
@@ -15815,7 +15815,7 @@ cardData:
   license: mit
   pipeline_tag: feature-extraction
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModelForCausalLM
   pipeline_tag: text-generation
   processor: AutoTokenizer
 siblings:
@@ -15867,7 +15867,7 @@ safetensors:
     F32: 1543268864
   total: 1543268864
 usedStorage: 30434077788
-downloadsAllTime: 136
+downloadsAllTime: 587
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -15901,4 +15901,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 6362.0
 approxSizeMb: 6173.1
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

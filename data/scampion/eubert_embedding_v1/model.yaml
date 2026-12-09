@@ -12,7 +12,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 47
+downloads: 61
 likes: 2
 modelId: scampion/eubert_embedding_v1
 author: scampion
@@ -20,7 +20,7 @@ sha: 963b2220729d6b46c18cd2b16322759e0c701867
 lastModified: '2023-12-01T16:58:26.000Z'
 gated: false
 disabled: false
-mask_token: <mask>
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -37,7 +37,7 @@ config:
 cardData:
   license: eupl-1.1
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -57,7 +57,7 @@ safetensors:
     F32: 93923328
   total: 93923328
 usedStorage: 375704840
-downloadsAllTime: 25917
+downloadsAllTime: 26939
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: output/training_nli_v2_EuropeanParliament-EUBERT-2023-11-29_15-57-20/
@@ -87,4 +87,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 375.7
 approxSizeMb: 375.7
-fetchedAt: '2026-06-09T22:07:05.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

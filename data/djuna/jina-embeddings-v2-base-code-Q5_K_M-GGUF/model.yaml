@@ -19,7 +19,7 @@ tags:
 - base_model:quantized:jinaai/jina-embeddings-v2-base-code
 - license:apache-2.0
 - region:us
-downloads: 13
+downloads: 75
 likes: 1
 modelId: djuna/jina-embeddings-v2-base-code-Q5_K_M-GGUF
 author: djuna
@@ -54,6 +54,7 @@ gguf:
   causal: false
   bos_token: <s>
   eos_token: </s>
+  pooling_type: 1
   totalFileSize: 121395456
 siblings:
 - rfilename: .gitattributes
@@ -63,10 +64,10 @@ siblings:
 spaces: []
 createdAt: '2024-07-28T02:16:01.000Z'
 usedStorage: 127512395
-downloadsAllTime: 509
+downloadsAllTime: 747
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

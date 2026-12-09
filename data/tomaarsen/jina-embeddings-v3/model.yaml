@@ -111,7 +111,7 @@ tags:
 - license:cc-by-nc-4.0
 - model-index
 - region:eu
-downloads: 49
+downloads: 43
 likes: 0
 modelId: tomaarsen/jina-embeddings-v3
 author: tomaarsen
@@ -119,6 +119,7 @@ sha: 10ab33484d3b1e6dc0dbc6f2b8fa6c0645d44f8d
 lastModified: '2026-04-07T13:39:58.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index:
 - name: jina-embeddings-v3
   results:
@@ -72384,7 +72385,7 @@ cardData:
       task:
         type: Retrieval
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitattributes
@@ -72409,7 +72410,7 @@ safetensors:
     BF16: 572310396
   total: 572310396
 usedStorage: 5746618287
-downloadsAllTime: 101
+downloadsAllTime: 612
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: jinaai/jina-embeddings-v3
@@ -72475,4 +72476,4 @@ onnxFiles:
   onnx/model_fp16.onnx: 1147.2
 safetensorsSizeMb: 1144.7
 approxSizeMb: 1144.6
-fetchedAt: '2026-06-09T22:07:05.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

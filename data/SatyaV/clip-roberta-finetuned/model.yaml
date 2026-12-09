@@ -12,7 +12,7 @@ tags:
 - generated_from_trainer
 - endpoints_compatible
 - region:us
-downloads: 4
+downloads: 5
 likes: 0
 modelId: SatyaV/clip-roberta-finetuned
 author: SatyaV
@@ -20,6 +20,7 @@ sha: d67fd25f9029a71bdd3a81abb7396c4a5a327350
 lastModified: '2024-03-13T05:03:54.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index:
 - name: clip-roberta-finetuned
   results: []
@@ -42,7 +43,7 @@ cardData:
   - name: clip-roberta-finetuned
     results: []
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoProcessor
 siblings:
@@ -80,7 +81,7 @@ safetensors:
     F32: 212888064
   total: 212888064
 usedStorage: 41729575516
-downloadsAllTime: 334
+downloadsAllTime: 371
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: examples/pytorch/contrastive-image-text/clip-roberta
@@ -244,4 +245,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 851.6
 approxSizeMb: 851.6
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

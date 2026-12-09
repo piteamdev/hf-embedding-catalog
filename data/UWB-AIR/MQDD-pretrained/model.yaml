@@ -12,7 +12,7 @@ tags:
 - license:cc-by-nc-sa-4.0
 - endpoints_compatible
 - region:us
-downloads: 7
+downloads: 11
 likes: 0
 modelId: UWB-AIR/MQDD-pretrained
 author: UWB-AIR
@@ -20,7 +20,7 @@ sha: 28a1d402ef65ebda64c3975009c2b58a8d53bed8
 lastModified: '2022-04-05T06:14:47.000Z'
 gated: false
 disabled: false
-mask_token: <mask>
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -35,7 +35,7 @@ config:
 cardData:
   license: cc-by-nc-sa-4.0
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -50,7 +50,7 @@ siblings:
 spaces: []
 createdAt: '2022-03-25T16:16:40.000Z'
 usedStorage: 1170565175
-downloadsAllTime: 932
+downloadsAllTime: 1045
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -93,4 +93,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

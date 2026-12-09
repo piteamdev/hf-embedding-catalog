@@ -11,7 +11,7 @@ tags:
 - arxiv:1910.09700
 - endpoints_compatible
 - region:us
-downloads: 4
+downloads: 20
 likes: 0
 modelId: ariG23498/tiny-random-mistral
 author: ariG23498
@@ -28,7 +28,7 @@ cardData:
   library_name: transformers
   tags: []
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -38,8 +38,12 @@ siblings:
 - rfilename: model.safetensors
 spaces: []
 createdAt: '2024-03-22T09:18:59.000Z'
+safetensors:
+  parameters:
+    F32: 567300096
+  total: 567300096
 usedStorage: 2269202552
-downloadsAllTime: 24
+downloadsAllTime: 98
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: mistralai/Mistral-7B-v0.1
@@ -67,5 +71,5 @@ configJson:
   vocab_size: 32000
 onnxFiles: {}
 safetensorsSizeMb: 2269.2
-approxSizeMb: 0.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+approxSizeMb: 2269.2
+fetchedAt: '2026-12-09T16:19:24.000Z'

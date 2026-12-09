@@ -10,7 +10,7 @@ tags:
 - feature-extraction
 - endpoints_compatible
 - region:us
-downloads: 3
+downloads: 9
 likes: 0
 modelId: Lollitor/ModelXL
 author: Lollitor
@@ -27,7 +27,7 @@ config:
     pad_token: <pad>
     unk_token: <unk>
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -43,7 +43,7 @@ siblings:
 spaces: []
 createdAt: '2023-10-23T14:23:06.000Z'
 usedStorage: 11275915850
-downloadsAllTime: 22
+downloadsAllTime: 54
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: Rostlab/prot_t5_xl_uniref50
@@ -78,4 +78,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

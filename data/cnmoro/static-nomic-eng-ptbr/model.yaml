@@ -15,7 +15,7 @@ tags:
 - base_model:finetune:nomic-ai/nomic-embed-text-v2-moe
 - license:apache-2.0
 - region:us
-downloads: 5
+downloads: 30
 likes: 3
 modelId: cnmoro/static-nomic-eng-ptbr
 author: cnmoro
@@ -49,8 +49,12 @@ siblings:
 - rfilename: tokenizer.json
 spaces: []
 createdAt: '2025-05-31T21:00:20.000Z'
+safetensors:
+  parameters:
+    F32: 127999488
+  total: 127999488
 usedStorage: 529079285
-downloadsAllTime: 79
+downloadsAllTime: 179
 inferenceProviderMapping: {}
 configJson:
   model_type: model2vec
@@ -65,5 +69,5 @@ configJson:
   normalize: true
 onnxFiles: {}
 safetensorsSizeMb: 512.0
-approxSizeMb: 0.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+approxSizeMb: 512.0
+fetchedAt: '2026-12-09T16:19:24.000Z'

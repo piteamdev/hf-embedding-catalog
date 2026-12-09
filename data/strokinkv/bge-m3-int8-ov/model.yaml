@@ -18,12 +18,12 @@ tags:
 - base_model:finetune:BAAI/bge-m3
 - license:mit
 - region:us
-downloads: 53
-likes: 0
+downloads: 15
+likes: 2
 modelId: strokinkv/bge-m3-int8-ov
 author: strokinkv
-sha: 367d467150019b9ebd81a1d3c26a78fba6c4d5e9
-lastModified: '2026-05-22T12:51:45.000Z'
+sha: eb33fe9a4480489bffd43ba3af6f575c1fcc9e01
+lastModified: '2026-07-22T12:58:05.000Z'
 gated: false
 disabled: false
 mask_token: <mask>
@@ -62,8 +62,6 @@ siblings:
 - rfilename: model.bin
 - rfilename: model.xml
 - rfilename: openvino_config.json
-- rfilename: openvino_model.bin
-- rfilename: openvino_model.xml
 - rfilename: sentencepiece.bpe.model
 - rfilename: special_tokens_map.json
 - rfilename: tokenizer.json
@@ -71,9 +69,10 @@ siblings:
 spaces: []
 createdAt: '2026-05-22T10:44:04.000Z'
 usedStorage: 1177605881
-downloadsAllTime: 53
+downloadsAllTime: 310
 inferenceProviderMapping: {}
 configJson:
+  add_cross_attention: false
   architectures:
   - XLMRobertaModel
   attention_probs_dropout_prob: 0.1
@@ -86,6 +85,7 @@ configJson:
   hidden_size: 1024
   initializer_range: 0.02
   intermediate_size: 4096
+  is_decoder: false
   layer_norm_eps: 1.0e-05
   max_position_embeddings: 8194
   model_type: xlm-roberta
@@ -94,11 +94,12 @@ configJson:
   output_past: true
   pad_token_id: 1
   position_embedding_type: absolute
-  transformers_version: 4.57.6
+  tie_word_embeddings: true
+  transformers_version: 5.14.1
   type_vocab_size: 1
   use_cache: true
   vocab_size: 250002
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-09T22:07:05.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

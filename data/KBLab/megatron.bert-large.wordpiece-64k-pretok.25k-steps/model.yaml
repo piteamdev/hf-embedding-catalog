@@ -11,7 +11,7 @@ tags:
 - sv
 - endpoints_compatible
 - region:us
-downloads: 3
+downloads: 31
 likes: 0
 modelId: KBLab/megatron.bert-large.wordpiece-64k-pretok.25k-steps
 author: KBLab
@@ -19,6 +19,7 @@ sha: eb25f2f7812ce4164d680d7a2b63c708db121161
 lastModified: '2024-04-23T08:44:06.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -36,7 +37,7 @@ cardData:
   language:
   - sv
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -55,7 +56,7 @@ safetensors:
     F32: 369423360
   total: 369423360
 usedStorage: 1477737072
-downloadsAllTime: 8
+downloadsAllTime: 102
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: megatron.bert-large.wordpiece-64k-pretok.25k-steps
@@ -82,4 +83,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1477.7
 approxSizeMb: 1477.7
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

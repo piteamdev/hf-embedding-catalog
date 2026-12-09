@@ -12,7 +12,7 @@ tags:
 - dataset:ydshieh/coco_dataset_script
 - endpoints_compatible
 - region:us
-downloads: 5
+downloads: 6
 likes: 0
 modelId: Jenniferkmc/clip-roberta-finetuned
 author: Jenniferkmc
@@ -20,6 +20,7 @@ sha: 38319e01e600bc11287cb7e7406d189fe168be3a
 lastModified: '2023-08-30T15:16:24.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index:
 - name: clip-roberta-finetuned
   results: []
@@ -44,7 +45,7 @@ cardData:
   - name: clip-roberta-finetuned
     results: []
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoProcessor
 siblings:
@@ -66,7 +67,7 @@ siblings:
 spaces: []
 createdAt: '2023-08-29T20:31:40.000Z'
 usedStorage: 16182179774
-downloadsAllTime: 22
+downloadsAllTime: 70
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: ./clip-roberta
@@ -230,4 +231,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

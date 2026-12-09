@@ -18,7 +18,7 @@ tags:
 - endpoints_compatible
 - compressed-tensors
 - region:us
-downloads: 928
+downloads: 43
 likes: 4
 modelId: boboliu/Qwen3-Embedding-0.6B-W4A16-G128
 author: boboliu
@@ -32,6 +32,13 @@ config:
   - Qwen3ForCausalLM
   model_type: qwen3
   quantization_config:
+    config_groups:
+      group_0:
+        targets:
+        - Linear
+        weights:
+          num_bits: 4
+    format: pack-quantized
     quant_method: compressed-tensors
   tokenizer_config:
     bos_token: null
@@ -75,7 +82,7 @@ safetensors:
     BF16: 158815232
   total: 599217544
 usedStorage: 549336948
-downloadsAllTime: 5843
+downloadsAllTime: 6778
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -133,4 +140,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 537.9
 approxSizeMb: 2079.2
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

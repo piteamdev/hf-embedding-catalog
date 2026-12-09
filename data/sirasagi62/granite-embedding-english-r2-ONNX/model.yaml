@@ -12,7 +12,7 @@ tags:
 - base_model:quantized:ibm-granite/granite-embedding-english-r2
 - license:apache-2.0
 - region:us
-downloads: 4
+downloads: 8
 likes: 0
 modelId: sirasagi62/granite-embedding-english-r2-ONNX
 author: sirasagi62
@@ -20,6 +20,7 @@ sha: 82a4b31078bee981a68203e4119f83cb71fa374e
 lastModified: '2025-09-19T05:30:39.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -37,7 +38,7 @@ cardData:
   - ibm-granite/granite-embedding-english-r2
   license: apache-2.0
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -59,7 +60,7 @@ siblings:
 spaces: []
 createdAt: '2025-09-19T04:30:12.000Z'
 usedStorage: 1777155327
-downloadsAllTime: 271
+downloadsAllTime: 312
 inferenceProviderMapping: {}
 configJson:
   _attn_implementation_autoset: true
@@ -122,4 +123,4 @@ onnxFiles:
   onnx/model_uint8.onnx: 150.3
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

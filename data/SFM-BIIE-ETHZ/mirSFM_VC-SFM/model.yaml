@@ -13,12 +13,12 @@ tags:
 - feature-extraction
 - license:other
 - region:us
-downloads: 0
+downloads: 22
 likes: 0
 modelId: SFM-BIIE-ETHZ/mirSFM_VC-SFM
 author: SFM-BIIE-ETHZ
-sha: 683d299b8a7f0d53e63144016a4f0a6b1ec1c002
-lastModified: '2026-06-05T06:59:41.000Z'
+sha: 54c351a2966820b6b2eb5a1ba47d7312b43dcff1
+lastModified: '2026-11-24T11:11:33.000Z'
 gated: false
 disabled: false
 model-index: null
@@ -40,15 +40,25 @@ siblings:
 - rfilename: .gitattributes
 - rfilename: LICENSE.md
 - rfilename: README.md
+- rfilename: config.json
 - rfilename: model.pth
 - rfilename: results_train_val_test.csv
 spaces: []
 createdAt: '2026-05-17T10:36:52.000Z'
 usedStorage: 20974264
-downloadsAllTime: 0
+downloadsAllTime: 22
 inferenceProviderMapping: {}
-configJson: null
+configJson:
+  model_name: mirSFM_VC-SFM
+  family: Specificity Foundation Model (SFM)
+  organisation: SFM-BIIE-ETHZ
+  checkpoint_files:
+  - model.pth
+  documentation: README.md
+  license: see LICENSE.md
+  note: Metadata file. It describes this repository and is not a transformers configuration; the checkpoints are loaded with
+    the code linked in README.md.
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

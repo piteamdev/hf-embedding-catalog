@@ -111,7 +111,7 @@ tags:
 - license:cc-by-nc-4.0
 - model-index
 - region:us
-downloads: 55
+downloads: 42
 likes: 0
 modelId: Qsevent77/jina-embeddings-v3
 author: Qsevent77
@@ -119,6 +119,7 @@ sha: 6ac156230cf04f121558858412d397d44f54be32
 lastModified: '2025-12-02T06:52:23.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index:
 - name: jina-embeddings-v3
   results:
@@ -72384,7 +72385,7 @@ cardData:
       task:
         type: Retrieval
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitattributes
@@ -72409,7 +72410,7 @@ safetensors:
     BF16: 572310396
   total: 572310396
 usedStorage: 5746618287
-downloadsAllTime: 203
+downloadsAllTime: 725
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: jinaai/jina-embeddings-v3
@@ -72475,4 +72476,4 @@ onnxFiles:
   onnx/model_fp16.onnx: 1147.2
 safetensorsSizeMb: 1144.7
 approxSizeMb: 1144.6
-fetchedAt: '2026-06-09T22:07:05.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

@@ -109,7 +109,7 @@ tags:
 - license:cc-by-nc-4.0
 - model-index
 - region:us
-downloads: 31
+downloads: 25
 likes: 5
 modelId: arkohut/jina-embeddings-v3
 author: arkohut
@@ -117,6 +117,7 @@ sha: 54b339c8767585e2884e4c66a96f2895a7a60c12
 lastModified: '2024-10-23T15:26:53.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index:
 - name: jina-embeddings-v3
   results:
@@ -72310,7 +72311,7 @@ cardData:
       task:
         type: Retrieval
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitattributes
@@ -72331,7 +72332,7 @@ safetensors:
     BF16: 572310396
   total: 572310396
 usedStorage: 1161768076
-downloadsAllTime: 15516
+downloadsAllTime: 15686
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: jinaai/jina-embeddings-v3
@@ -72395,4 +72396,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1144.7
 approxSizeMb: 1144.6
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

@@ -11,7 +11,7 @@ tags:
 - feature-extraction
 - endpoints_compatible
 - region:us
-downloads: 6
+downloads: 71
 likes: 0
 modelId: transZ/BiBERT-ViBa
 author: transZ
@@ -33,7 +33,7 @@ config:
     pad_token: <pad>
     mask_token: <mask>
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -54,7 +54,7 @@ safetensors:
     F32: 134998272
   total: 134998530
 usedStorage: 1080087289
-downloadsAllTime: 402
+downloadsAllTime: 829
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: ./tst-mlm
@@ -86,4 +86,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 540.0
 approxSizeMb: 540.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

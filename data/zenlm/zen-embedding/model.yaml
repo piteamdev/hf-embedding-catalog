@@ -2,30 +2,32 @@ _id: 6915a06900a807e08f65866f
 id: zenlm/zen-embedding
 private: false
 pipeline_tag: feature-extraction
-library_name: transformers
+library_name: sentence-transformers
 tags:
-- transformers
+- sentence-transformers
 - safetensors
 - qwen3
-- text-generation
-- feature-extraction
 - zen
+- zen-embedding
 - zenlm
 - hanzo
 - embedding
-- sentence-transformers
 - retrieval
+- feature-extraction
 - en
+- zh
+- base_model:Qwen/Qwen3-Embedding-8B
+- base_model:finetune:Qwen/Qwen3-Embedding-8B
 - license:apache-2.0
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 7
+downloads: 19
 likes: 0
 modelId: zenlm/zen-embedding
 author: zenlm
-sha: 22f8c8adbae6a61f8b698cf21156a3ea3477631c
-lastModified: '2026-02-28T19:03:24.000Z'
+sha: ca7811aa9e124fb0413b860f0ea5d6ebc2567a98
+lastModified: '2026-07-14T09:03:46.000Z'
 gated: false
 disabled: false
 model-index: null
@@ -61,26 +63,26 @@ config:
     pad_token: <|endoftext|>
     unk_token: null
 cardData:
-  language: en
   license: apache-2.0
+  base_model: Qwen/Qwen3-Embedding-8B
+  library_name: sentence-transformers
+  pipeline_tag: feature-extraction
+  language:
+  - en
+  - zh
   tags:
-  - feature-extraction
   - zen
+  - zen-embedding
   - zenlm
   - hanzo
   - embedding
   - sentence-transformers
   - retrieval
-  pipeline_tag: feature-extraction
-  library_name: transformers
-transformersInfo:
-  auto_model: AutoModelForMultimodalLM
-  pipeline_tag: text-generation
-  processor: AutoTokenizer
 siblings:
 - rfilename: .gitattributes
 - rfilename: 1_Pooling/config.json
 - rfilename: LICENSE
+- rfilename: NOTICE
 - rfilename: README.md
 - rfilename: config.json
 - rfilename: config_sentence_transformers.json
@@ -102,7 +104,7 @@ safetensors:
     BF16: 7567295488
   total: 7567295488
 usedStorage: 15146057515
-downloadsAllTime: 33
+downloadsAllTime: 531
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -135,4 +137,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 15134.6
 approxSizeMb: 15134.6
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

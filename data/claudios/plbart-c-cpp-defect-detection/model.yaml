@@ -12,7 +12,7 @@ tags:
 - license:mit
 - endpoints_compatible
 - region:us
-downloads: 3
+downloads: 18
 likes: 0
 modelId: claudios/plbart-c-cpp-defect-detection
 author: claudios
@@ -20,6 +20,7 @@ sha: a4029bf121089b087d76b0abc00de0668707fa8b
 lastModified: '2024-05-22T03:46:12.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -39,7 +40,7 @@ cardData:
   language:
   - code
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -57,7 +58,7 @@ safetensors:
     F32: 139220736
   total: 139220736
 usedStorage: 557897033
-downloadsAllTime: 201
+downloadsAllTime: 271
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: uclanlp/plbart-c-cpp-defect-detection
@@ -94,4 +95,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 556.9
 approxSizeMb: 556.9
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

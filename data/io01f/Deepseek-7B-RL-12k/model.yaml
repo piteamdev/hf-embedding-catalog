@@ -12,7 +12,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 3
+downloads: 5
 likes: 0
 modelId: io01f/Deepseek-7B-RL-12k
 author: io01f
@@ -53,7 +53,7 @@ cardData:
   library_name: transformers
   tags: []
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -82,7 +82,7 @@ safetensors:
     F32: 7070619136
   total: 7070619136
 usedStorage: 43525215471
-downloadsAllTime: 12
+downloadsAllTime: 58
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: aimo_rl_s30/open-r1/data/12k-acc4-bs2/checkpoint-30
@@ -115,4 +115,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 43513.8
 approxSizeMb: 28282.5
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

@@ -15,7 +15,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 4
+downloads: 12
 likes: 0
 modelId: thepowerfuldeez/mistral-openhermes-sft
 author: thepowerfuldeez
@@ -43,7 +43,7 @@ cardData:
   tags:
   - axolotl
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -68,7 +68,7 @@ safetensors:
     F32: 7110660096
   total: 7110660096
 usedStorage: 28443165627
-downloadsAllTime: 4233
+downloadsAllTime: 4283
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: checkpoints/qlora-mistral-openhermes/merged
@@ -97,4 +97,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 28442.7
 approxSizeMb: 28442.6
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

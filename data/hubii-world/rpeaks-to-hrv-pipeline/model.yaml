@@ -7,14 +7,13 @@ tags:
 - transformers
 - safetensors
 - hubii-dummy
-- image-feature-extraction
+- feature-extraction
 - biology
 - electrocardiogram
-- feature-extraction
 - custom_code
 - en
 - region:us
-downloads: 6
+downloads: 12
 likes: 0
 modelId: hubii-world/rpeaks-to-hrv-pipeline
 author: hubii-world
@@ -41,7 +40,7 @@ cardData:
 transformersInfo:
   auto_model: AutoModel
   custom_class: willergeorg/hubii-dummy--hubii_dummy_modeling.HubiiDummyModel
-  pipeline_tag: image-feature-extraction
+  pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitattributes
 - rfilename: Example_data/RPeaksDataExample.csv
@@ -60,10 +59,37 @@ safetensors:
     F32: 160966
   total: 160966
 usedStorage: 649032
-downloadsAllTime: 237
+downloadsAllTime: 307
 inferenceProviderMapping: {}
-configJson: null
+configJson:
+  _name_or_path: willergeorg/hubii-dummy
+  architectures:
+  - HubiiDummyModel
+  auto_map:
+    AutoConfig: willergeorg/hubii-dummy--hubii_dummy_config.HubiiDummyConfig
+    AutoModel: willergeorg/hubii-dummy--hubii_dummy_modeling.HubiiDummyModel
+  avg_down: false
+  base_width: 1
+  block_type: bottleneck
+  cardinality: 1
+  custom_pipelines:
+    rpeaks-feature-extraction:
+      impl: rpeaks_2_hrv_pipeline.RPeak2HRVPipeline
+      pt:
+      - AutoModel
+      tf:
+      - TFAutoModel
+  input_channels: 1
+  layers:
+  - 1
+  - 1
+  model_type: hubii-dummy
+  num_classes: 1
+  stem_type: ''
+  stem_width: 1
+  torch_dtype: float32
+  transformers_version: 4.48.3
 onnxFiles: {}
-safetensorsSizeMb: 0.0
+safetensorsSizeMb: 0.6
 approxSizeMb: 0.6
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

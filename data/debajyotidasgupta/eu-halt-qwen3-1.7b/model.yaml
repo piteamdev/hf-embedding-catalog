@@ -5,6 +5,8 @@ pipeline_tag: feature-extraction
 library_name: pytorch
 tags:
 - pytorch
+- safetensors
+- eu-halt-heads
 - uncertainty
 - hallucination-detection
 - epistemic
@@ -13,16 +15,17 @@ tags:
 - base_model:finetune:Qwen/Qwen3-1.7B
 - license:apache-2.0
 - region:us
-downloads: 0
+downloads: 11
 likes: 0
 modelId: debajyotidasgupta/eu-halt-qwen3-1.7b
 author: debajyotidasgupta
-sha: 73292156ec975e843fe01fa002b0395a0ea7b18b
-lastModified: '2026-05-24T23:09:01.000Z'
+sha: 59f810b5a49f8a3c498229e55fd944f675b6c989
+lastModified: '2026-07-17T20:13:10.000Z'
 gated: false
 disabled: false
 model-index: null
-config: {}
+config:
+  model_type: eu-halt-heads
 cardData:
   license: apache-2.0
   library_name: pytorch
@@ -35,21 +38,42 @@ cardData:
 siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
+- rfilename: config.json
 - rfilename: heads_final.pt
 - rfilename: heads_step1000.pt
 - rfilename: heads_step1500.pt
 - rfilename: heads_step2000.pt
 - rfilename: heads_step500.pt
 - rfilename: history.json
+- rfilename: model.safetensors
 - rfilename: source_layers.json
 spaces:
 - debajyotidasgupta/eu-halt-demo
 createdAt: '2026-05-17T08:18:52.000Z'
-usedStorage: 1588991850
-downloadsAllTime: 0
+safetensors:
+  parameters:
+    F32: 79448064
+  total: 79448064
+usedStorage: 1906785906
+downloadsAllTime: 100
 inferenceProviderMapping: {}
-configJson: null
+configJson:
+  model_type: eu-halt-heads
+  architecture: EUHaltHeadSet
+  base_model: Qwen/Qwen3-1.7B
+  source_layers:
+  - 7
+  - 14
+  - 21
+  - 28
+  num_heads: 4
+  hidden_dim: 2048
+  mid_dim: 128
+  vocab_size: 151936
+  torch_dtype: float32
+  library: eu-halt
+  repo: https://github.com/debajyotidasgupta/eu-halt
 onnxFiles: {}
-safetensorsSizeMb: 0.0
-approxSizeMb: 0.0
-fetchedAt: '2026-06-12T07:58:51.000Z'
+safetensorsSizeMb: 317.8
+approxSizeMb: 317.8
+fetchedAt: '2026-12-09T16:19:24.000Z'

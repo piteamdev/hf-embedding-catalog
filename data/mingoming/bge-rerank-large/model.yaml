@@ -17,8 +17,8 @@ tags:
 - license:mit
 - model-index
 - region:us
-downloads: 36
-likes: 1
+downloads: 9
+likes: 0
 modelId: mingoming/bge-rerank-large
 author: mingoming
 sha: 8711ac6f7f950a75947b7a44b78b5d161f015f5f
@@ -95,12 +95,12 @@ config:
   model_type: xlm-roberta
   tokenizer_config:
     bos_token: <s>
-    cls_token: <s>
     eos_token: </s>
-    mask_token: <mask>
-    pad_token: <pad>
-    sep_token: </s>
     unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
+    mask_token: <mask>
 cardData:
   license: mit
   language:
@@ -188,7 +188,7 @@ safetensors:
     F16: 559891457
   total: 559891457
 usedStorage: 1141982981
-downloadsAllTime: 36
+downloadsAllTime: 112
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -222,4 +222,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1119.8
 approxSizeMb: 1119.8
-fetchedAt: '2026-06-09T22:07:05.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

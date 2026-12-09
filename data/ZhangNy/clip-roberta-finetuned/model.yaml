@@ -11,7 +11,7 @@ tags:
 - generated_from_trainer
 - endpoints_compatible
 - region:us
-downloads: 36
+downloads: 9
 likes: 0
 modelId: ZhangNy/clip-roberta-finetuned
 author: ZhangNy
@@ -19,6 +19,7 @@ sha: 2b862744b839f40dfec5bee96b1eb80c00ad38c1
 lastModified: '2024-11-23T20:17:03.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index:
 - name: clip-roberta-finetuned
   results: []
@@ -42,7 +43,7 @@ cardData:
   - name: clip-roberta-finetuned
     results: []
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoProcessor
 siblings:
@@ -67,7 +68,7 @@ safetensors:
     F32: 212888064
   total: 212888064
 usedStorage: 7664437596
-downloadsAllTime: 41
+downloadsAllTime: 87
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: ./clip-roberta
@@ -233,4 +234,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 851.6
 approxSizeMb: 851.6
-fetchedAt: '2026-06-09T22:07:05.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

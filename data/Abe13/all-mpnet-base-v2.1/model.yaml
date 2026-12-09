@@ -11,7 +11,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 5
+downloads: 6
 likes: 0
 modelId: Abe13/all-mpnet-base-v2.1
 author: Abe13
@@ -19,6 +19,7 @@ sha: d77345e5341dc01c7f196c9797738bd83b12dee8
 lastModified: '2024-02-09T21:07:23.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 config:
   architectures:
   - MPNetModel
@@ -32,7 +33,7 @@ config:
     sep_token: </s>
     unk_token: '[UNK]'
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -50,7 +51,7 @@ safetensors:
     F32: 109486464
   total: 109486464
 usedStorage: 437967672
-downloadsAllTime: 14
+downloadsAllTime: 53
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: models/all-mpnet-base-v2.1
@@ -77,4 +78,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 438.0
 approxSizeMb: 437.9
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

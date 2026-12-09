@@ -10,7 +10,7 @@ tags:
 - feature-extraction
 - endpoints_compatible
 - region:us
-downloads: 2
+downloads: 5
 likes: 0
 modelId: esc-bench/wav2vec2-ctc-pretrained
 author: esc-bench
@@ -28,7 +28,7 @@ config:
     eos_token: </s>
     pad_token: <pad>
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoProcessor
 siblings:
@@ -42,7 +42,7 @@ siblings:
 spaces: []
 createdAt: '2022-09-30T11:32:15.000Z'
 usedStorage: 1261756878
-downloadsAllTime: 7
+downloadsAllTime: 38
 inferenceProviderMapping: {}
 configJson:
   activation_dropout: 0.1
@@ -148,4 +148,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

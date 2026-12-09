@@ -11,7 +11,7 @@ tags:
 - arxiv:1910.09700
 - endpoints_compatible
 - region:us
-downloads: 7
+downloads: 5
 likes: 0
 modelId: anshulsc/EyeTab-Qwen-6k
 author: anshulsc
@@ -51,7 +51,7 @@ cardData:
   library_name: transformers
   tags: []
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoProcessor
 siblings:
@@ -78,68 +78,10 @@ safetensors:
     F32: 7070619136
   total: 7070619136
 usedStorage: 28293934872
-downloadsAllTime: 9
+downloadsAllTime: 47
 inferenceProviderMapping: {}
-configJson:
-  architectures:
-  - Qwen2_5_VLModel
-  attention_dropout: 0.0
-  bos_token_id: 151643
-  eos_token_id: 151645
-  hidden_act: silu
-  hidden_size: 3584
-  image_token_id: 151655
-  initializer_range: 0.02
-  intermediate_size: 18944
-  max_position_embeddings: 128000
-  max_window_layers: 28
-  model_type: qwen2_5_vl
-  num_attention_heads: 28
-  num_hidden_layers: 28
-  num_key_value_heads: 4
-  rms_norm_eps: 1.0e-06
-  rope_scaling:
-    mrope_section:
-    - 16
-    - 24
-    - 24
-    rope_type: default
-    type: default
-  rope_theta: 1000000.0
-  sliding_window: 32768
-  tie_word_embeddings: false
-  torch_dtype: float32
-  transformers_version: 4.51.3
-  use_cache: true
-  use_sliding_window: false
-  video_token_id: 151656
-  vision_config:
-    depth: 32
-    fullatt_block_indexes:
-    - 7
-    - 15
-    - 23
-    - 31
-    hidden_act: silu
-    hidden_size: 1280
-    in_channels: 3
-    in_chans: 3
-    intermediate_size: 3420
-    model_type: qwen2_5_vl
-    num_heads: 16
-    out_hidden_size: 3584
-    patch_size: 14
-    spatial_merge_size: 2
-    spatial_patch_size: 14
-    temporal_patch_size: 2
-    tokens_per_second: 2
-    torch_dtype: float32
-    window_size: 112
-  vision_end_token_id: 151653
-  vision_start_token_id: 151652
-  vision_token_id: 151654
-  vocab_size: 152064
+configJson: null
 onnxFiles: {}
-safetensorsSizeMb: 28282.5
+safetensorsSizeMb: 0.0
 approxSizeMb: 28282.5
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

@@ -12,7 +12,7 @@ tags:
 - arxiv:1910.09700
 - compressed-tensors
 - region:us
-downloads: 335
+downloads: 11
 likes: 0
 modelId: stealavie/Qwen3-4B-Thinking-2507-ASVD-KD-Quantize
 author: stealavie
@@ -30,6 +30,14 @@ config:
     AutoModelForCausalLM: modeling_qwen3_asvd.Qwen3ASVDForCausalLM
   model_type: qwen3_asvd
   quantization_config:
+    config_groups:
+      group_0:
+        format: pack-quantized
+        targets:
+        - Linear
+        weights:
+          num_bits: 4
+    format: pack-quantized
     quant_method: compressed-tensors
   tokenizer_config:
     pad_token: <|endoftext|>
@@ -96,7 +104,7 @@ safetensors:
     BF16: 2823912960
   total: 3767631648
 usedStorage: 6131202962
-downloadsAllTime: 335
+downloadsAllTime: 375
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -420,4 +428,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 6119.8
 approxSizeMb: 9422.7
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

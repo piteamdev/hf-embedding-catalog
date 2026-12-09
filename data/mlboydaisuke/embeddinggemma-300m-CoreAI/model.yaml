@@ -2,25 +2,29 @@ _id: 6a2b71568f2b977493fd1167
 id: mlboydaisuke/embeddinggemma-300m-CoreAI
 private: false
 pipeline_tag: feature-extraction
+library_name: coreai
 tags:
 - coreai
+- coreai-aimodel
 - sentence-similarity
 - feature-extraction
 - apple-silicon
 - on-device
 - license:gemma
 - region:us
-downloads: 0
-likes: 0
+downloads: 59
+likes: 1
 modelId: mlboydaisuke/embeddinggemma-300m-CoreAI
 author: mlboydaisuke
-sha: 3ff69a4afd4496510ed235afd3a766ea8af30d7b
-lastModified: '2026-06-12T02:40:38.000Z'
+sha: 74f6d1fe2a566dde8ae2d13fae4f5f73e8a16055
+lastModified: '2026-09-14T18:38:08.000Z'
 gated: false
 disabled: false
 model-index: null
-config: {}
+config:
+  model_type: coreai-aimodel
 cardData:
+  library_name: coreai
   license: gemma
   tags:
   - coreai
@@ -31,6 +35,7 @@ cardData:
 siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
+- rfilename: config.json
 - rfilename: model/embeddinggemma-300m_float32_static.aimodel/main.hash
 - rfilename: model/embeddinggemma-300m_float32_static.aimodel/main.mlirb
 - rfilename: model/embeddinggemma-300m_float32_static.aimodel/metadata.json
@@ -39,11 +44,16 @@ siblings:
 - rfilename: model/tokenizer/tokenizer_config.json
 spaces: []
 createdAt: '2026-06-12T02:39:18.000Z'
-usedStorage: 1277358487
-downloadsAllTime: 0
+usedStorage: 2521515991
+downloadsAllTime: 170
 inferenceProviderMapping: {}
-configJson: null
+configJson:
+  model_type: coreai-aimodel
+  format: aimodel
+  framework: Apple Core AI (iOS 27 / macOS 27)
+  repository: https://github.com/john-rocky/coreai-model-zoo
+  note: Converted .aimodel bundles for Apple's Core AI framework. See README.md for the bundle layout and run instructions.
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

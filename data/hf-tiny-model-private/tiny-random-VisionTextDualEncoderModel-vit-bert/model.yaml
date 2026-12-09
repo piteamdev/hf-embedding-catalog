@@ -11,7 +11,7 @@ tags:
 - feature-extraction
 - endpoints_compatible
 - region:us
-downloads: 5
+downloads: 37
 likes: 0
 modelId: hf-tiny-model-private/tiny-random-VisionTextDualEncoderModel-vit-bert
 author: hf-tiny-model-private
@@ -19,6 +19,7 @@ sha: 1e9fa4b4206533f42650c41c056382d9149368ff
 lastModified: '2023-03-29T19:32:11.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 config:
   architectures:
   - VisionTextDualEncoderModel
@@ -30,7 +31,7 @@ config:
     sep_token: '[SEP]'
     unk_token: '[UNK]'
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoProcessor
 siblings:
@@ -46,7 +47,7 @@ siblings:
 spaces: []
 createdAt: '2023-03-29T19:32:06.000Z'
 usedStorage: 2300413
-downloadsAllTime: 461
+downloadsAllTime: 664
 inferenceProviderMapping: {}
 configJson:
   _commit_hash: null
@@ -214,4 +215,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

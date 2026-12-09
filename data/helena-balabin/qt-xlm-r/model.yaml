@@ -11,7 +11,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 2
+downloads: 5
 likes: 0
 modelId: helena-balabin/qt-xlm-r
 author: helena-balabin
@@ -39,7 +39,7 @@ config:
       normalized: true
       __type: AddedToken
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -53,7 +53,7 @@ siblings:
 spaces: []
 createdAt: '2022-08-08T12:04:33.000Z'
 usedStorage: 4501452981
-downloadsAllTime: 335
+downloadsAllTime: 378
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: ./
@@ -84,4 +84,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

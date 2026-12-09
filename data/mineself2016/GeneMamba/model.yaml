@@ -7,15 +7,14 @@ tags:
 - transformers
 - safetensors
 - genemamba
-- image-feature-extraction
+- feature-extraction
 - mamba
 - genomics
 - single-cell
 - custom_code
-- feature-extraction
 - arxiv:2504.16956
 - region:us
-downloads: 17
+downloads: 80
 likes: 0
 modelId: mineself2016/GeneMamba
 author: mineself2016
@@ -48,7 +47,7 @@ cardData:
 transformersInfo:
   auto_model: AutoModel
   custom_class: modeling_genemamba.GeneMambaModel
-  pipeline_tag: image-feature-extraction
+  pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitattributes
 - rfilename: .gitignore
@@ -89,8 +88,6 @@ safetensors:
     F32: 65744338
   total: 65744338
 usedStorage: 2317314493
-downloadsAllTime: 1471
-inferenceProviderMapping: {}
 configJson:
   model_type: genemamba
   architectures:
@@ -119,4 +116,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 263.0
 approxSizeMb: 263.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

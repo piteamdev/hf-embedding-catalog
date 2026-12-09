@@ -15,24 +15,23 @@ tags:
 - bidirectional
 - multilingual
 - en
-- base_model:KiteFishAI/Minnow-Em1-0.6B
-- base_model:quantized:KiteFishAI/Minnow-Em1-0.6B
+- base_model:KiteFishAI/Nano-Em1-0.6B
+- base_model:quantized:KiteFishAI/Nano-Em1-0.6B
 - license:apache-2.0
 - endpoints_compatible
 - region:us
-- conversational
-downloads: 0
+downloads: 193
 likes: 0
 modelId: mradermacher/Minnow-Em1-0.6B-GGUF
 author: mradermacher
-sha: 8589b9a1de98cbcdcd6fd62a315b2cc6d2e4e83d
-lastModified: '2026-06-11T19:43:31.000Z'
+sha: 32277fa91c2b4c1d0c76b59568f0c47c8157336a
+lastModified: '2026-06-23T23:21:09.000Z'
 gated: false
 disabled: false
 model-index: null
 config: {}
 cardData:
-  base_model: KiteFishAI/Minnow-Em1-0.6B
+  base_model: KiteFishAI/Nano-Em1-0.6B
   language:
   - multilingual
   - en
@@ -93,6 +92,7 @@ gguf:
     {%- if add_generation_prompt %}\n    {{- '<|im_start|>assistant\\n' }}\n    {%- if enable_thinking is defined and enable_thinking\
     \ is false %}\n        {{- '<think>\\n\\n</think>\\n\\n' }}\n    {%- endif %}\n{%- endif %}"
   eos_token: <|im_end|>
+  pooling_type: 3
   totalFileSize: 1198183072
 siblings:
 - rfilename: .gitattributes
@@ -112,10 +112,10 @@ siblings:
 spaces: []
 createdAt: '2026-06-11T19:36:46.000Z'
 usedStorage: 5697959808
-downloadsAllTime: 0
+downloadsAllTime: 1646
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

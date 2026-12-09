@@ -18,7 +18,7 @@ tags:
 - license:apache-2.0
 - endpoints_compatible
 - region:us
-downloads: 1
+downloads: 32
 likes: 0
 modelId: heyanzhuo/Qwen3-Embedding-0.6B-Base-Mod
 author: heyanzhuo
@@ -83,7 +83,7 @@ cardData:
   - feature-extraction
   - text-embeddings-inference
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModelForCausalLM
   pipeline_tag: text-generation
   processor: AutoTokenizer
 siblings:
@@ -106,6 +106,8 @@ safetensors:
     BF16: 596049920
   total: 596049920
 usedStorage: 1203558801
+downloadsAllTime: 458
+inferenceProviderMapping: {}
 configJson:
   architectures:
   - Qwen3ForCausalLM
@@ -137,4 +139,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1192.1
 approxSizeMb: 1192.1
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

@@ -10,7 +10,7 @@ tags:
 - feature-extraction
 - endpoints_compatible
 - region:us
-downloads: 2
+downloads: 5
 likes: 0
 modelId: hf-tiny-model-private/tiny-random-SEWDModel
 author: hf-tiny-model-private
@@ -28,7 +28,7 @@ config:
     pad_token: <pad>
     unk_token: <unk>
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoProcessor
 siblings:
@@ -42,7 +42,7 @@ siblings:
 spaces: []
 createdAt: '2023-03-29T19:24:49.000Z'
 usedStorage: 556693
-downloadsAllTime: 276
+downloadsAllTime: 323
 inferenceProviderMapping: {}
 configJson:
   activation_dropout: 0.1
@@ -110,4 +110,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

@@ -12,7 +12,7 @@ tags:
 - base_model:ibm-granite/granite-embedding-97m-multilingual-r2
 - base_model:quantized:ibm-granite/granite-embedding-97m-multilingual-r2
 - region:us
-downloads: 330
+downloads: 15
 likes: 0
 modelId: philipp-zettl/granite-embedding-97m-multilingual-r2-ONNX
 author: philipp-zettl
@@ -20,6 +20,7 @@ sha: b887f88eef77128dbfa3392c8abc017bdf5073c4
 lastModified: '2026-04-29T22:58:59.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -60,7 +61,7 @@ siblings:
 spaces: []
 createdAt: '2026-04-29T22:52:33.000Z'
 usedStorage: 1157172941
-downloadsAllTime: 509
+downloadsAllTime: 644
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -113,4 +114,4 @@ onnxFiles:
   onnx/model_quantized.onnx: 97.9
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

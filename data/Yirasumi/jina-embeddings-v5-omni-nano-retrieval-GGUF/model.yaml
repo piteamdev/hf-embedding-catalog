@@ -15,8 +15,7 @@ tags:
 - license:cc-by-nc-4.0
 - endpoints_compatible
 - region:us
-- conversational
-downloads: 161
+downloads: 31
 likes: 0
 modelId: Yirasumi/jina-embeddings-v5-omni-nano-retrieval-GGUF
 author: Yirasumi
@@ -111,6 +110,7 @@ gguf:
     \ %}\n        {{- '<think>\\n\\n</think>\\n\\n' }}\n    {%- endif %}\n{%- endif %}"
   bos_token: <|begin_of_text|>
   eos_token: <|end_of_text|>
+  pooling_type: 3
   totalFileSize: 273180032
 siblings:
 - rfilename: .gitattributes
@@ -120,10 +120,10 @@ siblings:
 spaces: []
 createdAt: '2026-05-30T11:34:51.000Z'
 usedStorage: 476592992
-downloadsAllTime: 161
+downloadsAllTime: 429
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

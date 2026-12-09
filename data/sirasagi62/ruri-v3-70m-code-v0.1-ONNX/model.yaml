@@ -15,7 +15,7 @@ tags:
 - base_model:quantized:tokinasin/ruri-v3-70m-code-v0.1
 - license:apache-2.0
 - region:us
-downloads: 2
+downloads: 13
 likes: 0
 modelId: sirasagi62/ruri-v3-70m-code-v0.1-ONNX
 author: sirasagi62
@@ -23,6 +23,7 @@ sha: 4820778eea6a3bfd7450619d4b3e060e9ec54edd
 lastModified: '2025-10-29T07:09:17.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -48,7 +49,7 @@ cardData:
   tags:
   - code
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -71,7 +72,7 @@ siblings:
 spaces: []
 createdAt: '2025-10-29T07:08:10.000Z'
 usedStorage: 1011551269
-downloadsAllTime: 43
+downloadsAllTime: 120
 inferenceProviderMapping: {}
 configJson:
   _attn_implementation_autoset: true
@@ -132,4 +133,4 @@ onnxFiles:
   onnx/model_uint8.onnx: 70.7
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

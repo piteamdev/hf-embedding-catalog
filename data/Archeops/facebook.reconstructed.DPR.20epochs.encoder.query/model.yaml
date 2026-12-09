@@ -10,7 +10,7 @@ tags:
 - feature-extraction
 - endpoints_compatible
 - region:us
-downloads: 2
+downloads: 12
 likes: 0
 modelId: Archeops/facebook.reconstructed.DPR.20epochs.encoder.query
 author: Archeops
@@ -18,6 +18,7 @@ sha: 3772dc167faa3d2a6dbeb8987d26b8775df52011
 lastModified: '2023-10-29T19:07:27.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 config:
   architectures:
   - DPRQuestionEncoder
@@ -43,7 +44,7 @@ siblings:
 spaces: []
 createdAt: '2023-10-29T19:06:48.000Z'
 usedStorage: 875962177
-downloadsAllTime: 21
+downloadsAllTime: 60
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: dpr/haystack/saved_models/facebook.reconstructed.DPR.20epochs/query_encoder/language_model_config.json
@@ -75,4 +76,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

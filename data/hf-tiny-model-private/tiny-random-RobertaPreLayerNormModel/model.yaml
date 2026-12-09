@@ -11,7 +11,7 @@ tags:
 - feature-extraction
 - endpoints_compatible
 - region:us
-downloads: 2
+downloads: 7
 likes: 0
 modelId: hf-tiny-model-private/tiny-random-RobertaPreLayerNormModel
 author: hf-tiny-model-private
@@ -19,6 +19,7 @@ sha: 14a382a226963faff1dff06a6d3d02b46493f1c3
 lastModified: '2023-03-29T19:21:40.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 config:
   architectures:
   - RobertaPreLayerNormModel
@@ -74,7 +75,7 @@ config:
       rstrip: false
       single_word: false
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -90,7 +91,7 @@ siblings:
 spaces: []
 createdAt: '2023-03-29T19:21:35.000Z'
 usedStorage: 1189747
-downloadsAllTime: 275
+downloadsAllTime: 334
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: tiny_models/roberta-prelayernorm/RobertaPreLayerNormModel
@@ -120,4 +121,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

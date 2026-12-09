@@ -17,7 +17,7 @@ tags:
 - base_model:quantized:Fjoralb/job-titles-MiniLM-L6-v2-v2
 - endpoints_compatible
 - region:us
-downloads: 48
+downloads: 66
 likes: 0
 modelId: mradermacher/job-titles-MiniLM-L6-v2-v2-GGUF
 author: mradermacher
@@ -51,6 +51,7 @@ gguf:
   causal: false
   bos_token: '[CLS]'
   eos_token: '[SEP]'
+  pooling_type: 1
   totalFileSize: 46221696
 siblings:
 - rfilename: .gitattributes
@@ -70,10 +71,10 @@ siblings:
 spaces: []
 createdAt: '2025-08-01T13:39:32.000Z'
 usedStorage: 281646464
-downloadsAllTime: 484
+downloadsAllTime: 895
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-09T22:07:05.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

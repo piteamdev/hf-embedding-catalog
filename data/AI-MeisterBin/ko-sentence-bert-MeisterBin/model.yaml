@@ -12,7 +12,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 4
+downloads: 10
 likes: 0
 modelId: AI-MeisterBin/ko-sentence-bert-MeisterBin
 author: AI-MeisterBin
@@ -20,7 +20,7 @@ sha: 993707553d9f8e526db34aa08a098d1efa4ed4ee
 lastModified: '2022-12-11T14:52:37.000Z'
 gated: false
 disabled: false
-mask_token: <mask>
+mask_token: '[MASK]'
 config:
   architectures:
   - RobertaModel
@@ -34,7 +34,7 @@ config:
     bos_token: '[CLS]'
     eos_token: '[SEP]'
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -57,7 +57,7 @@ siblings:
 spaces: []
 createdAt: '2022-12-11T10:19:49.000Z'
 usedStorage: 1327797375
-downloadsAllTime: 3340
+downloadsAllTime: 3393
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: klue/roberta-base
@@ -89,4 +89,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

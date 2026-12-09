@@ -9,7 +9,6 @@ tags:
 - onnx
 - safetensors
 - jina_clip
-- image-feature-extraction
 - feature-extraction
 - sentence-similarity
 - mteb
@@ -22,7 +21,7 @@ tags:
 - arxiv:2405.20204
 - license:apache-2.0
 - region:us
-downloads: 14
+downloads: 44
 likes: 0
 modelId: tomaarsen/jina-clip-v1
 author: tomaarsen
@@ -30,6 +29,7 @@ sha: 326cfdd06502969edfcd11f2cc275fa77cd7b239
 lastModified: '2026-04-07T13:23:12.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -61,7 +61,7 @@ cardData:
 transformersInfo:
   auto_model: AutoModel
   custom_class: jinaai/jina-clip-implementation--modeling_clip.JinaCLIPModel
-  pipeline_tag: image-feature-extraction
+  pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
@@ -97,7 +97,7 @@ safetensors:
     F32: 222672128
   total: 222672128
 usedStorage: 4825101677
-downloadsAllTime: 42
+downloadsAllTime: 318
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: jinaai/jina-clip-v1
@@ -181,4 +181,4 @@ onnxFiles:
   onnx/vision_model_uint8.onnx: 87.9
 safetensorsSizeMb: 890.7
 approxSizeMb: 890.7
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

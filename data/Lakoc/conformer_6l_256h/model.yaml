@@ -10,7 +10,7 @@ tags:
 - feature-extraction
 - endpoints_compatible
 - region:us
-downloads: 15
+downloads: 13
 likes: 0
 modelId: Lakoc/conformer_6l_256h
 author: Lakoc
@@ -23,7 +23,7 @@ config:
   - Wav2Vec2ConformerModel
   model_type: wav2vec2-conformer
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoProcessor
 siblings:
@@ -33,7 +33,7 @@ siblings:
 spaces: []
 createdAt: '2023-11-14T14:37:02.000Z'
 usedStorage: 238565914
-downloadsAllTime: 39
+downloadsAllTime: 90
 inferenceProviderMapping: {}
 configJson:
   activation_dropout: 0.1
@@ -127,4 +127,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

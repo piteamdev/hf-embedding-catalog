@@ -10,7 +10,7 @@ tags:
 - feature-extraction
 - endpoints_compatible
 - region:us
-downloads: 3
+downloads: 6
 likes: 0
 modelId: Vlasta/eager-waterfall-487
 author: Vlasta
@@ -23,7 +23,7 @@ config:
   - T5Model
   model_type: t5
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -40,7 +40,7 @@ safetensors:
     F32: 2783959040
   total: 2783959040
 usedStorage: 11135904752
-downloadsAllTime: 11
+downloadsAllTime: 40
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: ./checkpoints/eager-waterfall-487/checkpoint-2100
@@ -100,4 +100,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 11135.9
 approxSizeMb: 11135.8
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

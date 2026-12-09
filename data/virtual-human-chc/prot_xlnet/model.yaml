@@ -11,15 +11,15 @@ tags:
 - protein-language-model
 - plm
 - en
-- license:mit
+- license:afl-3.0
 - endpoints_compatible
 - region:us
-downloads: 16
+downloads: 56
 likes: 0
 modelId: virtual-human-chc/prot_xlnet
 author: virtual-human-chc
-sha: 7c8e7d57db8a632244bec9cb4f17415bba36a2a0
-lastModified: '2025-11-08T12:56:40.000Z'
+sha: 80dc57ab55cc47f95e6af9cd0bc397ff79af3a61
+lastModified: '2026-11-19T11:00:38.000Z'
 gated: false
 disabled: false
 mask_token: <mask>
@@ -29,7 +29,7 @@ config:
   - XLNetModel
   model_type: xlnet
 cardData:
-  license: mit
+  license: afl-3.0
   language:
   - en
   pipeline_tag: feature-extraction
@@ -37,8 +37,11 @@ cardData:
   tags:
   - protein-language-model
   - plm
+  vh_modality: proteins
+  vh_citation: https://doi.org/10.1109/TPAMI.2021.3095381
+  vh_developer: Elnaggar et al. (Rostlab, TUM)
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -50,7 +53,7 @@ siblings:
 spaces: []
 createdAt: '2025-10-22T08:09:59.000Z'
 usedStorage: 4913418492
-downloadsAllTime: 23
+downloadsAllTime: 152
 inferenceProviderMapping: {}
 configJson:
   _num_labels: 2
@@ -116,4 +119,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

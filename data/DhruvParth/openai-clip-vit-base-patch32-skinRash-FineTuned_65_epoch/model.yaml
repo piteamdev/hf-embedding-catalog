@@ -11,7 +11,7 @@ tags:
 - arxiv:1910.09700
 - endpoints_compatible
 - region:us
-downloads: 7
+downloads: 14
 likes: 0
 modelId: DhruvParth/openai-clip-vit-base-patch32-skinRash-FineTuned_65_epoch
 author: DhruvParth
@@ -19,6 +19,7 @@ sha: d1714fa6c169fa2f794ea4c976e9b7ab1a8d734b
 lastModified: '2024-08-14T22:58:07.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -36,7 +37,7 @@ cardData:
   library_name: transformers
   tags: []
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoProcessor
 siblings:
@@ -57,7 +58,7 @@ safetensors:
     F32: 212888064
   total: 212888064
 usedStorage: 851603588
-downloadsAllTime: 52
+downloadsAllTime: 108
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: ./clip-roberta
@@ -221,4 +222,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 851.6
 approxSizeMb: 851.6
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

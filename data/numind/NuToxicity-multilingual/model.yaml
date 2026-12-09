@@ -12,7 +12,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 3
+downloads: 20
 likes: 1
 modelId: numind/NuToxicity-multilingual
 author: numind
@@ -43,7 +43,7 @@ config:
 cardData:
   license: mit
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -58,7 +58,7 @@ siblings:
 spaces: []
 createdAt: '2023-09-04T08:03:26.000Z'
 usedStorage: 2246590128
-downloadsAllTime: 255
+downloadsAllTime: 315
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: intfloat/multilingual-e5-base
@@ -90,4 +90,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

@@ -10,7 +10,7 @@ tags:
 - feature-extraction
 - endpoints_compatible
 - region:us
-downloads: 3
+downloads: 16
 likes: 0
 modelId: Cnam-LMSSC/mimi_throat_microphone
 author: Cnam-LMSSC
@@ -27,7 +27,7 @@ cardData:
   library_name: transformers
   tags: []
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoFeatureExtractor
 siblings:
@@ -44,7 +44,7 @@ safetensors:
     F32: 96151393
   total: 96151393
 usedStorage: 1923239476
-downloadsAllTime: 212
+downloadsAllTime: 297
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: kyutai/mimi
@@ -98,4 +98,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1153.9
 approxSizeMb: 384.6
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

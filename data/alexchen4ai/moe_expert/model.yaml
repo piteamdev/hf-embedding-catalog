@@ -11,7 +11,7 @@ tags:
 - arxiv:1910.09700
 - endpoints_compatible
 - region:us
-downloads: 5
+downloads: 10
 likes: 0
 modelId: alexchen4ai/moe_expert
 author: alexchen4ai
@@ -24,11 +24,12 @@ config:
   architectures:
   - Qwen3MoeModel
   model_type: qwen3_moe
+  num_experts: 128
 cardData:
   library_name: transformers
   tags: []
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -43,7 +44,7 @@ safetensors:
     F32: 603979776
   total: 603979776
 usedStorage: 2415919336
-downloadsAllTime: 107
+downloadsAllTime: 161
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -59,4 +60,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 2415.9
 approxSizeMb: 2415.9
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

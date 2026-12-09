@@ -6,6 +6,7 @@ library_name: sentence-transformers
 tags:
 - sentence-transformers
 - safetensors
+- bert
 - sparse-encoder
 - sparse
 - splade
@@ -26,9 +27,10 @@ tags:
 - license:apache-2.0
 - model-index
 - co2_eq_emissions
+- text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 7
+downloads: 6
 likes: 1
 modelId: tomaarsen/splade-co-condenser-marco-msmarco-hard-negatives-v5
 author: tomaarsen
@@ -36,6 +38,7 @@ sha: 1023cb8dadcd0de9b276d25a9ab15f100160e346
 lastModified: '2025-08-08T15:38:20.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - text: There are 25.15 miles from Miami to Fort Lauderdale in north direction and 29.11 miles (46.85 kilometers) by car,
     following the I-95 route. Miami and Fort Lauderdale are 31 minutes far apart, if you drive non-stop. This is the fastest
@@ -142,7 +145,16 @@ model-index:
       value: 0.9965323701956881
       name: Corpus Sparsity Ratio
       verified: false
-config: {}
+config:
+  architectures:
+  - BertForMaskedLM
+  model_type: bert
+  tokenizer_config:
+    cls_token: '[CLS]'
+    mask_token: '[MASK]'
+    pad_token: '[PAD]'
+    sep_token: '[SEP]'
+    unk_token: '[UNK]'
 cardData:
   language:
   - en
@@ -318,7 +330,7 @@ safetensors:
     F32: 109514298
   total: 109514298
 usedStorage: 438080896
-downloadsAllTime: 63
+downloadsAllTime: 107
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -346,4 +358,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 438.1
 approxSizeMb: 438.1
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

@@ -12,7 +12,7 @@ tags:
 - license:mit
 - endpoints_compatible
 - region:us
-downloads: 5
+downloads: 38
 likes: 0
 modelId: claudios/plbart-csnet
 author: claudios
@@ -20,6 +20,7 @@ sha: 78cfe0cfd03747892e493e480fe78ee65ced2c30
 lastModified: '2024-05-22T03:46:27.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -39,7 +40,7 @@ cardData:
   language:
   - code
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -57,7 +58,7 @@ safetensors:
     F32: 139223808
   total: 139223808
 usedStorage: 557909321
-downloadsAllTime: 228
+downloadsAllTime: 308
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: uclanlp/plbart-csnet
@@ -95,4 +96,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 556.9
 approxSizeMb: 556.9
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

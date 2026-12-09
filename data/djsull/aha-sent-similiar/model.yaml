@@ -12,7 +12,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 15
+downloads: 6
 likes: 0
 modelId: djsull/aha-sent-similiar
 author: djsull
@@ -20,7 +20,7 @@ sha: 2c9910359cccbf3f47c1cbc7c247ec5a9f761484
 lastModified: '2024-09-13T07:49:56.000Z'
 gated: false
 disabled: false
-mask_token: <mask>
+mask_token: '[MASK]'
 config:
   architectures:
   - RobertaModel
@@ -34,7 +34,7 @@ config:
     bos_token: '[CLS]'
     eos_token: '[SEP]'
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -54,7 +54,7 @@ siblings:
 spaces: []
 createdAt: '2022-05-18T03:36:04.000Z'
 usedStorage: 1325395076
-downloadsAllTime: 13064
+downloadsAllTime: 13125
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: djsull/aha-sent-similiar
@@ -87,4 +87,4 @@ onnxFiles:
   model.onnx: 440.4
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

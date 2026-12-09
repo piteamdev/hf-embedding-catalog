@@ -16,7 +16,7 @@ tags:
 - deploy:azure
 - region:us
 - imatrix
-downloads: 124
+downloads: 385
 likes: 0
 modelId: mradermacher/msmarco-bert-base-dot-v5-i1-GGUF
 author: mradermacher
@@ -47,6 +47,7 @@ gguf:
   context_length: 512
   causal: false
   quantize_imatrix_file: msmarco-bert-base-dot-v5-i1-GGUF/imatrix.dat
+  pooling_type: 1
   totalFileSize: 38708032
 siblings:
 - rfilename: .gitattributes
@@ -79,10 +80,10 @@ siblings:
 spaces: []
 createdAt: '2025-05-06T20:00:50.000Z'
 usedStorage: 1458700891
-downloadsAllTime: 3119
+downloadsAllTime: 4289
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

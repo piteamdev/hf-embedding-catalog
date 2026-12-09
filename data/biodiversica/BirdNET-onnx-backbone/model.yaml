@@ -3,6 +3,7 @@ id: biodiversica/BirdNET-onnx-backbone
 private: false
 pipeline_tag: feature-extraction
 tags:
+- tflite
 - onnx
 - audio
 - bird
@@ -15,12 +16,12 @@ tags:
 - base_model:quantized:justinchuby/BirdNET-onnx
 - license:cc-by-nc-4.0
 - region:us
-downloads: 0
+downloads: 85
 likes: 0
 modelId: biodiversica/BirdNET-onnx-backbone
 author: biodiversica
-sha: 403cf4f489d30a37846d0a8353581ce9405c9f00
-lastModified: '2026-05-08T14:48:19.000Z'
+sha: cfd93f24cc39082ac2d956283174068cff30fdf8
+lastModified: '2026-11-20T23:48:34.000Z'
 gated: false
 disabled: false
 model-index: null
@@ -39,20 +40,30 @@ cardData:
   base_model: justinchuby/BirdNET-onnx
 siblings:
 - rfilename: .gitattributes
+- rfilename: .gitignore
+- rfilename: .python-version
+- rfilename: BirdNET_GLOBAL_6K_V2.4_Labels.txt
+- rfilename: BirdNET_V2.4_Model_FP32_backbone.tflite
+- rfilename: BirdNET_V2.4_Model_FP32_classifier.tflite
 - rfilename: README.md
 - rfilename: birdnet_backbone.onnx
+- rfilename: birdnet_classifier.onnx
 - rfilename: extract_backbone.py
+- rfilename: extract_classifier.py
+- rfilename: extract_tflite_backbone.py
 - rfilename: model_backbone.onnx
 - rfilename: pyproject.toml
+- rfilename: uv.lock
 spaces: []
 createdAt: '2026-05-07T16:04:10.000Z'
-usedStorage: 65132209
-downloadsAllTime: 0
+usedStorage: 143600970
+downloadsAllTime: 248
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles:
   birdnet_backbone.onnx: 40.2
+  birdnet_classifier.onnx: 26.7
   model_backbone.onnx: 25.0
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

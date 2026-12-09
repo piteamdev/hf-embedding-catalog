@@ -20,6 +20,7 @@ sha: 8bcf89f7d590ecdfd715b12b0f176e2c8814fd94
 lastModified: '2023-08-29T18:35:50.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -36,7 +37,7 @@ config:
 cardData:
   license: mit
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -51,7 +52,7 @@ siblings:
 spaces: []
 createdAt: '2023-08-29T18:01:42.000Z'
 usedStorage: 875976929
-downloadsAllTime: 237
+downloadsAllTime: 269
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: microsoft/mpnet-base
@@ -85,4 +86,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

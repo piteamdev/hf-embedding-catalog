@@ -8,16 +8,26 @@ tags:
 - onnx
 - bert
 - feature-extraction
+- onnxruntime
+- optimum
+- sentence-transformers
+- sentence-similarity
+- sentence-embeddings
+- indonesian
+- id
+- arxiv:1908.10084
+- base_model:firqaaa/indo-sentence-bert-base
+- base_model:quantized:firqaaa/indo-sentence-bert-base
 - license:apache-2.0
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 4
+downloads: 38
 likes: 0
 modelId: firqaaa/indo-sentence-bert-base-onnx
 author: firqaaa
-sha: 713227cf1b3a63c9b51fde2bebffffc1404b9f3a
-lastModified: '2024-03-09T11:59:09.000Z'
+sha: 6044a23ab5ebb0b57dba6ab90c99d39bb87129c8
+lastModified: '2026-12-03T00:57:43.000Z'
 gated: false
 disabled: false
 mask_token: '[MASK]'
@@ -27,14 +37,28 @@ config:
   - BertModel
   model_type: bert
   tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
     cls_token: '[CLS]'
     mask_token: '[MASK]'
-    pad_token: '[PAD]'
-    sep_token: '[SEP]'
-    unk_token: '[UNK]'
 cardData:
   license: apache-2.0
+  language:
+  - id
+  library_name: transformers
   pipeline_tag: feature-extraction
+  base_model: firqaaa/indo-sentence-bert-base
+  tags:
+  - onnx
+  - onnxruntime
+  - optimum
+  - bert
+  - sentence-transformers
+  - sentence-similarity
+  - feature-extraction
+  - sentence-embeddings
+  - indonesian
 transformersInfo:
   auto_model: AutoModel
   pipeline_tag: feature-extraction
@@ -51,7 +75,7 @@ siblings:
 spaces: []
 createdAt: '2024-03-04T00:13:30.000Z'
 usedStorage: 495647957
-downloadsAllTime: 146
+downloadsAllTime: 218
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: firqaaa/indo-sentence-bert-base
@@ -100,4 +124,4 @@ onnxFiles:
   model.onnx: 495.6
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

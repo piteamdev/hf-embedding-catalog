@@ -19,7 +19,7 @@ tags:
 - endpoints_compatible
 - 8-bit
 - region:us
-downloads: 2
+downloads: 51
 likes: 0
 modelId: beaupi/Qwen3-Embedding-0.6B-oQ8
 author: beaupi
@@ -86,7 +86,7 @@ cardData:
   - feature-extraction
   - text-embeddings-inference
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModelForCausalLM
   pipeline_tag: text-generation
   processor: AutoTokenizer
 siblings:
@@ -107,7 +107,7 @@ safetensors:
     U32: 148927744
   total: 167609248
 usedStorage: 644572003
-downloadsAllTime: 25
+downloadsAllTime: 194
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -148,4 +148,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 633.1
 approxSizeMb: 633.1
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

@@ -21,7 +21,7 @@ tags:
 - license:apache-2.0
 - endpoints_compatible
 - region:us
-downloads: 176
+downloads: 69
 likes: 0
 modelId: QuaduxIT/Qwen3-VL-Embedding-8B-W8A16
 author: QuaduxIT
@@ -35,6 +35,14 @@ config:
   - Qwen3VLForConditionalGeneration
   model_type: qwen3_vl
   quantization_config:
+    config_groups:
+      group_0:
+        format: pack-quantized
+        targets:
+        - Linear
+        weights:
+          num_bits: 8
+    format: pack-quantized
     quant_method: compressed-tensors
   tokenizer_config:
     bos_token: null
@@ -105,7 +113,7 @@ cardData:
   base_model_relation: quantized
   pipeline_tag: feature-extraction
 transformersInfo:
-  auto_model: AutoModelForImageTextToText
+  auto_model: AutoModelForMultimodalLM
   pipeline_tag: image-text-to-text
   processor: AutoProcessor
 siblings:
@@ -137,7 +145,7 @@ safetensors:
     I32: 6945767424
   total: 3559199464
 usedStorage: 14248377449
-downloadsAllTime: 197
+downloadsAllTime: 2549
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -347,4 +355,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 14237.0
 approxSizeMb: 35074.1
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

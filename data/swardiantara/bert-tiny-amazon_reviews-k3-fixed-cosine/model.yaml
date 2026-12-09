@@ -1,4 +1,4 @@
-_id: 6a2ad248e137761c48a7a7b0
+_id: 6a2fe4b07b17cbaf2e28e0e6
 id: swardiantara/bert-tiny-amazon_reviews-k3-fixed-cosine
 private: false
 pipeline_tag: sentence-similarity
@@ -10,7 +10,7 @@ tags:
 - sentence-similarity
 - feature-extraction
 - generated_from_trainer
-- dataset_size:2600030
+- dataset_size:200120
 - loss:OrdinalProxyContrastiveLoss
 - arxiv:1908.10084
 - base_model:google/bert_uncased_L-2_H-128_A-2
@@ -18,66 +18,67 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 0
+downloads: 15
 likes: 0
 modelId: swardiantara/bert-tiny-amazon_reviews-k3-fixed-cosine
 author: swardiantara
-sha: e78e4464eb056c81feaad238dcbf10a6701207c8
-lastModified: '2026-06-11T15:20:54.000Z'
+sha: d9d7fec3bd955402b6e8b9147f33359d540f3920
+lastModified: '2026-06-15T11:40:44.000Z'
 gated: false
 disabled: false
 mask_token: '[MASK]'
 widgetData:
-- source_sentence: I received my first order of this product and it was broke so I ordered it again. The second one was broke
-    in more places than the first. I can't blame the shipping process as it's shrink wrapped and boxed.
+- source_sentence: It doesn’t work Just they take money ! sorry for amazon to sell like this items .
   sentences:
-  - I thought the bag would be much lighter. The bag, however, is good quality.
-  - This product is not very good compared to others. It runs when you sweat.
+  - Broke after one use. Whenever you hit it, the light would go out. Not worth your money.
+  - Shipping was late box came open and missing pieces. Very bad experience. Came dirty and a stain on umbrella, not balanced
+    at all so if you dont get weights it will not stand at all.
+  - Shipping was late box came open and missing pieces. Very bad experience. Came dirty and a stain on umbrella, not balanced
+    at all so if you dont get weights it will not stand at all.
+- source_sentence: I have reordered this item twice and it keeps coming as ONE single pack, not FOUR. I paid for FOUR packs
+    and only got ONE pack. Also, the first pack came and was worn out, had been opened before and clearly looked old. DO NOT
+    order from this vendor!! Now I have to try to get a refund.
+  sentences:
   - 'I ordered two of these. One came broken. It was packaged okay, so I believe it was broken due to the mail carrier tossing
     it onto my porch. The one that did not break, I love. It looks nice on my counter and serves its purpose. Updated review:
     Ok so the salt cellar that did not break during shipping pretty much shattered at the lightest touch after 3 weeks on
     my counter. I can no longer recommend this item, clearly they are not very durable at all.'
-- source_sentence: Arrived broken. Manufacturer defect. Two of the legs of the base were not completely formed, so there was
-    no way to insert the casters. I unpackaged the entire chair and hardware before noticing this. So, I'll spend twice the
-    amount of time boxing up the whole useless thing and send it back with a 1-star review of part of a chair I never got
-    to sit in. I will go so far as to include a picture of what their injection molding and quality assurance process missed
-    though. I will be hesitant to buy again. It makes me wonder if there aren't missing structures and supports that don't
-    impede the assembly process.
-  sentences:
-  - My kids love these rings! Good quality. Gave them something fun to do.
-  - I ended up returning this bag for credit. While there was nothing wrong with the quality, it turned out to be too small.
-  - My second one; so far they've held up just find. This one has been in daily use for work, all the zippers continue to
-    work just fine. A metal jug of hot coffee is often in the main pocket, but I've never felt any heat from it. So far, these
-    and the SOG Ninja packs are a very good deal for what they cost.
-- source_sentence: The barbell pad is fine but the ankle strap is terrible. It does not hold well at all. I guess I’ll havw
-    to return everything.
-  sentences:
-  - I thought the bag would be much lighter. The bag, however, is good quality.
-  - Usually amFilm is my go-to for screen protectors, been buying them for years. However, these LG G7 ones have slipped and
-    even fallen off after even a short fall (like from the couch to the floor). Only the thin black frame is sticky, so there's
-    really not much holding it on. I don't drop my phone often, but still... I need something that adheres to the entire screen,
-    not just the edges.
-  - I thought the bag would be much lighter. The bag, however, is good quality.
-- source_sentence: Does not play with with the two cases i bought. I'd request a refund but mines already cracked from the
-    cases.
-  sentences:
-  - Seems to protect well, feels nice, just wish it would stick a bit better. The first one would not stay applied. Kept peeling
-    from the top no matter what I did. I figured it could be my error, so I removed and cleaned the screen very well with
-    additional alcohol wipes. The second one has been on a few days, but is starting to peel from a different spot. I love
-    the feel of the protector otherwise.
-  - I ended up returning this bag for credit. While there was nothing wrong with the quality, it turned out to be too small.
-  - My second one; so far they've held up just find. This one has been in daily use for work, all the zippers continue to
-    work just fine. A metal jug of hot coffee is often in the main pocket, but I've never felt any heat from it. So far, these
-    and the SOG Ninja packs are a very good deal for what they cost.
-- source_sentence: If you are never going to wash your window or get dust on it maybe it won't scratch instantly... Little
-    twigs hit it and it scratches.... Haven't been able to see out of it since the second ride I went on... JUNK
-  sentences:
-  - I thought the bag would be much lighter. The bag, however, is good quality.
-  - Usually amFilm is my go-to for screen protectors, been buying them for years. However, these LG G7 ones have slipped and
-    even fallen off after even a short fall (like from the couch to the floor). Only the thin black frame is sticky, so there's
-    really not much holding it on. I don't drop my phone often, but still... I need something that adheres to the entire screen,
-    not just the edges.
+  - 'I ordered two of these. One came broken. It was packaged okay, so I believe it was broken due to the mail carrier tossing
+    it onto my porch. The one that did not break, I love. It looks nice on my counter and serves its purpose. Updated review:
+    Ok so the salt cellar that did not break during shipping pretty much shattered at the lightest touch after 3 weeks on
+    my counter. I can no longer recommend this item, clearly they are not very durable at all.'
   - Broke after one use. Whenever you hit it, the light would go out. Not worth your money.
+- source_sentence: It's warm, I like the design, but after a couple of washes the pocket stitching is falling apart. This
+    is a VERY cheaply made product and lasts about a month before it starts falling apart.
+  sentences:
+  - 'I ordered two of these. One came broken. It was packaged okay, so I believe it was broken due to the mail carrier tossing
+    it onto my porch. The one that did not break, I love. It looks nice on my counter and serves its purpose. Updated review:
+    Ok so the salt cellar that did not break during shipping pretty much shattered at the lightest touch after 3 weeks on
+    my counter. I can no longer recommend this item, clearly they are not very durable at all.'
+  - 'I ordered two of these. One came broken. It was packaged okay, so I believe it was broken due to the mail carrier tossing
+    it onto my porch. The one that did not break, I love. It looks nice on my counter and serves its purpose. Updated review:
+    Ok so the salt cellar that did not break during shipping pretty much shattered at the lightest touch after 3 weeks on
+    my counter. I can no longer recommend this item, clearly they are not very durable at all.'
+  - Broke after one use. Whenever you hit it, the light would go out. Not worth your money.
+- source_sentence: Breadcrumbs were opened and all over my box.
+  sentences:
+  - 'I ordered two of these. One came broken. It was packaged okay, so I believe it was broken due to the mail carrier tossing
+    it onto my porch. The one that did not break, I love. It looks nice on my counter and serves its purpose. Updated review:
+    Ok so the salt cellar that did not break during shipping pretty much shattered at the lightest touch after 3 weeks on
+    my counter. I can no longer recommend this item, clearly they are not very durable at all.'
+  - Shipping was late box came open and missing pieces. Very bad experience. Came dirty and a stain on umbrella, not balanced
+    at all so if you dont get weights it will not stand at all.
+  - Broke after one use. Whenever you hit it, the light would go out. Not worth your money.
+- source_sentence: This eyeglasses smells soooo bad. Smell nasty chemical. I would have kept it even if it didn't work for
+    me as other people claimed. I washed them with soap and warm water many times, chemical smell wont go away, so it made
+    me decide to return them.
+  sentences:
+  - Broke after one use. Whenever you hit it, the light would go out. Not worth your money.
+  - Broke after one use. Whenever you hit it, the light would go out. Not worth your money.
+  - 'I ordered two of these. One came broken. It was packaged okay, so I believe it was broken due to the mail carrier tossing
+    it onto my porch. The one that did not break, I love. It looks nice on my counter and serves its purpose. Updated review:
+    Ok so the salt cellar that did not break during shipping pretty much shattered at the lightest touch after 3 weeks on
+    my counter. I can no longer recommend this item, clearly they are not very durable at all.'
 model-index: null
 config:
   architectures:
@@ -95,60 +96,61 @@ cardData:
   - sentence-similarity
   - feature-extraction
   - generated_from_trainer
-  - dataset_size:2600030
+  - dataset_size:200120
   - loss:OrdinalProxyContrastiveLoss
   base_model: google/bert_uncased_L-2_H-128_A-2
   widget:
-  - source_sentence: I received my first order of this product and it was broke so I ordered it again. The second one was
-      broke in more places than the first. I can't blame the shipping process as it's shrink wrapped and boxed.
+  - source_sentence: It doesn’t work Just they take money ! sorry for amazon to sell like this items .
     sentences:
-    - I thought the bag would be much lighter. The bag, however, is good quality.
-    - This product is not very good compared to others. It runs when you sweat.
+    - Broke after one use. Whenever you hit it, the light would go out. Not worth your money.
+    - Shipping was late box came open and missing pieces. Very bad experience. Came dirty and a stain on umbrella, not balanced
+      at all so if you dont get weights it will not stand at all.
+    - Shipping was late box came open and missing pieces. Very bad experience. Came dirty and a stain on umbrella, not balanced
+      at all so if you dont get weights it will not stand at all.
+  - source_sentence: I have reordered this item twice and it keeps coming as ONE single pack, not FOUR. I paid for FOUR packs
+      and only got ONE pack. Also, the first pack came and was worn out, had been opened before and clearly looked old. DO
+      NOT order from this vendor!! Now I have to try to get a refund.
+    sentences:
     - 'I ordered two of these. One came broken. It was packaged okay, so I believe it was broken due to the mail carrier tossing
       it onto my porch. The one that did not break, I love. It looks nice on my counter and serves its purpose. Updated review:
       Ok so the salt cellar that did not break during shipping pretty much shattered at the lightest touch after 3 weeks on
       my counter. I can no longer recommend this item, clearly they are not very durable at all.'
-  - source_sentence: Arrived broken. Manufacturer defect. Two of the legs of the base were not completely formed, so there
-      was no way to insert the casters. I unpackaged the entire chair and hardware before noticing this. So, I'll spend twice
-      the amount of time boxing up the whole useless thing and send it back with a 1-star review of part of a chair I never
-      got to sit in. I will go so far as to include a picture of what their injection molding and quality assurance process
-      missed though. I will be hesitant to buy again. It makes me wonder if there aren't missing structures and supports that
-      don't impede the assembly process.
-    sentences:
-    - My kids love these rings! Good quality. Gave them something fun to do.
-    - I ended up returning this bag for credit. While there was nothing wrong with the quality, it turned out to be too small.
-    - My second one; so far they've held up just find. This one has been in daily use for work, all the zippers continue to
-      work just fine. A metal jug of hot coffee is often in the main pocket, but I've never felt any heat from it. So far,
-      these and the SOG Ninja packs are a very good deal for what they cost.
-  - source_sentence: The barbell pad is fine but the ankle strap is terrible. It does not hold well at all. I guess I’ll havw
-      to return everything.
-    sentences:
-    - I thought the bag would be much lighter. The bag, however, is good quality.
-    - Usually amFilm is my go-to for screen protectors, been buying them for years. However, these LG G7 ones have slipped
-      and even fallen off after even a short fall (like from the couch to the floor). Only the thin black frame is sticky,
-      so there's really not much holding it on. I don't drop my phone often, but still... I need something that adheres to
-      the entire screen, not just the edges.
-    - I thought the bag would be much lighter. The bag, however, is good quality.
-  - source_sentence: Does not play with with the two cases i bought. I'd request a refund but mines already cracked from the
-      cases.
-    sentences:
-    - Seems to protect well, feels nice, just wish it would stick a bit better. The first one would not stay applied. Kept
-      peeling from the top no matter what I did. I figured it could be my error, so I removed and cleaned the screen very
-      well with additional alcohol wipes. The second one has been on a few days, but is starting to peel from a different
-      spot. I love the feel of the protector otherwise.
-    - I ended up returning this bag for credit. While there was nothing wrong with the quality, it turned out to be too small.
-    - My second one; so far they've held up just find. This one has been in daily use for work, all the zippers continue to
-      work just fine. A metal jug of hot coffee is often in the main pocket, but I've never felt any heat from it. So far,
-      these and the SOG Ninja packs are a very good deal for what they cost.
-  - source_sentence: If you are never going to wash your window or get dust on it maybe it won't scratch instantly... Little
-      twigs hit it and it scratches.... Haven't been able to see out of it since the second ride I went on... JUNK
-    sentences:
-    - I thought the bag would be much lighter. The bag, however, is good quality.
-    - Usually amFilm is my go-to for screen protectors, been buying them for years. However, these LG G7 ones have slipped
-      and even fallen off after even a short fall (like from the couch to the floor). Only the thin black frame is sticky,
-      so there's really not much holding it on. I don't drop my phone often, but still... I need something that adheres to
-      the entire screen, not just the edges.
+    - 'I ordered two of these. One came broken. It was packaged okay, so I believe it was broken due to the mail carrier tossing
+      it onto my porch. The one that did not break, I love. It looks nice on my counter and serves its purpose. Updated review:
+      Ok so the salt cellar that did not break during shipping pretty much shattered at the lightest touch after 3 weeks on
+      my counter. I can no longer recommend this item, clearly they are not very durable at all.'
     - Broke after one use. Whenever you hit it, the light would go out. Not worth your money.
+  - source_sentence: It's warm, I like the design, but after a couple of washes the pocket stitching is falling apart. This
+      is a VERY cheaply made product and lasts about a month before it starts falling apart.
+    sentences:
+    - 'I ordered two of these. One came broken. It was packaged okay, so I believe it was broken due to the mail carrier tossing
+      it onto my porch. The one that did not break, I love. It looks nice on my counter and serves its purpose. Updated review:
+      Ok so the salt cellar that did not break during shipping pretty much shattered at the lightest touch after 3 weeks on
+      my counter. I can no longer recommend this item, clearly they are not very durable at all.'
+    - 'I ordered two of these. One came broken. It was packaged okay, so I believe it was broken due to the mail carrier tossing
+      it onto my porch. The one that did not break, I love. It looks nice on my counter and serves its purpose. Updated review:
+      Ok so the salt cellar that did not break during shipping pretty much shattered at the lightest touch after 3 weeks on
+      my counter. I can no longer recommend this item, clearly they are not very durable at all.'
+    - Broke after one use. Whenever you hit it, the light would go out. Not worth your money.
+  - source_sentence: Breadcrumbs were opened and all over my box.
+    sentences:
+    - 'I ordered two of these. One came broken. It was packaged okay, so I believe it was broken due to the mail carrier tossing
+      it onto my porch. The one that did not break, I love. It looks nice on my counter and serves its purpose. Updated review:
+      Ok so the salt cellar that did not break during shipping pretty much shattered at the lightest touch after 3 weeks on
+      my counter. I can no longer recommend this item, clearly they are not very durable at all.'
+    - Shipping was late box came open and missing pieces. Very bad experience. Came dirty and a stain on umbrella, not balanced
+      at all so if you dont get weights it will not stand at all.
+    - Broke after one use. Whenever you hit it, the light would go out. Not worth your money.
+  - source_sentence: This eyeglasses smells soooo bad. Smell nasty chemical. I would have kept it even if it didn't work for
+      me as other people claimed. I washed them with soap and warm water many times, chemical smell wont go away, so it made
+      me decide to return them.
+    sentences:
+    - Broke after one use. Whenever you hit it, the light would go out. Not worth your money.
+    - Broke after one use. Whenever you hit it, the light would go out. Not worth your money.
+    - 'I ordered two of these. One came broken. It was packaged okay, so I believe it was broken due to the mail carrier tossing
+      it onto my porch. The one that did not break, I love. It looks nice on my counter and serves its purpose. Updated review:
+      Ok so the salt cellar that did not break during shipping pretty much shattered at the lightest touch after 3 weeks on
+      my counter. I can no longer recommend this item, clearly they are not very durable at all.'
   pipeline_tag: sentence-similarity
   library_name: sentence-transformers
 siblings:
@@ -165,13 +167,13 @@ siblings:
 - rfilename: tokenizer_config.json
 - rfilename: tsne_validation.pdf
 spaces: []
-createdAt: '2026-06-11T15:20:40.000Z'
+createdAt: '2026-06-15T11:40:32.000Z'
 safetensors:
   parameters:
     F32: 4385920
   total: 4385920
 usedStorage: 17547912
-downloadsAllTime: 0
+downloadsAllTime: 473
 inferenceProviderMapping: {}
 configJson:
   add_cross_attention: false
@@ -202,4 +204,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 17.5
 approxSizeMb: 17.5
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

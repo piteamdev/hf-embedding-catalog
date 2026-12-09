@@ -11,7 +11,7 @@ tags:
 - generated_from_trainer
 - endpoints_compatible
 - region:us
-downloads: 5
+downloads: 14
 likes: 0
 modelId: meetween/Llama-speechlmm-1.0-s
 author: meetween
@@ -73,7 +73,7 @@ cardData:
   - name: Llama-speechlmm-1.0-s
     results: []
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoProcessor
 siblings:
@@ -94,7 +94,7 @@ safetensors:
     BF16: 1537548864
   total: 1537549376
 usedStorage: 3092428196
-downloadsAllTime: 206
+downloadsAllTime: 265
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: /net/scratch/hscra/plgrid/plgstefanop/checkpoints/speechlmm-v1/llava-pretrain-audio-seamless-qformer-auto_avsr-mlp-llama_3_1b-speechlmm/v1/s/checkpoint-600
@@ -356,4 +356,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 3075.2
 approxSizeMb: 3075.1
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

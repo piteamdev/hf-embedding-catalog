@@ -12,7 +12,7 @@ tags:
 - generated_from_trainer
 - endpoints_compatible
 - region:us
-downloads: 3
+downloads: 8
 likes: 0
 modelId: bilbo991/clip-mixer-200k
 author: bilbo991
@@ -20,6 +20,7 @@ sha: c82a59ab237af4587ded847aad5d0ee16fc4ca97
 lastModified: '2023-08-16T03:23:20.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index:
 - name: clip-mixer-200k
   results: []
@@ -41,7 +42,7 @@ cardData:
   - name: clip-mixer-200k
     results: []
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoProcessor
 siblings:
@@ -65,6 +66,8 @@ siblings:
 spaces: []
 createdAt: '2023-08-15T23:33:24.000Z'
 usedStorage: 3568039804
+downloadsAllTime: 278
+inferenceProviderMapping: {}
 configJson:
   _commit_hash: null
   _name_or_path: clip-mixer-200k
@@ -229,4 +232,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

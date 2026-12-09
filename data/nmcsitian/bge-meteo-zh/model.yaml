@@ -21,12 +21,12 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 1
+downloads: 22
 likes: 0
 modelId: nmcsitian/bge-meteo-zh
 author: nmcsitian
-sha: 094abb1e9821796b304cf29fe4dc5d6e3cd066a8
-lastModified: '2026-04-15T01:16:43.000Z'
+sha: 61601c35747f9d4369d5389c7919909c5d9c171f
+lastModified: '2026-08-05T02:53:45.000Z'
 gated: false
 disabled: false
 mask_token: '[MASK]'
@@ -61,9 +61,12 @@ cardData:
   - recall
 siblings:
 - rfilename: .gitattributes
+- rfilename: 1_Pooling/config.json
 - rfilename: README.md
 - rfilename: config.json
 - rfilename: model.safetensors
+- rfilename: modules.json
+- rfilename: sentence_bert_config.json
 - rfilename: special_tokens_map.json
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
@@ -75,7 +78,7 @@ safetensors:
     F32: 325522432
   total: 325522432
 usedStorage: 1302134568
-downloadsAllTime: 90
+downloadsAllTime: 532
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -115,4 +118,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1302.1
 approxSizeMb: 1302.1
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

@@ -7,16 +7,15 @@ tags:
 - transformers
 - safetensors
 - protenrich
-- image-feature-extraction
+- feature-extraction
 - proteins
 - bioinformatics
 - drug-discovery
-- feature-extraction
 - custom_code
 - dataset:SaeedLab/ProtEnrich
 - license:cc-by-nc-nd-4.0
 - region:us
-downloads: 5
+downloads: 21
 likes: 0
 modelId: SaeedLab/ProtEnrich-ESMC-600M
 author: SaeedLab
@@ -46,7 +45,7 @@ cardData:
 transformersInfo:
   auto_model: AutoModel
   custom_class: modeling_protenrich.ProtEnrichModel
-  pipeline_tag: image-feature-extraction
+  pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
@@ -61,7 +60,7 @@ safetensors:
     F32: 13836180
   total: 13836180
 usedStorage: 55349604
-downloadsAllTime: 89
+downloadsAllTime: 144
 inferenceProviderMapping: {}
 configJson:
   alpha_max: 0.3
@@ -82,4 +81,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 55.3
 approxSizeMb: 55.3
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

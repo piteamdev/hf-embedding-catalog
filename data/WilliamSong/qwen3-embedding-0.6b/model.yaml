@@ -15,9 +15,8 @@ tags:
 - base_model:quantized:Qwen/Qwen3-0.6B-Base
 - license:apache-2.0
 - region:us
-- conversational
-downloads: 23
-likes: 0
+downloads: 113
+likes: 2
 modelId: WilliamSong/qwen3-embedding-0.6b
 author: WilliamSong
 sha: 7912845188d5014de8176cfbef9dfee4bca60a44
@@ -83,6 +82,7 @@ gguf:
     \ is false %}\n        {{- '<think>\\n\\n</think>\\n\\n' }}\n    {%- endif %}\n{%- endif %}"
   bos_token: <|endoftext|>
   eos_token: <|endoftext|>
+  pooling_type: 3
   totalFileSize: 1197629696
 siblings:
 - rfilename: .DS_Store
@@ -93,10 +93,10 @@ siblings:
 spaces: []
 createdAt: '2025-10-27T05:09:23.000Z'
 usedStorage: 1594104320
-downloadsAllTime: 453
+downloadsAllTime: 1206
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

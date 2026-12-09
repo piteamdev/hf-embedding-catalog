@@ -11,7 +11,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 8
+downloads: 16
 likes: 0
 modelId: alvarodt/geocoding
 author: alvarodt
@@ -19,7 +19,7 @@ sha: bf2958ba797c2a676f0481c8c908ad1e9bf96163
 lastModified: '2023-04-13T20:30:25.000Z'
 gated: false
 disabled: false
-mask_token: '[MASK]'
+mask_token: <|MASK|>
 config:
   architectures:
   - DistilBertModel
@@ -50,7 +50,7 @@ siblings:
 spaces: []
 createdAt: '2023-03-07T16:02:26.000Z'
 usedStorage: 32401162810
-downloadsAllTime: 784
+downloadsAllTime: 901
 inferenceProviderMapping: {}
 configJson:
   activation: gelu
@@ -75,4 +75,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

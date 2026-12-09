@@ -111,7 +111,7 @@ tags:
 - license:cc-by-nc-4.0
 - model-index
 - region:us
-downloads: 49
+downloads: 44
 likes: 0
 modelId: Xlouw/jina-embeddings-v3-fixed
 author: Xlouw
@@ -119,6 +119,7 @@ sha: 634fdd3951f8ad1109a618a99ef0240ca28dc68b
 lastModified: '2025-09-20T20:00:19.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index:
 - name: jina-embeddings-v3
   results:
@@ -72384,7 +72385,7 @@ cardData:
       task:
         type: Retrieval
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitattributes
@@ -72410,7 +72411,7 @@ safetensors:
     BF16: 572310396
   total: 572310396
 usedStorage: 5746618287
-downloadsAllTime: 212
+downloadsAllTime: 740
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: jinaai/jina-embeddings-v3
@@ -72476,4 +72477,4 @@ onnxFiles:
   onnx/model_fp16.onnx: 1147.2
 safetensorsSizeMb: 1144.7
 approxSizeMb: 1144.6
-fetchedAt: '2026-06-09T22:07:05.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

@@ -11,7 +11,7 @@ tags:
 - generated_from_trainer
 - endpoints_compatible
 - region:us
-downloads: 5
+downloads: 7
 likes: 0
 modelId: AmitMY/signwriting-clip
 author: AmitMY
@@ -33,7 +33,7 @@ cardData:
   - name: signwriting-clip
     results: []
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoProcessor
 siblings:
@@ -57,7 +57,7 @@ safetensors:
     F32: 212888064
   total: 212888064
 usedStorage: 29806135164
-downloadsAllTime: 200
+downloadsAllTime: 240
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: /scratch/amoryo/models/signwriting-clip/base
@@ -221,4 +221,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1703.2
 approxSizeMb: 851.6
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

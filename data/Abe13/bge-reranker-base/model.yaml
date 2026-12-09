@@ -33,7 +33,7 @@ config:
     sep_token: </s>
     unk_token: <unk>
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -51,7 +51,7 @@ safetensors:
     F32: 278043648
   total: 278043648
 usedStorage: 1134349220
-downloadsAllTime: 25
+downloadsAllTime: 71
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: models/BAAI/bge-reranker-base
@@ -86,4 +86,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1112.2
 approxSizeMb: 1112.2
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

@@ -1,0 +1,106 @@
+_id: 6b1817dc5c5ddd40508a9a17
+id: bonsaiai/plamo-embedding-1b
+private: false
+pipeline_tag: feature-extraction
+library_name: bonsaiai
+tags:
+- bonsaiai
+- coreai
+- npu
+- amd-xdna2
+- ryzen-ai
+- apple-neural-engine
+- feature-extraction
+- base_model:pfnet/plamo-embedding-1b
+- base_model:quantized:pfnet/plamo-embedding-1b
+- license:apache-2.0
+- region:us
+downloads: 24
+likes: 0
+modelId: bonsaiai/plamo-embedding-1b
+author: bonsaiai
+sha: 93908b1e9161b05d6bafd94420f6ab072f137eaf
+lastModified: '2026-12-08T18:16:45.000Z'
+gated: false
+disabled: false
+model-index: null
+config: {}
+cardData:
+  license: apache-2.0
+  base_model: pfnet/plamo-embedding-1b
+  base_model_relation: quantized
+  library_name: bonsaiai
+  pipeline_tag: feature-extraction
+  tags:
+  - bonsaiai
+  - npu
+  - amd-xdna2
+  - ryzen-ai
+  - coreai
+  - apple-neural-engine
+siblings:
+- rfilename: .gitattributes
+- rfilename: LICENSE
+- rfilename: README.md
+- rfilename: amd-xdna2/plamo-embedding-1b.amd-npu2/v2/config.json
+- rfilename: amd-xdna2/plamo-embedding-1b.amd-npu2/v2/embed.bin
+- rfilename: amd-xdna2/plamo-embedding-1b.amd-npu2/v2/entry.json
+- rfilename: amd-xdna2/plamo-embedding-1b.amd-npu2/v2/model.json
+- rfilename: amd-xdna2/plamo-embedding-1b.amd-npu2/v2/s1024/bank_scratch.bin
+- rfilename: amd-xdna2/plamo-embedding-1b.amd-npu2/v2/s1024/graph.elf
+- rfilename: amd-xdna2/plamo-embedding-1b.amd-npu2/v2/s1024/manifest.json
+- rfilename: amd-xdna2/plamo-embedding-1b.amd-npu2/v2/s128/graph.elf
+- rfilename: amd-xdna2/plamo-embedding-1b.amd-npu2/v2/s128/manifest.json
+- rfilename: amd-xdna2/plamo-embedding-1b.amd-npu2/v2/tokenizer.model
+- rfilename: any/tables.safetensors/v0-20b82fb4/entry.json
+- rfilename: any/tables.safetensors/v0-20b82fb4/tables.safetensors
+- rfilename: config.json
+- rfilename: coreai/embed-r1-lut8-s128-s1024.coreai/v4/build.json
+- rfilename: coreai/embed-r1-lut8-s128-s1024.coreai/v4/entry.json
+- rfilename: coreai/embed-r1-lut8-s128-s1024.coreai/v4/model.aimodel/bonsaiai-io-s1024.json
+- rfilename: coreai/embed-r1-lut8-s128-s1024.coreai/v4/model.aimodel/bonsaiai-io-s128.json
+- rfilename: coreai/embed-r1-lut8-s128-s1024.coreai/v4/model.aimodel/main.hash
+- rfilename: coreai/embed-r1-lut8-s128-s1024.coreai/v4/model.aimodel/main.mlirb
+- rfilename: coreai/embed-r1-lut8-s128-s1024.coreai/v4/model.aimodel/metadata.json
+- rfilename: coreai/embed-r1-lut8-s128-s1024.coreai/v4/s1024.parts.json
+- rfilename: coreai/embed-r1-lut8-s128-s1024.coreai/v4/s128.parts.json
+- rfilename: original/pfnet/plamo-embedding-1b/bonsaiai-lock.json
+- rfilename: original/pfnet/plamo-embedding-1b/config.json
+- rfilename: original/pfnet/plamo-embedding-1b/tokenizer.model
+spaces: []
+createdAt: '2026-12-08T14:44:44.000Z'
+usedStorage: 3310444904
+downloadsAllTime: 24
+inferenceProviderMapping: {}
+configJson:
+  bonsaiai:
+    format: 1
+    model: plamo-embedding-1b
+    source:
+      repo: pfnet/plamo-embedding-1b
+      commit: 51507f82e5884f7a9f2306038cfd4104b56748de
+    entries:
+    - path: amd-xdna2/plamo-embedding-1b.amd-npu2/v2
+      kind: iron-plamo_embed
+      target: amd-xdna2
+      key: 2f23243ca86757fe50ad908f8ce4d40180818b49a313403bb45243ab1798d3bf
+      version: 2
+      bytes: 2144804899
+      made: '2026-11-22T15:13:05Z'
+    - path: any/tables.safetensors/v0-20b82fb4
+      kind: tables
+      target: any
+      key: 20b82fb4c3a1f10a5b1d2e9c160116948a699708d2087a98e1a596a2b2341e9d
+      bytes: 205258952
+      made: '2026-11-22T01:02:33Z'
+    - path: coreai/embed-r1-lut8-s128-s1024.coreai/v4
+      kind: coreai
+      target: coreai
+      key: b66ddcd3ebc0827d38049f695ad943bb1d1fc30b21f7ae1a3509af99419f9682
+      version: 4
+      bytes: 960528980
+      made: '2026-12-03T13:26:42Z'
+onnxFiles: {}
+safetensorsSizeMb: 205.3
+approxSizeMb: 0.0
+fetchedAt: '2026-12-09T16:19:24.000Z'

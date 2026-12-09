@@ -4,12 +4,13 @@ private: false
 pipeline_tag: sentence-similarity
 tags:
 - safetensors
+- llama
 - reinforcement-learning
 - sentence-similarity
 - tinyllama
 - license:apache-2.0
 - region:us
-downloads: 1
+downloads: 4
 likes: 0
 modelId: rahulmadhugiri/tinyllama-1.1B-finetuned
 author: rahulmadhugiri
@@ -24,7 +25,45 @@ widgetData:
   - That is a very happy person
   - Today is a sunny day
 model-index: null
-config: {}
+config:
+  architectures:
+  - LlamaForCausalLM
+  model_type: llama
+  tokenizer_config:
+    bos_token: <s>
+    chat_template: '{% for message in messages %}
+
+      {% if message[''role''] == ''user'' %}
+
+      {{ ''<|user|>
+
+      '' + message[''content''] + eos_token }}
+
+      {% elif message[''role''] == ''system'' %}
+
+      {{ ''<|system|>
+
+      '' + message[''content''] + eos_token }}
+
+      {% elif message[''role''] == ''assistant'' %}
+
+      {{ ''<|assistant|>
+
+      ''  + message[''content''] + eos_token }}
+
+      {% endif %}
+
+      {% if loop.last and add_generation_prompt %}
+
+      {{ ''<|assistant|>'' }}
+
+      {% endif %}
+
+      {% endfor %}'
+    eos_token: </s>
+    pad_token: </s>
+    unk_token: <unk>
+    use_default_system_prompt: false
 cardData:
   license: apache-2.0
   tags:
@@ -55,7 +94,7 @@ safetensors:
     F32: 1100048384
   total: 1100048384
 usedStorage: 17601014530
-downloadsAllTime: 4
+downloadsAllTime: 323
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: TinyLlama/TinyLlama-1.1B-Chat-v1.0
@@ -86,4 +125,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 8800.4
 approxSizeMb: 4400.2
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

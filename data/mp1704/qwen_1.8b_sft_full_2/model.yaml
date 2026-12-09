@@ -12,7 +12,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 2
+downloads: 7
 likes: 0
 modelId: mp1704/qwen_1.8b_sft_full_2
 author: mp1704
@@ -41,7 +41,7 @@ cardData:
   library_name: transformers
   tags: []
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -64,7 +64,7 @@ safetensors:
     F32: 1525663744
   total: 1525663744
 usedStorage: 6102686112
-downloadsAllTime: 5
+downloadsAllTime: 35
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: Qwen/Qwen1.5-1.8B
@@ -95,4 +95,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 6102.7
 approxSizeMb: 6102.7
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

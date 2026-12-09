@@ -8,19 +8,23 @@ tags:
 - telecom
 - telecommunications
 - gsma
+- rag
+- full-parameter-fine-tuning
 - fine-tuned
 - feature-extraction
 - en
+- dataset:farbodtavakkoli/OTel-Embedding
+- arxiv:2610.07766
 - base_model:BAAI/bge-small-en-v1.5
 - base_model:finetune:BAAI/bge-small-en-v1.5
 - license:apache-2.0
 - region:us
-downloads: 73801
+downloads: 73
 likes: 0
 modelId: farbodtavakkoli/OTel-Embedding-33M
 author: farbodtavakkoli
-sha: 312828cb2d78cf642ccd9d82d7097d3bea2467f5
-lastModified: '2026-05-07T09:50:19.000Z'
+sha: b7e8b814be0d6b40b988b1bbde879a66970f06ac
+lastModified: '2026-11-01T12:41:22.000Z'
 gated: false
 disabled: false
 mask_token: '[MASK]'
@@ -30,21 +34,25 @@ config:
   - BertModel
   model_type: bert
   tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
     cls_token: '[CLS]'
     mask_token: '[MASK]'
-    pad_token: '[PAD]'
-    sep_token: '[SEP]'
-    unk_token: '[UNK]'
 cardData:
   license: apache-2.0
   language:
   - en
   base_model:
   - BAAI/bge-small-en-v1.5
+  datasets:
+  - farbodtavakkoli/OTel-Embedding
   tags:
   - telecom
   - telecommunications
   - gsma
+  - rag
+  - full-parameter-fine-tuning
   - fine-tuned
   pipeline_tag: feature-extraction
 siblings:
@@ -65,7 +73,7 @@ safetensors:
     BF16: 33360000
   total: 33360000
 usedStorage: 66742160
-downloadsAllTime: 1213522
+downloadsAllTime: 1214073
 inferenceProviderMapping: {}
 configJson:
   add_cross_attention: false
@@ -101,4 +109,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 66.7
 approxSizeMb: 66.7
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

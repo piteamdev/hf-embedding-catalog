@@ -16,8 +16,8 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 23
-likes: 15
+downloads: 42
+likes: 16
 modelId: Lenovo-Zhihui/Zhihui_LLM_Embedding
 author: Lenovo-Zhihui
 sha: 056ca5e7a53974f1567501d973879d8081e0c752
@@ -1642,7 +1642,7 @@ cardData:
   - zh
   library_name: transformers
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -1668,25 +1668,14 @@ siblings:
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
 - rfilename: vocab.json
-spaces:
-- mteb/leaderboard_legacy
-- SmileXing/leaderboard
-- sq66/leaderboard_legacy
-- q275343119/leaderboard
-- Chengyanci/11
-- yanciyuyu/1
-- n8n-1/8
-- reader-1/1
-- lake-synctv/leaderboard
-- shiwan7788/leaderboard-uni
-- hhyz/Leaderboard
+spaces: []
 createdAt: '2024-06-25T05:58:13.000Z'
 safetensors:
   parameters:
     F32: 7069121024
   total: 7069121024
 usedStorage: 28276520528
-downloadsAllTime: 1750
+downloadsAllTime: 1988
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: Zhihui_LLM_Embedding
@@ -1721,4 +1710,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 28276.5
 approxSizeMb: 28276.5
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

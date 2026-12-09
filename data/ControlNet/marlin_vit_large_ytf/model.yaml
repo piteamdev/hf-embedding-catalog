@@ -7,19 +7,18 @@ tags:
 - transformers
 - safetensors
 - marlin
-- image-feature-extraction
+- feature-extraction
 - video
 - feature
 - face
-- feature-extraction
 - custom_code
 - arxiv:2211.06627
 - base_model:ControlNet/MARLIN
 - base_model:finetune:ControlNet/MARLIN
 - license:cc
 - region:us
-downloads: 13
-likes: 0
+downloads: 80
+likes: 1
 modelId: ControlNet/marlin_vit_large_ytf
 author: ControlNet
 sha: f23e6bb6a9a775ec9b4d266bcb9392b9a2e94009
@@ -47,7 +46,7 @@ cardData:
 transformersInfo:
   auto_model: AutoModel
   custom_class: marlin.MarlinModel
-  pipeline_tag: image-feature-extraction
+  pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
@@ -66,7 +65,7 @@ safetensors:
     F32: 305466368
   total: 305466368
 usedStorage: 1221901488
-downloadsAllTime: 183
+downloadsAllTime: 315
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -96,6 +95,6 @@ configJson:
   transformers_version: 4.50.3
   tubelet_size: 2
 onnxFiles: {}
-safetensorsSizeMb: 1221.9
+safetensorsSizeMb: 0.0
 approxSizeMb: 1221.9
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

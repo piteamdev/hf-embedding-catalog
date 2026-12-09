@@ -10,7 +10,7 @@ tags:
 - feature-extraction
 - endpoints_compatible
 - region:us
-downloads: 16
+downloads: 11
 likes: 0
 modelId: seanmor5/tiny-random-phi
 author: seanmor5
@@ -23,7 +23,7 @@ config:
   - PhiModel
   model_type: phi
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -37,7 +37,7 @@ safetensors:
     F32: 46282
   total: 46282
 usedStorage: 188008
-downloadsAllTime: 13416
+downloadsAllTime: 13487
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: hf-internal-testing/tiny-random-PhiModel
@@ -74,4 +74,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.2
 approxSizeMb: 0.2
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

@@ -10,7 +10,7 @@ tags:
 - feature-extraction
 - endpoints_compatible
 - region:us
-downloads: 5
+downloads: 14
 likes: 0
 modelId: moma1820/AUG_XLMR_MARKETING
 author: moma1820
@@ -18,6 +18,7 @@ sha: ebccfd419e903d9d8c876e8df4f0692314b50e81
 lastModified: '2022-05-19T16:32:21.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 config:
   architectures:
   - XLMRobertaXLModel
@@ -37,7 +38,7 @@ config:
       normalized: true
       __type: AddedToken
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -51,7 +52,7 @@ siblings:
 spaces: []
 createdAt: '2022-05-19T07:39:20.000Z'
 usedStorage: 2246594312
-downloadsAllTime: 390
+downloadsAllTime: 458
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: /content/model_marketing_run_mlm
@@ -83,4 +84,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

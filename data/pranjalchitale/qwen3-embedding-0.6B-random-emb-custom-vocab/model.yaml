@@ -11,7 +11,7 @@ tags:
 - arxiv:1910.09700
 - endpoints_compatible
 - region:us
-downloads: 3
+downloads: 8
 likes: 0
 modelId: pranjalchitale/qwen3-embedding-0.6B-random-emb-custom-vocab
 author: pranjalchitale
@@ -28,7 +28,7 @@ cardData:
   library_name: transformers
   tags: []
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -44,8 +44,6 @@ safetensors:
     BF16: 440467456
   total: 3517925376
 usedStorage: 13190801088
-downloadsAllTime: 83
-inferenceProviderMapping: {}
 configJson:
   architectures:
   - Qwen3Model
@@ -108,4 +106,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 13190.8
 approxSizeMb: 13190.8
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

@@ -7,16 +7,17 @@ tags:
 - transformers
 - safetensors
 - videoprism_vision_model
+- image-feature-extraction
 - feature-extraction
 - arxiv:1910.09700
 - endpoints_compatible
 - region:us
-downloads: 233
+downloads: 45
 likes: 0
 modelId: MHRDYN7/videoprism-base-f16r288
 author: MHRDYN7
-sha: a8d1c329efd8743bfe8cb4ee0bb725f95ed4738b
-lastModified: '2026-06-05T04:33:22.000Z'
+sha: c5bb17adeb575aaf1d46b56c5b9dfa1b00465c80
+lastModified: '2026-06-10T17:04:30.000Z'
 gated: false
 disabled: false
 model-index: null
@@ -29,6 +30,8 @@ cardData:
   pipeline_tag: feature-extraction
 transformersInfo:
   auto_model: AutoModel
+  pipeline_tag: image-feature-extraction
+  processor: AutoTokenizer
 siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
@@ -42,7 +45,7 @@ safetensors:
     F32: 114365184
   total: 114365184
 usedStorage: 1372471256
-downloadsAllTime: 2305
+downloadsAllTime: 2936
 inferenceProviderMapping: {}
 configJson:
   apply_l2norm: true
@@ -74,4 +77,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 457.5
 approxSizeMb: 457.5
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

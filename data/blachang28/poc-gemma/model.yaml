@@ -6,6 +6,7 @@ library_name: sentence-transformers
 tags:
 - sentence-transformers
 - safetensors
+- gemma3_text
 - sentence-similarity
 - feature-extraction
 - dense
@@ -16,9 +17,10 @@ tags:
 - arxiv:1705.00652
 - base_model:google/embeddinggemma-300m
 - base_model:finetune:google/embeddinggemma-300m
+- text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 1
+downloads: 3
 likes: 0
 modelId: blachang28/poc-gemma
 author: blachang28
@@ -105,7 +107,16 @@ widgetData:
     the same amount of time reading the novel?
   - $(6?3) + 4 - (2 - 1) = 5.$ To make this statement true, the question mark between the 6 and the 3 should be replaced by
 model-index: null
-config: {}
+config:
+  architectures:
+  - Gemma3TextModel
+  model_type: gemma3_text
+  tokenizer_config:
+    bos_token: <bos>
+    eos_token: <eos>
+    pad_token: <pad>
+    unk_token: <unk>
+    use_default_system_prompt: false
 cardData:
   tags:
   - sentence-transformers
@@ -222,7 +233,7 @@ safetensors:
     F32: 302863104
   total: 302863104
 usedStorage: 1268434952
-downloadsAllTime: 4
+downloadsAllTime: 89
 inferenceProviderMapping: {}
 configJson:
   _sliding_window_pattern: 6
@@ -284,4 +295,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1230.4
 approxSizeMb: 1211.5
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

@@ -17,7 +17,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 7
+downloads: 5
 likes: 1
 modelId: selfconstruct3d/mpnet-classification-finetuned-cyber-groups
 author: selfconstruct3d
@@ -25,6 +25,7 @@ sha: 7e72fc91fbd1b57a998222ba41452465291f3182
 lastModified: '2025-11-06T09:25:04.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -50,7 +51,7 @@ cardData:
   base_model:
   - microsoft/mpnet-base
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -70,7 +71,7 @@ safetensors:
     F32: 109597056
   total: 109597056
 usedStorage: 438410040
-downloadsAllTime: 174
+downloadsAllTime: 250
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: mpnet_classification_finetuned_v1
@@ -97,4 +98,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 438.4
 approxSizeMb: 438.4
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

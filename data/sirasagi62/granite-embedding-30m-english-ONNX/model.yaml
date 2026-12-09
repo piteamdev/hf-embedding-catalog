@@ -12,7 +12,7 @@ tags:
 - base_model:quantized:ibm-granite/granite-embedding-30m-english
 - license:apache-2.0
 - region:us
-downloads: 3
+downloads: 6
 likes: 0
 modelId: sirasagi62/granite-embedding-30m-english-ONNX
 author: sirasagi62
@@ -40,7 +40,7 @@ cardData:
   - ibm-granite/granite-embedding-30m-english
   license: apache-2.0
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -64,7 +64,7 @@ siblings:
 spaces: []
 createdAt: '2025-09-19T04:35:14.000Z'
 usedStorage: 456852203
-downloadsAllTime: 35
+downloadsAllTime: 77
 inferenceProviderMapping: {}
 configJson:
   _attn_implementation_autoset: true
@@ -104,4 +104,4 @@ onnxFiles:
   onnx/model_uint8.onnx: 30.6
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

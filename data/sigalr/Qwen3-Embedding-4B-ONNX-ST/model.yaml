@@ -18,7 +18,7 @@ tags:
 - license:apache-2.0
 - endpoints_compatible
 - region:us
-downloads: 21
+downloads: 10
 likes: 0
 modelId: sigalr/Qwen3-Embedding-4B-ONNX-ST
 author: sigalr
@@ -69,7 +69,7 @@ cardData:
   - feature-extraction
   - text-embeddings-inference
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModelForCausalLM
   pipeline_tag: text-generation
   processor: AutoTokenizer
 siblings:
@@ -92,7 +92,7 @@ siblings:
 spaces: []
 createdAt: '2025-12-23T07:55:39.000Z'
 usedStorage: 16100147438
-downloadsAllTime: 45
+downloadsAllTime: 100
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -163,4 +163,4 @@ onnxFiles:
   onnx/model.onnx: 1.6
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

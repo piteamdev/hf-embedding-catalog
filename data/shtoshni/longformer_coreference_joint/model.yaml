@@ -11,7 +11,7 @@ tags:
 - arxiv:2109.09667
 - endpoints_compatible
 - region:us
-downloads: 15
+downloads: 18
 likes: 4
 modelId: shtoshni/longformer_coreference_joint
 author: shtoshni
@@ -33,7 +33,7 @@ config:
     pad_token: <pad>
     mask_token: <mask>
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -50,7 +50,7 @@ siblings:
 spaces: []
 createdAt: '2022-03-02T23:29:05.000Z'
 usedStorage: 3477157779
-downloadsAllTime: 117041
+downloadsAllTime: 117240
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: /share/data/speech/shtoshni/research/fast-coref/models/coref_joint_11c4b92806f1db7437083841caffe8da/doc_encoder
@@ -109,4 +109,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

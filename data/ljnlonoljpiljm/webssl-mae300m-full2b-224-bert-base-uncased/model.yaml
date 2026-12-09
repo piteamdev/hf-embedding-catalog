@@ -11,7 +11,7 @@ tags:
 - arxiv:1910.09700
 - endpoints_compatible
 - region:us
-downloads: 2
+downloads: 6
 likes: 0
 modelId: ljnlonoljpiljm/webssl-mae300m-full2b-224-bert-base-uncased
 author: ljnlonoljpiljm
@@ -19,6 +19,7 @@ sha: 9d03e4c05777643a1d0383ce8107383f05f9e983
 lastModified: '2025-06-15T03:25:35.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -34,7 +35,7 @@ cardData:
   library_name: transformers
   tags: []
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoProcessor
 siblings:
@@ -54,7 +55,7 @@ safetensors:
     F32: 414750976
   total: 414750976
 usedStorage: 26545266880
-downloadsAllTime: 3
+downloadsAllTime: 38
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: ljnlonoljpiljm/webssl-mae300m-full2b-224-bert-base-uncased
@@ -225,4 +226,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1659.1
 approxSizeMb: 1659.0
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

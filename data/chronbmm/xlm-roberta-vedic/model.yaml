@@ -11,7 +11,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 3
+downloads: 8
 likes: 0
 modelId: chronbmm/xlm-roberta-vedic
 author: chronbmm
@@ -39,7 +39,7 @@ config:
     sep_token: </s>
     unk_token: <unk>
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -54,7 +54,7 @@ siblings:
 spaces: []
 createdAt: '2023-02-27T13:43:32.000Z'
 usedStorage: 2246597080
-downloadsAllTime: 1238
+downloadsAllTime: 1347
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: xlm-roberta-base-sanskrit-finetuned-vedic/checkpoint-20000
@@ -86,4 +86,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

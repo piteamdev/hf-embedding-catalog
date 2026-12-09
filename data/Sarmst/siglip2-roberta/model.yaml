@@ -12,7 +12,7 @@ tags:
 - generated_from_trainer
 - endpoints_compatible
 - region:us
-downloads: 2
+downloads: 11
 likes: 0
 modelId: Sarmst/siglip2-roberta
 author: Sarmst
@@ -20,6 +20,7 @@ sha: 561a078e88db3927fe5dcc72d84858e77e5d6667
 lastModified: '2025-06-11T22:50:56.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index:
 - name: siglip2-roberta
   results: []
@@ -43,7 +44,7 @@ cardData:
   - name: siglip2-roberta
     results: []
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoProcessor
 siblings:
@@ -66,7 +67,7 @@ safetensors:
     F32: 218316288
   total: 218316288
 usedStorage: 4366631912
-downloadsAllTime: 8
+downloadsAllTime: 56
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -113,4 +114,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 873.3
 approxSizeMb: 873.3
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

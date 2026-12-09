@@ -7,10 +7,9 @@ tags:
 - transformers
 - safetensors
 - rd_distiller
-- image-feature-extraction
+- feature-extraction
 - speech
 - automatic-speech-recognition
-- feature-extraction
 - custom_code
 - en
 - arxiv:2302.09437
@@ -45,7 +44,7 @@ cardData:
 transformersInfo:
   auto_model: AutoModel
   custom_class: distiller_model.RDDistillerModel
-  pipeline_tag: image-feature-extraction
+  pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
@@ -63,7 +62,7 @@ safetensors:
     F32: 27034752
   total: 27034752
 usedStorage: 108144824
-downloadsAllTime: 123
+downloadsAllTime: 182
 inferenceProviderMapping: {}
 configJson:
   activation_dropout: 0.1
@@ -110,4 +109,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 108.1
 approxSizeMb: 108.1
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

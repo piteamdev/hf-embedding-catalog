@@ -12,7 +12,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 7
+downloads: 8
 likes: 0
 modelId: nhatminh/bgem3-large-add-token
 author: nhatminh
@@ -38,7 +38,7 @@ cardData:
   library_name: transformers
   tags: []
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -58,7 +58,7 @@ safetensors:
     F32: 575075328
   total: 575075328
 usedStorage: 2324308568
-downloadsAllTime: 19
+downloadsAllTime: 80
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: BAAI/bge-m3
@@ -89,4 +89,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 2300.3
 approxSizeMb: 2300.3
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

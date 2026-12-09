@@ -16,30 +16,31 @@ tags:
 - arxiv:2510.18900
 - license:apache-2.0
 - region:us
-downloads: 215
+downloads: 72
 likes: 0
 modelId: mist-models/mist-1.8B-1a4puhg2-hiv
 author: mist-models
-sha: db87e162b1cc143a9e6d273b2d5f5efc8ffe5d87
-lastModified: '2026-05-11T17:32:29.000Z'
+sha: 08012ce8f86d476fb3c4e61cce46b8556f293455
+lastModified: '2026-12-07T18:50:43.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
   - MISTFinetuned
-  model_type: mist_finetuned
   auto_map:
     AutoConfig: modeling_mist_finetuned.MISTFinetunedConfig
     AutoModel: modeling_mist_finetuned.MISTFinetuned
+  model_type: mist_finetuned
   tokenizer_config:
     bos_token: '[BOS]'
-    cls_token: '[CLS]'
     eos_token: '[EOS]'
-    mask_token: '[MASK]'
-    pad_token: '[PAD]'
-    sep_token: '[SEP]'
     unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
+    cls_token: '[CLS]'
+    mask_token: '[MASK]'
 cardData:
   language: en
   library_name: transformers
@@ -78,6 +79,7 @@ siblings:
 - rfilename: .venv/bin/undill
 - rfilename: .venv/pyvenv.cfg
 - rfilename: .venv/share/man/man1/isympy.1
+- rfilename: LICENSE
 - rfilename: README.md
 - rfilename: config.json
 - rfilename: model-00001-of-00002.safetensors
@@ -89,14 +91,15 @@ siblings:
 - rfilename: special_tokens_map.json
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
-spaces: []
+spaces:
+- Corollary-Labs/mist-1-8b-hiv-online
 createdAt: '2025-11-14T01:42:04.000Z'
 safetensors:
   parameters:
     F32: 1805513473
   total: 1805513473
 usedStorage: 7222110908
-downloadsAllTime: 247
+downloadsAllTime: 679
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -198,4 +201,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 7222.1
 approxSizeMb: 7222.1
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

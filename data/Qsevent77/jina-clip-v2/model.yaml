@@ -9,11 +9,10 @@ tags:
 - onnx
 - safetensors
 - jina_clip
-- image-feature-extraction
+- feature-extraction
 - xlm-roberta
 - eva02
 - clip
-- feature-extraction
 - sentence-similarity
 - retrieval
 - multimodal
@@ -126,7 +125,7 @@ tags:
 - base_model:quantized:jinaai/xlm-roberta-flash-implementation
 - license:cc-by-nc-4.0
 - region:us
-downloads: 36
+downloads: 20
 likes: 0
 modelId: Qsevent77/jina-clip-v2
 author: Qsevent77
@@ -134,6 +133,7 @@ sha: 306867ddd7bf0c25f3446634cf9cb6e5538d28c9
 lastModified: '2025-12-02T06:39:02.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -273,7 +273,7 @@ cardData:
 transformersInfo:
   auto_model: AutoModel
   custom_class: jinaai/jina-clip-implementation--modeling_clip.JinaCLIPModel
-  pipeline_tag: image-feature-extraction
+  pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
@@ -303,7 +303,7 @@ safetensors:
     F16: 865278476
   total: 865278476
 usedStorage: 14070189294
-downloadsAllTime: 196
+downloadsAllTime: 348
 inferenceProviderMapping: {}
 configJson:
   add_projections: false
@@ -383,4 +383,4 @@ onnxFiles:
   onnx/model_uint8.onnx: 874.4
 safetensorsSizeMb: 1730.7
 approxSizeMb: 1730.6
-fetchedAt: '2026-06-09T22:07:05.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

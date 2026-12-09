@@ -12,7 +12,7 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 2
+downloads: 15
 likes: 0
 modelId: eunjin/klue-roberta-large-wic-finetuned
 author: eunjin
@@ -20,7 +20,7 @@ sha: 9fb90baf98574b907726c8bcc2d508222cd3479d
 lastModified: '2021-11-06T09:33:45.000Z'
 gated: false
 disabled: false
-mask_token: <mask>
+mask_token: '[MASK]'
 config:
   architectures:
   - RobertaModel
@@ -34,7 +34,7 @@ config:
     bos_token: '[CLS]'
     eos_token: '[SEP]'
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -49,6 +49,8 @@ siblings:
 spaces: []
 createdAt: '2022-03-02T23:29:05.000Z'
 usedStorage: 2693469167
+downloadsAllTime: 512
+inferenceProviderMapping: {}
 configJson:
   _name_or_path: klue-roberta-large-wic-finetuned
   architectures:
@@ -79,4 +81,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

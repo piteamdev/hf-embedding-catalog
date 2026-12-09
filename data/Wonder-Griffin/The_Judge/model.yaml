@@ -13,7 +13,7 @@ tags:
 - base_model:finetune:Wonder-Griffin/JudgeLLM2
 - endpoints_compatible
 - region:us
-downloads: 7
+downloads: 8
 likes: 0
 modelId: Wonder-Griffin/The_Judge
 author: Wonder-Griffin
@@ -51,8 +51,12 @@ siblings:
 - rfilename: training_args.bin
 spaces: []
 createdAt: '2024-08-26T13:51:13.000Z'
+safetensors:
+  parameters:
+    F32: 108890112
+  total: 108890112
 usedStorage: 517941364
-downloadsAllTime: 298
+downloadsAllTime: 337
 inferenceProviderMapping: {}
 configJson:
   _name_: Judge-GPT2
@@ -141,5 +145,5 @@ configJson:
   weight_decay: 0.01
 onnxFiles: {}
 safetensorsSizeMb: 435.6
-approxSizeMb: 0.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+approxSizeMb: 435.6
+fetchedAt: '2026-12-09T16:19:24.000Z'

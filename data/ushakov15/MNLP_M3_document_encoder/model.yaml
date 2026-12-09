@@ -18,7 +18,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 3
+downloads: 8
 likes: 0
 modelId: ushakov15/MNLP_M3_document_encoder
 author: ushakov15
@@ -82,7 +82,7 @@ cardData:
   - sentence-similarity
   - feature-extraction
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModelForCausalLM
   pipeline_tag: text-generation
   processor: AutoTokenizer
 siblings:
@@ -105,7 +105,7 @@ safetensors:
     BF16: 595776512
   total: 595776512
 usedStorage: 1203010121
-downloadsAllTime: 59
+downloadsAllTime: 386
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -138,4 +138,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1191.6
 approxSizeMb: 1191.6
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

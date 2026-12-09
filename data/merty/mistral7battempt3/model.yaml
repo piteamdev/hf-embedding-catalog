@@ -12,7 +12,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 4
+downloads: 9
 likes: 0
 modelId: merty/mistral7battempt3
 author: merty
@@ -42,7 +42,7 @@ cardData:
   library_name: transformers
   tags: []
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -68,7 +68,7 @@ safetensors:
     F32: 7110668288
   total: 7110668288
 usedStorage: 28443198395
-downloadsAllTime: 5
+downloadsAllTime: 48
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: /root/outputs/mistralai/Mistral-7B-v0.1-Attempt1/checkpoint-8500
@@ -103,4 +103,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 28442.7
 approxSizeMb: 28442.7
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

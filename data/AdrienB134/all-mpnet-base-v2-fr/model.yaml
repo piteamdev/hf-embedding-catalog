@@ -11,7 +11,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 5
+downloads: 9
 likes: 0
 modelId: AdrienB134/all-mpnet-base-v2-fr
 author: AdrienB134
@@ -19,6 +19,7 @@ sha: e9309ce73350fc5bd09e53710184fcfb3bffbad5
 lastModified: '2024-05-29T21:22:11.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 config:
   architectures:
   - MPNetModel
@@ -32,7 +33,7 @@ config:
     sep_token: </s>
     unk_token: '[UNK]'
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -52,7 +53,7 @@ safetensors:
     F32: 109486464
   total: 109486464
 usedStorage: 12263099739
-downloadsAllTime: 10
+downloadsAllTime: 65
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: sentence-transformers/all-mpnet-base-v2
@@ -79,4 +80,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 438.0
 approxSizeMb: 437.9
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

@@ -7,14 +7,13 @@ tags:
 - transformers
 - safetensors
 - voiceclap-small
-- image-feature-extraction
+- feature-extraction
 - audio
 - speech
 - emotion
 - clap
 - contrastive
 - voice
-- feature-extraction
 - custom_code
 - en
 - de
@@ -25,7 +24,7 @@ tags:
 - base_model:finetune:laion/voiceclap-small
 - license:cc-by-nc-4.0
 - region:us
-downloads: 0
+downloads: 78
 likes: 1
 modelId: laion/voiceclap-small-v2
 author: laion
@@ -33,6 +32,7 @@ sha: 0fc94023344829000e4bcb8dadf10825ca995b67
 lastModified: '2026-06-12T07:28:25.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -68,7 +68,7 @@ cardData:
 transformersInfo:
   auto_model: AutoModel
   custom_class: modeling_voiceclap.VoiceCLAPSmall
-  pipeline_tag: image-feature-extraction
+  pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
@@ -86,7 +86,7 @@ safetensors:
     F32: 113170896
   total: 113170896
 usedStorage: 452717296
-downloadsAllTime: 0
+downloadsAllTime: 4264
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -115,4 +115,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 452.7
 approxSizeMb: 452.7
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

@@ -8,12 +8,11 @@ tags:
 - pytorch
 - safetensors
 - pantagruel_uni
-- image-feature-extraction
+- feature-extraction
 - data2vec2
 - JEPA
 - speech
 - fairseq
-- feature-extraction
 - custom_code
 - fr
 - arxiv:2212.07525
@@ -21,8 +20,8 @@ tags:
 - arxiv:2601.05911
 - license:cc-by-nc-sa-2.0
 - region:us
-downloads: 50
-likes: 0
+downloads: 24
+likes: 1
 modelId: PantagrueLLM/speech-base-14K
 author: PantagrueLLM
 sha: 7e45da3d3002637a204f5282c8377e4a14fa2df1
@@ -58,7 +57,7 @@ cardData:
 transformersInfo:
   auto_model: AutoModel
   custom_class: modeling_pantagruel_uni.PantagruelUniModel
-  pipeline_tag: image-feature-extraction
+  pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
@@ -77,7 +76,7 @@ safetensors:
     F32: 93163532
   total: 93163532
 usedStorage: 745383466
-downloadsAllTime: 319
+downloadsAllTime: 772
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: ''
@@ -462,4 +461,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 372.7
 approxSizeMb: 372.7
-fetchedAt: '2026-06-09T22:07:05.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

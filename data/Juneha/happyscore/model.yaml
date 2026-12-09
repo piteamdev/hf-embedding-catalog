@@ -10,7 +10,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 3
+downloads: 5
 likes: 0
 modelId: Juneha/happyscore
 author: Juneha
@@ -18,7 +18,7 @@ sha: f5d50c3bfbe85915bc6d43034875f5923dfc5e5c
 lastModified: '2023-08-29T11:51:50.000Z'
 gated: false
 disabled: false
-mask_token: <mask>
+mask_token: '[MASK]'
 config:
   architectures:
   - RobertaModel
@@ -32,7 +32,7 @@ config:
     sep_token: '[SEP]'
     unk_token: '[UNK]'
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -46,7 +46,7 @@ siblings:
 spaces: []
 createdAt: '2023-08-28T07:12:02.000Z'
 usedStorage: 1090913561
-downloadsAllTime: 26
+downloadsAllTime: 64
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: klue/roberta-small
@@ -78,4 +78,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

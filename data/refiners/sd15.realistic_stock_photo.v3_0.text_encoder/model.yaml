@@ -16,7 +16,7 @@ tags:
 - base_model:finetune:refiners/sd15.text_encoder
 - license:creativeml-openrail-m
 - region:us
-downloads: 9
+downloads: 18
 likes: 1
 modelId: refiners/sd15.realistic_stock_photo.v3_0.text_encoder
 author: refiners
@@ -143,6 +143,7 @@ widgetData:
     negative_prompt: cartoon, painting, illustration, (worst quality, low quality, normal quality:2)
     civitai: https://civitai.com/images/13320149
 model-index: null
+config: {}
 cardData:
   widget:
   - text: close up photo of 1girl arrow_(symbol) black-framed_eyewear black_hair black_jacket brown_eyes bulletin_board buttoned_cuffs
@@ -280,11 +281,15 @@ siblings:
 - rfilename: model.safetensors
 spaces: []
 createdAt: '2024-08-06T08:38:58.000Z'
+safetensors:
+  parameters:
+    F16: 123060480
+  total: 123060480
 usedStorage: 246146232
-downloadsAllTime: 282
+downloadsAllTime: 369
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 246.1
-approxSizeMb: 0.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+approxSizeMb: 246.1
+fetchedAt: '2026-12-09T16:19:24.000Z'

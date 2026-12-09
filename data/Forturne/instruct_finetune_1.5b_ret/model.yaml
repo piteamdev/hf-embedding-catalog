@@ -13,7 +13,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 4
+downloads: 13
 likes: 0
 modelId: Forturne/instruct_finetune_1.5b_ret
 author: Forturne
@@ -46,7 +46,7 @@ cardData:
   library_name: transformers
   tags: []
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -75,7 +75,7 @@ safetensors:
     F32: 1543268864
   total: 1543268864
 usedStorage: 39467378042
-downloadsAllTime: 7
+downloadsAllTime: 68
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: infly/inf-retriever-v1-1.5b
@@ -112,4 +112,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 34449.6
 approxSizeMb: 6173.1
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

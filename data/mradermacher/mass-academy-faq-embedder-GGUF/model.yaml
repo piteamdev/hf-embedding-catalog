@@ -17,7 +17,7 @@ tags:
 - base_model:quantized:ntproctor/mass-academy-faq-embedder
 - endpoints_compatible
 - region:us
-downloads: 65
+downloads: 81
 likes: 0
 modelId: mradermacher/mass-academy-faq-embedder-GGUF
 author: mradermacher
@@ -49,6 +49,7 @@ gguf:
   architecture: bert
   context_length: 512
   causal: false
+  pooling_type: 1
   totalFileSize: 46221408
 siblings:
 - rfilename: .gitattributes
@@ -68,10 +69,10 @@ siblings:
 spaces: []
 createdAt: '2025-06-07T21:59:13.000Z'
 usedStorage: 281643008
-downloadsAllTime: 1255
+downloadsAllTime: 1551
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-09T22:07:05.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

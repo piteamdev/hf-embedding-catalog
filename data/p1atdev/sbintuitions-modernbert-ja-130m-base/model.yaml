@@ -15,7 +15,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 2
+downloads: 40
 likes: 1
 modelId: p1atdev/sbintuitions-modernbert-ja-130m-base
 author: p1atdev
@@ -23,6 +23,7 @@ sha: 68b1cc9ef35a71e493d4b03aa16d2cdc14868ac8
 lastModified: '2025-02-15T08:51:20.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -45,7 +46,7 @@ cardData:
   base_model:
   - sbintuitions/modernbert-ja-130m
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -64,7 +65,7 @@ safetensors:
     BF16: 132140544
   total: 132140544
 usedStorage: 266124375
-downloadsAllTime: 7
+downloadsAllTime: 98
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: sbintuitions/modernbert-ja-130m
@@ -114,4 +115,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 264.3
 approxSizeMb: 264.3
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

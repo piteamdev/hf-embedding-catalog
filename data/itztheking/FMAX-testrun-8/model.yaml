@@ -15,7 +15,7 @@ tags:
 - license:apache-2.0
 - endpoints_compatible
 - region:us
-downloads: 6
+downloads: 5
 likes: 0
 modelId: itztheking/FMAX-testrun-8
 author: itztheking
@@ -85,7 +85,7 @@ cardData:
   language:
   - en
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoProcessor
 siblings:
@@ -104,10 +104,70 @@ siblings:
 spaces: []
 createdAt: '2025-04-01T11:01:17.000Z'
 usedStorage: 4970122824
-downloadsAllTime: 59
+downloadsAllTime: 105
 inferenceProviderMapping: {}
-configJson: null
+configJson:
+  architectures:
+  - Qwen2_5_VLModel
+  attention_dropout: 0.0
+  eos_token_id: 151645
+  hidden_act: silu
+  hidden_size: 5120
+  image_token_id: 151655
+  initializer_range: 0.02
+  intermediate_size: 27648
+  max_position_embeddings: 128000
+  max_window_layers: 64
+  model_type: qwen2_5_vl
+  num_attention_heads: 40
+  num_hidden_layers: 64
+  num_key_value_heads: 8
+  pad_token_id: 151654
+  rms_norm_eps: 1.0e-06
+  rope_scaling:
+    mrope_section:
+    - 16
+    - 24
+    - 24
+    rope_type: default
+    type: default
+  rope_theta: 1000000.0
+  sliding_window: 32768
+  tie_word_embeddings: false
+  torch_dtype: bfloat16
+  transformers_version: 4.50.3
+  unsloth_fixed: true
+  unsloth_version: 2025.3.19
+  use_cache: true
+  use_sliding_window: false
+  video_token_id: 151656
+  vision_config:
+    depth: 32
+    fullatt_block_indexes:
+    - 7
+    - 15
+    - 23
+    - 31
+    hidden_act: silu
+    hidden_size: 1280
+    in_channels: 3
+    in_chans: 3
+    intermediate_size: 3456
+    model_type: qwen2_5_vl
+    num_heads: 16
+    out_hidden_size: 5120
+    patch_size: 14
+    spatial_merge_size: 2
+    spatial_patch_size: 14
+    temporal_patch_size: 2
+    tokens_per_second: 2
+    torch_dtype: bfloat16
+    window_size: 112
+  vision_end_token_id: 151653
+  vision_start_token_id: 151652
+  vision_token_id: 151654
+  vocab_size: 152064
 onnxFiles: {}
-safetensorsSizeMb: 0.0
+safetensorsSizeMb: 4958.7
 approxSizeMb: 0.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

@@ -7,20 +7,19 @@ tags:
 - transformers
 - safetensors
 - swipe_transformer
-- image-feature-extraction
+- feature-extraction
 - multimodal
 - swipe-keyboard
 - gesture-recognition
 - text-prediction
 - character-prediction
 - embeddings
-- feature-extraction
 - custom_code
 - en
 - dataset:futo-org/swipe.futo.org
 - license:apache-2.0
 - region:us
-downloads: 7
+downloads: 39
 likes: 0
 modelId: dleemiller/SwipeALot-base
 author: dleemiller
@@ -28,6 +27,7 @@ sha: 06488d66bef8ddacc58279cb8f13fc395b1cbf1c
 lastModified: '2026-02-09T16:19:52.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -64,7 +64,7 @@ cardData:
 transformersInfo:
   auto_model: AutoModel
   custom_class: modeling_swipe.SwipeTransformerModel
-  pipeline_tag: image-feature-extraction
+  pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
@@ -90,7 +90,7 @@ safetensors:
     F32: 87644216
   total: 87644216
 usedStorage: 1047138828
-downloadsAllTime: 204
+downloadsAllTime: 323
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -124,4 +124,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 350.6
 approxSizeMb: 350.6
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

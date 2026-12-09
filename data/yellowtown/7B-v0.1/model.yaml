@@ -13,7 +13,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 3
+downloads: 8
 likes: 0
 modelId: yellowtown/7B-v0.1
 author: yellowtown
@@ -58,7 +58,7 @@ cardData:
   library_name: transformers
   license: apache-2.0
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -85,7 +85,7 @@ safetensors:
     F32: 7070619136
   total: 7070619136
 usedStorage: 28293934872
-downloadsAllTime: 15
+downloadsAllTime: 75
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: ./
@@ -117,4 +117,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 28282.5
 approxSizeMb: 28282.5
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

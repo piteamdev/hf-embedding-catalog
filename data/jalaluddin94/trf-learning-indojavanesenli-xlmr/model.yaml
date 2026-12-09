@@ -10,7 +10,7 @@ tags:
 - feature-extraction
 - endpoints_compatible
 - region:us
-downloads: 2
+downloads: 5
 likes: 0
 modelId: jalaluddin94/trf-learning-indojavanesenli-xlmr
 author: jalaluddin94
@@ -38,7 +38,7 @@ config:
     sep_token: </s>
     unk_token: <unk>
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -51,6 +51,8 @@ siblings:
 spaces: []
 createdAt: '2023-08-08T10:11:45.000Z'
 usedStorage: 36709180616
+downloadsAllTime: 201
+inferenceProviderMapping: {}
 configJson:
   _name_or_path: xlm-roberta-base
   architectures:
@@ -89,4 +91,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

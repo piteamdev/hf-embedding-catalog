@@ -7,7 +7,6 @@ tags:
 - transformers
 - pytorch
 - jina_clip
-- image-feature-extraction
 - feature-extraction
 - sentence-similarity
 - mteb
@@ -19,7 +18,7 @@ tags:
 - arxiv:2405.20204
 - license:apache-2.0
 - region:us
-downloads: 12
+downloads: 25
 likes: 1
 modelId: tomaarsen/jina-clip-v1-st-remote
 author: tomaarsen
@@ -27,6 +26,7 @@ sha: 5dde6d400305105b110cc84a6c4c8fa6c83d5643
 lastModified: '2024-09-06T10:33:35.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -56,7 +56,7 @@ cardData:
 transformersInfo:
   auto_model: AutoModel
   custom_class: tomaarsen/jina-clip-implementation-st--modeling_clip.JinaCLIPModel
-  pipeline_tag: image-feature-extraction
+  pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
@@ -69,21 +69,10 @@ siblings:
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
 - rfilename: vocab.txt
-spaces:
-- mteb/leaderboard_legacy
-- SmileXing/leaderboard
-- sq66/leaderboard_legacy
-- q275343119/leaderboard
-- Chengyanci/11
-- yanciyuyu/1
-- n8n-1/8
-- reader-1/1
-- lake-synctv/leaderboard
-- shiwan7788/leaderboard-uni
-- hhyz/Leaderboard
+spaces: []
 createdAt: '2024-06-21T14:32:13.000Z'
 usedStorage: 890826430
-downloadsAllTime: 370
+downloadsAllTime: 537
 inferenceProviderMapping: {}
 configJson:
   _commit_hash: null
@@ -254,4 +243,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

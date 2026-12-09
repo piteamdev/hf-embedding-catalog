@@ -21,7 +21,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 51
+downloads: 83
 likes: 0
 modelId: tomaarsen/mxbai-embed-large-v1-test
 author: tomaarsen
@@ -7231,6 +7231,7 @@ gguf:
   causal: false
   bos_token: '[CLS]'
   eos_token: '[SEP]'
+  pooling_type: 2
   totalFileSize: 669603712
 siblings:
 - rfilename: .gitattributes
@@ -7262,7 +7263,7 @@ safetensors:
     F16: 335141888
   total: 335141888
 usedStorage: 7697612532
-downloadsAllTime: 782
+downloadsAllTime: 1381
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: mixedbread-ai/mxbai-embed-large-v1
@@ -7295,4 +7296,4 @@ onnxFiles:
   onnx/model_quantized.onnx: 337.0
 safetensorsSizeMb: 670.3
 approxSizeMb: 670.3
-fetchedAt: '2026-06-09T22:07:05.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

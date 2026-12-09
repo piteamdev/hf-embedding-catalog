@@ -25,7 +25,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 4
+downloads: 20
 likes: 3
 modelId: GorankLabs/Rank-Embed-0.6B
 author: GorankLabs
@@ -86,7 +86,7 @@ cardData:
   base_model: Qwen/Qwen2.5-0.5B-Instruct
   pipeline_tag: feature-extraction
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModelForCausalLM
   pipeline_tag: text-generation
   processor: AutoTokenizer
 siblings:
@@ -107,7 +107,7 @@ safetensors:
     F16: 494032768
   total: 494720896
 usedStorage: 1002273199
-downloadsAllTime: 145
+downloadsAllTime: 592
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -165,4 +165,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 990.9
 approxSizeMb: 990.8
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

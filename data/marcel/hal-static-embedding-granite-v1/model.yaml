@@ -1,0 +1,83 @@
+_id: 6b16af3cf60c9646a52f5a4a
+id: marcel/hal-static-embedding-granite-v1
+private: false
+pipeline_tag: feature-extraction
+tags:
+- safetensors
+- hal
+- hashed-additive-lookup
+- static-embeddings
+- sentence-similarity
+- feature-extraction
+- granite
+- en
+- multilingual
+- base_model:ibm-granite/granite-embedding-311m-multilingual-r2
+- base_model:finetune:ibm-granite/granite-embedding-311m-multilingual-r2
+- license:apache-2.0
+- 8-bit
+- region:us
+downloads: 19
+likes: 0
+modelId: marcel/hal-static-embedding-granite-v1
+author: marcel
+sha: 44b0fedbfb6e75b5421df14ce217b3c179e27c8a
+lastModified: '2026-12-07T13:08:40.000Z'
+gated: false
+disabled: false
+model-index: null
+config: {}
+cardData:
+  language:
+  - en
+  - multilingual
+  license: apache-2.0
+  tags:
+  - hal
+  - hashed-additive-lookup
+  - static-embeddings
+  - sentence-similarity
+  - feature-extraction
+  - safetensors
+  - granite
+  base_model: ibm-granite/granite-embedding-311m-multilingual-r2
+  pipeline_tag: feature-extraction
+siblings:
+- rfilename: .gitattributes
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: hal_stdlib.py
+- rfilename: model.safetensors
+spaces: []
+createdAt: '2026-12-07T13:06:04.000Z'
+safetensors:
+  parameters:
+    F32: 983808
+    F16: 1277952
+    I8: 377487360
+  total: 379749120
+usedStorage: 383978896
+downloadsAllTime: 19
+inferenceProviderMapping: {}
+configJson:
+  architecture: HAL
+  format: safetensors
+  buckets:
+  - 262144
+  - 262144
+  - 131072
+  - 65536
+  - 262144
+  stream_weights:
+  - 2.2
+  - 1.0
+  - 0.25
+  - 0.0
+  - 1.5
+  has_proj_v: true
+  embedding_dim: 768
+  rank: 384
+onnxFiles: {}
+safetensorsSizeMb: 384.0
+approxSizeMb: 384.0
+fetchedAt: '2026-12-09T16:19:24.000Z'

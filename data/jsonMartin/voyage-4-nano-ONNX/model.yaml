@@ -17,7 +17,7 @@ tags:
 - base_model:quantized:voyageai/voyage-4-nano
 - license:apache-2.0
 - region:us
-downloads: 4
+downloads: 8
 likes: 0
 modelId: jsonMartin/voyage-4-nano-ONNX
 author: jsonMartin
@@ -71,7 +71,7 @@ cardData:
   - feature-extraction
   base_model: voyageai/voyage-4-nano
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModelForCausalLM
   pipeline_tag: text-generation
   processor: AutoTokenizer
 siblings:
@@ -92,7 +92,7 @@ siblings:
 spaces: []
 createdAt: '2026-01-19T03:31:06.000Z'
 usedStorage: 1096178567
-downloadsAllTime: 54
+downloadsAllTime: 127
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: voyageai/voyage-4-nano
@@ -129,4 +129,4 @@ onnxFiles:
   onnx/model_quantized.onnx: 345.2
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

@@ -21,7 +21,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 8
+downloads: 47
 likes: 0
 modelId: QuaduxIT/Qwen3-Embedding-4B-W8A16
 author: QuaduxIT
@@ -35,6 +35,13 @@ config:
   - Qwen3Model
   model_type: qwen3
   quantization_config:
+    config_groups:
+      group_0:
+        targets:
+        - Linear
+        weights:
+          num_bits: 8
+    format: pack-quantized
     quant_method: compressed-tensors
   tokenizer_config:
     bos_token: null
@@ -79,7 +86,7 @@ cardData:
   base_model_relation: quantized
   pipeline_tag: feature-extraction
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -108,7 +115,7 @@ safetensors:
     I32: 3633315840
   total: 4022880760
 usedStorage: 5203097075
-downloadsAllTime: 66
+downloadsAllTime: 1761
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -165,4 +172,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 5191.7
 approxSizeMb: 16091.5
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

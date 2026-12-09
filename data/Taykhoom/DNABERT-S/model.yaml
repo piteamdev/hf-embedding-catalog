@@ -13,18 +13,16 @@ tags:
 - language-model
 - genomics
 - custom_code
-- dna
-- arxiv:2402.08777
 - license:apache-2.0
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 57
-likes: 1
+downloads: 42
+likes: 0
 modelId: Taykhoom/DNABERT-S
 author: Taykhoom
-sha: 4318c18a4cb3aa0e5c19abc05d825a3e3bd50657
-lastModified: '2026-06-07T21:32:15.000Z'
+sha: 862b144b494e682239da6983b5320a1b01e11112
+lastModified: '2026-10-22T16:45:10.000Z'
 gated: false
 disabled: false
 mask_token: '[MASK]'
@@ -35,18 +33,16 @@ config:
   auto_map:
     AutoConfig: Taykhoom/MosaicBERT-updated--configuration_bert.BertConfig
     AutoModel: Taykhoom/MosaicBERT-updated--bert_layers.BertModel
-    AutoModelForMaskedLM: Taykhoom/MosaicBERT-updated--bert_layers.BertForMaskedLM
+    AutoModelForMaskedLM: Taykhoom/MosaicBERT-updated--bert_layers.DNABERTSForMaskedLMUnsupported
     AutoModelForSequenceClassification: Taykhoom/MosaicBERT-updated--bert_layers.BertForSequenceClassification
   model_type: bert
   tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
     cls_token: '[CLS]'
     mask_token: '[MASK]'
-    pad_token: '[PAD]'
-    sep_token: '[SEP]'
-    unk_token: '[UNK]'
 cardData:
-  language:
-  - dna
   library_name: transformers
   tags:
   - DNA
@@ -73,7 +69,7 @@ safetensors:
     F32: 117068544
   total: 117068544
 usedStorage: 936578720
-downloadsAllTime: 57
+downloadsAllTime: 765
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: Taykhoom/DNABERT-S
@@ -84,7 +80,7 @@ configJson:
   auto_map:
     AutoConfig: Taykhoom/MosaicBERT-updated--configuration_bert.BertConfig
     AutoModel: Taykhoom/MosaicBERT-updated--bert_layers.BertModel
-    AutoModelForMaskedLM: Taykhoom/MosaicBERT-updated--bert_layers.BertForMaskedLM
+    AutoModelForMaskedLM: Taykhoom/MosaicBERT-updated--bert_layers.DNABERTSForMaskedLMUnsupported
     AutoModelForSequenceClassification: Taykhoom/MosaicBERT-updated--bert_layers.BertForSequenceClassification
   classifier_dropout: null
   hidden_act: gelu
@@ -105,4 +101,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 468.3
 approxSizeMb: 468.3
-fetchedAt: '2026-06-09T22:07:05.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

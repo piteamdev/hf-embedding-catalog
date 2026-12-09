@@ -12,7 +12,7 @@ tags:
 - base_model:quantized:cl-nagoya/ruri-v3-70m
 - license:apache-2.0
 - region:us
-downloads: 29
+downloads: 31
 likes: 1
 modelId: sirasagi62/ruri-v3-70m-ONNX
 author: sirasagi62
@@ -20,6 +20,7 @@ sha: 1147652205469de118635c994c77ffed39eb915d
 lastModified: '2025-10-09T06:36:24.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -40,7 +41,7 @@ cardData:
   - cl-nagoya/ruri-v3-70m
   license: apache-2.0
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -63,7 +64,7 @@ siblings:
 spaces: []
 createdAt: '2025-10-09T06:05:03.000Z'
 usedStorage: 1011551269
-downloadsAllTime: 213
+downloadsAllTime: 486
 inferenceProviderMapping: {}
 configJson:
   _attn_implementation_autoset: true
@@ -123,4 +124,4 @@ onnxFiles:
   onnx/model_uint8.onnx: 70.7
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

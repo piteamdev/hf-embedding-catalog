@@ -12,7 +12,7 @@ tags:
 - base_model:moonshotai/Kimi-K2.5
 - base_model:finetune:moonshotai/Kimi-K2.5
 - region:us
-downloads: 420
+downloads: 51
 likes: 4
 modelId: tiny-random/kimi-k2.5
 author: tiny-random
@@ -74,6 +74,7 @@ transformersInfo:
   auto_model: AutoModel
   custom_class: modeling_kimi_k25.KimiK25ForConditionalGeneration
   pipeline_tag: feature-extraction
+  processor: AutoProcessor
 siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
@@ -100,7 +101,7 @@ safetensors:
     BF16: 3235152
   total: 3235152
 usedStorage: 9285166
-downloadsAllTime: 1948
+downloadsAllTime: 2287
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -257,4 +258,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 6.5
 approxSizeMb: 6.5
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

@@ -7,12 +7,11 @@ tags:
 - transformers
 - pytorch
 - viconbert
-- image-feature-extraction
+- feature-extraction
 - bert
 - wsd
 - vietnamese
 - semantic_similarity
-- feature-extraction
 - custom_code
 - vi
 - arxiv:2511.12249
@@ -20,7 +19,7 @@ tags:
 - base_model:finetune:vinai/phobert-base
 - license:apache-2.0
 - region:us
-downloads: 69
+downloads: 30
 likes: 0
 modelId: tkhangg0910/viconbert-base
 author: tkhangg0910
@@ -28,6 +27,7 @@ sha: a0e878eaaccd363955c106fbb7e55b33a2df5432
 lastModified: '2025-11-19T02:41:49.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -60,7 +60,7 @@ cardData:
 transformersInfo:
   auto_model: AutoModel
   custom_class: modeling_viconbert.ViConBERT
-  pipeline_tag: image-feature-extraction
+  pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
@@ -78,7 +78,7 @@ siblings:
 spaces: []
 createdAt: '2025-09-08T08:14:47.000Z'
 usedStorage: 1676010139
-downloadsAllTime: 392
+downloadsAllTime: 598
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -98,4 +98,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-09T22:07:05.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

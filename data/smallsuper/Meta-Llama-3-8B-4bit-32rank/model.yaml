@@ -11,7 +11,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 3
+downloads: 7
 likes: 0
 modelId: smallsuper/Meta-Llama-3-8B-4bit-32rank
 author: smallsuper
@@ -51,8 +51,12 @@ siblings:
 - rfilename: tokenizer_config.json
 spaces: []
 createdAt: '2024-05-17T22:53:00.000Z'
+safetensors:
+  parameters:
+    BF16: 7504924672
+  total: 7504924672
 usedStorage: 15345636434
-downloadsAllTime: 7
+downloadsAllTime: 45
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: meta-llama/Meta-Llama-3-8B
@@ -82,5 +86,5 @@ configJson:
   vocab_size: 128256
 onnxFiles: {}
 safetensorsSizeMb: 15177.7
-approxSizeMb: 0.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+approxSizeMb: 15009.8
+fetchedAt: '2026-12-09T16:19:24.000Z'

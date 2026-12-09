@@ -7,7 +7,7 @@ tags:
 - transformers
 - pytorch
 - xTrimoPGLM
-- image-feature-extraction
+- feature-extraction
 - RNA
 - genomics
 - biology
@@ -18,19 +18,19 @@ tags:
 - non-coding-RNA
 - structure-prediction
 - drug-design
-- feature-extraction
 - custom_code
 - en
 - license:cc-by-nc-4.0
 - region:us
-downloads: 51
-likes: 9
+downloads: 6
+likes: 10
 modelId: Zaixi/RNAGenesis
 author: Zaixi
 sha: d8a42130984cbf04f6a5e16a3aa0c0d6578036a8
 lastModified: '2025-08-29T18:59:56.000Z'
 gated: auto
 disabled: false
+mask_token: <mask>
 widgetData:
 - text: GCCGGGCAUGGUGGCGCAUGCCUGUAGUCCCAGCUACCCGGGGAGGCUGAGGCAGAAGGAUCACUCGAGCCCAGGAGUUUGAGGUUGCUGUGAGCUAGGCUGACGCCACGGCACUCAGUCUAGCCUGGGCAACAAAGCGAGACUCUGUCUCCA
 model-index: null
@@ -42,6 +42,7 @@ config:
     AutoModel: modeling_xtrimopglm.xTrimoPGLMModel
     AutoModelForMaskedLM: modeling_xtrimopglm.xTrimoPGLMForMaskedLM
   model_type: xTrimoPGLM
+  num_experts: 0
   tokenizer_config:
     eos_token: <eos>
     mask_token: <mask>
@@ -69,7 +70,7 @@ cardData:
 transformersInfo:
   auto_model: AutoModel
   custom_class: modeling_xtrimopglm.xTrimoPGLMModel
-  pipeline_tag: image-feature-extraction
+  pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitattributes
 - rfilename: .huggingface_config.yaml
@@ -88,10 +89,10 @@ siblings:
 spaces: []
 createdAt: '2025-08-29T18:50:34.000Z'
 usedStorage: 1417412962
-downloadsAllTime: 57
+downloadsAllTime: 102
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-09T22:07:05.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

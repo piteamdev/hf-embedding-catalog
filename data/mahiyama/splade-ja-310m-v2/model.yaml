@@ -32,28 +32,29 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 27
+downloads: 49
 likes: 0
 modelId: mahiyama/splade-ja-310m-v2
 author: mahiyama
-sha: e7d9ef046627abe8a9efe2a6990d7efda960e51b
-lastModified: '2026-05-21T23:39:04.000Z'
+sha: 1c222b978ef8201fc544813c813a3d0cb9daa8e9
+lastModified: '2026-11-09T09:31:32.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
   - ModernBertForMaskedLM
   model_type: modernbert
   tokenizer_config:
-    bos_token: <s>
-    cls_token: <cls>
-    eos_token: </s>
-    mask_token: <mask>
-    pad_token: <pad>
-    sep_token: <sep>
-    unk_token: <unk>
     use_default_system_prompt: false
+    bos_token: <s>
+    eos_token: </s>
+    unk_token: <unk>
+    sep_token: <sep>
+    pad_token: <pad>
+    cls_token: <cls>
+    mask_token: <mask>
 cardData:
   language:
   - ja
@@ -85,6 +86,7 @@ siblings:
 - rfilename: .gitattributes
 - rfilename: 1_SpladePooling/config.json
 - rfilename: README.md
+- rfilename: README_ja.md
 - rfilename: config.json
 - rfilename: config_sentence_transformers.json
 - rfilename: model.safetensors
@@ -99,7 +101,7 @@ safetensors:
     F32: 315304960
   total: 315304960
 usedStorage: 1261235896
-downloadsAllTime: 52
+downloadsAllTime: 591
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -179,4 +181,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1261.2
 approxSizeMb: 1261.2
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

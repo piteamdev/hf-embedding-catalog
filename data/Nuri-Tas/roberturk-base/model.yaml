@@ -11,7 +11,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 2
+downloads: 5
 likes: 0
 modelId: Nuri-Tas/roberturk-base
 author: Nuri-Tas
@@ -33,7 +33,7 @@ config:
     sep_token: </s>
     unk_token: <unk>
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -55,7 +55,7 @@ safetensors:
     F32: 124644864
   total: 124644864
 usedStorage: 2715136976
-downloadsAllTime: 703
+downloadsAllTime: 761
 inferenceProviderMapping: {}
 configJson:
   _name: null
@@ -408,4 +408,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 498.6
 approxSizeMb: 498.6
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

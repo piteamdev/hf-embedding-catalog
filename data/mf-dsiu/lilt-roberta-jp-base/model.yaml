@@ -10,7 +10,7 @@ tags:
 - feature-extraction
 - endpoints_compatible
 - region:us
-downloads: 4
+downloads: 11
 likes: 0
 modelId: mf-dsiu/lilt-roberta-jp-base
 author: mf-dsiu
@@ -18,6 +18,7 @@ sha: 5f7e039f4e9d799d076ae1e385002841b3d3a2a9
 lastModified: '2023-12-23T15:58:40.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 config:
   architectures:
   - LiltModel
@@ -49,7 +50,7 @@ safetensors:
     F32: 116728256
   total: 116728256
 usedStorage: 935534627
-downloadsAllTime: 69
+downloadsAllTime: 115
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: /home/ec2-user/SageMaker/aif_training_pipeline/components/models/lilt/LiLT/lilt-roberta-jp-waseda-base
@@ -81,4 +82,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 467.0
 approxSizeMb: 466.9
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

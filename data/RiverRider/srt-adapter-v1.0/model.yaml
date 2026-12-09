@@ -2,35 +2,41 @@ _id: 69f4f6eafd7a4870d559396b
 id: RiverRider/srt-adapter-v1.0
 private: false
 pipeline_tag: feature-extraction
-library_name: pytorch
+library_name: srt-adapter
 tags:
-- pytorch
+- srt-adapter
 - adapter
 - semiotics
 - sentence-similarity
 - sentence-embeddings
 - bifurcation-detection
 - frozen-backbone
+- pytorch
 - custom_code
+- srt
+- semiotic-reflexive-transformer
+- introspection
+- interpretability
 - feature-extraction
 - en
 - base_model:Qwen/Qwen2.5-7B
-- base_model:finetune:Qwen/Qwen2.5-7B
+- base_model:adapter:Qwen/Qwen2.5-7B
 - license:apache-2.0
 - region:us
-downloads: 87
+downloads: 12
 likes: 0
 modelId: RiverRider/srt-adapter-v1.0
 author: RiverRider
-sha: 0182cbfd99e9414ec9fb46ec478bfffac3c9950f
-lastModified: '2026-05-01T18:54:36.000Z'
+sha: b027532fb5f57558ddc8a33f780c18f4655c3c87
+lastModified: '2026-06-18T17:49:55.000Z'
 gated: false
 disabled: false
 model-index: null
 config: {}
 cardData:
   license: apache-2.0
-  base_model: Qwen/Qwen2.5-7B
+  base_model:
+  - Qwen/Qwen2.5-7B
   tags:
   - adapter
   - semiotics
@@ -40,11 +46,16 @@ cardData:
   - frozen-backbone
   - pytorch
   - custom_code
+  - srt
+  - semiotic-reflexive-transformer
+  - introspection
+  - interpretability
   language:
   - en
-  library_name: pytorch
+  library_name: srt-adapter
   pipeline_tag: feature-extraction
   inference: false
+  base_model_relation: adapter
 siblings:
 - rfilename: .gitattributes
 - rfilename: LICENSE
@@ -82,10 +93,11 @@ siblings:
 - rfilename: src/srt/modules/rrm.py
 spaces:
 - RiverRider/srt-introspect
+- RiverRider/srt-showcase
 - RiverRider/srt-adapter-v1.0-demo
 createdAt: '2026-05-01T18:54:34.000Z'
 usedStorage: 58268089
-downloadsAllTime: 125
+downloadsAllTime: 410
 inferenceProviderMapping: {}
 configJson:
   backbone_id: Qwen/Qwen2.5-7B
@@ -134,4 +146,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 29.1
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

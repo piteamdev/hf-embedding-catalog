@@ -7,18 +7,17 @@ tags:
 - transformers
 - safetensors
 - qwen2ba
-- image-feature-extraction
+- feature-extraction
 - dense-retrieval
 - information-retrieval
 - query-generation
 - dpo
-- feature-extraction
 - custom_code
 - base_model:jmvcoelho/Qwen2.5-0.5B-bidirectional-attn-mntp
 - base_model:finetune:jmvcoelho/Qwen2.5-0.5B-bidirectional-attn-mntp
 - license:apache-2.0
 - region:us
-downloads: 10
+downloads: 16
 likes: 0
 modelId: jmvcoelho/Qwen2.5-0.5B-retriever-ranker-dpo-1M
 author: jmvcoelho
@@ -26,6 +25,7 @@ sha: 7ab12da7dec843c85425b54d89e25b86b1f88c62
 lastModified: '2026-06-08T11:37:21.000Z'
 gated: false
 disabled: false
+mask_token: _
 model-index: null
 config:
   architectures:
@@ -76,7 +76,7 @@ cardData:
 transformersInfo:
   auto_model: AutoModel
   custom_class: modeling_qwen2_ba.Qwen2ModelBA
-  pipeline_tag: image-feature-extraction
+  pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
@@ -98,7 +98,7 @@ safetensors:
     BF16: 493789952
   total: 493789952
 usedStorage: 999040680
-downloadsAllTime: 10
+downloadsAllTime: 71
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: /data/user_data/jmcoelho/models/Qwen2.5-0.5B-bidirectional-attn-mntp
@@ -135,4 +135,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 987.6
 approxSizeMb: 987.6
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

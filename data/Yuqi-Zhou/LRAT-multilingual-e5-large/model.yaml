@@ -20,7 +20,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 20
+downloads: 14
 likes: 0
 modelId: Yuqi-Zhou/LRAT-multilingual-e5-large
 author: Yuqi-Zhou
@@ -56,7 +56,7 @@ cardData:
   base_model:
   - intfloat/multilingual-e5-large-instruct
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -79,7 +79,7 @@ safetensors:
     BF16: 559890432
   total: 559890432
 usedStorage: 1141985908
-downloadsAllTime: 70
+downloadsAllTime: 160
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -109,4 +109,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1119.8
 approxSizeMb: 1119.8
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

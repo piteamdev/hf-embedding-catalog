@@ -1,4 +1,4 @@
-_id: 6a2a94c369c927cb1dde60e8
+_id: 6a2fda478733e2ff79c520dd
 id: swardiantara/bert-tiny-snli-k1-adaptive-cosine
 private: false
 pipeline_tag: sentence-similarity
@@ -10,7 +10,7 @@ tags:
 - sentence-similarity
 - feature-extraction
 - generated_from_trainer
-- dataset_size:1648101
+- dataset_size:549370
 - loss:OrdinalProxyContrastiveLoss
 - arxiv:1908.10084
 - base_model:google/bert_uncased_L-2_H-128_A-2
@@ -18,49 +18,54 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 0
+downloads: 15
 likes: 0
 modelId: swardiantara/bert-tiny-snli-k1-adaptive-cosine
 author: swardiantara
-sha: fe86721c94ce0d9ecb0bdc2341b8521e8f3ed99d
-lastModified: '2026-06-11T10:58:22.000Z'
+sha: a030483a3d85cd860df86cc6ecd1b40cc8bd9a06
+lastModified: '2026-06-15T10:56:19.000Z'
 gated: false
 disabled: false
 mask_token: '[MASK]'
 widgetData:
-- source_sentence: Two adults, one female in white, with shades and one male, gray clothes, walking across a street, away
-    from a eatery with a blurred image of a dark colored red shirted person in the foreground. [SEP] Some people board a train.
+- source_sentence: Young blond woman putting her foot into a water fountain [SEP] A young blond woman is sitting down on a
+    beach chair.
   sentences:
-  - A girl in a white shirt is sitting on a park bench with a dog next to her. [SEP] The girl and the dog are outdoors.
-  - A girl in a white shirt is sitting on a park bench with a dog next to her. [SEP] The girl and the dog are outdoors.
-  - A girl in a white shirt is sitting on a park bench with a dog next to her. [SEP] The girl and the dog are outdoors.
-- source_sentence: A couple holding hands walks down a street. [SEP] People are holding hands and walking.
-  sentences:
-  - A girl in a white shirt is sitting on a park bench with a dog next to her. [SEP] The girl and the dog are outdoors.
-  - A girl in a white shirt is sitting on a park bench with a dog next to her. [SEP] The girl and the dog are outdoors.
-  - A young shirtless boy in kakhi pants is kneeling in a marsh while someone splashes nearby. [SEP] Two people are riding
-    on a ferris wheel at the fair.
-- source_sentence: The school is having a special event in order to show the american culture on how other cultures are dealt
-    with in parties. [SEP] A school hosts a basketball game.
-  sentences:
-  - A girl in a white shirt is sitting on a park bench with a dog next to her. [SEP] The girl and the dog are outdoors.
   - A young boy is posing for a picture at the beach next to a yellow watering can on a stick and a red folding chair. [SEP]
     The boy loves the beach.
-  - A young boy is posing for a picture at the beach next to a yellow watering can on a stick and a red folding chair. [SEP]
-    The boy loves the beach.
-- source_sentence: Bicyclists waiting at an intersection. [SEP] The bicyclists are in a race.
-  sentences:
   - A young shirtless boy in kakhi pants is kneeling in a marsh while someone splashes nearby. [SEP] Two people are riding
     on a ferris wheel at the fair.
   - A girl in a white shirt is sitting on a park bench with a dog next to her. [SEP] The girl and the dog are outdoors.
-  - A girl in a white shirt is sitting on a park bench with a dog next to her. [SEP] The girl and the dog are outdoors.
-- source_sentence: People waiting at a light on bikes. [SEP] There are people on bikes at a light
+- source_sentence: Two dogs playfully bite a third dog, which has its tongue sticking out. [SEP] Two puppies bite their mother,
+    while she pants.
   sentences:
   - A girl in a white shirt is sitting on a park bench with a dog next to her. [SEP] The girl and the dog are outdoors.
+  - A young shirtless boy in kakhi pants is kneeling in a marsh while someone splashes nearby. [SEP] Two people are riding
+    on a ferris wheel at the fair.
+  - A young boy is posing for a picture at the beach next to a yellow watering can on a stick and a red folding chair. [SEP]
+    The boy loves the beach.
+- source_sentence: Man on the sidewalk sitting on a motorcycle. [SEP] A man on the motorcycle
+  sentences:
   - A young boy is posing for a picture at the beach next to a yellow watering can on a stick and a red folding chair. [SEP]
     The boy loves the beach.
   - A young boy is posing for a picture at the beach next to a yellow watering can on a stick and a red folding chair. [SEP]
     The boy loves the beach.
+  - A girl in a white shirt is sitting on a park bench with a dog next to her. [SEP] The girl and the dog are outdoors.
+- source_sentence: woman and child on trolley car labeled Powell and market and bay and taylor [SEP] The woman is on a trolley.
+  sentences:
+  - A young boy is posing for a picture at the beach next to a yellow watering can on a stick and a red folding chair. [SEP]
+    The boy loves the beach.
+  - A girl in a white shirt is sitting on a park bench with a dog next to her. [SEP] The girl and the dog are outdoors.
+  - A young boy is posing for a picture at the beach next to a yellow watering can on a stick and a red folding chair. [SEP]
+    The boy loves the beach.
+- source_sentence: A barber waiting for customers. [SEP] The barber is closing the shop at the end of the day.
+  sentences:
+  - A young boy is posing for a picture at the beach next to a yellow watering can on a stick and a red folding chair. [SEP]
+    The boy loves the beach.
+  - A young shirtless boy in kakhi pants is kneeling in a marsh while someone splashes nearby. [SEP] Two people are riding
+    on a ferris wheel at the fair.
+  - A young shirtless boy in kakhi pants is kneeling in a marsh while someone splashes nearby. [SEP] Two people are riding
+    on a ferris wheel at the fair.
 model-index: null
 config:
   architectures:
@@ -78,44 +83,48 @@ cardData:
   - sentence-similarity
   - feature-extraction
   - generated_from_trainer
-  - dataset_size:1648101
+  - dataset_size:549370
   - loss:OrdinalProxyContrastiveLoss
   base_model: google/bert_uncased_L-2_H-128_A-2
   widget:
-  - source_sentence: Two adults, one female in white, with shades and one male, gray clothes, walking across a street, away
-      from a eatery with a blurred image of a dark colored red shirted person in the foreground. [SEP] Some people board a
-      train.
+  - source_sentence: Young blond woman putting her foot into a water fountain [SEP] A young blond woman is sitting down on
+      a beach chair.
     sentences:
-    - A girl in a white shirt is sitting on a park bench with a dog next to her. [SEP] The girl and the dog are outdoors.
-    - A girl in a white shirt is sitting on a park bench with a dog next to her. [SEP] The girl and the dog are outdoors.
-    - A girl in a white shirt is sitting on a park bench with a dog next to her. [SEP] The girl and the dog are outdoors.
-  - source_sentence: A couple holding hands walks down a street. [SEP] People are holding hands and walking.
-    sentences:
-    - A girl in a white shirt is sitting on a park bench with a dog next to her. [SEP] The girl and the dog are outdoors.
-    - A girl in a white shirt is sitting on a park bench with a dog next to her. [SEP] The girl and the dog are outdoors.
-    - A young shirtless boy in kakhi pants is kneeling in a marsh while someone splashes nearby. [SEP] Two people are riding
-      on a ferris wheel at the fair.
-  - source_sentence: The school is having a special event in order to show the american culture on how other cultures are
-      dealt with in parties. [SEP] A school hosts a basketball game.
-    sentences:
-    - A girl in a white shirt is sitting on a park bench with a dog next to her. [SEP] The girl and the dog are outdoors.
     - A young boy is posing for a picture at the beach next to a yellow watering can on a stick and a red folding chair. [SEP]
       The boy loves the beach.
-    - A young boy is posing for a picture at the beach next to a yellow watering can on a stick and a red folding chair. [SEP]
-      The boy loves the beach.
-  - source_sentence: Bicyclists waiting at an intersection. [SEP] The bicyclists are in a race.
-    sentences:
     - A young shirtless boy in kakhi pants is kneeling in a marsh while someone splashes nearby. [SEP] Two people are riding
       on a ferris wheel at the fair.
     - A girl in a white shirt is sitting on a park bench with a dog next to her. [SEP] The girl and the dog are outdoors.
-    - A girl in a white shirt is sitting on a park bench with a dog next to her. [SEP] The girl and the dog are outdoors.
-  - source_sentence: People waiting at a light on bikes. [SEP] There are people on bikes at a light
+  - source_sentence: Two dogs playfully bite a third dog, which has its tongue sticking out. [SEP] Two puppies bite their
+      mother, while she pants.
     sentences:
     - A girl in a white shirt is sitting on a park bench with a dog next to her. [SEP] The girl and the dog are outdoors.
+    - A young shirtless boy in kakhi pants is kneeling in a marsh while someone splashes nearby. [SEP] Two people are riding
+      on a ferris wheel at the fair.
+    - A young boy is posing for a picture at the beach next to a yellow watering can on a stick and a red folding chair. [SEP]
+      The boy loves the beach.
+  - source_sentence: Man on the sidewalk sitting on a motorcycle. [SEP] A man on the motorcycle
+    sentences:
     - A young boy is posing for a picture at the beach next to a yellow watering can on a stick and a red folding chair. [SEP]
       The boy loves the beach.
     - A young boy is posing for a picture at the beach next to a yellow watering can on a stick and a red folding chair. [SEP]
       The boy loves the beach.
+    - A girl in a white shirt is sitting on a park bench with a dog next to her. [SEP] The girl and the dog are outdoors.
+  - source_sentence: woman and child on trolley car labeled Powell and market and bay and taylor [SEP] The woman is on a trolley.
+    sentences:
+    - A young boy is posing for a picture at the beach next to a yellow watering can on a stick and a red folding chair. [SEP]
+      The boy loves the beach.
+    - A girl in a white shirt is sitting on a park bench with a dog next to her. [SEP] The girl and the dog are outdoors.
+    - A young boy is posing for a picture at the beach next to a yellow watering can on a stick and a red folding chair. [SEP]
+      The boy loves the beach.
+  - source_sentence: A barber waiting for customers. [SEP] The barber is closing the shop at the end of the day.
+    sentences:
+    - A young boy is posing for a picture at the beach next to a yellow watering can on a stick and a red folding chair. [SEP]
+      The boy loves the beach.
+    - A young shirtless boy in kakhi pants is kneeling in a marsh while someone splashes nearby. [SEP] Two people are riding
+      on a ferris wheel at the fair.
+    - A young shirtless boy in kakhi pants is kneeling in a marsh while someone splashes nearby. [SEP] Two people are riding
+      on a ferris wheel at the fair.
   pipeline_tag: sentence-similarity
   library_name: sentence-transformers
 siblings:
@@ -130,14 +139,15 @@ siblings:
 - rfilename: sentence_bert_config.json
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
+- rfilename: tsne_validation.pdf
 spaces: []
-createdAt: '2026-06-11T10:58:11.000Z'
+createdAt: '2026-06-15T10:56:07.000Z'
 safetensors:
   parameters:
     F32: 4385920
   total: 4385920
 usedStorage: 17547912
-downloadsAllTime: 0
+downloadsAllTime: 459
 inferenceProviderMapping: {}
 configJson:
   add_cross_attention: false
@@ -168,4 +178,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 17.5
 approxSizeMb: 17.5
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

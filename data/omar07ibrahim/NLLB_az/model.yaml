@@ -11,14 +11,15 @@ tags:
 - license:mit
 - endpoints_compatible
 - region:us
-downloads: 4
-likes: 9
+downloads: 15
+likes: 0
 modelId: omar07ibrahim/NLLB_az
 author: omar07ibrahim
 sha: dfe0d34c490639284b8987c6d00406db28d50643
 lastModified: '2024-01-04T17:58:43.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -26,16 +27,16 @@ config:
   model_type: m2m_100
   tokenizer_config:
     bos_token: <s>
-    cls_token: <s>
     eos_token: </s>
-    mask_token: <mask>
-    pad_token: <pad>
-    sep_token: </s>
     unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
+    mask_token: <mask>
 cardData:
   license: mit
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -53,7 +54,7 @@ safetensors:
     F32: 615073792
   total: 615073792
 usedStorage: 2465203918
-downloadsAllTime: 21
+downloadsAllTime: 92
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: /content/drive/MyDrive/dataset/2
@@ -91,4 +92,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 2460.4
 approxSizeMb: 2460.3
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

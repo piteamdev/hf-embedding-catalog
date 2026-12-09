@@ -10,7 +10,7 @@ tags:
 - feature-extraction
 - endpoints_compatible
 - region:us
-downloads: 4
+downloads: 10
 likes: 1
 modelId: Yanhao/simcse-bert-for-patent
 author: Yanhao
@@ -32,7 +32,7 @@ config:
     pad_token: <pad>
     mask_token: <mask>
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -50,7 +50,7 @@ siblings:
 spaces: []
 createdAt: '2022-05-04T20:57:02.000Z'
 usedStorage: 2843057096
-downloadsAllTime: 14431
+downloadsAllTime: 14528
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: roberta-large
@@ -79,4 +79,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

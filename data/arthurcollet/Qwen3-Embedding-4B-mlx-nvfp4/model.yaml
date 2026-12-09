@@ -18,7 +18,7 @@ tags:
 - license:apache-2.0
 - endpoints_compatible
 - region:us
-downloads: 66
+downloads: 34
 likes: 0
 modelId: arthurcollet/Qwen3-Embedding-4B-mlx-nvfp4
 author: arthurcollet
@@ -70,7 +70,7 @@ cardData:
   - text-embeddings-inference
   - mlx
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModelForCausalLM
   pipeline_tag: text-generation
   processor: AutoTokenizer
 siblings:
@@ -93,12 +93,11 @@ spaces: []
 createdAt: '2026-02-12T18:47:53.000Z'
 safetensors:
   parameters:
-    U8: 251348640
-    U32: 502697280
+    U32: 4021578240
     F16: 196096
-  total: 754242016
+  total: 4021774336
 usedStorage: 2274026174
-downloadsAllTime: 745
+downloadsAllTime: 1186
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -134,5 +133,5 @@ configJson:
   vocab_size: 151665
 onnxFiles: {}
 safetensorsSizeMb: 2262.6
-approxSizeMb: 2262.5
-fetchedAt: '2026-06-09T22:07:05.000Z'
+approxSizeMb: 16086.7
+fetchedAt: '2026-12-09T16:19:24.000Z'

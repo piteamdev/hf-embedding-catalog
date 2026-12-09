@@ -9,7 +9,6 @@ tags:
 - safetensors
 - gguf
 - bert
-- image-feature-extraction
 - feature-extraction
 - sentence-similarity
 - mteb
@@ -24,7 +23,7 @@ tags:
 - model-index
 - text-embeddings-inference
 - region:us
-downloads: 57
+downloads: 40
 likes: 1
 modelId: silverjam/jina-embeddings-v2-base-zh
 author: silverjam
@@ -32,7 +31,7 @@ sha: bc849be09b0f42330e458d21f828f45f13ec864d
 lastModified: '2024-06-05T01:33:26.000Z'
 gated: false
 disabled: false
-mask_token: '[MASK]'
+mask_token: <mask>
 model-index:
 - name: jina-embeddings-v2-base-zh
   results:
@@ -2906,7 +2905,7 @@ cardData:
 transformersInfo:
   auto_model: AutoModel
   custom_class: jinaai/jina-bert-implementation--modeling_bert.JinaBertModel
-  pipeline_tag: image-feature-extraction
+  pipeline_tag: feature-extraction
   processor: AutoTokenizer
 gguf:
   total: 160223232
@@ -2915,6 +2914,7 @@ gguf:
   causal: false
   bos_token: <s>
   eos_token: </s>
+  pooling_type: 1
   totalFileSize: 322301568
 siblings:
 - rfilename: .gitattributes
@@ -2933,25 +2933,14 @@ siblings:
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
 - rfilename: vocab.json
-spaces:
-- mteb/leaderboard_legacy
-- SmileXing/leaderboard
-- sq66/leaderboard_legacy
-- q275343119/leaderboard
-- Chengyanci/11
-- yanciyuyu/1
-- n8n-1/8
-- reader-1/1
-- lake-synctv/leaderboard
-- shiwan7788/leaderboard-uni
-- hhyz/Leaderboard
+spaces: []
 createdAt: '2024-06-05T01:27:14.000Z'
 safetensors:
   parameters:
     F16: 160813824
   total: 160813824
 usedStorage: 1137787394
-downloadsAllTime: 4851
+downloadsAllTime: 5434
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: jinaai/jina-bert-implementation
@@ -2990,4 +2979,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 321.6
 approxSizeMb: 321.6
-fetchedAt: '2026-06-09T22:07:05.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

@@ -7,17 +7,16 @@ tags:
 - transformers
 - safetensors
 - rd_distiller
-- image-feature-extraction
+- feature-extraction
 - speech
 - automatic-speech-recognition
-- feature-extraction
 - custom_code
 - en
 - arxiv:2302.09437
 - arxiv:2403.08654
 - license:cc-by-sa-4.0
 - region:us
-downloads: 2
+downloads: 10
 likes: 0
 modelId: Hguimaraes/rd_wavlm
 author: Hguimaraes
@@ -45,7 +44,7 @@ cardData:
 transformersInfo:
   auto_model: AutoModel
   custom_class: distiller_model.RDDistillerModel
-  pipeline_tag: image-feature-extraction
+  pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
@@ -63,7 +62,7 @@ safetensors:
     F32: 27034752
   total: 27034752
 usedStorage: 108144824
-downloadsAllTime: 48
+downloadsAllTime: 103
 inferenceProviderMapping: {}
 configJson:
   activation_dropout: 0.1
@@ -110,4 +109,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 108.1
 approxSizeMb: 108.1
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

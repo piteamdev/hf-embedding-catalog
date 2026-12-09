@@ -6,6 +6,7 @@ library_name: sentence-transformers
 tags:
 - sentence-transformers
 - safetensors
+- gemma3_text
 - embeddings
 - retrieval
 - knowledge-distillation
@@ -13,9 +14,10 @@ tags:
 - feature-extraction
 - base_model:google/embeddinggemma-300m
 - base_model:finetune:google/embeddinggemma-300m
+- text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 18
+downloads: 10
 likes: 0
 modelId: Pieces/embeddinggemma-300m-distilled-width10pct-128dim-best
 author: Pieces
@@ -24,7 +26,16 @@ lastModified: '2025-12-23T16:44:54.000Z'
 gated: false
 disabled: false
 model-index: null
-config: {}
+config:
+  architectures:
+  - Gemma3TextModel
+  model_type: gemma3_text
+  tokenizer_config:
+    bos_token: <bos>
+    eos_token: <eos>
+    pad_token: <pad>
+    unk_token: <unk>
+    use_default_system_prompt: false
 cardData:
   library_name: sentence-transformers
   pipeline_tag: feature-extraction
@@ -60,7 +71,7 @@ safetensors:
     F32: 19753416
   total: 19753416
 usedStorage: 117351122
-downloadsAllTime: 178
+downloadsAllTime: 287
 inferenceProviderMapping: {}
 configJson:
   _sliding_window_pattern: 6
@@ -122,4 +133,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 79.3
 approxSizeMb: 79.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

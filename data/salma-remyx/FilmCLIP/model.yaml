@@ -11,7 +11,7 @@ tags:
 - arxiv:1910.09700
 - endpoints_compatible
 - region:us
-downloads: 5
+downloads: 16
 likes: 1
 modelId: salma-remyx/FilmCLIP
 author: salma-remyx
@@ -19,6 +19,7 @@ sha: 967d5edcccab1d736e472d729e0055f84784eba2
 lastModified: '2025-04-18T00:12:57.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -36,7 +37,7 @@ cardData:
   library_name: transformers
   tags: []
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoProcessor
 siblings:
@@ -57,7 +58,7 @@ safetensors:
     F32: 212888064
   total: 212888064
 usedStorage: 851603588
-downloadsAllTime: 12
+downloadsAllTime: 54
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -111,4 +112,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 851.6
 approxSizeMb: 851.6
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

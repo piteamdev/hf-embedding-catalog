@@ -1,4 +1,4 @@
-_id: 6a2a925d91c9d52f6889161f
+_id: 6a2fd6838137fb18ce2ece99
 id: swardiantara/bert-tiny-sst5-k1-adaptive-cosine
 private: false
 pipeline_tag: sentence-similarity
@@ -10,7 +10,7 @@ tags:
 - sentence-similarity
 - feature-extraction
 - generated_from_trainer
-- dataset_size:42720
+- dataset_size:8554
 - loss:OrdinalProxyContrastiveLoss
 - arxiv:1908.10084
 - base_model:google/bert_uncased_L-2_H-128_A-2
@@ -18,52 +18,54 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 0
+downloads: 15
 likes: 0
 modelId: swardiantara/bert-tiny-sst5-k1-adaptive-cosine
 author: swardiantara
-sha: 2dc879e661005d49c83e0055b616b58a90deebff
-lastModified: '2026-06-11T10:48:08.000Z'
+sha: a7d61b1d2a334c1f7ec2a6fa74b7bf3f32721d03
+lastModified: '2026-06-15T10:40:15.000Z'
 gated: false
 disabled: false
 mask_token: '[MASK]'
 widgetData:
-- source_sentence: a slick , engrossing melodrama .
+- source_sentence: there 's a neat twist , subtly rendered , that could have wrapped things up at 80 minutes , but kang tacks
+    on three or four more endings .
   sentences:
   - such a premise is ripe for all manner of lunacy , but kaufman and gondry rarely seem sure of where it should go .
-  - such a premise is ripe for all manner of lunacy , but kaufman and gondry rarely seem sure of where it should go .
-  - the otherwise good-naturedness of mr. deeds , with its embrace of sheer goofiness and cameos of less - than-likely new
-    york celebrities ... certainly raises the film above anything sandler 's been attached to before .
-- source_sentence: '... a fascinating curiosity piece -- fascinating , that is , for about ten minutes .'
-  sentences:
+  - meyjes focuses too much on max when he should be filling the screen with this tortured , dull artist and monster-in-the
+    - making .
   - director lee has a true cinematic knack , but it 's also nice to see a movie with its heart so thoroughly , unabashedly
     on its sleeve .
-  - director lee has a true cinematic knack , but it 's also nice to see a movie with its heart so thoroughly , unabashedly
-    on its sleeve .
-  - a semi-autobiographical film that 's so sloppily written and cast that you can not believe anyone more central to the
-    creation of bugsy than the caterer had anything to do with it .
-- source_sentence: a stirring , funny and finally transporting re-imagining of beauty and the beast and 1930s horror films
-  sentences:
-  - a semi-autobiographical film that 's so sloppily written and cast that you can not believe anyone more central to the
-    creation of bugsy than the caterer had anything to do with it .
-  - a semi-autobiographical film that 's so sloppily written and cast that you can not believe anyone more central to the
-    creation of bugsy than the caterer had anything to do with it .
-  - such a premise is ripe for all manner of lunacy , but kaufman and gondry rarely seem sure of where it should go .
-- source_sentence: '` what ''s the russian word for wow !? '''
+- source_sentence: the characters are more deeply thought through than in most ` right-thinking ' films .
   sentences:
   - meyjes focuses too much on max when he should be filling the screen with this tortured , dull artist and monster-in-the
     - making .
+  - such a premise is ripe for all manner of lunacy , but kaufman and gondry rarely seem sure of where it should go .
+  - the otherwise good-naturedness of mr. deeds , with its embrace of sheer goofiness and cameos of less - than-likely new
+    york celebrities ... certainly raises the film above anything sandler 's been attached to before .
+- source_sentence: the connected stories of breitbart and hanussen are actually fascinating , but the filmmaking in invincible
+    is such that the movie does not do them justice .
+  sentences:
+  - the otherwise good-naturedness of mr. deeds , with its embrace of sheer goofiness and cameos of less - than-likely new
+    york celebrities ... certainly raises the film above anything sandler 's been attached to before .
+  - such a premise is ripe for all manner of lunacy , but kaufman and gondry rarely seem sure of where it should go .
+  - such a premise is ripe for all manner of lunacy , but kaufman and gondry rarely seem sure of where it should go .
+- source_sentence: ruh-roh !
+  sentences:
+  - a semi-autobiographical film that 's so sloppily written and cast that you can not believe anyone more central to the
+    creation of bugsy than the caterer had anything to do with it .
   - the otherwise good-naturedness of mr. deeds , with its embrace of sheer goofiness and cameos of less - than-likely new
     york celebrities ... certainly raises the film above anything sandler 's been attached to before .
   - meyjes focuses too much on max when he should be filling the screen with this tortured , dull artist and monster-in-the
     - making .
-- source_sentence: apparently reassembled from the cutting-room floor of any given daytime soap .
+- source_sentence: take away the controversy , and it 's not much more watchable than a mexican soap opera .
   sentences:
+  - the otherwise good-naturedness of mr. deeds , with its embrace of sheer goofiness and cameos of less - than-likely new
+    york celebrities ... certainly raises the film above anything sandler 's been attached to before .
+  - a semi-autobiographical film that 's so sloppily written and cast that you can not believe anyone more central to the
+    creation of bugsy than the caterer had anything to do with it .
   - director lee has a true cinematic knack , but it 's also nice to see a movie with its heart so thoroughly , unabashedly
     on its sleeve .
-  - director lee has a true cinematic knack , but it 's also nice to see a movie with its heart so thoroughly , unabashedly
-    on its sleeve .
-  - such a premise is ripe for all manner of lunacy , but kaufman and gondry rarely seem sure of where it should go .
 model-index: null
 config:
   architectures:
@@ -81,46 +83,48 @@ cardData:
   - sentence-similarity
   - feature-extraction
   - generated_from_trainer
-  - dataset_size:42720
+  - dataset_size:8554
   - loss:OrdinalProxyContrastiveLoss
   base_model: google/bert_uncased_L-2_H-128_A-2
   widget:
-  - source_sentence: a slick , engrossing melodrama .
+  - source_sentence: there 's a neat twist , subtly rendered , that could have wrapped things up at 80 minutes , but kang
+      tacks on three or four more endings .
     sentences:
     - such a premise is ripe for all manner of lunacy , but kaufman and gondry rarely seem sure of where it should go .
-    - such a premise is ripe for all manner of lunacy , but kaufman and gondry rarely seem sure of where it should go .
-    - the otherwise good-naturedness of mr. deeds , with its embrace of sheer goofiness and cameos of less - than-likely new
-      york celebrities ... certainly raises the film above anything sandler 's been attached to before .
-  - source_sentence: '... a fascinating curiosity piece -- fascinating , that is , for about ten minutes .'
-    sentences:
+    - meyjes focuses too much on max when he should be filling the screen with this tortured , dull artist and monster-in-the
+      - making .
     - director lee has a true cinematic knack , but it 's also nice to see a movie with its heart so thoroughly , unabashedly
       on its sleeve .
-    - director lee has a true cinematic knack , but it 's also nice to see a movie with its heart so thoroughly , unabashedly
-      on its sleeve .
-    - a semi-autobiographical film that 's so sloppily written and cast that you can not believe anyone more central to the
-      creation of bugsy than the caterer had anything to do with it .
-  - source_sentence: a stirring , funny and finally transporting re-imagining of beauty and the beast and 1930s horror films
-    sentences:
-    - a semi-autobiographical film that 's so sloppily written and cast that you can not believe anyone more central to the
-      creation of bugsy than the caterer had anything to do with it .
-    - a semi-autobiographical film that 's so sloppily written and cast that you can not believe anyone more central to the
-      creation of bugsy than the caterer had anything to do with it .
-    - such a premise is ripe for all manner of lunacy , but kaufman and gondry rarely seem sure of where it should go .
-  - source_sentence: '` what ''s the russian word for wow !? '''
+  - source_sentence: the characters are more deeply thought through than in most ` right-thinking ' films .
     sentences:
     - meyjes focuses too much on max when he should be filling the screen with this tortured , dull artist and monster-in-the
       - making .
+    - such a premise is ripe for all manner of lunacy , but kaufman and gondry rarely seem sure of where it should go .
+    - the otherwise good-naturedness of mr. deeds , with its embrace of sheer goofiness and cameos of less - than-likely new
+      york celebrities ... certainly raises the film above anything sandler 's been attached to before .
+  - source_sentence: the connected stories of breitbart and hanussen are actually fascinating , but the filmmaking in invincible
+      is such that the movie does not do them justice .
+    sentences:
+    - the otherwise good-naturedness of mr. deeds , with its embrace of sheer goofiness and cameos of less - than-likely new
+      york celebrities ... certainly raises the film above anything sandler 's been attached to before .
+    - such a premise is ripe for all manner of lunacy , but kaufman and gondry rarely seem sure of where it should go .
+    - such a premise is ripe for all manner of lunacy , but kaufman and gondry rarely seem sure of where it should go .
+  - source_sentence: ruh-roh !
+    sentences:
+    - a semi-autobiographical film that 's so sloppily written and cast that you can not believe anyone more central to the
+      creation of bugsy than the caterer had anything to do with it .
     - the otherwise good-naturedness of mr. deeds , with its embrace of sheer goofiness and cameos of less - than-likely new
       york celebrities ... certainly raises the film above anything sandler 's been attached to before .
     - meyjes focuses too much on max when he should be filling the screen with this tortured , dull artist and monster-in-the
       - making .
-  - source_sentence: apparently reassembled from the cutting-room floor of any given daytime soap .
+  - source_sentence: take away the controversy , and it 's not much more watchable than a mexican soap opera .
     sentences:
+    - the otherwise good-naturedness of mr. deeds , with its embrace of sheer goofiness and cameos of less - than-likely new
+      york celebrities ... certainly raises the film above anything sandler 's been attached to before .
+    - a semi-autobiographical film that 's so sloppily written and cast that you can not believe anyone more central to the
+      creation of bugsy than the caterer had anything to do with it .
     - director lee has a true cinematic knack , but it 's also nice to see a movie with its heart so thoroughly , unabashedly
       on its sleeve .
-    - director lee has a true cinematic knack , but it 's also nice to see a movie with its heart so thoroughly , unabashedly
-      on its sleeve .
-    - such a premise is ripe for all manner of lunacy , but kaufman and gondry rarely seem sure of where it should go .
   pipeline_tag: sentence-similarity
   library_name: sentence-transformers
 siblings:
@@ -135,14 +139,15 @@ siblings:
 - rfilename: sentence_bert_config.json
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
+- rfilename: tsne_validation.pdf
 spaces: []
-createdAt: '2026-06-11T10:47:57.000Z'
+createdAt: '2026-06-15T10:40:03.000Z'
 safetensors:
   parameters:
     F32: 4385920
   total: 4385920
 usedStorage: 17547912
-downloadsAllTime: 0
+downloadsAllTime: 454
 inferenceProviderMapping: {}
 configJson:
   add_cross_attention: false
@@ -173,4 +178,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 17.5
 approxSizeMb: 17.5
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

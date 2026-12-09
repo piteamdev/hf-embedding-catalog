@@ -16,7 +16,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 4
+downloads: 8
 likes: 0
 modelId: sangmook12/qwen-math-embedding
 author: sangmook12
@@ -79,7 +79,7 @@ cardData:
   - sentence-similarity
   - feature-extraction
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -105,7 +105,7 @@ safetensors:
     BF16: 595776512
   total: 595776512
 usedStorage: 1203010388
-downloadsAllTime: 297
+downloadsAllTime: 792
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -165,6 +165,6 @@ configJson:
   use_sliding_window: false
   vocab_size: 151669
 onnxFiles: {}
-safetensorsSizeMb: 1191.6
+safetensorsSizeMb: 0.0
 approxSizeMb: 1191.6
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

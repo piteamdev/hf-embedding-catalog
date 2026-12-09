@@ -10,7 +10,7 @@ tags:
 - feature-extraction
 - endpoints_compatible
 - region:us
-downloads: 3
+downloads: 5
 likes: 0
 modelId: tingchih/group_perceiver
 author: tingchih
@@ -18,6 +18,7 @@ sha: 9776536ef51c1faf7ace0a370a2454f4172c038f
 lastModified: '2023-08-10T01:47:33.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 config:
   architectures:
   - PerceiverModel
@@ -66,7 +67,7 @@ config:
       rstrip: false
       single_word: false
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -78,7 +79,7 @@ siblings:
 spaces: []
 createdAt: '2023-08-10T01:35:30.000Z'
 usedStorage: 2194684701
-downloadsAllTime: 211
+downloadsAllTime: 250
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -120,4 +121,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

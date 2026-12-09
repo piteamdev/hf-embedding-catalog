@@ -13,7 +13,7 @@ tags:
 - endpoints_compatible
 - compressed-tensors
 - region:us
-downloads: 5
+downloads: 6
 likes: 0
 modelId: JunHowie/Fin-R1-FP8-Dynamic
 author: JunHowie
@@ -27,6 +27,13 @@ config:
   - Qwen2Model
   model_type: qwen2
   quantization_config:
+    config_groups:
+      group_0:
+        targets:
+        - Linear
+        weights:
+          num_bits: 8
+    format: float-quantized
     quant_method: compressed-tensors
   tokenizer_config:
     bos_token: null
@@ -60,7 +67,7 @@ cardData:
   library_name: transformers
   tags: []
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -84,7 +91,7 @@ safetensors:
     F8_E4M3: 6525288448
   total: 7072009728
 usedStorage: 7630210992
-downloadsAllTime: 8
+downloadsAllTime: 71
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -151,4 +158,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 7618.8
 approxSizeMb: 27194.6
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

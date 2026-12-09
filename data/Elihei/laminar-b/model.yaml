@@ -1,0 +1,88 @@
+_id: 6b12a7701537fea8cba8067e
+id: Elihei/laminar-b
+private: false
+pipeline_tag: feature-extraction
+library_name: laminar-bio
+tags:
+- laminar-bio
+- safetensors
+- spatial-transcriptomics
+- xenium
+- tissue-embedding-field
+- feature-extraction
+- arxiv:2612.12003
+- license:cc-by-nc-4.0
+- region:us
+downloads: 9
+likes: 0
+modelId: Elihei/laminar-b
+author: Elihei
+sha: bc9b945f3c860f9755edbf2fdc9bb785d08347f5
+lastModified: '2026-12-09T11:24:40.000Z'
+gated: false
+disabled: false
+model-index: null
+config: {}
+cardData:
+  license: cc-by-nc-4.0
+  library_name: laminar-bio
+  tags:
+  - spatial-transcriptomics
+  - xenium
+  - tissue-embedding-field
+  pipeline_tag: feature-extraction
+siblings:
+- rfilename: .gitattributes
+- rfilename: LICENSE
+- rfilename: README.md
+- rfilename: color_basis.npz
+- rfilename: config.json
+- rfilename: corpus.csv
+- rfilename: model.safetensors
+- rfilename: vocab.json
+spaces:
+- Elihei/laminar
+createdAt: '2026-12-04T11:43:44.000Z'
+safetensors:
+  parameters:
+    F32: 95059840
+  total: 95059840
+usedStorage: 380270038
+downloadsAllTime: 9
+inferenceProviderMapping: {}
+configJson:
+  weights_version: '1.0'
+  n_genes: 45104
+  model:
+    gene_dim: 128
+    gat_hidden: 128
+    gat_heads: 8
+    local_layers: 3
+    d: 1024
+    d_gene: 128
+    k_nn: 8
+    graph_radius_um: 15.0
+    tile_um: 16.0
+    levels: 7
+    d_tile: 1024
+    tokens_per_tile: 4
+    heads: 16
+    mlp_ratio: 4
+    pma_blocks: 2
+    pma_blocks_level0: 1
+    neighborhood_blocks: 4
+    neighborhood_radius: 1
+    readout_levels:
+    - 0
+    - 1
+    - 2
+    - 3
+  data:
+    min_qv: 20.0
+    window_um: 1024.0
+    margin_um: 128.0
+    inference_cap: 400000
+onnxFiles: {}
+safetensorsSizeMb: 380.3
+approxSizeMb: 380.2
+fetchedAt: '2026-12-09T16:19:24.000Z'

@@ -12,7 +12,7 @@ tags:
 - dataset:ydshieh/coco_dataset_script
 - endpoints_compatible
 - region:us
-downloads: 10
+downloads: 12
 likes: 0
 modelId: ddanshin/clip-roberta-finetuned
 author: ddanshin
@@ -20,6 +20,7 @@ sha: 28680ab52ecee053dc4570ec11d49d85409e3c83
 lastModified: '2023-07-14T22:45:45.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index:
 - name: clip-roberta-finetuned
   results: []
@@ -44,7 +45,7 @@ cardData:
   - name: clip-roberta-finetuned
     results: []
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoProcessor
 siblings:
@@ -67,7 +68,7 @@ siblings:
 spaces: []
 createdAt: '2023-07-14T00:04:05.000Z'
 usedStorage: 16182093868
-downloadsAllTime: 245
+downloadsAllTime: 305
 inferenceProviderMapping: {}
 configJson:
   _commit_hash: null
@@ -234,4 +235,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

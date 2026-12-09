@@ -23,14 +23,15 @@ tags:
 - base_model:finetune:U4RASD/NeoAraBERT
 - license:cc-by-sa-4.0
 - region:us
-downloads: 10
+downloads: 38
 likes: 5
 modelId: U4RASD/NeoAraBERT_DA
 author: U4RASD
-sha: 79bd968c60223b95832b3c9f6462c836a8a1f0e8
-lastModified: '2026-05-03T13:26:25.000Z'
+sha: 5321168b9f46d0e2f9a2e299ce7b017d5956abf4
+lastModified: '2026-10-26T11:22:45.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -75,6 +76,7 @@ siblings:
 - rfilename: model.safetensors
 - rfilename: rotary.py
 - rfilename: special_tokens_map.json
+- rfilename: swiglu.py
 - rfilename: tokenizer.json
 - rfilename: tokenizer.py
 - rfilename: tokenizer_config.json
@@ -86,7 +88,7 @@ safetensors:
     F32: 298129640
   total: 298129640
 usedStorage: 1192538432
-downloadsAllTime: 177
+downloadsAllTime: 2949
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -118,4 +120,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1192.5
 approxSizeMb: 1192.5
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

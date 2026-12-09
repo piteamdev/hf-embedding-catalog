@@ -1,4 +1,4 @@
-_id: 6a2aece475d68e06c293ffb0
+_id: 6a40f3ab61f3fc9d64da1734
 id: nqd-301125/bge-m3-medical-vi-dense
 private: false
 pipeline_tag: sentence-similarity
@@ -12,21 +12,21 @@ tags:
 - vietnamese
 - medical
 - bge-m3
-- dense-retrieval
+- lora
 - sentence-similarity
 - vi
 - base_model:BAAI/bge-m3
-- base_model:finetune:BAAI/bge-m3
-- license:mit
+- base_model:adapter:BAAI/bge-m3
+- license:apache-2.0
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 0
+downloads: 10
 likes: 0
 modelId: nqd-301125/bge-m3-medical-vi-dense
 author: nqd-301125
-sha: a217639918ba3e26a46aca5b6a67ee82a37a24f1
-lastModified: '2026-06-11T18:20:53.000Z'
+sha: 724fa440f95f162816d88c9c4a6f05529eadccf2
+lastModified: '2026-06-28T10:13:51.000Z'
 gated: false
 disabled: false
 mask_token: <mask>
@@ -46,7 +46,7 @@ config:
 cardData:
   language:
   - vi
-  license: mit
+  license: apache-2.0
   base_model: BAAI/bge-m3
   library_name: sentence-transformers
   pipeline_tag: sentence-similarity
@@ -57,7 +57,7 @@ cardData:
   - vietnamese
   - medical
   - bge-m3
-  - dense-retrieval
+  - lora
 siblings:
 - rfilename: .gitattributes
 - rfilename: 1_Pooling/config.json
@@ -72,19 +72,27 @@ siblings:
 - rfilename: tokenizer_config.json
 - rfilename: training_metrics/base_dev_metrics.json
 - rfilename: training_metrics/base_test_metrics.json
-- rfilename: training_metrics/local_merged_dev_metrics.json
-- rfilename: training_metrics/local_merged_test_metrics.json
+- rfilename: training_metrics/best_adapter_dev_metrics_before_merge.json
+- rfilename: training_metrics/best_adapter_info.json
+- rfilename: training_metrics/best_adapter_test_metrics_before_merge.json
+- rfilename: training_metrics/dataset_audit.json
+- rfilename: training_metrics/dev_eval_info.json
+- rfilename: training_metrics/final_audit_summary.json
+- rfilename: training_metrics/final_train_dev_metrics_before_best_adapter_load.json
+- rfilename: training_metrics/local_reloaded_dev_metrics_after_merge.json
+- rfilename: training_metrics/local_reloaded_test_metrics_after_merge.json
 - rfilename: training_metrics/post_train_dev_metrics_before_merge.json
 - rfilename: training_metrics/post_train_test_metrics_before_merge.json
+- rfilename: training_metrics/test_eval_info.json
 - rfilename: training_metrics/trainer_state.json
 spaces: []
-createdAt: '2026-06-11T17:14:12.000Z'
+createdAt: '2026-06-28T10:12:59.000Z'
 safetensors:
   parameters:
     BF16: 567754752
   total: 567754752
 usedStorage: 1152637789
-downloadsAllTime: 0
+downloadsAllTime: 472
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -114,4 +122,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1135.6
 approxSizeMb: 1135.5
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

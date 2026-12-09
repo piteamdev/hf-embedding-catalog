@@ -11,7 +11,7 @@ tags:
 - arxiv:1910.09700
 - license:apache-2.0
 - region:us
-downloads: 195
+downloads: 65
 likes: 1
 modelId: p1atdev/dart-v2-vectors
 author: p1atdev
@@ -19,6 +19,7 @@ sha: 8b8575b15ad0ff2d802168ae163f2312856c210e
 lastModified: '2024-05-11T05:31:50.000Z'
 gated: false
 disabled: false
+mask_token: <|mask|>
 model-index: null
 config:
   architectures:
@@ -53,14 +54,13 @@ siblings:
 - rfilename: tokenizer_config.json
 spaces:
 - p1atdev/danbooru-tags-vector
-- eduagarcia/multilingual-tokenizer-leaderboard
 createdAt: '2024-04-28T10:28:25.000Z'
 safetensors:
   parameters:
     BF16: 23533824
   total: 23533824
 usedStorage: 141203232
-downloadsAllTime: 3561
+downloadsAllTime: 4164
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -78,4 +78,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 47.1
 approxSizeMb: 47.1
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

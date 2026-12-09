@@ -11,7 +11,7 @@ tags:
 - arxiv:1910.09700
 - endpoints_compatible
 - region:us
-downloads: 3
+downloads: 13
 likes: 0
 modelId: ljnlonoljpiljm/clip-vit-large-patch14-336-xlm-roberta-large-tv
 author: ljnlonoljpiljm
@@ -19,6 +19,7 @@ sha: 4da76ab4432dfc06f9ddc031fe080b3e02dc0457
 lastModified: '2024-09-29T23:52:39.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -36,7 +37,7 @@ cardData:
   library_name: transformers
   tags: []
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoProcessor
 siblings:
@@ -55,7 +56,7 @@ safetensors:
     F32: 864446464
   total: 864446464
 usedStorage: 10390751271
-downloadsAllTime: 15
+downloadsAllTime: 71
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: ljnlonoljpiljm/clip-vit-large-patch14-336-xlm-roberta-large-tv
@@ -220,4 +221,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 3457.9
 approxSizeMb: 3457.8
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

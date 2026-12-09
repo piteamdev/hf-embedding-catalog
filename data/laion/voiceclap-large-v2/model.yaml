@@ -23,15 +23,15 @@ tags:
 - zh
 - base_model:LCO-Embedding/LCO-Embedding-Omni-7B
 - base_model:adapter:LCO-Embedding/LCO-Embedding-Omni-7B
-- license:cc-by-nc-4.0
+- license:cc-by-4.0
 - endpoints_compatible
 - region:us
-downloads: 0
-likes: 10
+downloads: 7733
+likes: 12
 modelId: laion/voiceclap-large-v2
 author: laion
-sha: 2ec8589006d6001ddfa6573751ab704464609de2
-lastModified: '2026-06-12T07:26:30.000Z'
+sha: edd7959017dd3f2315d147b629204229a18f6c59
+lastModified: '2026-09-09T14:59:37.000Z'
 gated: false
 disabled: false
 model-index: null
@@ -107,7 +107,7 @@ config:
       \    <|im_end|>\n{% endif -%}\n    {%- endif -%}\n{%- endfor -%}\n{%- if add_generation_prompt -%}\n    <|im_start|>assistant\n\
       {% endif -%}\n"
 cardData:
-  license: cc-by-nc-4.0
+  license: cc-by-4.0
   pipeline_tag: feature-extraction
   library_name: sentence-transformers
   tags:
@@ -156,7 +156,7 @@ safetensors:
     BF16: 8931813888
   total: 8931813888
 usedStorage: 18145374054
-downloadsAllTime: 0
+downloadsAllTime: 150623
 inferenceProviderMapping: {}
 configJson:
   _attn_implementation_autoset: true
@@ -296,4 +296,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 18134.0
 approxSizeMb: 17863.6
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

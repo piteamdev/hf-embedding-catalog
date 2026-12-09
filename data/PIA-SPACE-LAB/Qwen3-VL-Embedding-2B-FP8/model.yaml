@@ -19,7 +19,7 @@ tags:
 - endpoints_compatible
 - compressed-tensors
 - region:us
-downloads: 13
+downloads: 26
 likes: 0
 modelId: PIA-SPACE-LAB/Qwen3-VL-Embedding-2B-FP8
 author: PIA-SPACE-LAB
@@ -33,6 +33,14 @@ config:
   - Qwen3VLForConditionalGeneration
   model_type: qwen3_vl
   quantization_config:
+    config_groups:
+      group_0:
+        format: float-quantized
+        targets:
+        - Linear
+        weights:
+          num_bits: 8
+    format: float-quantized
     quant_method: compressed-tensors
   tokenizer_config:
     bos_token: null
@@ -156,7 +164,7 @@ safetensors:
     F8_E4M3: 1409286144
   total: 2128105472
 usedStorage: 2858547239
-downloadsAllTime: 417
+downloadsAllTime: 568
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -367,4 +375,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 2847.0
 approxSizeMb: 7074.8
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

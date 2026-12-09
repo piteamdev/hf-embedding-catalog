@@ -38,12 +38,12 @@ tags:
 - arxiv:2601.06932
 - license:cc-by-4.0
 - region:us
-downloads: 25
+downloads: 24
 likes: 0
 modelId: docuracy/symphonym-v7
 author: docuracy
-sha: 4558539307372e4f5117698a9ad1f5616476853b
-lastModified: '2026-02-23T12:27:18.000Z'
+sha: 7b00e12021d7e5cf80256e18da7098d11d7b4ef4
+lastModified: '2026-09-15T16:39:30.000Z'
 gated: false
 disabled: false
 model-index: null
@@ -223,8 +223,12 @@ siblings:
 - rfilename: vocab/script_vocab.json
 spaces: []
 createdAt: '2026-02-23T12:27:14.000Z'
+safetensors:
+  parameters:
+    F32: 8300481
+  total: 8300481
 usedStorage: 33205708
-downloadsAllTime: 47
+downloadsAllTime: 274
 inferenceProviderMapping: {}
 configJson:
   model_type: symphonym
@@ -232,7 +236,7 @@ configJson:
   - UniversalEncoder
   version: v7
   vocab_size: 113280
-  num_scripts: 25
+  num_scripts: 20
   num_langs: 1944
   num_length_buckets: 16
   char_embed_dim: 64
@@ -296,5 +300,5 @@ configJson:
     ann_backend: elasticsearch_hnsw
 onnxFiles: {}
 safetensorsSizeMb: 33.2
-approxSizeMb: 0.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+approxSizeMb: 33.2
+fetchedAt: '2026-12-09T16:19:24.000Z'

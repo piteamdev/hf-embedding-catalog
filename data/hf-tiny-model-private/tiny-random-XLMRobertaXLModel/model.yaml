@@ -10,7 +10,7 @@ tags:
 - feature-extraction
 - endpoints_compatible
 - region:us
-downloads: 3
+downloads: 68
 likes: 0
 modelId: hf-tiny-model-private/tiny-random-XLMRobertaXLModel
 author: hf-tiny-model-private
@@ -18,6 +18,7 @@ sha: 1a476a830a7213b976d68c31f0eb8e7a9a034df0
 lastModified: '2023-03-29T19:37:11.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 config:
   architectures:
   - XLMRobertaXLModel
@@ -37,7 +38,7 @@ config:
     sep_token: </s>
     unk_token: <unk>
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -51,7 +52,7 @@ siblings:
 spaces: []
 createdAt: '2023-03-29T19:37:06.000Z'
 usedStorage: 86613264
-downloadsAllTime: 370
+downloadsAllTime: 574
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -80,4 +81,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

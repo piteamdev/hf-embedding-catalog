@@ -6,6 +6,7 @@ library_name: sentence-transformers
 tags:
 - sentence-transformers
 - safetensors
+- modernbert
 - feature-extraction
 - sentence-similarity
 - biomedical
@@ -19,9 +20,10 @@ tags:
 - base_model:answerdotai/ModernBERT-base
 - base_model:finetune:answerdotai/ModernBERT-base
 - license:apache-2.0
+- text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 5
+downloads: 46
 likes: 0
 modelId: EMBO/vicreg_our
 author: EMBO
@@ -29,8 +31,18 @@ sha: 1ca932e920cd7d8764e15f4d7d451471cf576ad1
 lastModified: '2025-11-10T13:34:53.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
-config: {}
+config:
+  architectures:
+  - ModernBertModel
+  model_type: modernbert
+  tokenizer_config:
+    cls_token: '[CLS]'
+    mask_token: '[MASK]'
+    pad_token: '[PAD]'
+    sep_token: '[SEP]'
+    unk_token: '[UNK]'
 cardData:
   license: apache-2.0
   base_model: answerdotai/ModernBERT-base
@@ -68,7 +80,7 @@ safetensors:
     F32: 149014272
   total: 149014272
 usedStorage: 13709625272
-downloadsAllTime: 355
+downloadsAllTime: 794
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: answerdotai/ModernBERT-base
@@ -118,4 +130,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 596.1
 approxSizeMb: 596.1
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

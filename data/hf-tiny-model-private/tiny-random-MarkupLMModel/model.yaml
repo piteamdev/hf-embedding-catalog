@@ -10,7 +10,7 @@ tags:
 - feature-extraction
 - endpoints_compatible
 - region:us
-downloads: 4
+downloads: 10
 likes: 0
 modelId: hf-tiny-model-private/tiny-random-MarkupLMModel
 author: hf-tiny-model-private
@@ -18,6 +18,7 @@ sha: b8b129806ea7d1b1149ffb8b8f7ffebbf75ea405
 lastModified: '2023-03-29T19:05:39.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 config:
   architectures:
   - MarkupLMModel
@@ -73,7 +74,7 @@ config:
       rstrip: false
       single_word: false
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoProcessor
 siblings:
@@ -91,7 +92,7 @@ siblings:
 spaces: []
 createdAt: '2023-03-29T19:05:35.000Z'
 usedStorage: 13913313
-downloadsAllTime: 54
+downloadsAllTime: 109
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -126,4 +127,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

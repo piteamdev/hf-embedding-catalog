@@ -2,31 +2,30 @@ _id: 696487c0b1464254cdfacf71
 id: zenlm/zen-embedding-0.6B-GGUF
 private: false
 pipeline_tag: feature-extraction
-library_name: llama.cpp
+library_name: gguf
 tags:
-- llama.cpp
 - gguf
 - qwen3
-- feature-extraction
 - zen
+- zen-embedding
 - zenlm
 - hanzo
 - embedding
-- quantized
 - retrieval
+- feature-extraction
 - en
-- base_model:zenlm/zen-embedding
-- base_model:quantized:zenlm/zen-embedding
+- zh
+- base_model:Qwen/Qwen3-Embedding-0.6B
+- base_model:quantized:Qwen/Qwen3-Embedding-0.6B
 - license:apache-2.0
 - endpoints_compatible
 - region:us
-- conversational
-downloads: 414
+downloads: 36
 likes: 2
 modelId: zenlm/zen-embedding-0.6B-GGUF
 author: zenlm
-sha: ac9262a2a0f178f3d10a618460a015a27283479c
-lastModified: '2026-05-30T05:19:30.000Z'
+sha: 398f29c04fc1507947b40859f92b58d358071a58
+lastModified: '2026-07-14T09:03:40.000Z'
 gated: false
 disabled: false
 model-index: null
@@ -35,20 +34,21 @@ config:
   - Qwen3ForCausalLM
   model_type: qwen3
 cardData:
-  language: en
   license: apache-2.0
+  base_model: Qwen/Qwen3-Embedding-0.6B
+  library_name: gguf
+  pipeline_tag: feature-extraction
+  language:
+  - en
+  - zh
   tags:
-  - feature-extraction
   - zen
+  - zen-embedding
   - zenlm
   - hanzo
   - embedding
   - gguf
-  - quantized
   - retrieval
-  pipeline_tag: feature-extraction
-  library_name: llama.cpp
-  base_model: zenlm/zen-embedding
 gguf:
   total: 595776512
   architecture: qwen3
@@ -90,16 +90,19 @@ gguf:
     \ is false %}\n        {{- '<think>\\n\\n</think>\\n\\n' }}\n    {%- endif %}\n{%- endif %}"
   bos_token: <|endoftext|>
   eos_token: <|endoftext|>
+  pooling_type: 3
   totalFileSize: 639150592
 siblings:
 - rfilename: .gitattributes
+- rfilename: LICENSE
+- rfilename: NOTICE
 - rfilename: README.md
 - rfilename: config.json
 - rfilename: zen-embedding-0.6B-Q8_0.gguf
 spaces: []
 createdAt: '2026-01-12T05:33:52.000Z'
 usedStorage: 639150592
-downloadsAllTime: 972
+downloadsAllTime: 2979
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -132,4 +135,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

@@ -12,7 +12,7 @@ tags:
 - base_model:finetune:nlpaueb/legal-bert-base-uncased
 - endpoints_compatible
 - region:us
-downloads: 6
+downloads: 8
 likes: 0
 modelId: capemox/legal-longformer-4096
 author: capemox
@@ -20,7 +20,7 @@ sha: bcdd2bae787b66d68bef0ce6bf97b08729e8b06c
 lastModified: '2024-11-23T04:00:42.000Z'
 gated: false
 disabled: false
-mask_token: <mask>
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -39,7 +39,7 @@ cardData:
   base_model:
   - nlpaueb/legal-bert-base-uncased
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -59,7 +59,7 @@ safetensors:
     F32: 133497600
   total: 133497600
 usedStorage: 534021456
-downloadsAllTime: 227
+downloadsAllTime: 277
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -100,4 +100,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 534.0
 approxSizeMb: 534.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

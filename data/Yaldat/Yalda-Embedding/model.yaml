@@ -1,29 +1,37 @@
-_id: 6a27d859505f91e448aee7d5
+_id: 6abf3432c7debc9f5657188b
 id: Yaldat/Yalda-Embedding
 private: false
-pipeline_tag: feature-extraction
+pipeline_tag: sentence-similarity
 library_name: sentence-transformers
 tags:
 - sentence-transformers
 - safetensors
 - qwen3
 - text-generation
+- persian
+- text-embeddings
+- dense-retrieval
+- semantic-search
 - transformers
-- sentence-similarity
+- knowledge-distillation
 - feature-extraction
-- text-embeddings-inference
-- arxiv:2506.05176
-- base_model:Qwen/Qwen3-0.6B-Base
-- base_model:finetune:Qwen/Qwen3-0.6B-Base
+- sentence-similarity
+- fa
+- eng
+- dataset:Yaldat/Persian-Pairwise
+- dataset:Yaldat/Persian-Pairwise-Embedded
+- base_model:Qwen/Qwen3-Embedding-0.6B
+- base_model:finetune:Qwen/Qwen3-Embedding-0.6B
 - license:apache-2.0
+- text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 0
-likes: 0
+downloads: 230
+likes: 5
 modelId: Yaldat/Yalda-Embedding
 author: Yaldat
-sha: 7e4324e6969bd9bc18de7a5ea35f4c13f0865c02
-lastModified: '2026-06-10T02:37:39.000Z'
+sha: 998d1710853957d4108eff6ebebdc9474d986552
+lastModified: '2026-10-11T14:57:44.000Z'
 gated: false
 disabled: false
 model-index: null
@@ -73,17 +81,28 @@ config:
     pad_token: <|endoftext|>
     unk_token: null
 cardData:
+  language:
+  - fa
+  - eng
   license: apache-2.0
-  base_model:
-  - Qwen/Qwen3-0.6B-Base
+  library_name: sentence-transformers
+  pipeline_tag: sentence-similarity
+  base_model: Qwen/Qwen3-Embedding-0.6B
+  base_model_relation: finetune
+  datasets:
+  - Yaldat/Persian-Pairwise
+  - Yaldat/Persian-Pairwise-Embedded
   tags:
-  - transformers
+  - persian
+  - text-embeddings
+  - dense-retrieval
+  - semantic-search
   - sentence-transformers
-  - sentence-similarity
+  - transformers
+  - knowledge-distillation
   - feature-extraction
-  - text-embeddings-inference
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModelForCausalLM
   pipeline_tag: text-generation
   processor: AutoTokenizer
 siblings:
@@ -100,13 +119,13 @@ siblings:
 - rfilename: tokenizer_config.json
 - rfilename: vocab.json
 spaces: []
-createdAt: '2026-06-09T09:09:45.000Z'
+createdAt: '2026-10-02T04:33:54.000Z'
 safetensors:
   parameters:
     F32: 595776512
   total: 595776512
-usedStorage: 4777702601
-downloadsAllTime: 0
+usedStorage: 2394563153
+downloadsAllTime: 562
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -139,4 +158,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 2383.1
 approxSizeMb: 2383.1
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

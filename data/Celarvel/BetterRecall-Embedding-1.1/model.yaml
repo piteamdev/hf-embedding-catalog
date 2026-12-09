@@ -1,0 +1,170 @@
+_id: 6b174b086c637c7141cfcbf3
+id: Celarvel/BetterRecall-Embedding-1.1
+private: false
+pipeline_tag: feature-extraction
+library_name: onnx
+tags:
+- onnx
+- betterrecall-embedding
+- embeddings
+- multimodal
+- image-text-retrieval
+- screenshots
+- embeddinggemma
+- feature-extraction
+- vi
+- en
+- base_model:google/embeddinggemma-2
+- base_model:finetune:google/embeddinggemma-2
+- license:apache-2.0
+- region:us
+downloads: 28
+likes: 0
+modelId: Celarvel/BetterRecall-Embedding-1.1
+author: Celarvel
+sha: 366732e75be8641c8d2c8b91bcd6a776175f4f3a
+lastModified: '2026-12-08T00:32:02.000Z'
+gated: false
+disabled: false
+model-index: null
+config:
+  model_type: betterrecall-embedding
+cardData:
+  license: apache-2.0
+  base_model: google/embeddinggemma-2
+  base_model_relation: finetune
+  pipeline_tag: feature-extraction
+  library_name: onnx
+  language:
+  - vi
+  - en
+  tags:
+  - embeddings
+  - multimodal
+  - image-text-retrieval
+  - screenshots
+  - onnx
+  - embeddinggemma
+siblings:
+- rfilename: .gitattributes
+- rfilename: README.md
+- rfilename: banner.png
+- rfilename: config.json
+- rfilename: full/fp16/embed_tokens.bf16
+- rfilename: full/fp16/export_report.json
+- rfilename: full/fp16/manifest.json
+- rfilename: full/fp16/nsfw_head.json
+- rfilename: full/fp16/nsfw_head.onnx
+- rfilename: full/fp16/text.onnx
+- rfilename: full/fp16/tokenizer.model
+- rfilename: full/fp16/vision.onnx
+- rfilename: full/fp32/embed_tokens.bf16
+- rfilename: full/fp32/export_report.json
+- rfilename: full/fp32/manifest.json
+- rfilename: full/fp32/nsfw_head.json
+- rfilename: full/fp32/nsfw_head.onnx
+- rfilename: full/fp32/text.onnx
+- rfilename: full/fp32/tokenizer.model
+- rfilename: full/fp32/vision.onnx
+- rfilename: full/int8/embed_tokens.bf16
+- rfilename: full/int8/export_report.json
+- rfilename: full/int8/manifest.json
+- rfilename: full/int8/nsfw_head.json
+- rfilename: full/int8/nsfw_head.onnx
+- rfilename: full/int8/text.onnx
+- rfilename: full/int8/tokenizer.model
+- rfilename: full/int8/vision.onnx
+- rfilename: lite/fp16/embed_tokens.bf16
+- rfilename: lite/fp16/manifest.json
+- rfilename: lite/fp16/text.onnx
+- rfilename: lite/fp16/tokenizer.model
+- rfilename: lite/fp32/embed_tokens.bf16
+- rfilename: lite/fp32/manifest.json
+- rfilename: lite/fp32/text.onnx
+- rfilename: lite/fp32/tokenizer.model
+- rfilename: lite/int8/embed_tokens.bf16
+- rfilename: lite/int8/manifest.json
+- rfilename: lite/int8/text.onnx
+- rfilename: lite/int8/tokenizer.model
+spaces: []
+createdAt: '2026-12-08T00:10:48.000Z'
+usedStorage: 2652615527
+downloadsAllTime: 28
+inferenceProviderMapping: {}
+configJson:
+  model_type: betterrecall-embedding
+  name: BetterRecall-Embedding-1.1
+  base_model: google/embeddinggemma-2
+  task: text and image embedding
+  format: onnx
+  embedding_dim: 768
+  image_token_budgets:
+  - 70
+  - 140
+  - 280
+  prompts:
+    query: 'task: search result | query: {text}'
+    document: 'title: none | text: {text}'
+  variants:
+    full/fp32:
+      graphs:
+      - text.onnx
+      - vision.onnx
+      nsfw_head: nsfw_head.onnx
+    full/fp16:
+      graphs:
+      - text.onnx
+      - vision.onnx
+      nsfw_head: nsfw_head.onnx
+    full/int8:
+      graphs:
+      - text.onnx
+      - vision.onnx
+      nsfw_head: nsfw_head.onnx
+    lite/fp32:
+      graphs:
+      - text.onnx
+    lite/fp16:
+      graphs:
+      - text.onnx
+    lite/int8:
+      graphs:
+      - text.onnx
+  side_files:
+  - embed_tokens.bf16
+  - tokenizer.model
+  - manifest.json
+  nsfw_head:
+    classes:
+    - safe
+    - borderline
+    - nsfw
+    outputs:
+    - logits
+    - scores
+    image_token_budgets:
+    - 70
+    - 140
+    - 280
+    builds:
+      full/fp32: fp32
+      full/fp16: fp32
+      full/int8: int8
+    default_setting: 0.8
+    block_borderline: true
+onnxFiles:
+  full/fp16/nsfw_head.onnx: 0.8
+  full/fp16/text.onnx: 274.9
+  full/fp16/vision.onnx: 336.6
+  full/fp32/nsfw_head.onnx: 0.8
+  full/fp32/text.onnx: 548.3
+  full/fp32/vision.onnx: 672.0
+  full/int8/nsfw_head.onnx: 0.8
+  full/int8/text.onnx: 215.5
+  full/int8/vision.onnx: 330.6
+  lite/fp16/text.onnx: 274.9
+  lite/fp32/text.onnx: 548.3
+  lite/int8/text.onnx: 215.5
+safetensorsSizeMb: 0.0
+approxSizeMb: 0.0
+fetchedAt: '2026-12-09T16:19:24.000Z'

@@ -2,9 +2,9 @@ _id: 6a01353e2487a75ba915a304
 id: Vladimirlv/ru-promptriever-qwen3-1.7b
 private: false
 pipeline_tag: feature-extraction
-library_name: transformers
+library_name: peft
 tags:
-- transformers
+- peft
 - safetensors
 - retrieval
 - dense-retrieval
@@ -16,28 +16,66 @@ tags:
 - lora
 - feature-extraction
 - ru
+- en
 - dataset:Vladimirlv/ru-promptriever-dataset
 - arxiv:2409.11136
 - base_model:Qwen/Qwen3-1.7B
 - base_model:adapter:Qwen/Qwen3-1.7B
 - license:cc-by-nc-4.0
-- endpoints_compatible
+- model-index
 - region:us
-downloads: 571
-likes: 0
+downloads: 33
+likes: 1
 modelId: Vladimirlv/ru-promptriever-qwen3-1.7b
 author: Vladimirlv
-sha: 1e33873b4a5ffb2b51ddd03177b9c74e6280d0cd
-lastModified: '2026-05-13T21:31:22.000Z'
+sha: 4250aa20f2992bc97c9497ee5bd9ed3f69bd6dc3
+lastModified: '2026-10-20T10:37:19.000Z'
 gated: false
 disabled: false
-model-index: null
+model-index:
+- name: ru-Promptriever-Qwen3-1.7B
+  results:
+  - task:
+      type: text-retrieval
+      name: Instruction-aware retrieval
+    dataset:
+      type: jhu-clsp/mFollowIR
+      name: mFollowIR-RU
+      config: rus
+      split: test
+      revision: 09eecbe45c54b4a6dfb8e68e345cae77337768e2
+    metrics:
+    - type: ndcg_at_20
+      name: Original-instruction nDCG@20
+      value: 0.50159
+      verified: false
+    - type: p_mrr
+      name: p-MRR (percentage points)
+      value: 12.97431633551755
+      verified: false
+  - task:
+      type: text-retrieval
+      name: Instruction-aware retrieval
+    dataset:
+      type: kaist-ai/InstructIR
+      name: InstructIR
+      split: test
+      revision: 42c3afabe480643b755a7099dbf0f9ebeedaf6ca
+    metrics:
+    - type: ndcg_at_10
+      name: nDCG@10
+      value: 0.89906
+      verified: false
+    - type: robustness_at_10
+      name: Robustness@10
+      value: 0.5994681557297817
+      verified: false
 config:
   tokenizer_config:
     bos_token: null
     eos_token: <|im_end|>
-    pad_token: <|endoftext|>
     unk_token: null
+    pad_token: <|endoftext|>
   chat_template_jinja: "{%- if tools %}\n    {{- '<|im_start|>system\\n' }}\n    {%- if messages[0].role == 'system' %}\n\
     \        {{- messages[0].content + '\\n\\n' }}\n    {%- endif %}\n    {{- \"# Tools\\n\\nYou may call one or more functions\
     \ to assist with the user query.\\n\\nYou are provided with function signatures within <tools></tools> XML tags:\\n<tools>\"\
@@ -74,9 +112,13 @@ config:
     \ + 1].role != \"tool\") %}\n            {{- '<|im_end|>\\n' }}\n        {%- endif %}\n    {%- endif %}\n{%- endfor %}\n\
     {%- if add_generation_prompt %}\n    {{- '<|im_start|>assistant\\n' }}\n    {%- if enable_thinking is defined and enable_thinking\
     \ is false %}\n        {{- '<think>\\n\\n</think>\\n\\n' }}\n    {%- endif %}\n{%- endif %}"
+  peft:
+    base_model_name_or_path: Qwen/Qwen3-1.7B
+    task_type: CAUSAL_LM
 cardData:
   language:
   - ru
+  - en
   license: cc-by-nc-4.0
   tags:
   - retrieval
@@ -91,15 +133,53 @@ cardData:
   datasets:
   - Vladimirlv/ru-promptriever-dataset
   pipeline_tag: feature-extraction
-  library_name: transformers
-transformersInfo:
-  auto_model: AutoModel
+  library_name: peft
+  model-index:
+  - name: ru-Promptriever-Qwen3-1.7B
+    results:
+    - task:
+        type: text-retrieval
+        name: Instruction-aware retrieval
+      dataset:
+        type: jhu-clsp/mFollowIR
+        name: mFollowIR-RU
+        config: rus
+        split: test
+        revision: 09eecbe45c54b4a6dfb8e68e345cae77337768e2
+      metrics:
+      - type: ndcg_at_20
+        name: Original-instruction nDCG@20
+        value: 0.50159
+        verified: false
+      - type: p_mrr
+        name: p-MRR (percentage points)
+        value: 12.97431633551755
+        verified: false
+    - task:
+        type: text-retrieval
+        name: Instruction-aware retrieval
+      dataset:
+        type: kaist-ai/InstructIR
+        name: InstructIR
+        split: test
+        revision: 42c3afabe480643b755a7099dbf0f9ebeedaf6ca
+      metrics:
+      - type: ndcg_at_10
+        name: nDCG@10
+        value: 0.89906
+        verified: false
+      - type: robustness_at_10
+        name: Robustness@10
+        value: 0.5994681557297817
+        verified: false
 siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
 - rfilename: adapter_config.json
 - rfilename: adapter_model.safetensors
+- rfilename: benchmark_comparison.csv
 - rfilename: chat_template.jinja
+- rfilename: evaluation_results.json
 - rfilename: last-checkpoint/README.md
 - rfilename: last-checkpoint/adapter_config.json
 - rfilename: last-checkpoint/adapter_model.safetensors
@@ -120,10 +200,10 @@ siblings:
 spaces: []
 createdAt: '2026-05-11T01:47:42.000Z'
 usedStorage: 13830941332
-downloadsAllTime: 571
+downloadsAllTime: 681
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 279.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

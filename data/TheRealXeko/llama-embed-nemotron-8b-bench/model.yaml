@@ -7,11 +7,10 @@ tags:
 - sentence-transformers
 - safetensors
 - llama_bidirec
-- image-feature-extraction
+- feature-extraction
 - transformers
 - text
 - sentence-similarity
-- feature-extraction
 - mteb
 - mmteb
 - custom_code
@@ -23,7 +22,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 16
+downloads: 13
 likes: 0
 modelId: TheRealXeko/llama-embed-nemotron-8b-bench
 author: TheRealXeko
@@ -62,7 +61,7 @@ cardData:
 transformersInfo:
   auto_model: AutoModel
   custom_class: llama_bidirectional_model.LlamaBidirectionalModel
-  pipeline_tag: image-feature-extraction
+  pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitattributes
 - rfilename: 1_Pooling/config.json
@@ -91,7 +90,7 @@ safetensors:
     BF16: 7504924672
   total: 7504924672
 usedStorage: 15027091288
-downloadsAllTime: 181
+downloadsAllTime: 323
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -133,4 +132,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 15009.9
 approxSizeMb: 15009.8
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

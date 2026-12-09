@@ -11,7 +11,7 @@ tags:
 - arxiv:1910.09700
 - endpoints_compatible
 - region:us
-downloads: 4
+downloads: 7
 likes: 0
 modelId: ljnlonoljpiljm/clip-vit-large
 author: ljnlonoljpiljm
@@ -19,6 +19,7 @@ sha: fef12927628b1360f5ac7e4f170351cbe5acbea9
 lastModified: '2024-09-23T21:02:57.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -36,7 +37,7 @@ cardData:
   library_name: transformers
   tags: []
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoProcessor
 siblings:
@@ -57,7 +58,7 @@ safetensors:
     F32: 386543360
   total: 386543360
 usedStorage: 1546239492
-downloadsAllTime: 5
+downloadsAllTime: 39
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -220,4 +221,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1546.2
 approxSizeMb: 1546.2
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

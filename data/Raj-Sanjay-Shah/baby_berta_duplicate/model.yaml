@@ -12,7 +12,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 5
+downloads: 11
 likes: 0
 modelId: Raj-Sanjay-Shah/baby_berta_duplicate
 author: Raj-Sanjay-Shah
@@ -34,7 +34,7 @@ config:
     sep_token: </s>
     unk_token: <unk>
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -54,7 +54,7 @@ safetensors:
     F32: 8515328
   total: 8515328
 usedStorage: 68181158
-downloadsAllTime: 286
+downloadsAllTime: 326
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: phueb/BabyBERTa-1
@@ -85,4 +85,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 34.1
 approxSizeMb: 34.1
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

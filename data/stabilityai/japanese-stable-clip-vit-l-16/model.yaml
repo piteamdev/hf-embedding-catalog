@@ -17,7 +17,7 @@ tags:
 - arxiv:2303.15343
 - license:other
 - region:us
-downloads: 1131
+downloads: 73
 likes: 28
 modelId: stabilityai/japanese-stable-clip-vit-l-16
 author: stabilityai
@@ -25,6 +25,7 @@ sha: cf1e8eeb10f098a2a4f49135dfb8fee3fb80e27f
 lastModified: '2024-07-10T12:09:44.000Z'
 gated: auto
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -35,12 +36,12 @@ config:
   model_type: japanese_stable_clip
   tokenizer_config:
     bos_token: <s>
-    cls_token: '[CLS]'
     eos_token: </s>
-    mask_token: '[MASK]'
-    pad_token: '[PAD]'
-    sep_token: '[SEP]'
     unk_token: <unk>
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
+    cls_token: '[CLS]'
+    mask_token: '[MASK]'
 cardData:
   language:
   - ja
@@ -84,10 +85,10 @@ safetensors:
     F32: 414409728
   total: 414409728
 usedStorage: 1658519406
-downloadsAllTime: 34528
+downloadsAllTime: 36551
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 1657.7
 approxSizeMb: 1657.6
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

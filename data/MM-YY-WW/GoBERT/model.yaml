@@ -4,6 +4,7 @@ private: false
 pipeline_tag: feature-extraction
 tags:
 - safetensors
+- bert
 - biology
 - Gene
 - Protein
@@ -16,7 +17,7 @@ tags:
 - feature-extraction
 - license:mit
 - region:us
-downloads: 15
+downloads: 39
 likes: 1
 modelId: MM-YY-WW/GoBERT
 author: MM-YY-WW
@@ -24,8 +25,18 @@ sha: cd37874db4c3ef209317276d8b9a3627e89dc157
 lastModified: '2025-04-25T17:46:40.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
-config: {}
+config:
+  architectures:
+  - GoBERTModel_Ex_Im
+  model_type: bert
+  tokenizer_config:
+    cls_token: '[CLS]'
+    mask_token: '[MASK]'
+    pad_token: '[PAD]'
+    sep_token: '[SEP]'
+    unk_token: '[UNK]'
 cardData:
   license: mit
   pipeline_tag: feature-extraction
@@ -59,7 +70,7 @@ safetensors:
     F32: 204894840
   total: 204894840
 usedStorage: 10948857480
-downloadsAllTime: 2581
+downloadsAllTime: 2987
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -86,4 +97,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 10948.9
 approxSizeMb: 819.6
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

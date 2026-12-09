@@ -18,9 +18,10 @@ tags:
 - base_model:finetune:Qwen/Qwen3-Embedding-0.6B
 - license:apache-2.0
 - endpoints_compatible
+- 8-bit
 - region:us
-downloads: 23
-likes: 1
+downloads: 84
+likes: 2
 modelId: techAInewb/Qwen3-Embedding-0.6B-INT8
 author: techAInewb
 sha: f974f47da0928b06ce8fca0611e8c0683b65946f
@@ -84,7 +85,7 @@ cardData:
   - text-embeddings-inference
   - quantized
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModelForCausalLM
   pipeline_tag: text-generation
   processor: AutoTokenizer
 siblings:
@@ -102,8 +103,13 @@ siblings:
 - rfilename: vocab.json
 spaces: []
 createdAt: '2025-11-30T02:50:29.000Z'
+safetensors:
+  parameters:
+    F16: 155718656
+    I8: 440401920
+  total: 596120576
 usedStorage: 763359985
-downloadsAllTime: 134
+downloadsAllTime: 817
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -164,5 +170,5 @@ configJson:
   vocab_size: 151669
 onnxFiles: {}
 safetensorsSizeMb: 751.9
-approxSizeMb: 0.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+approxSizeMb: 751.8
+fetchedAt: '2026-12-09T16:19:24.000Z'

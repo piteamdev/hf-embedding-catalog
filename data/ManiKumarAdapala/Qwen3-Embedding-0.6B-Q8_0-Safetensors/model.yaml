@@ -19,7 +19,7 @@ tags:
 - 8-bit
 - bitsandbytes
 - region:us
-downloads: 6
+downloads: 9
 likes: 1
 modelId: ManiKumarAdapala/Qwen3-Embedding-0.6B-Q8_0-Safetensors
 author: ManiKumarAdapala
@@ -85,7 +85,7 @@ cardData:
   pipeline_tag: feature-extraction
   library_name: transformers
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModelForCausalLM
   pipeline_tag: text-generation
   processor: AutoTokenizer
 siblings:
@@ -110,7 +110,7 @@ safetensors:
     I8: 440401920
   total: 596120576
 usedStorage: 764026941
-downloadsAllTime: 107
+downloadsAllTime: 160
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -186,4 +186,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 752.6
 approxSizeMb: 752.5
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

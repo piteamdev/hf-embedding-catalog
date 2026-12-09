@@ -15,12 +15,12 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 51
+downloads: 72
 likes: 0
 modelId: OpenVINO/Qwen3-Embedding-0.6B-fp16-ov
 author: OpenVINO
-sha: 82a0035040926a5c0dcf251209218e096c5eeb1c
-lastModified: '2026-02-25T10:08:36.000Z'
+sha: 1a1f1664caac487257b9dc7226cf01e6dae3fbb0
+lastModified: '2026-10-16T08:04:49.000Z'
 gated: false
 disabled: false
 model-index: null
@@ -75,11 +75,12 @@ cardData:
   library_name: transformers
   pipeline_tag: feature-extraction
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModelForCausalLM
   pipeline_tag: text-generation
   processor: AutoTokenizer
 siblings:
 - rfilename: .gitattributes
+- rfilename: 1_Pooling/config.json
 - rfilename: README.md
 - rfilename: added_tokens.json
 - rfilename: chat_template.jinja
@@ -98,7 +99,7 @@ siblings:
 spaces: []
 createdAt: '2025-10-16T14:13:31.000Z'
 usedStorage: 2402309080
-downloadsAllTime: 529
+downloadsAllTime: 1873
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -160,4 +161,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-09T22:07:05.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

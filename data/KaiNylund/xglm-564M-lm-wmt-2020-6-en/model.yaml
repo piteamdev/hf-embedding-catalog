@@ -10,7 +10,7 @@ tags:
 - feature-extraction
 - endpoints_compatible
 - region:us
-downloads: 2
+downloads: 10
 likes: 0
 modelId: KaiNylund/xglm-564M-lm-wmt-2020-6-en
 author: KaiNylund
@@ -23,7 +23,7 @@ config:
   - XGLMModel
   model_type: xglm
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -33,8 +33,6 @@ siblings:
 spaces: []
 createdAt: '2023-03-31T07:25:08.000Z'
 usedStorage: 2266371869
-downloadsAllTime: 268
-inferenceProviderMapping: {}
 configJson:
   _name_or_path: ./xglm-564M_models/en/2020_6_bytes
   activation_dropout: 0
@@ -63,4 +61,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

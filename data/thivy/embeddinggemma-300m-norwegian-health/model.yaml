@@ -6,6 +6,7 @@ library_name: sentence-transformers
 tags:
 - sentence-transformers
 - safetensors
+- gemma3_text
 - feature-extraction
 - sentence-similarity
 - transformers
@@ -24,9 +25,10 @@ tags:
 - base_model:finetune:google/embeddinggemma-300m
 - license:gemma
 - model-index
+- text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 3
+downloads: 22
 likes: 2
 modelId: thivy/embeddinggemma-300m-norwegian-health
 author: thivy
@@ -60,7 +62,16 @@ model-index:
       value: 0.985
       name: Accuracy@10
       verified: false
-config: {}
+config:
+  architectures:
+  - Gemma3TextModel
+  model_type: gemma3_text
+  tokenizer_config:
+    bos_token: <bos>
+    eos_token: <eos>
+    pad_token: <pad>
+    unk_token: <unk>
+    use_default_system_prompt: false
 cardData:
   language:
   - 'no'
@@ -120,6 +131,8 @@ cardData:
         verified: false
 transformersInfo:
   auto_model: AutoModel
+  pipeline_tag: feature-extraction
+  processor: AutoTokenizer
 siblings:
 - rfilename: .gitattributes
 - rfilename: 1_Pooling/config.json
@@ -143,7 +156,7 @@ safetensors:
     F32: 302863104
   total: 302863104
 usedStorage: 1263745878
-downloadsAllTime: 64
+downloadsAllTime: 463
 inferenceProviderMapping: {}
 configJson:
   _sliding_window_pattern: 6
@@ -205,4 +218,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1230.4
 approxSizeMb: 1211.5
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

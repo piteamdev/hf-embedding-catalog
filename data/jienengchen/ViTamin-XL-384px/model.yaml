@@ -6,14 +6,13 @@ library_name: transformers
 tags:
 - transformers
 - pytorch
-- image-feature-extraction
 - feature-extraction
 - custom_code
 - dataset:mlfoundations/datacomp_1b
 - arxiv:2404.02132
 - license:mit
 - region:us
-downloads: 17
+downloads: 45
 likes: 20
 modelId: jienengchen/ViTamin-XL-384px
 author: jienengchen
@@ -36,7 +35,7 @@ cardData:
 transformersInfo:
   auto_model: AutoModel
   custom_class: model.ViTaminCLIP
-  pipeline_tag: image-feature-extraction
+  pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
@@ -49,11 +48,14 @@ siblings:
 - rfilename: vitamin.py
 spaces:
 - ML4Sustain/EarthExplorer
+- bambok/multi_lingual_CLIP_demo
 - ML4RS-Anonymous/EarthEmbeddingExplorer
 - VoyagerXHF/EarthEmbeddingExplorer
+- Safa7778/ecg-r1-russian
+- hugging-apps/bioloom
 createdAt: '2024-04-02T23:56:49.000Z'
 usedStorage: 7401995915
-downloadsAllTime: 4959
+downloadsAllTime: 5095
 inferenceProviderMapping: {}
 configJson:
   _commit_hash: null
@@ -80,4 +82,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

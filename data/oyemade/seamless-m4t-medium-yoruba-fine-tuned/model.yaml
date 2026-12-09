@@ -9,7 +9,7 @@ tags:
 - feature-extraction
 - endpoints_compatible
 - region:us
-downloads: 4
+downloads: 16
 likes: 0
 modelId: oyemade/seamless-m4t-medium-yoruba-fine-tuned
 author: oyemade
@@ -22,7 +22,7 @@ config:
   - SeamlessM4Tv2Model
   model_type: seamless_m4t_v2
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -3612,7 +3612,7 @@ siblings:
 spaces: []
 createdAt: '2024-03-16T21:47:19.000Z'
 usedStorage: 10642175331
-downloadsAllTime: 119
+downloadsAllTime: 173
 inferenceProviderMapping: {}
 configJson:
   activation_dropout: 0.0
@@ -3722,4 +3722,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

@@ -7,21 +7,20 @@ tags:
 - transformers
 - safetensors
 - brain-mri-siglip
-- image-feature-extraction
+- feature-extraction
 - medical-imaging
 - mri
 - brain-mri
 - siglip
 - vision-language
 - contrastive-learning
-- feature-extraction
 - custom-code
 - pytorch
 - custom_code
 - base_model:google/medsiglip-448
 - base_model:finetune:google/medsiglip-448
 - region:us
-downloads: 15
+downloads: 16
 likes: 1
 modelId: shenxiaochen/brain-mri-siglip-freeze
 author: shenxiaochen
@@ -59,7 +58,7 @@ cardData:
 transformersInfo:
   auto_model: AutoModel
   custom_class: modeling_brain_mri_siglip.BrainMRISiglipModel
-  pipeline_tag: image-feature-extraction
+  pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
@@ -83,7 +82,7 @@ safetensors:
     F32: 884111024
   total: 884111024
 usedStorage: 3537356090
-downloadsAllTime: 31
+downloadsAllTime: 88
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -258,4 +257,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 3536.6
 approxSizeMb: 3536.4
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

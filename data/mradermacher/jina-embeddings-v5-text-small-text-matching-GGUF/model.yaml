@@ -20,12 +20,11 @@ tags:
 - license:cc-by-nc-4.0
 - endpoints_compatible
 - region:us
-- conversational
-downloads: 253
+downloads: 52
 likes: 0
 modelId: mradermacher/jina-embeddings-v5-text-small-text-matching-GGUF
 author: mradermacher
-sha: 224c233d3ea2ce50bd7208e81eaf01a54cd3ec04
+sha: d93acac6a23c94ccb11a273f59e6c2a74c2223db
 lastModified: '2026-04-03T21:32:15.000Z'
 gated: false
 disabled: false
@@ -94,6 +93,7 @@ gguf:
     \ is false %}\n        {{- '<think>\\n\\n</think>\\n\\n' }}\n    {%- endif %}\n{%- endif %}"
   bos_token: <|endoftext|>
   eos_token: <|im_end|>
+  pooling_type: 3
   totalFileSize: 1198183264
 siblings:
 - rfilename: .gitattributes
@@ -113,10 +113,10 @@ siblings:
 spaces: []
 createdAt: '2026-04-03T21:17:36.000Z'
 usedStorage: 5697962112
-downloadsAllTime: 945
+downloadsAllTime: 1558
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-08T13:32:59.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

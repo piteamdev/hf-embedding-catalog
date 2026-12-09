@@ -10,7 +10,7 @@ tags:
 - feature-extraction
 - endpoints_compatible
 - region:us
-downloads: 3
+downloads: 6
 likes: 0
 modelId: thienltn2010/foody-bi-sentiment-phobert
 author: thienltn2010
@@ -24,7 +24,7 @@ config:
   - RobertaModel
   model_type: roberta
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -34,7 +34,7 @@ siblings:
 spaces: []
 createdAt: '2022-12-27T15:25:48.000Z'
 usedStorage: 1080077045
-downloadsAllTime: 352
+downloadsAllTime: 417
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: foody-bi-sentiment-phobert
@@ -67,4 +67,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

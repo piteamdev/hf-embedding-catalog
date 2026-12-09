@@ -8,16 +8,15 @@ tags:
 - onnx
 - safetensors
 - yar
-- image-feature-extraction
+- feature-extraction
 - endpoints
 - embedding
 - retrieval
 - hyperbolic-geometry
 - matryoshka
-- feature-extraction
 - custom_code
 - region:us
-downloads: 5
+downloads: 42
 likes: 6
 modelId: YARlabs/v5_Embedding_0.5B
 author: YARlabs
@@ -50,7 +49,7 @@ cardData:
 transformersInfo:
   auto_model: AutoModel
   custom_class: modeling_yar.YarEmbeddingModel
-  pipeline_tag: image-feature-extraction
+  pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
@@ -74,7 +73,7 @@ safetensors:
     F16: 595776512
   total: 595907712
 usedStorage: 2401528722
-downloadsAllTime: 528
+downloadsAllTime: 1972
 inferenceProviderMapping: {}
 configJson:
   vocab_size: 151669
@@ -156,4 +155,4 @@ onnxFiles:
   v5_Embedding.onnx: 5.9
 safetensorsSizeMb: 1192.1
 approxSizeMb: 1192.1
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

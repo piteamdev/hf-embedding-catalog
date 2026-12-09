@@ -14,7 +14,7 @@ tags:
 - 4-bit
 - gptq
 - region:us
-downloads: 9
+downloads: 18
 likes: 1
 modelId: shuyuej/SFR-Embedding-2_R-GPTQ
 author: shuyuej
@@ -39,7 +39,7 @@ config:
 cardData:
   license: apache-2.0
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -63,7 +63,7 @@ safetensors:
     F16: 262410240
   total: 7241732096
 usedStorage: 4156378923
-downloadsAllTime: 1501
+downloadsAllTime: 1594
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: shuyuej/SFR-Embedding-2_R-GPTQ
@@ -107,4 +107,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 4155.9
 approxSizeMb: 28442.1
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

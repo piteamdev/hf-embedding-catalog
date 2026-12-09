@@ -11,7 +11,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 6
+downloads: 43
 likes: 2
 modelId: PhilipGAQ/BGE_M3_Mindspore
 author: PhilipGAQ
@@ -33,7 +33,7 @@ config:
     sep_token: </s>
     unk_token: <unk>
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -55,7 +55,7 @@ safetensors:
     F32: 567754752
   total: 567754752
 usedStorage: 2299520409
-downloadsAllTime: 16
+downloadsAllTime: 182
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: /data/home/angqing/.cache/modelscope/hub/Xorbits/bge-m3
@@ -86,4 +86,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 2271.1
 approxSizeMb: 2271.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

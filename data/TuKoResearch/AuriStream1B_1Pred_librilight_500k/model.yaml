@@ -7,18 +7,17 @@ tags:
 - transformers
 - safetensors
 - AuriStream.AuriStream
-- image-feature-extraction
+- feature-extraction
 - audio
 - speech
 - autoregressive
 - custom_code
-- feature-extraction
 - en
 - dataset:LibriLight
 - arxiv:2508.11598
 - license:apache-2.0
 - region:us
-downloads: 21
+downloads: 20
 likes: 0
 modelId: TuKoResearch/AuriStream1B_1Pred_librilight_500k
 author: TuKoResearch
@@ -53,7 +52,7 @@ cardData:
 transformersInfo:
   auto_model: AutoModel
   custom_class: modeling_auristream.AuriStream
-  pipeline_tag: image-feature-extraction
+  pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
@@ -68,7 +67,7 @@ safetensors:
     F32: 970056960
   total: 970056960
 usedStorage: 3880259344
-downloadsAllTime: 89
+downloadsAllTime: 184
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: TuKoResearch/AuriStream1B_1Pred_librilight_500k
@@ -91,4 +90,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 3880.3
 approxSizeMb: 3880.2
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

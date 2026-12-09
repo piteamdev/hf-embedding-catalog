@@ -10,7 +10,7 @@ tags:
 - feature-extraction
 - endpoints_compatible
 - region:us
-downloads: 3
+downloads: 6
 likes: 0
 modelId: pitchghost/tweet-roberta-base-embeddings-v1
 author: pitchghost
@@ -24,7 +24,7 @@ config:
   - RobertaModel
   model_type: roberta
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -37,7 +37,7 @@ siblings:
 spaces: []
 createdAt: '2024-07-22T22:18:01.000Z'
 usedStorage: 498829889
-downloadsAllTime: 75
+downloadsAllTime: 110
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: ./tmp_new_twitter_roberta/
@@ -69,4 +69,4 @@ onnxFiles:
   model.onnx: 498.8
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

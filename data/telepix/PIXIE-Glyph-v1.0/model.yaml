@@ -7,11 +7,10 @@ tags:
 - transformers
 - safetensors
 - jina_clip
-- image-feature-extraction
+- feature-extraction
 - xlm-roberta
 - eva02
 - clip
-- feature-extraction
 - sentence-similarity
 - retrieval
 - multimodal
@@ -25,14 +24,15 @@ tags:
 - arxiv:2412.08802
 - license:cc-by-nc-4.0
 - region:us
-downloads: 12
-likes: 3
+downloads: 35
+likes: 4
 modelId: telepix/PIXIE-Glyph-v1.0
 author: telepix
 sha: 184e7703ab14b07a1288b48e371c8e54830f2df2
 lastModified: '2026-01-15T03:45:25.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -71,7 +71,7 @@ cardData:
 transformersInfo:
   auto_model: AutoModel
   custom_class: jinaai/jina-clip-implementation--modeling_clip.JinaCLIPModel
-  pipeline_tag: image-feature-extraction
+  pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
@@ -97,7 +97,7 @@ safetensors:
     BF16: 865278476
   total: 865278476
 usedStorage: 1749556983
-downloadsAllTime: 108
+downloadsAllTime: 275
 inferenceProviderMapping: {}
 configJson:
   add_projections: false
@@ -172,4 +172,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1730.7
 approxSizeMb: 1730.6
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

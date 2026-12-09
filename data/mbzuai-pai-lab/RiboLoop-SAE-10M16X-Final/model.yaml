@@ -1,0 +1,129 @@
+_id: 6b07286855f90e6d550587ed
+id: mbzuai-pai-lab/RiboLoop-SAE-10M16X-Final
+private: false
+pipeline_tag: feature-extraction
+library_name: pytorch
+tags:
+- pytorch
+- safetensors
+- biology
+- rna
+- sparse-autoencoder
+- topk
+- saeflow
+- interpretability
+- feature-extraction
+- arxiv:2612.12434
+- base_model:mbzuai-pai-lab/RiboLoop-FM-10M-Alpha-Base
+- base_model:finetune:mbzuai-pai-lab/RiboLoop-FM-10M-Alpha-Base
+- license:cc-by-nc-4.0
+- region:us
+downloads: 23
+likes: 0
+modelId: mbzuai-pai-lab/RiboLoop-SAE-10M16X-Final
+author: mbzuai-pai-lab
+sha: 3d914eeab4225bdde599a1eeffa95d4ae7f7e75d
+lastModified: '2026-12-09T02:49:07.000Z'
+gated: false
+disabled: false
+model-index: null
+config: {}
+cardData:
+  license: cc-by-nc-4.0
+  library_name: pytorch
+  pipeline_tag: feature-extraction
+  base_model: mbzuai-pai-lab/RiboLoop-FM-10M-Alpha-Base
+  tags:
+  - biology
+  - rna
+  - sparse-autoencoder
+  - topk
+  - saeflow
+  - interpretability
+siblings:
+- rfilename: .gitattributes
+- rfilename: LICENSE
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: infer_sae.py
+- rfilename: model.safetensors
+spaces: []
+createdAt: '2026-11-25T18:26:48.000Z'
+safetensors:
+  parameters:
+    F32: 13118080
+  total: 13118080
+usedStorage: 52472664
+downloadsAllTime: 23
+inferenceProviderMapping: {}
+configJson:
+  sae:
+    class: topk
+    d_model: 640
+    d_sae: 10240
+    normalize_decoder: true
+    project_decoder_grad: true
+    apply_b_dec_to_input: true
+    k: 64
+    post_activation: relu
+  site: final
+  hook_module: emb_layer_norm_after
+  hook_occurrence: last
+  architecture: alpha
+  loop_depth:
+    sampler: per FM batch, round(k_min + (k_max - k_min) * Beta(alpha, beta))
+    k_min: 4
+    k_max: 20
+    beta_alpha: 2.0
+    beta_beta: 2.0
+  backbone:
+    model: mbzuai-pai-lab/RiboLoop-FM-10M-Alpha-Base
+    revision: 34277cf309f7427a928a642f816e6e9367040cb6
+    dtype: bfloat16
+  num_parameters: 13118080
+  training:
+    dataset: mbzuai-pai-lab/RiboLoop-SAE-Sequence
+    dataset_revision: 94d253583e50c039a54f1d5e349697fe59d79598
+    tokens: 409601402
+    sequences: 1292829
+    batch_size: 4096
+    learning_rate: 1.0e-05
+    seed: 42
+    centering: train_mean_initialized_learned_decoder_bias
+    calibration_tokens: 65536
+    saeflow_version: 0.4.1
+  validation:
+    tokens: 2001771.0
+    mse: 0.0062919774007071825
+    ev: 0.9021231024287303
+    l0: 64.0
+    by_loop_depth:
+      '4':
+        tokens: 2001771.0
+        mse: 0.007891479410519127
+        ev: 0.8783374026767689
+        l0: 64.0
+      '8':
+        tokens: 2001771.0
+        mse: 0.005966748882573801
+        ev: 0.9071120862502408
+        l0: 64.0
+      '12':
+        tokens: 2001771.0
+        mse: 0.005823574952833553
+        ev: 0.9088100855916544
+        l0: 64.0
+      '16':
+        tokens: 2001771.0
+        mse: 0.005832526927383745
+        ev: 0.9087559839020962
+        l0: 64.0
+      '20':
+        tokens: 2001771.0
+        mse: 0.005945556830225688
+        ev: 0.9075999537228914
+        l0: 64.0
+onnxFiles: {}
+safetensorsSizeMb: 52.5
+approxSizeMb: 52.5
+fetchedAt: '2026-12-09T16:19:24.000Z'

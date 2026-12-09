@@ -10,7 +10,7 @@ tags:
 - feature-extraction
 - endpoints_compatible
 - region:us
-downloads: 1
+downloads: 12
 likes: 0
 modelId: tsuyuan/long-t5-encodec-tglobal-base
 author: tsuyuan
@@ -27,7 +27,7 @@ config:
     pad_token: <pad>
     unk_token: <unk>
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -42,7 +42,7 @@ siblings:
 spaces: []
 createdAt: '2023-05-09T08:33:46.000Z'
 usedStorage: 1840689125
-downloadsAllTime: 263
+downloadsAllTime: 321
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: google/long-t5-tglobal-base
@@ -80,4 +80,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

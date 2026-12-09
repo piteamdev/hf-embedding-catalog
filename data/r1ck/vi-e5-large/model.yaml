@@ -11,7 +11,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 3
+downloads: 8
 likes: 0
 modelId: r1ck/vi-e5-large
 author: r1ck
@@ -39,7 +39,7 @@ config:
     sep_token: </s>
     unk_token: <unk>
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -61,7 +61,7 @@ safetensors:
     F32: 559890432
   total: 559890946
 usedStorage: 2261763079
-downloadsAllTime: 5
+downloadsAllTime: 50
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: tmp/
@@ -92,4 +92,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 2239.6
 approxSizeMb: 2239.6
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

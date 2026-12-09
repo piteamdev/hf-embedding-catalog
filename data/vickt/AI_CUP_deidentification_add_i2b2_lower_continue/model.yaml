@@ -11,7 +11,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 2
+downloads: 8
 likes: 0
 modelId: vickt/AI_CUP_deidentification_add_i2b2_lower_continue
 author: vickt
@@ -33,7 +33,7 @@ config:
     sep_token: </s>
     unk_token: <unk>
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -48,7 +48,7 @@ siblings:
 spaces: []
 createdAt: '2023-12-04T15:06:37.000Z'
 usedStorage: 2843055001
-downloadsAllTime: 36
+downloadsAllTime: 73
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: chpt_addi2b2/formal_roberta-large_allsplit_lower_continue/output/checkpoint-67210
@@ -307,4 +307,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

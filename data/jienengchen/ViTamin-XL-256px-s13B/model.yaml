@@ -6,14 +6,13 @@ library_name: transformers
 tags:
 - transformers
 - pytorch
-- image-feature-extraction
 - feature-extraction
 - custom_code
 - dataset:mlfoundations/datacomp_1b
 - arxiv:2404.02132
 - license:mit
 - region:us
-downloads: 4
+downloads: 6
 likes: 0
 modelId: jienengchen/ViTamin-XL-256px-s13B
 author: jienengchen
@@ -36,7 +35,7 @@ cardData:
 transformersInfo:
   auto_model: AutoModel
   custom_class: model.ViTaminCLIP
-  pipeline_tag: image-feature-extraction
+  pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
@@ -50,7 +49,7 @@ siblings:
 spaces: []
 createdAt: '2024-05-03T05:29:49.000Z'
 usedStorage: 3699396974
-downloadsAllTime: 209
+downloadsAllTime: 248
 inferenceProviderMapping: {}
 configJson:
   _commit_hash: null
@@ -77,4 +76,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

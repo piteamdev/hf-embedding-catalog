@@ -7,11 +7,10 @@ tags:
 - transformers
 - safetensors
 - semcsemulti
-- image-feature-extraction
+- feature-extraction
 - embedding
 - scientific
 - abstract
-- feature-extraction
 - custom_code
 - en
 - arxiv:2510.11599
@@ -19,7 +18,7 @@ tags:
 - base_model:finetune:KISTI-AI/Scideberta-full
 - license:mit
 - region:us
-downloads: 11
+downloads: 18
 likes: 0
 modelId: CLAUSE-Bielefeld/SemCSE-Multi-Medical
 author: CLAUSE-Bielefeld
@@ -27,6 +26,7 @@ sha: 61f5e6cc78a4f27d364cf81032bbb99242e86ee5
 lastModified: '2025-10-14T13:03:19.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -58,7 +58,7 @@ cardData:
 transformersInfo:
   auto_model: AutoModel
   custom_class: modeling_semcsemulti.SemCSEMulti
-  pipeline_tag: image-feature-extraction
+  pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
@@ -78,7 +78,7 @@ safetensors:
     F32: 184177152
   total: 184177152
 usedStorage: 739197776
-downloadsAllTime: 31
+downloadsAllTime: 151
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -99,4 +99,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 736.7
 approxSizeMb: 736.7
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

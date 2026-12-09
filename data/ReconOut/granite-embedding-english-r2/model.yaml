@@ -27,6 +27,7 @@ sha: 5be21f243f5ece574d4c2e8bed604c228c5aa791
 lastModified: '2026-05-04T00:44:44.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -50,7 +51,7 @@ cardData:
   - transformers
   - mteb
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -72,7 +73,7 @@ safetensors:
     BF16: 149014272
   total: 149014272
 usedStorage: 894128612
-downloadsAllTime: 19
+downloadsAllTime: 411
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -123,4 +124,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 298.0
 approxSizeMb: 298.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

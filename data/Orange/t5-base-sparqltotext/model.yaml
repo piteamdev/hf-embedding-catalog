@@ -10,7 +10,7 @@ tags:
 - feature-extraction
 - endpoints_compatible
 - region:us
-downloads: 6
+downloads: 7
 likes: 0
 modelId: Orange/t5-base-sparqltotext
 author: Orange
@@ -23,7 +23,7 @@ config:
   - T5Model
   model_type: t5
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -34,7 +34,7 @@ siblings:
 spaces: []
 createdAt: '2024-01-15T13:17:17.000Z'
 usedStorage: 1783171985
-downloadsAllTime: 452
+downloadsAllTime: 605
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: t5-base-all_datasets-full_context-answer
@@ -93,4 +93,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

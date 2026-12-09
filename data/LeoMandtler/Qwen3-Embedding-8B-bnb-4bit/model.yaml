@@ -20,7 +20,7 @@ tags:
 - endpoints_compatible
 - 8-bit
 - region:us
-downloads: 7
+downloads: 11
 likes: 0
 modelId: LeoMandtler/Qwen3-Embedding-8B-bnb-4bit
 author: LeoMandtler
@@ -72,7 +72,7 @@ cardData:
   - feature-extraction
   - text-embeddings-inference
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModelForCausalLM
   pipeline_tag: text-generation
   processor: AutoTokenizer
 siblings:
@@ -99,7 +99,7 @@ safetensors:
     U8: 3581454759
   total: 4203475303
 usedStorage: 4838091250
-downloadsAllTime: 235
+downloadsAllTime: 482
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -132,4 +132,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 4826.7
 approxSizeMb: 4826.5
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

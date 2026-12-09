@@ -12,7 +12,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 2
+downloads: 10
 likes: 0
 modelId: Lennard-Heuer/fine_tuned_unixcoder_NL_NL_V2
 author: Lennard-Heuer
@@ -38,7 +38,7 @@ cardData:
   library_name: transformers
   tags: []
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -58,7 +58,7 @@ safetensors:
     F32: 125929728
   total: 125929728
 usedStorage: 503741296
-downloadsAllTime: 3
+downloadsAllTime: 54
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: microsoft/unixcoder-base
@@ -90,4 +90,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 503.7
 approxSizeMb: 503.7
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

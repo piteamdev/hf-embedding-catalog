@@ -1,0 +1,130 @@
+_id: 6b1451a21608b0905bdbc69a
+id: kurolace/kurolace-embed-small-zh-v1
+private: false
+pipeline_tag: feature-extraction
+library_name: sentence-transformers
+tags:
+- sentence-transformers
+- onnx
+- safetensors
+- bert
+- sentence-similarity
+- feature-extraction
+- chinese-embedding
+- int8
+- fp16
+- on-device-ai
+- mobile-ai
+- companion-ai
+- ai-memory
+- rag
+- zh
+- base_model:BAAI/bge-small-zh-v1.5
+- base_model:quantized:BAAI/bge-small-zh-v1.5
+- license:apache-2.0
+- text-embeddings-inference
+- endpoints_compatible
+- region:us
+downloads: 36
+likes: 0
+modelId: kurolace/kurolace-embed-small-zh-v1
+author: kurolace
+sha: 336981fd0872446f94382961a0672dc1a1bc4027
+lastModified: '2026-12-06T16:11:09.000Z'
+gated: false
+disabled: false
+mask_token: '[MASK]'
+model-index: null
+config:
+  architectures:
+  - BertModel
+  model_type: bert
+  tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
+    cls_token: '[CLS]'
+    mask_token: '[MASK]'
+cardData:
+  language:
+  - zh
+  license: apache-2.0
+  library_name: sentence-transformers
+  pipeline_tag: feature-extraction
+  base_model:
+  - BAAI/bge-small-zh-v1.5
+  tags:
+  - sentence-transformers
+  - sentence-similarity
+  - feature-extraction
+  - chinese-embedding
+  - onnx
+  - int8
+  - fp16
+  - on-device-ai
+  - mobile-ai
+  - companion-ai
+  - ai-memory
+  - rag
+siblings:
+- rfilename: .gitattributes
+- rfilename: 1_Pooling/config.json
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: config_sentence_transformers.json
+- rfilename: model.safetensors
+- rfilename: modules.json
+- rfilename: onnx/model_fp16.onnx
+- rfilename: onnx/model_quantized.onnx
+- rfilename: sentence_bert_config.json
+- rfilename: special_tokens_map.json
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+- rfilename: vocab.txt
+spaces: []
+createdAt: '2026-12-05T18:02:10.000Z'
+safetensors:
+  parameters:
+    F32: 23953920
+  total: 23953920
+usedStorage: 167349052
+downloadsAllTime: 36
+inferenceProviderMapping: {}
+configJson:
+  add_cross_attention: false
+  architectures:
+  - BertModel
+  attention_probs_dropout_prob: 0.1
+  bos_token_id: null
+  classifier_dropout: null
+  dtype: float32
+  eos_token_id: null
+  gradient_checkpointing: false
+  hidden_act: gelu
+  hidden_dropout_prob: 0.1
+  hidden_size: 512
+  id2label:
+    '0': LABEL_0
+  initializer_range: 0.02
+  intermediate_size: 2048
+  is_decoder: false
+  label2id:
+    LABEL_0: 0
+  layer_norm_eps: 1.0e-12
+  max_position_embeddings: 512
+  model_type: bert
+  num_attention_heads: 8
+  num_hidden_layers: 4
+  pad_token_id: 0
+  position_embedding_type: absolute
+  tie_word_embeddings: true
+  transformers_version: 5.20.2
+  type_vocab_size: 2
+  use_cache: true
+  vocab_size: 21128
+onnxFiles:
+  onnx/model_fp16.onnx: 47.5
+  onnx/model_quantized.onnx: 24.0
+safetensorsSizeMb: 95.8
+approxSizeMb: 95.8
+fetchedAt: '2026-12-09T16:19:24.000Z'

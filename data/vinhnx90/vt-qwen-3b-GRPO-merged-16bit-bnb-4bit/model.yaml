@@ -82,7 +82,7 @@ cardData:
   language:
   - en
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -106,10 +106,52 @@ safetensors:
     U8: 86790332
   total: 1092067836
 usedStorage: 2066037766
-downloadsAllTime: 115
+downloadsAllTime: 160
 inferenceProviderMapping: {}
-configJson: null
+configJson:
+  _name_or_path: vinhnx90/vt-qwen-3b-GRPO-merged-16bit
+  architectures:
+  - Qwen2Model
+  attention_dropout: 0.0
+  eos_token_id: 151645
+  hidden_act: silu
+  hidden_size: 2048
+  initializer_range: 0.02
+  intermediate_size: 11008
+  max_position_embeddings: 32768
+  max_window_layers: 70
+  model_type: qwen2
+  num_attention_heads: 16
+  num_hidden_layers: 36
+  num_key_value_heads: 2
+  pad_token_id: 151654
+  quantization_config:
+    _load_in_4bit: true
+    _load_in_8bit: false
+    bnb_4bit_compute_dtype: bfloat16
+    bnb_4bit_quant_storage: bfloat16
+    bnb_4bit_quant_type: fp4
+    bnb_4bit_use_double_quant: true
+    llm_int8_enable_fp32_cpu_offload: false
+    llm_int8_has_fp16_weight: false
+    llm_int8_skip_modules: null
+    llm_int8_threshold: 6.0
+    load_in_4bit: true
+    load_in_8bit: false
+    quant_method: bitsandbytes
+  rms_norm_eps: 1.0e-06
+  rope_scaling: null
+  rope_theta: 1000000.0
+  sliding_window: null
+  tie_word_embeddings: true
+  torch_dtype: float16
+  transformers_version: 4.49.0
+  unsloth_fixed: true
+  unsloth_version: 2025.3.18
+  use_cache: true
+  use_sliding_window: false
+  vocab_size: 151936
 onnxFiles: {}
-safetensorsSizeMb: 0.0
+safetensorsSizeMb: 2054.6
 approxSizeMb: 2097.8
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

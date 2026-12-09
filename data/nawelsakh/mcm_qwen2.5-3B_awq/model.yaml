@@ -14,7 +14,7 @@ tags:
 - 4-bit
 - awq
 - region:us
-downloads: 3
+downloads: 7
 likes: 0
 modelId: nawelsakh/mcm_qwen2.5-3B_awq
 author: nawelsakh
@@ -62,7 +62,7 @@ cardData:
   library_name: transformers
   tags: []
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -84,7 +84,7 @@ safetensors:
     F16: 311406592
   total: 3085938688
 usedStorage: 3452529949
-downloadsAllTime: 20
+downloadsAllTime: 60
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: ./mcm_qwen2.5-3B_awq
@@ -128,4 +128,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 2064.4
 approxSizeMb: 11720.9
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

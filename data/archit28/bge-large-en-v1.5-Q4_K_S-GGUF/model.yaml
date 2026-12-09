@@ -19,7 +19,7 @@ tags:
 - model-index
 - endpoints_compatible
 - region:us
-downloads: 12
+downloads: 18
 likes: 0
 modelId: archit28/bge-large-en-v1.5-Q4_K_S-GGUF
 author: archit28
@@ -3504,6 +3504,7 @@ model-index:
     - type: max_f1
       value: 77.6957163958641
       verified: false
+config: {}
 cardData:
   base_model: BAAI/bge-large-en-v1.5
   language:
@@ -6996,6 +6997,13 @@ cardData:
         verified: false
 transformersInfo:
   auto_model: AutoModel
+gguf:
+  total: 334092288
+  architecture: bert
+  context_length: 512
+  causal: false
+  pooling_type: 2
+  totalFileSize: 201646304
 siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
@@ -7004,9 +7012,8 @@ spaces:
 - mteb/leaderboard_legacy
 - SmileXing/leaderboard
 - sq66/leaderboard_legacy
-- q275343119/leaderboard
-- Chengyanci/11
 - yanciyuyu/1
+- Chengyanci/11
 - n8n-1/8
 - reader-1/1
 - lake-synctv/leaderboard
@@ -7014,10 +7021,10 @@ spaces:
 - hhyz/Leaderboard
 createdAt: '2024-07-12T00:32:49.000Z'
 usedStorage: 201646304
-downloadsAllTime: 198
+downloadsAllTime: 320
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

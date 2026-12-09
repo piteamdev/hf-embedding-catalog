@@ -11,7 +11,7 @@ tags:
 - sv
 - endpoints_compatible
 - region:us
-downloads: 7
+downloads: 30
 likes: 0
 modelId: KBLab/megatron.bert-base.spe-bpe-64k-no_pretok.25k-steps
 author: KBLab
@@ -19,6 +19,7 @@ sha: f6638ad0a64c17aa329673c95b1282dc87b2ff78
 lastModified: '2024-04-23T08:43:42.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -36,7 +37,7 @@ cardData:
   language:
   - sv
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -48,15 +49,14 @@ siblings:
 - rfilename: special_tokens_map.json
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
-spaces:
-- eduagarcia/multilingual-tokenizer-leaderboard
+spaces: []
 createdAt: '2024-04-23T08:21:06.000Z'
 safetensors:
   parameters:
     F32: 135193344
   total: 135193344
 usedStorage: 540795080
-downloadsAllTime: 202
+downloadsAllTime: 311
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: megatron.bert-base.spe-bpe-64k-no_pretok.25k-steps
@@ -83,4 +83,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 540.8
 approxSizeMb: 540.8
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

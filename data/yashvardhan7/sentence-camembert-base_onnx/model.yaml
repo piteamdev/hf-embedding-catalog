@@ -11,7 +11,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 7
+downloads: 34
 likes: 0
 modelId: yashvardhan7/sentence-camembert-base_onnx
 author: yashvardhan7
@@ -33,7 +33,7 @@ config:
     sep_token: </s>
     unk_token: <unk>
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -51,7 +51,7 @@ siblings:
 spaces: []
 createdAt: '2024-04-11T20:28:32.000Z'
 usedStorage: 1324283821
-downloadsAllTime: 196
+downloadsAllTime: 310
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: intfloat/multilingual-e5-large-instruct
@@ -86,4 +86,4 @@ onnxFiles:
   onnx/model_quantized.onnx: 110.9
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

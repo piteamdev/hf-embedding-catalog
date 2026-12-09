@@ -7,20 +7,19 @@ tags:
 - transformers
 - pytorch
 - contrastive_bert
-- image-feature-extraction
+- feature-extraction
 - contrastive-learning
 - medical-text
 - clinical-text
 - sentence-similarity
 - triplet-loss
 - bert
-- feature-extraction
 - custom_code
 - en
 - dataset:custom
 - license:apache-2.0
 - region:us
-downloads: 11
+downloads: 15
 likes: 0
 modelId: nikhil061307/contrastive-learning-bert-v3
 author: nikhil061307
@@ -28,6 +27,7 @@ sha: 2c387c6604ee6603e3c179f29382f727e1206763
 lastModified: '2025-08-06T18:28:45.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   model_type: contrastive_bert
@@ -61,7 +61,7 @@ cardData:
 transformersInfo:
   auto_model: AutoModel
   custom_class: modeling_contrastive.ContrastiveModel
-  pipeline_tag: image-feature-extraction
+  pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
@@ -74,7 +74,7 @@ siblings:
 spaces: []
 createdAt: '2025-08-06T18:28:39.000Z'
 usedStorage: 1092813662
-downloadsAllTime: 28
+downloadsAllTime: 164
 inferenceProviderMapping: {}
 configJson:
   model_type: contrastive_bert
@@ -88,4 +88,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

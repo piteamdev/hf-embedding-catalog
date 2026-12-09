@@ -7,16 +7,15 @@ tags:
 - sentence-transformers
 - safetensors
 - svd_qwen3
-- image-feature-extraction
+- feature-extraction
 - transformers
 - sentence-similarity
-- feature-extraction
 - text-embeddings-inference
 - custom_code
 - license:apache-2.0
 - endpoints_compatible
 - region:us
-downloads: 12
+downloads: 14
 likes: 3
 modelId: Tarka-AIR/Tarka-Embedding-10M-V1-Preview
 author: Tarka-AIR
@@ -24,6 +23,7 @@ sha: 304bb8b82474bd0263c58edd6911551ae5ee383f
 lastModified: '2025-12-17T20:52:52.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -49,7 +49,7 @@ cardData:
 transformersInfo:
   auto_model: AutoModel
   custom_class: qwen3_modeling.SVDQwen3Model
-  pipeline_tag: image-feature-extraction
+  pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitattributes
 - rfilename: 1_Pooling/config.json
@@ -70,7 +70,7 @@ safetensors:
     BF16: 10510592
   total: 10510592
 usedStorage: 21030912
-downloadsAllTime: 89
+downloadsAllTime: 309
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -112,4 +112,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 21.0
 approxSizeMb: 21.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

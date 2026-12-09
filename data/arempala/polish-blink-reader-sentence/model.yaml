@@ -1,0 +1,97 @@
+_id: 6b0d5011295c682e8483f1ef
+id: arempala/polish-blink-reader-sentence
+private: false
+pipeline_tag: feature-extraction
+library_name: transformers
+tags:
+- transformers
+- safetensors
+- relik-reader
+- feature-extraction
+- custom_code
+- pl
+- base_model:PKOBP/polish-roberta-8k
+- base_model:finetune:PKOBP/polish-roberta-8k
+- region:us
+downloads: 13
+likes: 0
+modelId: arempala/polish-blink-reader-sentence
+author: arempala
+sha: f66b0233db32ee21547753c8de76d8770eb109a9
+lastModified: '2026-12-06T17:30:51.000Z'
+gated: false
+disabled: false
+mask_token: <mask>
+model-index: null
+config:
+  architectures:
+  - RelikReaderSpanModel
+  auto_map:
+    AutoConfig: configuration_relik.RelikReaderConfig
+    AutoModel: modeling_relik.RelikReaderSpanModel
+  model_type: relik-reader
+  tokenizer_config:
+    bos_token: <s>
+    eos_token: </s>
+    unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
+    mask_token: <mask>
+cardData:
+  language:
+  - pl
+  base_model: PKOBP/polish-roberta-8k
+  library_name: transformers
+transformersInfo:
+  auto_model: AutoModel
+  custom_class: modeling_relik.RelikReaderSpanModel
+  pipeline_tag: feature-extraction
+siblings:
+- rfilename: .gitattributes
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: configuration_relik.py
+- rfilename: model.safetensors
+- rfilename: modeling_relik.py
+- rfilename: special_tokens_map.json
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+spaces: []
+createdAt: '2026-11-30T10:29:37.000Z'
+safetensors:
+  parameters:
+    F32: 447197699
+  total: 447197699
+usedStorage: 1788845124
+downloadsAllTime: 13
+inferenceProviderMapping: {}
+configJson:
+  activation: gelu
+  add_entity_embedding: null
+  additional_special_symbols: 101
+  additional_special_symbols_types: 0
+  architectures:
+  - RelikReaderSpanModel
+  auto_map:
+    AutoConfig: configuration_relik.RelikReaderConfig
+    AutoModel: modeling_relik.RelikReaderSpanModel
+  binary_end_logits: false
+  default_reader_class: null
+  entity_type_loss: false
+  linears_hidden_size: 512
+  model_type: relik-reader
+  ned_loss_weight: 0.5
+  num_layers: null
+  re_loss_weight: 0.5
+  threshold: 0.5
+  torch_dtype: float32
+  train_ned_only: false
+  training: true
+  transformer_model: PKOBP/polish-roberta-8k
+  transformers_version: 4.41.2
+  use_last_k_layers: 1
+onnxFiles: {}
+safetensorsSizeMb: 1788.8
+approxSizeMb: 1788.8
+fetchedAt: '2026-12-09T16:19:24.000Z'

@@ -12,7 +12,7 @@ tags:
 - endpoints_compatible
 - deploy:azure
 - region:us
-downloads: 11
+downloads: 22
 likes: 0
 modelId: AnonymousSub/SR_rule_based_roberta_twostagequadruplet_hier_epochs_1_shard_10
 author: AnonymousSub
@@ -34,7 +34,7 @@ config:
     pad_token: <pad>
     mask_token: <mask>
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -49,7 +49,7 @@ siblings:
 spaces: []
 createdAt: '2022-03-02T23:29:04.000Z'
 usedStorage: 657005281
-downloadsAllTime: 583
+downloadsAllTime: 708
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: outputs/best_model
@@ -80,4 +80,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

@@ -7,7 +7,7 @@ tags:
 - transformers
 - safetensors
 - theo_bert_base
-- image-feature-extraction
+- feature-extraction
 - sentence-similarity
 - retrieval
 - semantic-search
@@ -15,20 +15,20 @@ tags:
 - theology
 - christianity
 - trust-remote-code
-- feature-extraction
 - custom_code
 - en
 - license:apache-2.0
 - model-index
 - region:us
-downloads: 22
-likes: 0
+downloads: 30
+likes: 1
 modelId: toranb/theo-bert-search
 author: toranb
 sha: 06e168af5141acb836c9ba70ecbc17978d330128
 lastModified: '2026-05-23T13:59:32.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index:
 - name: theo-bert-search
   results:
@@ -90,7 +90,7 @@ cardData:
 transformersInfo:
   auto_model: AutoModel
   custom_class: modeling_theo_bert_base.TheoBertBaseModel
-  pipeline_tag: image-feature-extraction
+  pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitattributes
 - rfilename: .gitignore
@@ -115,7 +115,7 @@ safetensors:
     F16: 273051864
   total: 273051864
 usedStorage: 546114384
-downloadsAllTime: 22
+downloadsAllTime: 254
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -147,4 +147,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 546.1
 approxSizeMb: 546.1
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

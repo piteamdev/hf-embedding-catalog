@@ -11,7 +11,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 4
+downloads: 5
 likes: 0
 modelId: plaguss/criticon_v0_lora
 author: plaguss
@@ -37,7 +37,7 @@ config:
     unk_token: <unk>
     use_default_system_prompt: true
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -62,7 +62,7 @@ safetensors:
     F32: 7110701056
   total: 7110701056
 usedStorage: 28443329467
-downloadsAllTime: 25
+downloadsAllTime: 62
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: ./criticon_v0/merged
@@ -91,4 +91,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 28442.8
 approxSizeMb: 28442.8
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

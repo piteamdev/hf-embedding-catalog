@@ -10,7 +10,7 @@ tags:
 - feature-extraction
 - endpoints_compatible
 - region:us
-downloads: 8
+downloads: 74
 likes: 3
 modelId: ylacombe/w2v-bert-2.0
 author: ylacombe
@@ -23,7 +23,7 @@ config:
   - Wav2Vec2BertModel
   model_type: wav2vec2-bert
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoProcessor
 siblings:
@@ -38,7 +38,7 @@ safetensors:
     F32: 580493120
   total: 580493120
 usedStorage: 6980030752
-downloadsAllTime: 5182
+downloadsAllTime: 5380
 inferenceProviderMapping: {}
 configJson:
   activation_dropout: 0.0
@@ -119,4 +119,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 2322.1
 approxSizeMb: 2322.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

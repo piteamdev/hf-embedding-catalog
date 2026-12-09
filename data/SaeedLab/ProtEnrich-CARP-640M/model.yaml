@@ -7,16 +7,15 @@ tags:
 - transformers
 - safetensors
 - protenrich
-- image-feature-extraction
+- feature-extraction
 - proteins
 - bioinformatics
 - drug-discovery
-- feature-extraction
 - custom_code
 - dataset:SaeedLab/ProtEnrich
 - license:cc-by-nc-nd-4.0
 - region:us
-downloads: 4
+downloads: 16
 likes: 0
 modelId: SaeedLab/ProtEnrich-CARP-640M
 author: SaeedLab
@@ -46,7 +45,7 @@ cardData:
 transformersInfo:
   auto_model: AutoModel
   custom_class: modeling_protenrich.ProtEnrichModel
-  pipeline_tag: image-feature-extraction
+  pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
@@ -61,7 +60,7 @@ safetensors:
     F32: 14229524
   total: 14229524
 usedStorage: 56922980
-downloadsAllTime: 113
+downloadsAllTime: 191
 inferenceProviderMapping: {}
 configJson:
   alpha_max: 0.3
@@ -82,4 +81,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 56.9
 approxSizeMb: 56.9
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

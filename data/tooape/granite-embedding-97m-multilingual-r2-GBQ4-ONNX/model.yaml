@@ -12,14 +12,15 @@ tags:
 - base_model:quantized:ibm-granite/granite-embedding-97m-multilingual-r2
 - license:apache-2.0
 - region:us
-downloads: 0
-likes: 0
+downloads: 628
+likes: 1
 modelId: tooape/granite-embedding-97m-multilingual-r2-GBQ4-ONNX
 author: tooape
 sha: 54db88c5667bd79b4aea24ea6027a7ef45a7bbb5
 lastModified: '2026-06-11T04:02:46.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -37,7 +38,7 @@ cardData:
   base_model: ibm-granite/granite-embedding-97m-multilingual-r2
   license: apache-2.0
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -51,7 +52,7 @@ siblings:
 spaces: []
 createdAt: '2026-06-11T03:25:09.000Z'
 usedStorage: 86551180
-downloadsAllTime: 0
+downloadsAllTime: 3929
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -101,4 +102,4 @@ onnxFiles:
   onnx/model_q4.onnx: 61.2
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

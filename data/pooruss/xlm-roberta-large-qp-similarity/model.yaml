@@ -12,7 +12,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 5
+downloads: 6
 likes: 0
 modelId: pooruss/xlm-roberta-large-qp-similarity
 author: pooruss
@@ -37,7 +37,7 @@ config:
 cardData:
   license: apache-2.0
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -60,7 +60,7 @@ safetensors:
     F32: 559890432
   total: 559890432
 usedStorage: 2261759236
-downloadsAllTime: 11
+downloadsAllTime: 46
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: /bjzhyai03/lsh/models/xlm-roberta-large
@@ -91,4 +91,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 2239.6
 approxSizeMb: 2239.6
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

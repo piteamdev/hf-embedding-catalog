@@ -7,12 +7,11 @@ tags:
 - transformers
 - safetensors
 - duoduoclip
-- image-feature-extraction
+- feature-extraction
 - clip
 - multi-view
 - 3d
 - retrieval
-- feature-extraction
 - custom_code
 - dataset:3dlg-hcvc/DuoduoCLIP-data
 - arxiv:2406.11579
@@ -20,8 +19,8 @@ tags:
 - base_model:finetune:openai/clip-vit-base-patch32
 - license:mit
 - region:us
-downloads: 34
-likes: 1
+downloads: 21
+likes: 2
 modelId: 3dlg-hcvc/DuoduoCLIP-B-32
 author: 3dlg-hcvc
 sha: 5eb499c3cbd9503240cc539a97b566e0f8f8582c
@@ -58,7 +57,7 @@ cardData:
 transformersInfo:
   auto_model: AutoModel
   custom_class: modeling_duoduoclip.DuoduoCLIPModel
-  pipeline_tag: image-feature-extraction
+  pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
@@ -82,7 +81,7 @@ safetensors:
     F32: 151277312
   total: 151277312
 usedStorage: 605725418
-downloadsAllTime: 34
+downloadsAllTime: 327
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -140,4 +139,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 605.2
 approxSizeMb: 605.1
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-09T16:19:24.000Z'

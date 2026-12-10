@@ -13,8 +13,8 @@ downloads: 0
 likes: 2
 modelId: maai-kyoto/continuous-mimi-onnx
 author: maai-kyoto
-sha: 58ec3bc5f381eb84e0e97bc5a2a15cbe703c8a94
-lastModified: '2026-04-16T07:33:03.000Z'
+sha: 303ef4ec0c70e4c71b67ea166acd26dd0d96655c
+lastModified: '2026-10-19T23:23:01.000Z'
 gated: false
 disabled: false
 model-index: null
@@ -31,19 +31,34 @@ siblings:
 - rfilename: README.md
 - rfilename: continuous_mimi_fp32.json
 - rfilename: continuous_mimi_fp32.onnx
+- rfilename: continuous_mimi_fp32_2f.json
+- rfilename: continuous_mimi_fp32_2f.onnx
+- rfilename: continuous_mimi_fp32_ckpt_fixed.onnx
+- rfilename: continuous_mimi_fp32_ckpt_fixed.onnx.json
 - rfilename: continuous_mimi_int8.json
 - rfilename: continuous_mimi_int8.onnx
+- rfilename: continuous_mimi_int8_2f.json
+- rfilename: continuous_mimi_int8_2f.onnx
+- rfilename: export/README.md
+- rfilename: export/encoder_export.py
+- rfilename: export/export_mimi_streaming_onnx.py
+- rfilename: export/onnx_export_hacks.py
+- rfilename: export/parity_torch_onnx_mimi.py
+- rfilename: export/quantize_int8.py
 - rfilename: inference.py
 - rfilename: vis/continues_mimi.png
 spaces: []
 createdAt: '2026-04-14T12:33:24.000Z'
-usedStorage: 313726874
+usedStorage: 1405368700
 downloadsAllTime: 0
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles:
   continuous_mimi_fp32.onnx: 155.9
-  continuous_mimi_int8.onnx: 156.1
+  continuous_mimi_fp32_2f.onnx: 155.9
+  continuous_mimi_fp32_ckpt_fixed.onnx: 155.9
+  continuous_mimi_int8.onnx: 156.0
+  continuous_mimi_int8_2f.onnx: 156.0
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-10T17:56:47.000Z'

@@ -10,7 +10,7 @@ tags:
 - feature-extraction
 - endpoints_compatible
 - region:us
-downloads: 5
+downloads: 4
 likes: 1
 modelId: frmccann/CLSRIL-23
 author: frmccann
@@ -28,7 +28,7 @@ config:
     eos_token: </s>
     pad_token: <pad>
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoProcessor
 siblings:
@@ -42,7 +42,7 @@ siblings:
 spaces: []
 createdAt: '2022-05-11T15:45:25.000Z'
 usedStorage: 755069074
-downloadsAllTime: 585
+downloadsAllTime: 630
 inferenceProviderMapping: {}
 configJson:
   activation_dropout: 0.1
@@ -150,4 +150,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-10T17:56:47.000Z'

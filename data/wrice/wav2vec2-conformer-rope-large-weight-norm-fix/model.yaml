@@ -11,7 +11,7 @@ tags:
 - arxiv:1910.09700
 - endpoints_compatible
 - region:us
-downloads: 9
+downloads: 4
 likes: 0
 modelId: wrice/wav2vec2-conformer-rope-large-weight-norm-fix
 author: wrice
@@ -28,7 +28,7 @@ cardData:
   library_name: transformers
   tags: []
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoProcessor
 siblings:
@@ -43,7 +43,7 @@ safetensors:
     F32: 593393312
   total: 593393312
 usedStorage: 2373673824
-downloadsAllTime: 210
+downloadsAllTime: 252
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: facebook/wav2vec2-conformer-rope-large
@@ -154,4 +154,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 2373.7
 approxSizeMb: 2373.6
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-10T17:56:47.000Z'

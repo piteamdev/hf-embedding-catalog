@@ -12,7 +12,7 @@ tags:
 - license:mit
 - endpoints_compatible
 - region:us
-downloads: 2
+downloads: 59
 likes: 0
 modelId: claudios/plbart-java-cs
 author: claudios
@@ -20,6 +20,7 @@ sha: 37f61ec1a38d86c95a4d6e16eda77868e4cf9e5d
 lastModified: '2024-05-22T03:46:40.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -39,7 +40,7 @@ cardData:
   language:
   - code
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -57,7 +58,7 @@ safetensors:
     F32: 139220736
   total: 139220736
 usedStorage: 557897033
-downloadsAllTime: 192
+downloadsAllTime: 330
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: uclanlp/plbart-java-cs
@@ -94,4 +95,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 556.9
 approxSizeMb: 556.9
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-10T17:56:47.000Z'

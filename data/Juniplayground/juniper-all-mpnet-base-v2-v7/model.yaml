@@ -12,7 +12,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 2
+downloads: 4
 likes: 0
 modelId: Juniplayground/juniper-all-mpnet-base-v2-v7
 author: Juniplayground
@@ -20,6 +20,7 @@ sha: c5d4e577402afa99a12196fe30ad816faea33712
 lastModified: '2024-04-10T05:28:41.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -37,7 +38,7 @@ cardData:
   library_name: transformers
   tags: []
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -56,8 +57,6 @@ safetensors:
     F32: 109486464
   total: 109486464
 usedStorage: 437967672
-downloadsAllTime: 4
-inferenceProviderMapping: {}
 configJson:
   _name_or_path: /home/ec2-user/.cache/models/sentence-transformers/all-mpnet-base-v2
   architectures:
@@ -81,6 +80,6 @@ configJson:
   transformers_version: 4.39.2
   vocab_size: 30527
 onnxFiles: {}
-safetensorsSizeMb: 0.0
+safetensorsSizeMb: 438.0
 approxSizeMb: 437.9
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-10T17:56:47.000Z'

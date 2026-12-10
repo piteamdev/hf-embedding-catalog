@@ -12,7 +12,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 1
+downloads: 4
 likes: 0
 modelId: unakar/Qwen7B-1M-GRPO-5ppl-200steps
 author: unakar
@@ -56,7 +56,7 @@ cardData:
   library_name: transformers
   tags: []
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -83,7 +83,7 @@ safetensors:
     F32: 7070619136
   total: 7070619136
 usedStorage: 28293934872
-downloadsAllTime: 63
+downloadsAllTime: 105
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: /home/t2vg-a100-G4-43/TinyZero/checkpoints/GRPO_logic_KK/Qwen-7B-1M-5ppl/actor/global_step_200
@@ -119,4 +119,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 28282.5
 approxSizeMb: 28282.5
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-10T17:56:47.000Z'

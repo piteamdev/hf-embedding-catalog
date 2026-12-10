@@ -1,0 +1,151 @@
+_id: 6af480f6a548b444c63f52ee
+id: lna-ecir2026/ettin-reranker-68m-v1.lna-trecragtime25-D
+private: false
+pipeline_tag: feature-extraction
+library_name: transformers
+tags:
+- transformers
+- safetensors
+- modernbert
+- feature-extraction
+- nugget-evaluation
+- rag-evaluation
+- reranker
+- en
+- base_model:cross-encoder/ettin-reranker-68m-v1
+- base_model:finetune:cross-encoder/ettin-reranker-68m-v1
+- license:apache-2.0
+- text-embeddings-inference
+- endpoints_compatible
+- region:us
+downloads: 12
+likes: 0
+modelId: lna-ecir2026/ettin-reranker-68m-v1.lna-trecragtime25-D
+author: lna-ecir2026
+sha: 4ab736d79a3f613b5ed68cc24d9cdf986a28da58
+lastModified: '2026-12-07T16:47:15.000Z'
+gated: false
+disabled: false
+mask_token: '[MASK]'
+model-index: null
+config:
+  architectures:
+  - ModernBertModel
+  model_type: modernbert
+  tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
+    cls_token: '[CLS]'
+    mask_token: '[MASK]'
+cardData:
+  license: apache-2.0
+  base_model: cross-encoder/ettin-reranker-68m-v1
+  library_name: transformers
+  language: en
+  tags:
+  - nugget-evaluation
+  - rag-evaluation
+  - reranker
+transformersInfo:
+  auto_model: AutoModel
+  pipeline_tag: feature-extraction
+  processor: AutoTokenizer
+siblings:
+- rfilename: .gitattributes
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: model.safetensors
+- rfilename: reranker_head.pt
+- rfilename: special_tokens_map.json
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+spaces: []
+createdAt: '2026-11-11T14:51:34.000Z'
+safetensors:
+  parameters:
+    F32: 68144640
+  total: 68144640
+usedStorage: 273647395
+downloadsAllTime: 12
+inferenceProviderMapping: {}
+configJson:
+  architectures:
+  - ModernBertModel
+  attention_bias: false
+  attention_dropout: 0.0
+  bos_token_id: null
+  causal_mask: false
+  classifier_activation: gelu
+  classifier_bias: false
+  classifier_dropout: 0.0
+  classifier_pooling: mean
+  cls_token_id: 50281
+  decoder_bias: true
+  deterministic_flash_attn: false
+  dtype: float32
+  embedding_dropout: 0.0
+  eos_token_id: null
+  global_attn_every_n_layers: 3
+  global_rope_theta: 160000.0
+  gradient_checkpointing: false
+  hidden_activation: gelu
+  hidden_size: 512
+  id2label:
+    '0': LABEL_0
+  initializer_cutoff_factor: 2.0
+  initializer_range: 0.02
+  intermediate_size: 768
+  is_causal: false
+  label2id:
+    LABEL_0: 0
+  layer_norm_eps: 1.0e-05
+  layer_types:
+  - full_attention
+  - sliding_attention
+  - sliding_attention
+  - full_attention
+  - sliding_attention
+  - sliding_attention
+  - full_attention
+  - sliding_attention
+  - sliding_attention
+  - full_attention
+  - sliding_attention
+  - sliding_attention
+  - full_attention
+  - sliding_attention
+  - sliding_attention
+  - full_attention
+  - sliding_attention
+  - sliding_attention
+  - full_attention
+  local_attention: 128
+  local_rope_theta: 160000.0
+  max_position_embeddings: 7999
+  mlp_bias: false
+  mlp_dropout: 0.0
+  model_type: modernbert
+  norm_bias: false
+  norm_eps: 1.0e-05
+  num_attention_heads: 8
+  num_hidden_layers: 19
+  pad_token_id: 50283
+  position_embedding_type: sans_pos
+  repad_logits_with_grad: false
+  rope_parameters:
+    full_attention:
+      rope_theta: 160000.0
+      rope_type: default
+    sliding_attention:
+      rope_theta: 160000.0
+      rope_type: default
+  sep_token_id: 50282
+  sparse_pred_ignore_index: -100
+  sparse_prediction: false
+  transformers_version: 4.57.3
+  vocab_size: 50368
+onnxFiles: {}
+safetensorsSizeMb: 272.6
+approxSizeMb: 272.6
+fetchedAt: '2026-12-10T17:56:47.000Z'

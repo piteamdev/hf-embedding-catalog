@@ -1,0 +1,185 @@
+_id: 6b1ac0f2a09d2d0414727dc4
+id: medalion-tech/pl-med-icd9-router
+private: false
+pipeline_tag: sentence-similarity
+tags:
+- onnx
+- modernbert
+- icd-9-pl
+- icd-9
+- clinical-coding
+- procedures
+- laboratory
+- medical
+- polish
+- bi-encoder
+- reranker
+- sentence-similarity
+- pl
+- base_model:OPI-PIB/pl-ModernBERT-large
+- base_model:quantized:OPI-PIB/pl-ModernBERT-large
+- license:cc-by-nc-4.0
+- region:us
+downloads: 0
+likes: 0
+modelId: medalion-tech/pl-med-icd9-router
+author: medalion-tech
+sha: 2c6dd1c0496d85d8ca43a98028c0518dae69304a
+lastModified: '2026-12-10T17:33:35.000Z'
+gated: false
+disabled: false
+mask_token: <mask>
+model-index: null
+config:
+  architectures:
+  - ModernBertModel
+  model_type: modernbert
+  tokenizer_config:
+    bos_token: <s>
+    eos_token: </s>
+    unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
+    mask_token: <mask>
+cardData:
+  license: cc-by-nc-4.0
+  language:
+  - pl
+  pipeline_tag: sentence-similarity
+  base_model:
+  - OPI-PIB/pl-ModernBERT-large
+  - jhu-clsp/mmBERT-base
+  tags:
+  - icd-9-pl
+  - icd-9
+  - clinical-coding
+  - procedures
+  - laboratory
+  - medical
+  - polish
+  - bi-encoder
+  - reranker
+  - onnx
+siblings:
+- rfilename: .gitattributes
+- rfilename: LICENSE
+- rfilename: NOTICE
+- rfilename: README.md
+- rfilename: build_index.py
+- rfilename: config.json
+- rfilename: diacritics_pl.json
+- rfilename: dist/pl_med_icd9_router-1.1.0-py3-none-any.whl
+- rfilename: eval/acceptance_v11.jsonl
+- rfilename: eval/acceptance_v11.sha256
+- rfilename: eval/acceptance_v11_stats.json
+- rfilename: eval/calibration_v11.json
+- rfilename: eval/expected_results.json
+- rfilename: eval/generator/common.py
+- rfilename: eval/generator/gen_acc.py
+- rfilename: eval/generator/plan_test.json
+- rfilename: eval/real_price_lists/bm25_real.py
+- rfilename: eval/real_price_lists/docx2txt.py
+- rfilename: eval/real_price_lists/parse_real.py
+- rfilename: eval/real_price_lists/sources.json
+- rfilename: eval/run_benchmark.py
+- rfilename: licenses/Apache-2.0.txt
+- rfilename: licenses/MIT-mmBERT.txt
+- rfilename: onnx/biencoder_w8a32.onnx
+- rfilename: onnx/reranker_w8a32.onnx
+- rfilename: reranker/config.json
+- rfilename: reranker/tokenizer.json
+- rfilename: reranker/tokenizer_config.json
+- rfilename: router.py
+- rfilename: router_config.json
+- rfilename: rules_pl.py
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+spaces: []
+createdAt: '2026-12-10T15:10:42.000Z'
+usedStorage: 821775989
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson:
+  architectures:
+  - ModernBertModel
+  attention_bias: false
+  attention_dropout: 0.0
+  bos_token_id: 0
+  classifier_activation: gelu
+  classifier_bias: false
+  classifier_dropout: 0.1
+  classifier_pooling: cls
+  cls_token_id: 0
+  decoder_bias: true
+  deterministic_flash_attn: false
+  dtype: float32
+  embedding_dropout: 0.15
+  eos_token_id: 2
+  global_attn_every_n_layers: 3
+  gradient_checkpointing: false
+  hidden_activation: gelu
+  hidden_size: 1024
+  initializer_cutoff_factor: 2.0
+  initializer_range: 0.02
+  intermediate_size: 2624
+  layer_norm_eps: 1.0e-05
+  layer_types:
+  - full_attention
+  - sliding_attention
+  - sliding_attention
+  - full_attention
+  - sliding_attention
+  - sliding_attention
+  - full_attention
+  - sliding_attention
+  - sliding_attention
+  - full_attention
+  - sliding_attention
+  - sliding_attention
+  - full_attention
+  - sliding_attention
+  - sliding_attention
+  - full_attention
+  - sliding_attention
+  - sliding_attention
+  - full_attention
+  - sliding_attention
+  - sliding_attention
+  - full_attention
+  - sliding_attention
+  - sliding_attention
+  - full_attention
+  - sliding_attention
+  - sliding_attention
+  - full_attention
+  local_attention: 128
+  max_position_embeddings: 8194
+  mlp_bias: false
+  mlp_dropout: 0.15
+  model_type: modernbert
+  norm_bias: false
+  norm_eps: 1.0e-05
+  num_attention_heads: 16
+  num_hidden_layers: 28
+  pad_token_id: 1
+  position_embedding_type: absolute
+  rope_parameters:
+    full_attention:
+      rope_theta: 160000
+      rope_type: default
+    sliding_attention:
+      rope_theta: 10000
+      rope_type: default
+  sep_token_id: 2
+  sparse_pred_ignore_index: -100
+  sparse_prediction: false
+  tie_word_embeddings: true
+  transformers_version: 5.24.1
+  vocab_size: 128256
+onnxFiles:
+  onnx/biencoder_w8a32.onnx: 477.4
+  onnx/reranker_w8a32.onnx: 310.0
+safetensorsSizeMb: 0.0
+approxSizeMb: 0.0
+fetchedAt: '2026-12-10T17:56:47.000Z'

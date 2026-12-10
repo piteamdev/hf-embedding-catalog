@@ -20,7 +20,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 79
+downloads: 3
 likes: 0
 modelId: filipelopesmedbr/S-BioBert-snli-multinli-stsb-onnx
 author: filipelopesmedbr
@@ -74,8 +74,33 @@ safetensors:
     F32: 108310272
   total: 108310272
 usedStorage: 1295288445
-configJson: null
-onnxFiles: {}
-safetensorsSizeMb: 0.0
+downloadsAllTime: 135
+inferenceProviderMapping: {}
+configJson:
+  architectures:
+  - BertModel
+  attention_probs_dropout_prob: 0.1
+  classifier_dropout: null
+  dtype: float32
+  gradient_checkpointing: false
+  hidden_act: gelu
+  hidden_dropout_prob: 0.1
+  hidden_size: 768
+  initializer_range: 0.02
+  intermediate_size: 3072
+  layer_norm_eps: 1.0e-12
+  max_position_embeddings: 512
+  model_type: bert
+  num_attention_heads: 12
+  num_hidden_layers: 12
+  pad_token_id: 0
+  position_embedding_type: absolute
+  transformers_version: 4.57.6
+  type_vocab_size: 2
+  use_cache: true
+  vocab_size: 28996
+onnxFiles:
+  model.onnx: 431.1
+safetensorsSizeMb: 433.3
 approxSizeMb: 433.2
-fetchedAt: '2026-06-08T16:42:43.000Z'
+fetchedAt: '2026-12-10T17:56:47.000Z'

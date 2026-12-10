@@ -12,7 +12,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 2
+downloads: 4
 likes: 0
 modelId: OkayestProgrammer/ChatQA-ModernBert-base
 author: OkayestProgrammer
@@ -20,6 +20,7 @@ sha: 9c7d91ca36a4000832a77db14054916f9ac6bd66
 lastModified: '2025-05-22T03:18:01.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -35,7 +36,7 @@ cardData:
   library_name: transformers
   tags: []
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -53,7 +54,7 @@ safetensors:
     F32: 149014272
   total: 149014272
 usedStorage: 596070136
-downloadsAllTime: 5
+downloadsAllTime: 34
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -101,4 +102,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 596.1
 approxSizeMb: 596.1
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-10T17:56:47.000Z'

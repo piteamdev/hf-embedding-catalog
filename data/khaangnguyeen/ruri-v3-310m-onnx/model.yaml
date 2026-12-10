@@ -26,6 +26,7 @@ sha: c69be8bfc5c8fbaf7f0b33338bf78bb4ee3f2bc1
 lastModified: '2025-11-19T21:43:10.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -57,7 +58,7 @@ cardData:
   - modernbert
   pipeline_tag: feature-extraction
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -72,7 +73,7 @@ siblings:
 spaces: []
 createdAt: '2025-11-19T21:24:09.000Z'
 usedStorage: 1260860494
-downloadsAllTime: 54
+downloadsAllTime: 115
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -121,4 +122,4 @@ onnxFiles:
   model.onnx: 1259.0
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-10T17:56:47.000Z'

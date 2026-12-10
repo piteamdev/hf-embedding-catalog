@@ -12,7 +12,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 2
+downloads: 1
 likes: 0
 modelId: furrutiav/modernbert_mixtral_nllfg_rubric_mrpc_none_item
 author: furrutiav
@@ -20,6 +20,7 @@ sha: a232a7e30ed52e1e2a2a12d8f8ec79673e006117
 lastModified: '2025-03-21T06:31:57.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -35,7 +36,7 @@ cardData:
   library_name: transformers
   tags: []
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -54,7 +55,7 @@ safetensors:
     F32: 149014272
   total: 149014272
 usedStorage: 1192140272
-downloadsAllTime: 13
+downloadsAllTime: 48
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: answerdotai/ModernBERT-base
@@ -104,4 +105,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 596.1
 approxSizeMb: 596.1
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-10T17:56:47.000Z'

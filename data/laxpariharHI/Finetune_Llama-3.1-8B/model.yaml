@@ -19,7 +19,7 @@ tags:
 - 4-bit
 - bitsandbytes
 - region:us
-downloads: 3
+downloads: 4
 likes: 0
 modelId: laxpariharHI/Finetune_Llama-3.1-8B
 author: laxpariharHI
@@ -59,7 +59,7 @@ cardData:
   - meta-llama/Llama-3.2-3B-Instruct
   pipeline_tag: feature-extraction
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModelForCausalLM
   pipeline_tag: text-generation
   processor: AutoTokenizer
 siblings:
@@ -82,7 +82,7 @@ safetensors:
     U8: 7197502610
   total: 8248945298
 usedStorage: 5719989300
-downloadsAllTime: 7
+downloadsAllTime: 51
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: unsloth/Meta-Llama-3.1-8B-bnb-4bit
@@ -136,4 +136,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 5702.8
 approxSizeMb: 9301.4
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-10T17:56:47.000Z'

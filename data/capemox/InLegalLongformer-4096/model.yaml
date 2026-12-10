@@ -11,7 +11,7 @@ tags:
 - arxiv:1910.09700
 - endpoints_compatible
 - region:us
-downloads: 4
+downloads: 2
 likes: 0
 modelId: capemox/InLegalLongformer-4096
 author: capemox
@@ -19,7 +19,7 @@ sha: 168c71ba8c88032f006dd1978be91379d3087674
 lastModified: '2024-10-31T16:42:21.000Z'
 gated: false
 disabled: false
-mask_token: <mask>
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -37,7 +37,7 @@ cardData:
   library_name: transformers
   tags: []
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -57,7 +57,7 @@ safetensors:
     F32: 133497600
   total: 133497600
 usedStorage: 534021456
-downloadsAllTime: 12
+downloadsAllTime: 41
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -98,4 +98,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 534.0
 approxSizeMb: 534.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-10T17:56:47.000Z'

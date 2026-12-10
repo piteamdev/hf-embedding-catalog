@@ -11,7 +11,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 3
+downloads: 4
 likes: 0
 modelId: ubaskota/diabetes_BERT_one
 author: ubaskota
@@ -33,7 +33,7 @@ config:
     sep_token: </s>
     unk_token: <unk>
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -47,8 +47,12 @@ siblings:
 - rfilename: vocab.json
 spaces: []
 createdAt: '2023-12-10T00:32:46.000Z'
+safetensors:
+  parameters:
+    F32: 124645632
+  total: 124645632
 usedStorage: 498604904
-downloadsAllTime: 24
+downloadsAllTime: 56
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: roberta-base
@@ -77,5 +81,5 @@ configJson:
   vocab_size: 50265
 onnxFiles: {}
 safetensorsSizeMb: 498.6
-approxSizeMb: 0.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+approxSizeMb: 498.6
+fetchedAt: '2026-12-10T17:56:47.000Z'

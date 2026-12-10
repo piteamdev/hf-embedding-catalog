@@ -10,7 +10,7 @@ tags:
 - feature-extraction
 - endpoints_compatible
 - region:us
-downloads: 4
+downloads: 3
 likes: 0
 modelId: crystina-z/xdpr-tied-msmarco
 author: crystina-z
@@ -38,7 +38,7 @@ config:
       normalized: true
       __type: AddedToken
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -51,7 +51,7 @@ siblings:
 spaces: []
 createdAt: '2022-05-16T23:00:31.000Z'
 usedStorage: 4484375572
-downloadsAllTime: 943
+downloadsAllTime: 983
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: xlm-roberta-large
@@ -86,4 +86,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-10T17:56:47.000Z'

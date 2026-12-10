@@ -11,7 +11,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 7
+downloads: 2
 likes: 0
 modelId: LazerLambda/ModernBERT-large-ModBERTScore-19
 author: LazerLambda
@@ -19,6 +19,7 @@ sha: 2d8f32dad52a8eddf094ea643ec9f6f9b6bc3934
 lastModified: '2026-03-24T08:28:54.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -34,7 +35,7 @@ cardData:
   library_name: transformers
   tags: []
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -52,7 +53,7 @@ safetensors:
     F32: 296723456
   total: 296723456
 usedStorage: 1186905888
-downloadsAllTime: 88
+downloadsAllTime: 197
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -100,4 +101,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1186.9
 approxSizeMb: 1186.9
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-10T17:56:47.000Z'

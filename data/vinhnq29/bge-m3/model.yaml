@@ -11,7 +11,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 1
+downloads: 5
 likes: 0
 modelId: vinhnq29/bge-m3
 author: vinhnq29
@@ -39,7 +39,7 @@ config:
     sep_token: </s>
     unk_token: <unk>
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -63,7 +63,7 @@ safetensors:
     F32: 567754752
   total: 567754752
 usedStorage: 2295335805
-downloadsAllTime: 7
+downloadsAllTime: 58
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: ''
@@ -94,4 +94,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 2271.1
 approxSizeMb: 2271.0
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-10T17:56:47.000Z'

@@ -10,7 +10,7 @@ tags:
 - feature-extraction
 - endpoints_compatible
 - region:us
-downloads: 4
+downloads: 1
 likes: 0
 modelId: maadm-nlp-group-b/maadm-nlp-pan23-task3-roberta-base-finetuned
 author: maadm-nlp-group-b
@@ -24,7 +24,7 @@ config:
   - RobertaModel
   model_type: roberta
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -38,7 +38,7 @@ safetensors:
     F32: 124645632
   total: 124645632
 usedStorage: 1495814712
-downloadsAllTime: 41
+downloadsAllTime: 75
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: roberta-base
@@ -68,4 +68,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 498.6
 approxSizeMb: 498.6
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-10T17:56:47.000Z'

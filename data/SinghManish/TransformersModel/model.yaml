@@ -10,7 +10,7 @@ tags:
 - feature-extraction
 - endpoints_compatible
 - region:us
-downloads: 3
+downloads: 2
 likes: 0
 modelId: SinghManish/TransformersModel
 author: SinghManish
@@ -23,7 +23,7 @@ config:
   - Wav2Vec2Model
   model_type: wav2vec2
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoProcessor
 siblings:
@@ -34,7 +34,7 @@ siblings:
 spaces: []
 createdAt: '2023-07-26T07:47:55.000Z'
 usedStorage: 1133386808
-downloadsAllTime: 9
+downloadsAllTime: 46
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: facebook/wav2vec2-base-960h
@@ -140,4 +140,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-10T17:56:47.000Z'

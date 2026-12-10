@@ -10,7 +10,7 @@ tags:
 - feature-extraction
 - endpoints_compatible
 - region:us
-downloads: 4
+downloads: 2
 likes: 0
 modelId: kaen2891/whisper-tiny-kor-16k-hf-ep100_practice_0728
 author: kaen2891
@@ -28,7 +28,7 @@ config:
     pad_token: <|endoftext|>
     unk_token: <|endoftext|>
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoProcessor
 siblings:
@@ -45,7 +45,7 @@ siblings:
 spaces: []
 createdAt: '2024-07-27T23:02:04.000Z'
 usedStorage: 302156265
-downloadsAllTime: 7
+downloadsAllTime: 32
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: /data/jw/checkpoint/whisper-tiny-multitask-hf-200k-ep100_practice_0729/checkpoint-150000
@@ -189,4 +189,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-10T17:56:47.000Z'

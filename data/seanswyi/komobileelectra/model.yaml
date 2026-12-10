@@ -11,7 +11,7 @@ tags:
 - arxiv:1910.09700
 - endpoints_compatible
 - region:us
-downloads: 4
+downloads: 7
 likes: 0
 modelId: seanswyi/komobileelectra
 author: seanswyi
@@ -19,6 +19,7 @@ sha: c91cd77d860edfa0a41f0eda53d0e8311dd38fe9
 lastModified: '2025-01-11T09:16:14.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -34,7 +35,7 @@ cardData:
   library_name: transformers
   tags: []
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -53,7 +54,7 @@ safetensors:
     F32: 25155072
   total: 25155072
 usedStorage: 100746392
-downloadsAllTime: 7
+downloadsAllTime: 67
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: ./checkpoint-9950
@@ -89,4 +90,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 100.7
 approxSizeMb: 100.6
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-10T17:56:47.000Z'

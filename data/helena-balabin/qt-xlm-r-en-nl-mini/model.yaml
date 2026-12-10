@@ -10,7 +10,7 @@ tags:
 - feature-extraction
 - endpoints_compatible
 - region:us
-downloads: 2
+downloads: 4
 likes: 0
 modelId: helena-balabin/qt-xlm-r-en-nl-mini
 author: helena-balabin
@@ -38,7 +38,7 @@ config:
       normalized: true
       __type: AddedToken
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -51,7 +51,7 @@ siblings:
 spaces: []
 createdAt: '2022-07-14T06:28:11.000Z'
 usedStorage: 4484370068
-downloadsAllTime: 291
+downloadsAllTime: 338
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: ./make-multilingual-en-nl-mini
@@ -82,4 +82,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-10T17:56:47.000Z'

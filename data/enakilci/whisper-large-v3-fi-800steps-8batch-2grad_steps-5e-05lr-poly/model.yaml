@@ -18,7 +18,7 @@ tags:
 - model-index
 - endpoints_compatible
 - region:us
-downloads: 3
+downloads: 2
 likes: 0
 modelId: enakilci/whisper-large-v3-fi-800steps-8batch-2grad_steps-5e-05lr-poly
 author: enakilci
@@ -80,7 +80,7 @@ cardData:
         value: 23.366
         verified: false
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoProcessor
 siblings:
@@ -102,8 +102,12 @@ siblings:
 - rfilename: vocab.json
 spaces: []
 createdAt: '2024-03-05T08:29:22.000Z'
+safetensors:
+  parameters:
+    F32: 1543490560
+  total: 1543490560
 usedStorage: 6174109059
-downloadsAllTime: 8
+downloadsAllTime: 51
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: /home/enakilci/Dev/whisper/enakilci/whisper-large-v3-fi-800steps-8batch-2grad_steps-5e-05lr-poly/
@@ -156,5 +160,5 @@ configJson:
   vocab_size: 51866
 onnxFiles: {}
 safetensorsSizeMb: 6174.1
-approxSizeMb: 0.0
-fetchedAt: '2026-06-12T07:58:51.000Z'
+approxSizeMb: 6174.0
+fetchedAt: '2026-12-10T17:56:47.000Z'

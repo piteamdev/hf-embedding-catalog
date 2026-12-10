@@ -21,7 +21,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 7
+downloads: 5
 likes: 0
 modelId: Yuu-Xie/fever-dpr-query-encoder-modernbert-base
 author: Yuu-Xie
@@ -29,6 +29,7 @@ sha: 523955778e4ad3465e202470e39911b79e70b579
 lastModified: '2026-04-13T15:05:57.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -59,7 +60,7 @@ cardData:
   - feature-extraction
   library_name: transformers
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -76,7 +77,7 @@ safetensors:
     F32: 149014272
   total: 149014272
 usedStorage: 596070136
-downloadsAllTime: 100
+downloadsAllTime: 154
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -152,4 +153,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 596.1
 approxSizeMb: 596.1
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-10T17:56:47.000Z'

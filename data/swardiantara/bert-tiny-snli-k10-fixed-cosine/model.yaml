@@ -1,4 +1,4 @@
-_id: 6a2bc26d0de99e3a76e10c02
+_id: 6a2eb4b4476fe4cd252ebcaa
 id: swardiantara/bert-tiny-snli-k10-fixed-cosine
 private: false
 pipeline_tag: sentence-similarity
@@ -10,7 +10,7 @@ tags:
 - sentence-similarity
 - feature-extraction
 - generated_from_trainer
-- dataset_size:11536977
+- dataset_size:11537277
 - loss:OrdinalProxyContrastiveLoss
 - arxiv:1908.10084
 - base_model:google/bert_uncased_L-2_H-128_A-2
@@ -18,12 +18,12 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 0
+downloads: 11
 likes: 0
 modelId: swardiantara/bert-tiny-snli-k10-fixed-cosine
 author: swardiantara
-sha: c902ae941c6e9dab171f6a613600f21205c48561
-lastModified: '2026-06-12T08:25:29.000Z'
+sha: 259d4a8abbe8f835cd5c43a4e49446578b7482e8
+lastModified: '2026-06-14T14:03:45.000Z'
 gated: false
 disabled: false
 mask_token: '[MASK]'
@@ -31,36 +31,35 @@ widgetData:
 - source_sentence: The school is having a special event in order to show the american culture on how other cultures are dealt
     with in parties. [SEP] A high school is hosting an event.
   sentences:
+  - An older man in a red vest and blue cap is walking with a cane carrying a white bag. [SEP] The man is wearing green shorts.
   - A soccer player slays on the group and kicks a yellow ball as another player wearing a gray hat runs by. [SEP] The people
     are at a soccer field.
-  - Two women with black hair are walking on the street, carrying a purple umbrella over their head. [SEP] Some women are
-    outside.
   - A brown dog with a green ball sit in the snow. [SEP] There is an animal outside.
-- source_sentence: A person on a horse jumps over a broken down airplane. [SEP] A person is outdoors, on a horse.
-  sentences:
-  - A man is sitting on the side of a sidewalk with a paper in his hands. [SEP] A man is waiting for the bus.
-  - A tan dog sits in the sand by a beach looking sad. [SEP] A dog swims in the ocean.
-  - An older man in a red vest and blue cap is walking with a cane carrying a white bag. [SEP] The man is wearing green shorts.
-- source_sentence: A few people in a restaurant setting, one of them is drinking orange juice. [SEP] The people are sitting
-    at desks in school.
-  sentences:
-  - a woman and a man and a child standing in a street with umbrellas [SEP] It is raining.
-  - a woman and a man and a child standing in a street with umbrellas [SEP] It is raining.
-  - A tan dog sits in the sand by a beach looking sad. [SEP] A dog swims in the ocean.
 - source_sentence: A man with blond-hair, and a brown shirt drinking out of a public water fountain. [SEP] A blond man getting
     a drink of water from a fountain in the park.
   sentences:
-  - A large, black dog is running in the sand on the beach. [SEP] The dog is chasing a Frisbee.
-  - Male standing in the roadway, he is wearing a light colored shirt and holding a backpack. [SEP] A male is watching his
-    dogs play.
-  - A boy is standing next to a car in front of a clothesline. [SEP] The boy is outside.
-- source_sentence: A Little League team tries to catch a runner sliding into a base in an afternoon game. [SEP] A team is
-    trying to score the games winning out.
+  - A man cooking burgers on a black grill. [SEP] The man is sleeping on a house.
+  - A man in a black apron cooks up some meat on a grill. [SEP] The man is cooking food for a group of friends.
+  - A group of people walking down the street with one on the phone in a green hat. [SEP] The people are going to work
+- source_sentence: A person on a horse jumps over a broken down airplane. [SEP] A person is outdoors, on a horse.
   sentences:
-  - A group of people walking down the street with one on the phone in a green hat. [SEP] People are outside
+  - Four men and one woman in blue outfits are standing together in a street with onlookers in the background. [SEP] The men
+    are eating food.
+  - A boy is standing next to a car in front of a clothesline. [SEP] The boy is outside.
+  - A man in a black apron cooks up some meat on a grill. [SEP] The man is cooking food for a group of friends.
+- source_sentence: A few people in a restaurant setting, one of them is drinking orange juice. [SEP] The people are sitting
+    at desks in school.
+  sentences:
+  - A tan dog sits in the sand by a beach looking sad. [SEP] A dog swims in the ocean.
+  - A man cooking burgers on a black grill. [SEP] The man is sleeping on a house.
+  - A man in a black apron cooks up some meat on a grill. [SEP] The man is cooking food for a group of friends.
+- source_sentence: The school is having a special event in order to show the american culture on how other cultures are dealt
+    with in parties. [SEP] A school is hosting an event.
+  sentences:
   - A soccer player slays on the group and kicks a yellow ball as another player wearing a gray hat runs by. [SEP] The people
     are at a soccer field.
-  - The man is on a black and white bike. [SEP] The man is going to be in a bicycle race.
+  - A man is sitting on the side of a sidewalk with a paper in his hands. [SEP] A man is waiting for the bus.
+  - A man is sitting on the side of a sidewalk with a paper in his hands. [SEP] A man is waiting for the bus.
 model-index: null
 config:
   architectures:
@@ -78,44 +77,43 @@ cardData:
   - sentence-similarity
   - feature-extraction
   - generated_from_trainer
-  - dataset_size:11536977
+  - dataset_size:11537277
   - loss:OrdinalProxyContrastiveLoss
   base_model: google/bert_uncased_L-2_H-128_A-2
   widget:
   - source_sentence: The school is having a special event in order to show the american culture on how other cultures are
       dealt with in parties. [SEP] A high school is hosting an event.
     sentences:
-    - A soccer player slays on the group and kicks a yellow ball as another player wearing a gray hat runs by. [SEP] The people
-      are at a soccer field.
-    - Two women with black hair are walking on the street, carrying a purple umbrella over their head. [SEP] Some women are
-      outside.
-    - A brown dog with a green ball sit in the snow. [SEP] There is an animal outside.
-  - source_sentence: A person on a horse jumps over a broken down airplane. [SEP] A person is outdoors, on a horse.
-    sentences:
-    - A man is sitting on the side of a sidewalk with a paper in his hands. [SEP] A man is waiting for the bus.
-    - A tan dog sits in the sand by a beach looking sad. [SEP] A dog swims in the ocean.
     - An older man in a red vest and blue cap is walking with a cane carrying a white bag. [SEP] The man is wearing green
       shorts.
-  - source_sentence: A few people in a restaurant setting, one of them is drinking orange juice. [SEP] The people are sitting
-      at desks in school.
-    sentences:
-    - a woman and a man and a child standing in a street with umbrellas [SEP] It is raining.
-    - a woman and a man and a child standing in a street with umbrellas [SEP] It is raining.
-    - A tan dog sits in the sand by a beach looking sad. [SEP] A dog swims in the ocean.
+    - A soccer player slays on the group and kicks a yellow ball as another player wearing a gray hat runs by. [SEP] The people
+      are at a soccer field.
+    - A brown dog with a green ball sit in the snow. [SEP] There is an animal outside.
   - source_sentence: A man with blond-hair, and a brown shirt drinking out of a public water fountain. [SEP] A blond man getting
       a drink of water from a fountain in the park.
     sentences:
-    - A large, black dog is running in the sand on the beach. [SEP] The dog is chasing a Frisbee.
-    - Male standing in the roadway, he is wearing a light colored shirt and holding a backpack. [SEP] A male is watching his
-      dogs play.
-    - A boy is standing next to a car in front of a clothesline. [SEP] The boy is outside.
-  - source_sentence: A Little League team tries to catch a runner sliding into a base in an afternoon game. [SEP] A team is
-      trying to score the games winning out.
+    - A man cooking burgers on a black grill. [SEP] The man is sleeping on a house.
+    - A man in a black apron cooks up some meat on a grill. [SEP] The man is cooking food for a group of friends.
+    - A group of people walking down the street with one on the phone in a green hat. [SEP] The people are going to work
+  - source_sentence: A person on a horse jumps over a broken down airplane. [SEP] A person is outdoors, on a horse.
     sentences:
-    - A group of people walking down the street with one on the phone in a green hat. [SEP] People are outside
+    - Four men and one woman in blue outfits are standing together in a street with onlookers in the background. [SEP] The
+      men are eating food.
+    - A boy is standing next to a car in front of a clothesline. [SEP] The boy is outside.
+    - A man in a black apron cooks up some meat on a grill. [SEP] The man is cooking food for a group of friends.
+  - source_sentence: A few people in a restaurant setting, one of them is drinking orange juice. [SEP] The people are sitting
+      at desks in school.
+    sentences:
+    - A tan dog sits in the sand by a beach looking sad. [SEP] A dog swims in the ocean.
+    - A man cooking burgers on a black grill. [SEP] The man is sleeping on a house.
+    - A man in a black apron cooks up some meat on a grill. [SEP] The man is cooking food for a group of friends.
+  - source_sentence: The school is having a special event in order to show the american culture on how other cultures are
+      dealt with in parties. [SEP] A school is hosting an event.
+    sentences:
     - A soccer player slays on the group and kicks a yellow ball as another player wearing a gray hat runs by. [SEP] The people
       are at a soccer field.
-    - The man is on a black and white bike. [SEP] The man is going to be in a bicycle race.
+    - A man is sitting on the side of a sidewalk with a paper in his hands. [SEP] A man is waiting for the bus.
+    - A man is sitting on the side of a sidewalk with a paper in his hands. [SEP] A man is waiting for the bus.
   pipeline_tag: sentence-similarity
   library_name: sentence-transformers
 siblings:
@@ -132,13 +130,13 @@ siblings:
 - rfilename: tokenizer_config.json
 - rfilename: tsne_validation.pdf
 spaces: []
-createdAt: '2026-06-12T08:25:17.000Z'
+createdAt: '2026-06-14T14:03:32.000Z'
 safetensors:
   parameters:
     F32: 4385920
   total: 4385920
 usedStorage: 17547912
-downloadsAllTime: 0
+downloadsAllTime: 441
 inferenceProviderMapping: {}
 configJson:
   add_cross_attention: false
@@ -169,4 +167,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 17.5
 approxSizeMb: 17.5
-fetchedAt: '2026-06-13T07:03:53.000Z'
+fetchedAt: '2026-12-10T17:56:47.000Z'

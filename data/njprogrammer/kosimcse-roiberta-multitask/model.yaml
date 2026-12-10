@@ -11,7 +11,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 3
+downloads: 5
 likes: 1
 modelId: njprogrammer/kosimcse-roiberta-multitask
 author: njprogrammer
@@ -19,7 +19,7 @@ sha: 70a12ae5514a5bc915565978ae3fab815bdd6969
 lastModified: '2023-10-16T00:42:36.000Z'
 gated: false
 disabled: false
-mask_token: <mask>
+mask_token: '[MASK]'
 config:
   architectures:
   - RobertaModel
@@ -33,7 +33,7 @@ config:
     sep_token: '[SEP]'
     unk_token: '[UNK]'
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -47,7 +47,7 @@ siblings:
 spaces: []
 createdAt: '2023-10-16T00:35:46.000Z'
 usedStorage: 885042871
-downloadsAllTime: 27
+downloadsAllTime: 57
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: C:/Users/njpark/Downloads/Sentence-Embedding-Is-All-You-Need-main (1)/Sentence-Embedding-Is-All-You-Need-main/KoSBERT/w
@@ -79,4 +79,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-10T17:56:47.000Z'

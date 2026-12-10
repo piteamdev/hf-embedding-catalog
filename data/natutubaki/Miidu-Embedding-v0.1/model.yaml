@@ -1,0 +1,117 @@
+_id: 6b1960d67a72d0f085e545a1
+id: natutubaki/Miidu-Embedding-v0.1
+private: false
+pipeline_tag: feature-extraction
+library_name: pytorch
+tags:
+- pytorch
+- embeddings
+- sentence-similarity
+- feature-extraction
+- tokenizer-free
+- byte-level
+- japanese
+- jmteb
+- long-context
+- ja
+- license:apache-2.0
+- region:us
+downloads: 55
+likes: 1
+modelId: natutubaki/Miidu-Embedding-v0.1
+author: natutubaki
+sha: 4928e457168f7d7fb81874c463fb8e0a2f1fdbc0
+lastModified: '2026-12-10T02:22:42.000Z'
+gated: false
+disabled: false
+model-index: null
+config: {}
+cardData:
+  license: apache-2.0
+  language:
+  - ja
+  tags:
+  - embeddings
+  - sentence-similarity
+  - feature-extraction
+  - tokenizer-free
+  - byte-level
+  - japanese
+  - jmteb
+  - long-context
+  library_name: pytorch
+  pipeline_tag: feature-extraction
+siblings:
+- rfilename: .gitattributes
+- rfilename: LICENSE
+- rfilename: Miidu-Kaname-v0.1.safetensors
+- rfilename: Miidu-Saguru-v0.1.safetensors
+- rfilename: Miidu-Tabanu-v0.1.safetensors
+- rfilename: NOTICE
+- rfilename: README.md
+- rfilename: architecture.png
+- rfilename: config.json
+- rfilename: manifest.json
+spaces: []
+createdAt: '2026-12-09T14:08:22.000Z'
+usedStorage: 105745264
+downloadsAllTime: 55
+inferenceProviderMapping: {}
+configJson:
+  model_name: Miidu-Embedding-v0.1
+  architecture: MiiduUnifiedEmbedder
+  format: safetensors
+  tokenizer_free: true
+  embedding_table_count: 0
+  use_byte_table: false
+  embedding_dim: 768
+  total_saved_parameters: 26385921
+  components:
+    kaname:
+      file: Miidu-Kaname-v0.1.safetensors
+      role: Base tokenizer-free byte encoder
+      parameters: 15303168
+      config:
+        variant: B2a
+        d_model: 512
+        num_layers: 5
+        num_heads: 8
+        d_ff: 1120
+        out_dim: 768
+        use_byte_table: false
+    saguru:
+      file: Miidu-Saguru-v0.1.safetensors
+      role: Role-specific short retrieval LoRA adapter
+      parameters: 1438720
+      rank: 16
+      modes:
+      - query
+      - doc
+      merged_at_load: true
+    tabanu:
+      file: Miidu-Tabanu-v0.1.safetensors
+      role: Long-document chunk aggregation wrapper
+      parameters: 9644033
+      pack_mode: fixed_1024
+      wrapper_variant: W_res
+      interface_mode: I_vec1
+      wrapper_layers: 3
+  routing:
+    short_byte_limit: 1024
+    long_query_rule: w_long
+    modes:
+    - sym
+    - query
+    - doc
+    profiles:
+      deploy_8k: 8192
+      extrap_16k: 16384
+      stress_32k: 32768
+      unbounded: null
+    default_profile: unbounded
+  teacher_model: google/embeddinggemma-2
+  manifest: manifest.json
+onnxFiles: {}
+safetensorsSizeMb: 105.6
+approxSizeMb: 0.0
+fetchedAt: '2026-12-10T17:56:47.000Z'

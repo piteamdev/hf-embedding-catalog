@@ -1,0 +1,81 @@
+_id: 6b197994a31ba27cd4f44259
+id: toxpy/redember-embedder-onnx
+private: false
+pipeline_tag: feature-extraction
+library_name: onnxruntime
+tags:
+- onnxruntime
+- onnx
+- audio
+- music
+- embeddings
+- webgpu
+- feature-extraction
+- arxiv:2306.00107
+- arxiv:2501.01108
+- arxiv:2502.10362
+- arxiv:2212.04356
+- base_model:OpenMuQ/MuQ-large-msd-iter
+- base_model:quantized:OpenMuQ/MuQ-large-msd-iter
+- license:other
+- region:us
+downloads: 0
+likes: 0
+modelId: toxpy/redember-embedder-onnx
+author: toxpy
+sha: 7df3906104e72344736ab54efd1ad311ba219d17
+lastModified: '2026-12-09T15:59:11.000Z'
+gated: false
+disabled: false
+model-index: null
+config: {}
+cardData:
+  license: other
+  license_name: cc-by-nc-4.0-and-mit
+  license_link: LICENSE.md
+  library_name: onnxruntime
+  pipeline_tag: feature-extraction
+  tags:
+  - onnx
+  - audio
+  - music
+  - embeddings
+  - webgpu
+  base_model:
+  - m-a-p/MERT-v1-95M
+  - OpenMuQ/MuQ-large-msd-iter
+  - sander-wood/clamp3
+  - openai/whisper-large-v3-turbo
+siblings:
+- rfilename: .gitattributes
+- rfilename: LICENSE.md
+- rfilename: README.md
+- rfilename: clamp3/LICENSE
+- rfilename: clamp3/clamp3_audio.onnx
+- rfilename: clamp3/selfcheck.bin
+- rfilename: manifest.json
+- rfilename: mert-95m/LICENSE-cc-by-nc-4.0.txt
+- rfilename: mert-95m/mert.onnx
+- rfilename: mert-95m/selfcheck.bin
+- rfilename: muq/LICENSE-cc-by-nc-4.0.txt
+- rfilename: muq/muq.onnx
+- rfilename: muq/selfcheck.bin
+- rfilename: whisper-lang/LICENSE
+- rfilename: whisper-lang/generation_config.json
+- rfilename: whisper-lang/selfcheck.bin
+- rfilename: whisper-lang/whisper.onnx
+- rfilename: whisper-lang/whisper.onnx.data
+spaces: []
+createdAt: '2026-12-09T15:53:56.000Z'
+usedStorage: 5506413985
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson: null
+onnxFiles:
+  clamp3/clamp3_audio.onnx: 343.1
+  mert-95m/mert.onnx: 377.8
+  muq/muq.onnx: 1283.0
+  whisper-lang/whisper.onnx: 1.1
+safetensorsSizeMb: 0.0
+approxSizeMb: 0.0
+fetchedAt: '2026-12-10T17:56:47.000Z'

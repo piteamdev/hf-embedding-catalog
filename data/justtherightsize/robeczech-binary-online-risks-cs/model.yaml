@@ -13,7 +13,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 2
+downloads: 4
 likes: 0
 modelId: justtherightsize/robeczech-binary-online-risks-cs
 author: justtherightsize
@@ -21,7 +21,7 @@ sha: 7adbd7c1f319a7d35185b4b47819c8a7693ee28d
 lastModified: '2023-10-16T08:08:48.000Z'
 gated: false
 disabled: false
-mask_token: <mask>
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -82,7 +82,7 @@ cardData:
   language:
   - cs
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -98,7 +98,7 @@ siblings:
 spaces: []
 createdAt: '2023-10-16T07:56:54.000Z'
 usedStorage: 1511528250
-downloadsAllTime: 18
+downloadsAllTime: 49
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: ./results/172/5/split-5_eacl_256_02c_ts1_id-172
@@ -130,4 +130,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-10T17:56:47.000Z'

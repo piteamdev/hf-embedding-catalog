@@ -1,0 +1,403 @@
+_id: 6b1a355462b5f22bbbea8b39
+id: Kexia89/Kexia_EG
+private: false
+pipeline_tag: feature-extraction
+library_name: pytorch
+tags:
+- pytorch
+- eeg
+- neuroengineering
+- brain-computer-interface
+- plastic-transformers
+- safetensors
+- float16
+- feature-extraction
+- license:apache-2.0
+- region:us
+downloads: 4
+likes: 0
+modelId: Kexia89/Kexia_EG
+author: Kexia89
+sha: 01e69af847fa7f03fd051beabca174e9cd50e410
+lastModified: '2026-12-10T05:33:16.000Z'
+gated: false
+disabled: false
+model-index: null
+config: {}
+cardData:
+  license: apache-2.0
+  library_name: pytorch
+  pipeline_tag: feature-extraction
+  tags:
+  - eeg
+  - neuroengineering
+  - brain-computer-interface
+  - plastic-transformers
+  - safetensors
+  - float16
+siblings:
+- rfilename: .gitattributes
+- rfilename: README.md
+- rfilename: assets/keshia-eg-flow.png
+- rfilename: assets/keshia-eg-flow.svg
+- rfilename: assets/kexia-logo.jpg
+- rfilename: config.json
+- rfilename: keshia-eg-neuroencoder.safetensors
+- rfilename: metadata.json
+- rfilename: tokenizer.json
+spaces: []
+createdAt: '2026-12-10T05:15:00.000Z'
+usedStorage: 170863204
+downloadsAllTime: 4
+inferenceProviderMapping: {}
+configJson:
+  model_metadata:
+    model_name: Keshia EG
+    model_id: keshia-eg-neuroencoder-v1
+    author: Salvador Carlos Uriel Rodríguez Ramírez
+    organization: Kexia
+    version: 1.0.0
+    release_date: '2026-12-09'
+    base_model_created: '2018-06-07'
+    license: Apache-2.0
+    model_type: EEG foundation encoder
+    architecture: TitanTransformer
+    precision: float16
+    supported_modalities:
+    - EEG
+    derived_from: Kexia / kexia-neuro-v1
+    provenance: EEG-only modality-pruned and FP16-converted derivative
+    description: Keshia EG es una variante especializada exclusivamente en EEG. Conserva el encoder Transformer y el tokenizador
+      EEG de Kexia, elimina los módulos de otras modalidades y almacena los pesos en FP16.
+  brain_model_config:
+    name: PretrainedModel
+    tokenizers:
+      eeg:
+        extractor:
+          name: EegExtractor
+          event_types: Eeg
+          aggregation: single
+          allow_missing: true
+          frequency: 200.0
+          batch_transform: null
+          channel_order: per_recording
+          offset: 0.0
+          baseline: null
+          baseline_mode: mean
+          picks:
+          - eeg
+          apply_proj: false
+          filter:
+          - 0.1
+          - 75.0
+          on_filter_too_long: raise
+          filter_method: fir
+          iir_params: null
+          apply_hilbert: false
+          notch_filter:
+          - 50.0
+          - 60.0
+          drop_bads: false
+          mne_cpus: -1
+          infra:
+            folder: null
+            cluster: null
+            logs: '{folder}/logs/{user}/%j'
+            job_name: null
+            timeout_min: 720
+            nodes: 1
+            tasks_per_node: 1
+            cpus_per_task: 10
+            gpus_per_node: null
+            mem_gb: null
+            max_pickle_size_gb: null
+            slurm_constraint: null
+            slurm_partition: null
+            slurm_account: null
+            slurm_qos: null
+            slurm_use_srun: false
+            slurm_additional_parameters: null
+            slurm_setup: null
+            conda_env: null
+            workdir: null
+            version: '1'
+            keep_in_ram: false
+            max_jobs: 512
+            min_samples_per_job: 4
+            forbid_single_item_computation: false
+            mode: cached
+          scaler: RobustScaler
+          store_dtype: float16
+          scale_factor: null
+          clamp: 20.0
+          fill_non_finite: null
+          reference: null
+          allow_maxshield: false
+        patchifiers:
+          space:
+            name: NonOverlapping
+            dim: 1
+            position_extractor:
+              name: ChannelPositions
+              n_spatial_dims: 3
+              layout_or_montage_name: null
+              include_ref_eeg: false
+              include_optodes: false
+              normalize: null
+              factor: 1.0
+              coord_frame: mni
+              zero_unknown: false
+              unknown_recordings: true
+              event_types: Eeg
+              aggregation: single
+              allow_missing: true
+              frequency: 0.0
+              batch_transform: null
+              neuro:
+                name: EegExtractor
+                event_types: Eeg
+                aggregation: single
+                allow_missing: true
+                frequency: 200.0
+                batch_transform: null
+                channel_order: per_recording
+                offset: 0.0
+                baseline: null
+                baseline_mode: mean
+                picks:
+                - eeg
+                apply_proj: false
+                filter:
+                - 0.1
+                - 75.0
+                on_filter_too_long: raise
+                filter_method: fir
+                iir_params: null
+                apply_hilbert: false
+                notch_filter:
+                - 50.0
+                - 60.0
+                drop_bads: false
+                mne_cpus: -1
+                infra:
+                  folder: null
+                  cluster: null
+                  logs: '{folder}/logs/{user}/%j'
+                  job_name: null
+                  timeout_min: 720
+                  nodes: 1
+                  tasks_per_node: 1
+                  cpus_per_task: 10
+                  gpus_per_node: null
+                  mem_gb: null
+                  max_pickle_size_gb: null
+                  slurm_constraint: null
+                  slurm_partition: null
+                  slurm_account: null
+                  slurm_qos: null
+                  slurm_use_srun: false
+                  slurm_additional_parameters: null
+                  slurm_setup: null
+                  conda_env: null
+                  workdir: null
+                  version: '1'
+                  keep_in_ram: false
+                  max_jobs: 512
+                  min_samples_per_job: 4
+                  forbid_single_item_computation: false
+                  mode: cached
+                scaler: RobustScaler
+                store_dtype: float16
+                scale_factor: null
+                clamp: 20.0
+                fill_non_finite: null
+                reference: null
+                allow_maxshield: false
+              infra:
+                folder: null
+                cluster: null
+                logs: '{folder}/logs/{user}/%j'
+                job_name: null
+                timeout_min: null
+                nodes: 1
+                tasks_per_node: 1
+                cpus_per_task: null
+                gpus_per_node: null
+                mem_gb: null
+                max_pickle_size_gb: null
+                slurm_constraint: null
+                slurm_partition: null
+                slurm_account: null
+                slurm_qos: null
+                slurm_use_srun: false
+                slurm_additional_parameters: null
+                slurm_setup: null
+                conda_env: null
+                workdir: null
+                version: '2'
+                keep_in_ram: true
+                max_jobs: 128
+                min_samples_per_job: 1
+                forbid_single_item_computation: false
+                mode: cached
+              center_on_montage: false
+            pos_embed:
+              name: ChannelPositionEmbeddings
+              max_seq_len: 4096
+              n_spatial_dims: 3
+              coordinate_scale: 5.0
+              min_frequency: 1.0
+              max_frequency: 32.0
+              unknown_position: true
+            num_sampled_patches: 64
+            num_patches: all
+            patch_size: null
+          time:
+            name: NonOverlapping
+            dim: -1
+            position_extractor: null
+            pos_embed:
+              name: TimeInSeconds
+              max_seq_len: 4096
+              start_seconds: 0.0
+              base: 640.0
+              max_frequency: 10.0
+              token_time: center
+            num_sampled_patches: null
+            num_patches: null
+            patch_size: 100
+        target_normalization: true
+        mask_zero_targets: false
+        regressed_target_stats:
+        - log_std
+        regressed_target_stats_weight: 1.0
+        noise_tolerance: null
+        feature_encoder: null
+        input_proj:
+          name: ConvStackPatchCnn
+          channels:
+          - 128
+          - 128
+          - 128
+          - 128
+          kernel_sizes:
+          - 9
+          - 7
+          - 3
+          - 3
+          strides:
+          - 5
+          - 4
+          - 2
+          - 2
+          paddings:
+          - 4
+          - 3
+          - 1
+          - 1
+          groups: 8
+        output_proj:
+          name: Mlp
+          input_size: null
+          hidden_sizes: null
+          norm_layer: null
+          activation_layer: relu
+          bias: true
+          dropout: 0.0
+        allow_channel_merger_adapter: false
+        quantizer:
+          num_quantizers: 4
+          codebook_size: 512
+          decay: 0.99
+          kmeans_init: true
+          threshold_ema_dead_code: 2.0
+          mse_weight: 0.0
+          freeze_after_steps: 1000
+        loss:
+          name: CodeCrossEntropyLoss
+          normalize: true
+          weight: 1.0
+          label_smoothing: 0.1
+        loss_weight: 1.0
+        metrics:
+        - name: OnlinePearsonCorr
+          log_name: pearson
+          splits:
+          - val
+          - test
+          dim: 0
+          reduction: mean
+          torchmetrics_kwargs: null
+    encoder:
+      name: TitanTransformer
+      heads: 12
+      depth: 12
+      causal: false
+      pos_embed: none
+    encoder_dim: 768
+    decoder: null
+    decoders: {}
+    decoder_dim: null
+    n_register_tokens: 4
+    modality_embedding: true
+    modality_dropout: 0.0
+    train_masking:
+      name: CombinedMask
+      modality: null
+      masks:
+      - name: RandomMask
+        modality: eeg
+        mask_ratio: 0.75
+        exact_ratio: true
+    validation_masking:
+      combined:
+        name: CombinedMask
+        modality: null
+        masks:
+        - name: RandomMask
+          modality: eeg
+          mask_ratio: 0.75
+          exact_ratio: true
+    tied_modalities: []
+  feature_specs:
+    eeg:
+      kind: continuous
+      in_dim: 129
+      static: false
+      shape:
+      - 129
+      - 1600
+      frequency: 200.0
+    eeg_space_positions:
+      kind: continuous
+      in_dim: 129
+      static: false
+      shape:
+      - 129
+      - 3
+      frequency: null
+  checkpoint:
+    global_step: 90000
+    epoch: 29
+    n_parameters: 85372032
+    n_parameters_by_module:
+      encoder: 84953856
+      register_tokens: 3072
+      tokenizers.eeg: 415104
+  deployment:
+    weights_file: keshia-eg-neuroencoder.safetensors
+    dtype: float16
+    modality: eeg
+    input_shape:
+    - 129
+    - 1600
+    sampling_frequency_hz: 200.0
+    requires_custom_model_code: true
+    framework: PyTorch
+  integrity:
+    algorithm: SHA-256
+    value: 2dcea630d75074d60eddb1f33a0fadfa7fe3037a9b5c92751bc86d7023e01452
+onnxFiles: {}
+safetensorsSizeMb: 170.8
+approxSizeMb: 0.0
+fetchedAt: '2026-12-10T17:56:47.000Z'

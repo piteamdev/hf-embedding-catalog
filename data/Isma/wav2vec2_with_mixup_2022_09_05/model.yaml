@@ -10,7 +10,7 @@ tags:
 - feature-extraction
 - endpoints_compatible
 - region:us
-downloads: 3
+downloads: 4
 likes: 0
 modelId: Isma/wav2vec2_with_mixup_2022_09_05
 author: Isma
@@ -23,7 +23,7 @@ config:
   - Wav2Vec2Model
   model_type: wav2vec2
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoProcessor
 siblings:
@@ -33,7 +33,7 @@ siblings:
 spaces: []
 createdAt: '2022-09-05T10:41:43.000Z'
 usedStorage: 755063571
-downloadsAllTime: 489
+downloadsAllTime: 527
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: ../models/wav2vec2_librispeech_epoch_7_2o2/
@@ -136,4 +136,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-10T17:56:47.000Z'

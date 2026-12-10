@@ -20,6 +20,7 @@ sha: b07f19a85bc0141f8976653ebb3c159526fff8c1
 lastModified: '2024-04-10T04:56:00.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -37,7 +38,7 @@ cardData:
   library_name: transformers
   tags: []
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -56,7 +57,7 @@ safetensors:
     F32: 109486464
   total: 109486464
 usedStorage: 437967672
-downloadsAllTime: 4
+downloadsAllTime: 28
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: /home/ec2-user/.cache/models/sentence-transformers/all-mpnet-base-v2
@@ -81,6 +82,6 @@ configJson:
   transformers_version: 4.39.2
   vocab_size: 30527
 onnxFiles: {}
-safetensorsSizeMb: 0.0
+safetensorsSizeMb: 438.0
 approxSizeMb: 437.9
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-10T17:56:47.000Z'

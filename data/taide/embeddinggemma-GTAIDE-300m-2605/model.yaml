@@ -17,14 +17,15 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 0
-likes: 0
+downloads: 364
+likes: 20
 modelId: taide/embeddinggemma-GTAIDE-300m-2605
 author: taide
 sha: 451ef76c7ef163f8c08903f196b78f85e0b4a027
 lastModified: '2026-06-12T16:10:44.000Z'
 gated: auto
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -74,17 +75,18 @@ siblings:
 - rfilename: sentence_bert_config.json
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
-spaces: []
+spaces:
+- steven0226/tw-longcare-rag
 createdAt: '2026-06-12T15:55:37.000Z'
 safetensors:
   parameters:
     F32: 302863104
   total: 302863104
 usedStorage: 1263745876
-downloadsAllTime: 0
+downloadsAllTime: 6858
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 1230.4
 approxSizeMb: 1211.5
-fetchedAt: '2026-06-13T07:03:53.000Z'
+fetchedAt: '2026-12-10T17:56:47.000Z'

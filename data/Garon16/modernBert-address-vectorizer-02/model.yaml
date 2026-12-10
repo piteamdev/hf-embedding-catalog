@@ -20,6 +20,7 @@ sha: c5dc3d511c8f974cc41c043ebf13ee7e85d647a5
 lastModified: '2025-01-02T18:34:06.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -37,7 +38,7 @@ cardData:
   library_name: transformers
   tags: []
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -55,7 +56,7 @@ safetensors:
     F32: 149014272
   total: 149014272
 usedStorage: 596070136
-downloadsAllTime: 155
+downloadsAllTime: 181
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: answerdotai/ModernBERT-base
@@ -104,4 +105,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 596.1
 approxSizeMb: 596.1
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-10T17:56:47.000Z'

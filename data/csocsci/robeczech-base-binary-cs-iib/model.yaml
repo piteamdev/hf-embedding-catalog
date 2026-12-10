@@ -21,7 +21,7 @@ sha: 68a1fd8613ed7b63f07eeddb78e6379f80ce1b1d
 lastModified: '2024-10-15T08:20:24.000Z'
 gated: false
 disabled: false
-mask_token: <mask>
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -82,7 +82,7 @@ cardData:
   language:
   - cs
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -98,7 +98,7 @@ siblings:
 spaces: []
 createdAt: '2023-09-21T12:45:41.000Z'
 usedStorage: 1007671633
-downloadsAllTime: 237
+downloadsAllTime: 282
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: ./results/152/1/split-1_chi_256_02c_id-152
@@ -130,4 +130,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-10T17:56:47.000Z'

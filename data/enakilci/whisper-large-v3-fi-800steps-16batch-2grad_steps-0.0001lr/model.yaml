@@ -75,7 +75,7 @@ cardData:
         value: 23.016749493833977
         verified: false
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoProcessor
 siblings:
@@ -90,8 +90,12 @@ siblings:
 - rfilename: training_args.bin
 spaces: []
 createdAt: '2024-03-07T09:07:47.000Z'
+safetensors:
+  parameters:
+    F32: 1543490560
+  total: 1543490560
 usedStorage: 6174108995
-downloadsAllTime: 9
+downloadsAllTime: 40
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: /home/enakilci/Dev/whisper/enakilci/whisper-large-v3-fi-800steps-16batch-2grad_steps-0.0001lr/
@@ -144,5 +148,5 @@ configJson:
   vocab_size: 51866
 onnxFiles: {}
 safetensorsSizeMb: 6174.1
-approxSizeMb: 0.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+approxSizeMb: 6174.0
+fetchedAt: '2026-12-10T17:56:47.000Z'

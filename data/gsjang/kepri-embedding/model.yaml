@@ -11,7 +11,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 3
+downloads: 4
 likes: 0
 modelId: gsjang/kepri-embedding
 author: gsjang
@@ -19,7 +19,7 @@ sha: 69863ebe1cecb925f3dbf5848fe41f0579388ce1
 lastModified: '2024-08-05T04:07:23.000Z'
 gated: false
 disabled: false
-mask_token: <mask>
+mask_token: '[MASK]'
 config:
   architectures:
   - RobertaModel
@@ -33,7 +33,7 @@ config:
     sep_token: '[SEP]'
     unk_token: '[UNK]'
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -54,7 +54,7 @@ siblings:
 spaces: []
 createdAt: '2024-07-06T02:17:00.000Z'
 usedStorage: 1770234229
-downloadsAllTime: 225
+downloadsAllTime: 258
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: checkpoints/step_3101/
@@ -86,4 +86,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-10T17:56:47.000Z'

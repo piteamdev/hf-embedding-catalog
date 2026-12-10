@@ -12,7 +12,7 @@ tags:
 - generated_from_trainer
 - endpoints_compatible
 - region:us
-downloads: 2
+downloads: 4
 likes: 0
 modelId: bilbo991/clip-br-100k
 author: bilbo991
@@ -20,6 +20,7 @@ sha: a63df143df6b9362d2bbb519b062accdfd15110b
 lastModified: '2023-08-15T23:27:31.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index:
 - name: clip-br-100k
   results: []
@@ -41,7 +42,7 @@ cardData:
   - name: clip-br-100k
     results: []
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoProcessor
 siblings:
@@ -65,7 +66,7 @@ siblings:
 spaces: []
 createdAt: '2023-08-15T21:11:47.000Z'
 usedStorage: 3568030756
-downloadsAllTime: 215
+downloadsAllTime: 262
 inferenceProviderMapping: {}
 configJson:
   _commit_hash: null
@@ -231,4 +232,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-10T17:56:47.000Z'

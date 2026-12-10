@@ -11,7 +11,7 @@ tags:
 - arxiv:1910.09700
 - endpoints_compatible
 - region:us
-downloads: 3
+downloads: 1
 likes: 0
 modelId: juice500/s3m-pr-ft-xls-r-phone-noblank-v1
 author: juice500
@@ -28,7 +28,7 @@ cardData:
   library_name: transformers
   tags: []
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoProcessor
 siblings:
@@ -43,7 +43,7 @@ safetensors:
     F32: 315438720
   total: 315438720
 usedStorage: 1261803520
-downloadsAllTime: 5
+downloadsAllTime: 35
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: facebook/wav2vec2-xls-r-300m
@@ -149,4 +149,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1261.8
 approxSizeMb: 1261.8
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-10T17:56:47.000Z'

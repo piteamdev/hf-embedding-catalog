@@ -11,7 +11,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 3
+downloads: 1
 likes: 0
 modelId: crystina-z/dpr-xlmr-large-mmarco-all.epoch-5
 author: crystina-z
@@ -39,7 +39,7 @@ config:
       normalized: true
       __type: AddedToken
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -53,7 +53,7 @@ siblings:
 spaces: []
 createdAt: '2022-06-27T21:40:33.000Z'
 usedStorage: 2261727420
-downloadsAllTime: 253
+downloadsAllTime: 308
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: xlm-roberta-large
@@ -83,4 +83,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-10T17:56:47.000Z'

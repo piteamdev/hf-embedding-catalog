@@ -1,0 +1,166 @@
+_id: 6b19cad5bf3371bcee85d5e7
+id: altslate/indic-router-embed
+private: false
+pipeline_tag: sentence-similarity
+library_name: sentence-transformers
+tags:
+- sentence-transformers
+- onnx
+- safetensors
+- xlm-roberta
+- router
+- llm-routing
+- semantic-router
+- intent-routing
+- intent-classification
+- voice-agent
+- chatbot
+- hinglish
+- indic
+- india
+- multilingual
+- sentence-similarity
+- en
+- hi
+- bn
+- ta
+- te
+- kn
+- ml
+- mr
+- gu
+- ur
+- pa
+- or
+- base_model:BAAI/bge-m3
+- base_model:quantized:BAAI/bge-m3
+- license:mit
+- text-embeddings-inference
+- endpoints_compatible
+- region:us
+downloads: 47
+likes: 0
+modelId: altslate/indic-router-embed
+author: altslate
+sha: 2de63c4698b31fe2f4a762e9a33095f9b24d40dd
+lastModified: '2026-12-10T00:20:05.000Z'
+gated: false
+disabled: false
+mask_token: <mask>
+widgetData:
+- source_sentence: That is a happy person
+  sentences:
+  - That is a happy dog
+  - That is a very happy person
+  - Today is a sunny day
+model-index: null
+config:
+  architectures:
+  - XLMRobertaModel
+  model_type: xlm-roberta
+  tokenizer_config:
+    bos_token: <s>
+    eos_token: </s>
+    unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
+    mask_token:
+      __type: AddedToken
+      content: <mask>
+      lstrip: true
+      normalized: true
+      rstrip: false
+      single_word: false
+cardData:
+  license: mit
+  base_model: BAAI/bge-m3
+  language:
+  - en
+  - hi
+  - bn
+  - ta
+  - te
+  - kn
+  - ml
+  - mr
+  - gu
+  - ur
+  - pa
+  - or
+  pipeline_tag: sentence-similarity
+  library_name: sentence-transformers
+  tags:
+  - sentence-transformers
+  - router
+  - llm-routing
+  - semantic-router
+  - intent-routing
+  - intent-classification
+  - voice-agent
+  - chatbot
+  - hinglish
+  - indic
+  - india
+  - multilingual
+siblings:
+- rfilename: .gitattributes
+- rfilename: 1_Pooling/config.json
+- rfilename: LICENSE
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: config_sentence_transformers.json
+- rfilename: model.safetensors
+- rfilename: modules.json
+- rfilename: onnx/model.onnx
+- rfilename: onnx/model.onnx_data
+- rfilename: onnx/model_fp16.onnx
+- rfilename: onnx/model_quantized.onnx
+- rfilename: router_config.json
+- rfilename: sentence_bert_config.json
+- rfilename: sentencepiece.bpe.model
+- rfilename: special_tokens_map.json
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+spaces: []
+createdAt: '2026-12-09T21:40:37.000Z'
+safetensors:
+  parameters:
+    F32: 567754752
+  total: 567754752
+usedStorage: 6271259343
+downloadsAllTime: 47
+inferenceProviderMapping: {}
+configJson:
+  _name_or_path: ''
+  architectures:
+  - XLMRobertaModel
+  attention_probs_dropout_prob: 0.1
+  bos_token_id: 0
+  classifier_dropout: null
+  eos_token_id: 2
+  hidden_act: gelu
+  hidden_dropout_prob: 0.1
+  hidden_size: 1024
+  initializer_range: 0.02
+  intermediate_size: 4096
+  layer_norm_eps: 1.0e-05
+  max_position_embeddings: 8194
+  model_type: xlm-roberta
+  num_attention_heads: 16
+  num_hidden_layers: 24
+  output_past: true
+  pad_token_id: 1
+  position_embedding_type: absolute
+  torch_dtype: float32
+  transformers_version: 4.33.0
+  type_vocab_size: 1
+  use_cache: true
+  vocab_size: 250002
+onnxFiles:
+  onnx/model.onnx: 0.5
+  onnx/model_fp16.onnx: 1135.9
+  onnx/model_quantized.onnx: 570.6
+safetensorsSizeMb: 2271.1
+approxSizeMb: 2271.0
+fetchedAt: '2026-12-10T17:56:47.000Z'

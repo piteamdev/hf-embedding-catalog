@@ -17,8 +17,8 @@ tags:
 - doi:10.57967/hf/8552
 - license:apache-2.0
 - region:us
-downloads: 2
-likes: 1
+downloads: 0
+likes: 0
 modelId: Mike-Benis/Salenie-Phi4-v1
 author: Mike-Benis
 sha: f3d102ef7ab3fcf1b577a1ae444e1138407e67d1
@@ -37,8 +37,8 @@ config:
   tokenizer_config:
     bos_token: <|endoftext|>
     eos_token: <|endoftext|>
-    pad_token: <|endoftext|>
     unk_token: <|endoftext|>
+    pad_token: <|endoftext|>
   chat_template_jinja: '{% for message in messages %}{% if message[''role''] == ''system'' and ''tools'' in message and message[''tools'']
     is not none %}{{ ''<|'' + message[''role''] + ''|>'' + message[''content''] + ''<|tool|>'' + message[''tools''] + ''<|/tool|>''
     + ''<|end|>'' }}{% else %}{{ ''<|'' + message[''role''] + ''|>'' + message[''content''] + ''<|end|>'' }}{% endif %}{%
@@ -79,10 +79,10 @@ safetensors:
     F16: 3836021760
   total: 3836021760
 usedStorage: 7687590119
-downloadsAllTime: 4
+downloadsAllTime: 25
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 7672.1
 approxSizeMb: 7672.0
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-10T17:56:47.000Z'

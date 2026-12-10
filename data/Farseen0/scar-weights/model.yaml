@@ -11,12 +11,10 @@ tags:
 - security
 - solidity
 - sparse-autoencoder
-- sae
 - lora
 - sae-lora
 - code-retrieval
 - vulnerability-detection
-- jumprelu
 - ethereum
 - feature-extraction
 - en
@@ -28,11 +26,11 @@ tags:
 - license:apache-2.0
 - region:us
 downloads: 0
-likes: 0
+likes: 1
 modelId: Farseen0/scar-weights
 author: Farseen0
-sha: 0a9c38ca95c7ff627f9290cbe984b4831f49d128
-lastModified: '2026-04-26T17:54:05.000Z'
+sha: 4c63c3899876775b331b025b5cc0511aa6fe47ee
+lastModified: '2026-09-15T10:18:18.000Z'
 gated: false
 disabled: false
 model-index: null
@@ -50,12 +48,10 @@ cardData:
   - security
   - solidity
   - sparse-autoencoder
-  - sae
   - lora
   - sae-lora
   - code-retrieval
   - vulnerability-detection
-  - jumprelu
   - ethereum
   datasets:
   - Farseen0/scar-pairs
@@ -64,6 +60,63 @@ cardData:
 siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
+- rfilename: evaluation/comparison_results.json
+- rfilename: evaluation/v13_e25_results.json
+- rfilename: retrieval/h_cur_plus2k/checkpoint_final.pt
+- rfilename: retrieval/h_cur_plus2k/config.json
+- rfilename: retrieval/h_cur_plus2k/lora_adapter/README.md
+- rfilename: retrieval/h_cur_plus2k/lora_adapter/adapter_config.json
+- rfilename: retrieval/h_cur_plus2k/lora_adapter/adapter_model.safetensors
+- rfilename: retrieval/h_cur_plus5k/checkpoint_final.pt
+- rfilename: retrieval/h_cur_plus5k/config.json
+- rfilename: retrieval/h_cur_plus5k/lora_adapter/README.md
+- rfilename: retrieval/h_cur_plus5k/lora_adapter/adapter_config.json
+- rfilename: retrieval/h_cur_plus5k/lora_adapter/adapter_model.safetensors
+- rfilename: retrieval/h_curated/checkpoint_final.pt
+- rfilename: retrieval/h_curated/config.json
+- rfilename: retrieval/h_curated/lora_adapter/README.md
+- rfilename: retrieval/h_curated/lora_adapter/adapter_config.json
+- rfilename: retrieval/h_curated/lora_adapter/adapter_model.safetensors
+- rfilename: retrieval/h_curated_s2/checkpoint_final.pt
+- rfilename: retrieval/h_curated_s2/config.json
+- rfilename: retrieval/h_curated_s2/lora_adapter/README.md
+- rfilename: retrieval/h_curated_s2/lora_adapter/adapter_config.json
+- rfilename: retrieval/h_curated_s2/lora_adapter/adapter_model.safetensors
+- rfilename: retrieval/h_el2n/checkpoint_final.pt
+- rfilename: retrieval/h_el2n/config.json
+- rfilename: retrieval/h_el2n/lora_adapter/README.md
+- rfilename: retrieval/h_el2n/lora_adapter/adapter_config.json
+- rfilename: retrieval/h_el2n/lora_adapter/adapter_model.safetensors
+- rfilename: retrieval/h_el2n_warm/checkpoint_final.pt
+- rfilename: retrieval/h_el2n_warm/config.json
+- rfilename: retrieval/h_el2n_warm/lora_adapter/README.md
+- rfilename: retrieval/h_el2n_warm/lora_adapter/adapter_config.json
+- rfilename: retrieval/h_el2n_warm/lora_adapter/adapter_model.safetensors
+- rfilename: retrieval/h_extended/checkpoint_final.pt
+- rfilename: retrieval/h_extended/config.json
+- rfilename: retrieval/h_extended/lora_adapter/README.md
+- rfilename: retrieval/h_extended/lora_adapter/adapter_config.json
+- rfilename: retrieval/h_extended/lora_adapter/adapter_model.safetensors
+- rfilename: retrieval/h_neg_hard/checkpoint_final.pt
+- rfilename: retrieval/h_neg_hard/config.json
+- rfilename: retrieval/h_neg_hard/lora_adapter/README.md
+- rfilename: retrieval/h_neg_hard/lora_adapter/adapter_config.json
+- rfilename: retrieval/h_neg_hard/lora_adapter/adapter_model.safetensors
+- rfilename: retrieval/h_notier4/checkpoint_final.pt
+- rfilename: retrieval/h_notier4/config.json
+- rfilename: retrieval/h_notier4/lora_adapter/README.md
+- rfilename: retrieval/h_notier4/lora_adapter/adapter_config.json
+- rfilename: retrieval/h_notier4/lora_adapter/adapter_model.safetensors
+- rfilename: retrieval/h_rand7552/checkpoint_final.pt
+- rfilename: retrieval/h_rand7552/config.json
+- rfilename: retrieval/h_rand7552/lora_adapter/README.md
+- rfilename: retrieval/h_rand7552/lora_adapter/adapter_config.json
+- rfilename: retrieval/h_rand7552/lora_adapter/adapter_model.safetensors
+- rfilename: retrieval/improve_corpus_idf/checkpoint_final.pt
+- rfilename: retrieval/improve_corpus_idf/config.json
+- rfilename: retrieval/improve_corpus_idf/lora_adapter/README.md
+- rfilename: retrieval/improve_corpus_idf/lora_adapter/adapter_config.json
+- rfilename: retrieval/improve_corpus_idf/lora_adapter/adapter_model.safetensors
 - rfilename: sae/checkpoint_final.pt
 - rfilename: sae/config.json
 - rfilename: scar-15ep/checkpoint_final.pt
@@ -76,13 +129,14 @@ siblings:
 - rfilename: scar-25ep/lora_adapter/README.md
 - rfilename: scar-25ep/lora_adapter/adapter_config.json
 - rfilename: scar-25ep/lora_adapter/adapter_model.safetensors
-spaces: []
+spaces:
+- build-small-hackathon/vulnscout
 createdAt: '2026-03-06T02:59:06.000Z'
-usedStorage: 3006491064
+usedStorage: 6190365156
 downloadsAllTime: 0
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
-safetensorsSizeMb: 139.5
+safetensorsSizeMb: 906.9
 approxSizeMb: 0.0
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-10T17:56:47.000Z'

@@ -11,7 +11,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 25
+downloads: 4
 likes: 4
 modelId: metga97/Modern-EgyBert-Embedding
 author: metga97
@@ -19,6 +19,7 @@ sha: 2245203f797a240e320206de06b328f0883e5563
 lastModified: '2025-05-12T12:41:48.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -34,7 +35,7 @@ cardData:
   library_name: transformers
   tags: []
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -52,7 +53,7 @@ safetensors:
     F32: 159483648
   total: 159483648
 usedStorage: 637947640
-downloadsAllTime: 178
+downloadsAllTime: 237
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -100,4 +101,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 637.9
 approxSizeMb: 637.9
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-10T17:56:47.000Z'

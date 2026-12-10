@@ -1,0 +1,138 @@
+_id: 6b1916ee84bafe3d1789fb78
+id: WorldSeek-AI/WorldSeek-Embedding-Mini
+private: false
+pipeline_tag: feature-extraction
+tags:
+- onnx
+- safetensors
+- gguf
+- embedding
+- multimodal-embedding
+- sentence-similarity
+- quantized
+- vllm
+- feature-extraction
+- multilingual
+- license:apache-2.0
+- endpoints_compatible
+- region:us
+downloads: 356
+likes: 1
+modelId: WorldSeek-AI/WorldSeek-Embedding-Mini
+author: WorldSeek-AI
+sha: 166edd9e9467d9be721aa685d5bc8e1c029299c4
+lastModified: '2026-12-09T10:11:47.000Z'
+gated: false
+disabled: false
+model-index: null
+config: {}
+cardData:
+  license: apache-2.0
+  pipeline_tag: feature-extraction
+  language:
+  - multilingual
+  tasks:
+  - multi-modal-embedding
+  - image-text-retrieval
+  tags:
+  - embedding
+  - multimodal-embedding
+  - sentence-similarity
+  - quantized
+  - vllm
+  - gguf
+  - onnx
+gguf:
+  total: 271002648
+  architecture: gemma-embedding2
+  context_length: 262144
+  causal: false
+  chat_template: '{%- for msg in messages if msg.get(''role'') == ''system'' -%}{%- if msg.get(''content'') is string -%}{{
+    msg[''content''] }}{%- else -%}{%- for item in msg[''content''] if item.get(''type'') == ''text'' -%}{{ item[''text'']
+    }}{%- endfor -%}{%- endif -%}{%- endfor -%}{%- for msg in messages if msg.get(''role'') != ''system'' -%}{%- if msg.get(''content'')
+    is string -%}{{ msg[''content''] }}{%- else -%}{%- set existing_text = msg[''content''] | selectattr(''type'', ''equalto'',
+    ''text'') | map(attribute=''text'') | join -%}{%- set has_manual_placeholders = (''<|image|>'' in existing_text) or (''<|video|>''
+    in existing_text) or (''<|audio|>'' in existing_text) -%}{%- for item in msg[''content''] -%}{%- if item.get(''type'')
+    == ''text'' -%}{{ item[''text''] }}{%- elif not has_manual_placeholders and item.get(''type'') == ''image'' -%}<|image|>{%-
+    elif not has_manual_placeholders and item.get(''type'') == ''video'' -%}<|video|>{%- elif not has_manual_placeholders
+    and item.get(''type'') == ''audio'' -%}<|audio|>{%- endif -%}{%- endfor -%}{%- endif -%}{%- endfor -%}'
+  bos_token: <bos>
+  eos_token: <eos>
+  pooling_type: 1
+  totalFileSize: 173860064
+siblings:
+- rfilename: .gitattributes
+- rfilename: LICENSE
+- rfilename: NOTICE
+- rfilename: README-ZH.md
+- rfilename: README.md
+- rfilename: WorldSeek-Embedding-Mini-GGUF/WorldSeek-Embedding-Mini-mixed34.gguf
+- rfilename: WorldSeek-Embedding-Mini-GGUF/mmproj-WorldSeek-Embedding-Mini-mixed34.gguf
+- rfilename: WorldSeek-Embedding-Mini-ONNX-QNN/android/bin/NOTICE.txt
+- rfilename: WorldSeek-Embedding-Mini-ONNX-QNN/android/bin/qnn_embed
+- rfilename: WorldSeek-Embedding-Mini-ONNX-QNN/android/bin/worldseek-server
+- rfilename: WorldSeek-Embedding-Mini-ONNX-QNN/android/install-phone.sh
+- rfilename: WorldSeek-Embedding-Mini-ONNX-QNN/android/phone-service.sh
+- rfilename: WorldSeek-Embedding-Mini-ONNX-QNN/android/src/phone-server/Cargo.lock
+- rfilename: WorldSeek-Embedding-Mini-ONNX-QNN/android/src/phone-server/Cargo.toml
+- rfilename: WorldSeek-Embedding-Mini-ONNX-QNN/android/src/phone-server/THIRD_PARTY_NOTICES.txt
+- rfilename: WorldSeek-Embedding-Mini-ONNX-QNN/android/src/phone-server/src/input.rs
+- rfilename: WorldSeek-Embedding-Mini-ONNX-QNN/android/src/phone-server/src/main.rs
+- rfilename: WorldSeek-Embedding-Mini-ONNX-QNN/android/src/qnn_embed.cpp
+- rfilename: WorldSeek-Embedding-Mini-ONNX-QNN/embed.py
+- rfilename: WorldSeek-Embedding-Mini-ONNX-QNN/mini-shared.weights
+- rfilename: WorldSeek-Embedding-Mini-ONNX-QNN/native-embedding.bin
+- rfilename: WorldSeek-Embedding-Mini-ONNX-QNN/requirements.txt
+- rfilename: WorldSeek-Embedding-Mini-ONNX-QNN/text-body-native34.onnx
+- rfilename: WorldSeek-Embedding-Mini-ONNX-QNN/tokenizer.json.xz
+- rfilename: WorldSeek-Embedding-Mini-ONNX-QNN/vision70-native34.onnx
+- rfilename: WorldSeek-Embedding-Mini-ONNX/desktop-text-native34.onnx
+- rfilename: WorldSeek-Embedding-Mini-ONNX/desktop-text-native34.weights
+- rfilename: WorldSeek-Embedding-Mini-ONNX/desktop-vision-native34-960x672.onnx
+- rfilename: WorldSeek-Embedding-Mini-ONNX/embed.py
+- rfilename: WorldSeek-Embedding-Mini-ONNX/native-embedding.bin
+- rfilename: WorldSeek-Embedding-Mini-ONNX/requirements.txt
+- rfilename: WorldSeek-Embedding-Mini-ONNX/scripts/export_desktop.py
+- rfilename: WorldSeek-Embedding-Mini-ONNX/scripts/pack_graph.py
+- rfilename: WorldSeek-Embedding-Mini-ONNX/scripts/weights.py
+- rfilename: WorldSeek-Embedding-Mini-ONNX/tokenizer.json.xz
+- rfilename: WorldSeek-Embedding-Mini/LICENSE
+- rfilename: WorldSeek-Embedding-Mini/chat_template.jinja
+- rfilename: WorldSeek-Embedding-Mini/config.json
+- rfilename: WorldSeek-Embedding-Mini/lowbit.json
+- rfilename: WorldSeek-Embedding-Mini/model.safetensors
+- rfilename: WorldSeek-Embedding-Mini/preprocessor_config.json
+- rfilename: WorldSeek-Embedding-Mini/processor_config.json
+- rfilename: WorldSeek-Embedding-Mini/pyproject.toml
+- rfilename: WorldSeek-Embedding-Mini/tokenizer.json
+- rfilename: WorldSeek-Embedding-Mini/tokenizer_config.json
+- rfilename: WorldSeek-Embedding-Mini/worldseek_mini_codec.py
+- rfilename: WorldSeek-Embedding-Mini/worldseek_mini_hf.py
+- rfilename: WorldSeek-Embedding-Mini/worldseek_mini_ops.py
+- rfilename: WorldSeek-Embedding-Mini/worldseek_mini_runtime.py
+- rfilename: WorldSeek-Embedding-Mini/worldseek_mini_vllm.py
+- rfilename: image/MMEB-V2-EN.png
+- rfilename: image/MMEB-V2-ZH.png
+- rfilename: image/MMTEB-EN.png
+- rfilename: image/MMTEB-ZH.png
+- rfilename: image/accuracy-size-EN.png
+- rfilename: image/accuracy-size-ZH.png
+- rfilename: image/architecture-EN.png
+- rfilename: image/architecture-ZH.png
+- rfilename: image/speed-EN.png
+- rfilename: image/speed-ZH.png
+- rfilename: image/worldseek_logo.png
+spaces: []
+createdAt: '2026-12-09T08:53:02.000Z'
+usedStorage: 908891908
+downloadsAllTime: 356
+inferenceProviderMapping: {}
+configJson: null
+onnxFiles:
+  WorldSeek-Embedding-Mini-ONNX-QNN/text-body-native34.onnx: 2.5
+  WorldSeek-Embedding-Mini-ONNX-QNN/vision70-native34.onnx: 86.8
+  WorldSeek-Embedding-Mini-ONNX/desktop-text-native34.onnx: 2.8
+  WorldSeek-Embedding-Mini-ONNX/desktop-vision-native34-960x672.onnx: 97.3
+safetensorsSizeMb: 196.2
+approxSizeMb: 0.0
+fetchedAt: '2026-12-10T17:56:47.000Z'

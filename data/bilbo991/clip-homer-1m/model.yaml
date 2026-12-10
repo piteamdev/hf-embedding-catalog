@@ -12,7 +12,7 @@ tags:
 - generated_from_trainer
 - endpoints_compatible
 - region:us
-downloads: 3
+downloads: 4
 likes: 0
 modelId: bilbo991/clip-homer-1m
 author: bilbo991
@@ -20,6 +20,7 @@ sha: 53bcc20c118b45970eb59d5ebb4352cf0746c661
 lastModified: '2023-08-05T07:07:29.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index:
 - name: clip-homer-1m
   results: []
@@ -41,7 +42,7 @@ cardData:
   - name: clip-homer-1m
     results: []
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoProcessor
 siblings:
@@ -65,7 +66,7 @@ siblings:
 spaces: []
 createdAt: '2023-08-04T15:06:03.000Z'
 usedStorage: 3568111798
-downloadsAllTime: 266
+downloadsAllTime: 298
 inferenceProviderMapping: {}
 configJson:
   _commit_hash: null
@@ -232,4 +233,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-10T17:56:47.000Z'

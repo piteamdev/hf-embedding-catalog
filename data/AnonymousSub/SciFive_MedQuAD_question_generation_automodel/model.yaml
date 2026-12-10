@@ -10,7 +10,7 @@ tags:
 - feature-extraction
 - endpoints_compatible
 - region:us
-downloads: 2
+downloads: 3
 likes: 0
 modelId: AnonymousSub/SciFive_MedQuAD_question_generation_automodel
 author: AnonymousSub
@@ -27,7 +27,7 @@ config:
     pad_token: <pad>
     unk_token: <unk>
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -40,7 +40,7 @@ siblings:
 spaces: []
 createdAt: '2023-04-14T12:40:48.000Z'
 usedStorage: 1783343929
-downloadsAllTime: 277
+downloadsAllTime: 317
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: AnonymousSub/SciFive_MedQuAD_question_generation
@@ -75,4 +75,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-10T17:56:47.000Z'

@@ -13,7 +13,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 3
+downloads: 2
 likes: 0
 modelId: phospho-app/phospho-small-f75baf6
 author: phospho-app
@@ -21,6 +21,7 @@ sha: a34ed2879c65e62bcec3c1c8e559981185db82b6
 lastModified: '2024-04-30T12:06:04.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -38,7 +39,7 @@ cardData:
   language: en
   license: apache-2.0
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -63,7 +64,7 @@ safetensors:
     F32: 109486464
   total: 109486464
 usedStorage: 437974663
-downloadsAllTime: 4
+downloadsAllTime: 31
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: sentence-transformers/paraphrase-mpnet-base-v2
@@ -90,4 +91,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 438.0
 approxSizeMb: 437.9
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-10T17:56:47.000Z'

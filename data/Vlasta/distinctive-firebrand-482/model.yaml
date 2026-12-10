@@ -10,7 +10,7 @@ tags:
 - feature-extraction
 - endpoints_compatible
 - region:us
-downloads: 7
+downloads: 3
 likes: 0
 modelId: Vlasta/distinctive-firebrand-482
 author: Vlasta
@@ -23,7 +23,7 @@ config:
   - T5Model
   model_type: t5
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -40,7 +40,7 @@ safetensors:
     F32: 2783959040
   total: 2783959040
 usedStorage: 11135904752
-downloadsAllTime: 21
+downloadsAllTime: 52
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: ./checkpoints/distinctive-firebrand-482/checkpoint-22000
@@ -100,4 +100,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 11135.9
 approxSizeMb: 11135.8
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-10T17:56:47.000Z'

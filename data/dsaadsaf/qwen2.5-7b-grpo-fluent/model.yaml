@@ -12,7 +12,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 0
+downloads: 5
 likes: 0
 modelId: dsaadsaf/qwen2.5-7b-grpo-fluent
 author: dsaadsaf
@@ -57,7 +57,7 @@ cardData:
   library_name: transformers
   tags: []
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -77,8 +77,12 @@ siblings:
 - rfilename: vocab.json
 spaces: []
 createdAt: '2025-09-25T06:53:01.000Z'
+safetensors:
+  parameters:
+    BF16: 7070619136
+  total: 7070619136
 usedStorage: 14152696856
-downloadsAllTime: 1
+downloadsAllTime: 30
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -137,5 +141,5 @@ configJson:
   vocab_size: 152064
 onnxFiles: {}
 safetensorsSizeMb: 14141.3
-approxSizeMb: 0.0
-fetchedAt: '2026-06-12T07:58:51.000Z'
+approxSizeMb: 14141.2
+fetchedAt: '2026-12-10T17:56:47.000Z'

@@ -10,7 +10,7 @@ tags:
 - feature-extraction
 - endpoints_compatible
 - region:us
-downloads: 2
+downloads: 3
 likes: 0
 modelId: Chavgpt/NLP_UDESA-modelo_base_roberta2023-06-12
 author: Chavgpt
@@ -24,7 +24,7 @@ config:
   - RobertaModel
   model_type: roberta
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -34,7 +34,7 @@ siblings:
 spaces: []
 createdAt: '2023-06-12T03:41:27.000Z'
 usedStorage: 2224447093
-downloadsAllTime: 16
+downloadsAllTime: 45
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: xlm-roberta-base
@@ -65,4 +65,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-10T17:56:47.000Z'

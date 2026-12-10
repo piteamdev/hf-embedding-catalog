@@ -10,7 +10,7 @@ tags:
 - feature-extraction
 - endpoints_compatible
 - region:us
-downloads: 5
+downloads: 4
 likes: 0
 modelId: jeslev/mpnet-with-hierarchy-properties
 author: jeslev
@@ -24,7 +24,7 @@ config:
   - XLMRobertaModel
   model_type: xlm-roberta
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -38,7 +38,7 @@ safetensors:
     F32: 278043648
   total: 278043648
 usedStorage: 2229507412
-downloadsAllTime: 17
+downloadsAllTime: 43
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: /home/jlovonme/Downloads/mpnet-with-hierarchy-properties
@@ -70,4 +70,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1112.2
 approxSizeMb: 1112.2
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-10T17:56:47.000Z'

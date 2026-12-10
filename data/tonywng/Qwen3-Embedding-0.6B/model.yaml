@@ -18,7 +18,7 @@ tags:
 - license:apache-2.0
 - endpoints_compatible
 - region:us
-downloads: 2
+downloads: 5
 likes: 0
 modelId: tonywng/Qwen3-Embedding-0.6B
 author: tonywng
@@ -83,7 +83,7 @@ cardData:
   - feature-extraction
   - text-embeddings-inference
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModelForCausalLM
   pipeline_tag: text-generation
   processor: AutoTokenizer
 siblings:
@@ -106,7 +106,7 @@ safetensors:
     BF16: 595776512
   total: 595776512
 usedStorage: 5993775548
-downloadsAllTime: 25
+downloadsAllTime: 360
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -139,4 +139,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1191.6
 approxSizeMb: 1191.6
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-10T17:56:47.000Z'

@@ -11,7 +11,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 7
+downloads: 2
 likes: 0
 modelId: Shankhdhar/classifier_onnx_hkv
 author: Shankhdhar
@@ -19,6 +19,7 @@ sha: cd64bceb5b811a08c70df1d3b85241a23f480c69
 lastModified: '2024-06-18T11:34:25.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 config:
   architectures:
   - MPNetModel
@@ -32,7 +33,7 @@ config:
     sep_token: </s>
     unk_token: '[UNK]'
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -47,7 +48,7 @@ siblings:
 spaces: []
 createdAt: '2024-06-18T11:34:13.000Z'
 usedStorage: 217897436
-downloadsAllTime: 724
+downloadsAllTime: 752
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: Shankhdhar/classifier_woog_hkv
@@ -75,4 +76,4 @@ onnxFiles:
   model_optimized.onnx: 217.9
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-10T17:56:47.000Z'

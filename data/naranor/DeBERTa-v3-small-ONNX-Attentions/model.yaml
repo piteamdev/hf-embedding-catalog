@@ -18,7 +18,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 5
+downloads: 4
 likes: 0
 modelId: naranor/DeBERTa-v3-small-ONNX-Attentions
 author: naranor
@@ -26,6 +26,7 @@ sha: dae997fa4d70f9eba0e117fb866280828d4e5b27
 lastModified: '2026-04-25T16:27:31.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -62,8 +63,6 @@ siblings:
 spaces: []
 createdAt: '2026-04-25T16:27:14.000Z'
 usedStorage: 716176449
-downloadsAllTime: 23
-inferenceProviderMapping: {}
 configJson:
   architectures:
   - ModernBertForMaskedLM
@@ -112,4 +111,4 @@ onnxFiles:
   model_quantized.onnx: 150.5
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-10T17:56:47.000Z'

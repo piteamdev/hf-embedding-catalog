@@ -18,7 +18,7 @@ tags:
 - license:apache-2.0
 - endpoints_compatible
 - region:us
-downloads: 2
+downloads: 4
 likes: 0
 modelId: QWYIK/Qwen3-Embedding-4B
 author: QWYIK
@@ -69,7 +69,7 @@ cardData:
   - feature-extraction
   - text-embeddings-inference
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModelForCausalLM
   pipeline_tag: text-generation
   processor: AutoTokenizer
 siblings:
@@ -94,7 +94,7 @@ safetensors:
     BF16: 4021774336
   total: 4021774336
 usedStorage: 36248505432
-downloadsAllTime: 18
+downloadsAllTime: 123
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -127,4 +127,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 8043.6
 approxSizeMb: 8043.5
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-10T17:56:47.000Z'

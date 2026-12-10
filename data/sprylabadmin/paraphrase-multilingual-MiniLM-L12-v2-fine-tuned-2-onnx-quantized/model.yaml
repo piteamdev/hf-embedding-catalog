@@ -11,7 +11,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 2
+downloads: 13
 likes: 0
 modelId: sprylabadmin/paraphrase-multilingual-MiniLM-L12-v2-fine-tuned-2-onnx-quantized
 author: sprylabadmin
@@ -19,7 +19,7 @@ sha: 731aec9aab397efecd4f95b79de71dc9939d3123
 lastModified: '2023-05-29T10:34:20.000Z'
 gated: false
 disabled: false
-mask_token: '[MASK]'
+mask_token: <mask>
 config:
   architectures:
   - BertModel
@@ -53,7 +53,7 @@ siblings:
 spaces: []
 createdAt: '2023-05-29T09:57:49.000Z'
 usedStorage: 454297326
-downloadsAllTime: 26572
+downloadsAllTime: 26627
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: /tmp/onnx-fine-tuned/config.json
@@ -83,4 +83,4 @@ onnxFiles:
   model.onnx: 422.5
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-10T17:56:47.000Z'

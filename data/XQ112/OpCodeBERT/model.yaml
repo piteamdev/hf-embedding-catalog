@@ -13,7 +13,7 @@ tags:
 - base_model:finetune:microsoft/unixcoder-base
 - endpoints_compatible
 - region:us
-downloads: 3
+downloads: 2
 likes: 0
 modelId: XQ112/OpCodeBERT
 author: XQ112
@@ -42,7 +42,7 @@ cardData:
   - claudios/code_search_net
   library_name: transformers
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -57,8 +57,12 @@ siblings:
 - rfilename: vocab.json
 spaces: []
 createdAt: '2025-08-09T08:29:53.000Z'
+safetensors:
+  parameters:
+    F32: 126091878
+  total: 126091878
 usedStorage: 504391728
-downloadsAllTime: 132
+downloadsAllTime: 185
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -88,5 +92,5 @@ configJson:
   vocab_size: 51558
 onnxFiles: {}
 safetensorsSizeMb: 504.4
-approxSizeMb: 0.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+approxSizeMb: 504.4
+fetchedAt: '2026-12-10T17:56:47.000Z'

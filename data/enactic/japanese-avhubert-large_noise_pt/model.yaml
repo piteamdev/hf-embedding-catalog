@@ -7,18 +7,17 @@ tags:
 - transformers
 - safetensors
 - avhubert
-- image-feature-extraction
+- feature-extraction
 - AVSR
 - AVHuBERT
-- feature-extraction
 - custom_code
 - ja
 - arxiv:2201.02184
 - arxiv:2201.01763
 - license:cc-by-nc-4.0
 - region:us
-downloads: 40
-likes: 2
+downloads: 1
+likes: 3
 modelId: enactic/japanese-avhubert-large_noise_pt
 author: enactic
 sha: 14dcd3902189f991ac90b8a804532d4004cbe74f
@@ -45,7 +44,7 @@ cardData:
 transformersInfo:
   auto_model: AutoModel
   custom_class: modeling_avhubert.AVHubertModel
-  pipeline_tag: image-feature-extraction
+  pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
@@ -65,10 +64,10 @@ safetensors:
     F32: 324632576
   total: 324632576
 usedStorage: 1298593992
-downloadsAllTime: 16507
+downloadsAllTime: 17395
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 1298.6
 approxSizeMb: 1298.5
-fetchedAt: '2026-06-09T22:07:05.000Z'
+fetchedAt: '2026-12-10T17:56:47.000Z'

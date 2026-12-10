@@ -9,7 +9,7 @@ tags:
 - feature-extraction
 - endpoints_compatible
 - region:us
-downloads: 2
+downloads: 3
 likes: 0
 modelId: H2020SELMA/SELMA19_3K
 author: H2020SELMA
@@ -22,7 +22,7 @@ config:
   - Wav2Vec2Model
   model_type: wav2vec2
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoProcessor
 siblings:
@@ -33,7 +33,7 @@ siblings:
 spaces: []
 createdAt: '2023-02-16T01:51:19.000Z'
 usedStorage: 1264884007
-downloadsAllTime: 12
+downloadsAllTime: 59
 inferenceProviderMapping: {}
 configJson:
   activation_dropout: 0.0
@@ -108,4 +108,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-10T17:56:47.000Z'

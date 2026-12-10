@@ -15,9 +15,13 @@ tags:
 - new-zealand
 - sovereign-ai
 - text
+- legacy
+- outdated
 - feature-extraction
 - en
 - mi
+- base_model:intfloat/e5-mistral-7b-instruct
+- base_model:finetune:intfloat/e5-mistral-7b-instruct
 - license:apache-2.0
 - endpoints_compatible
 - region:us
@@ -25,8 +29,8 @@ downloads: 0
 likes: 0
 modelId: AbteeXAILab/lumynax-embed-e5-mistral-7b
 author: AbteeXAILab
-sha: 472aaf94dae6715d6c2cd7738a86951261ae86ff
-lastModified: '2026-06-05T22:15:58.000Z'
+sha: 288bac12535a38da3c8520fa667790dce8393f94
+lastModified: '2026-09-03T02:31:38.000Z'
 gated: false
 disabled: false
 model-index: null
@@ -48,6 +52,9 @@ cardData:
   - new-zealand
   - sovereign-ai
   - text
+  - legacy
+  - outdated
+  base_model: intfloat/e5-mistral-7b-instruct
 siblings:
 - rfilename: .gitattributes
 - rfilename: LICENSE.txt
@@ -55,11 +62,6 @@ siblings:
 - rfilename: VERSION.txt
 - rfilename: artifacts/release_training_summary.json
 - rfilename: checksums.sha256
-- rfilename: docs/lumynax-capability.svg
-- rfilename: docs/lumynax-overview.svg
-- rfilename: docs/lumynax-release-map.svg
-- rfilename: docs/lumynax-release-overview.svg
-- rfilename: docs/lumynax-runtime-flow.svg
 - rfilename: hf_space/README.md
 - rfilename: hf_space/app.py
 - rfilename: hf_space/requirements.txt
@@ -93,4 +95,4 @@ configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 14221.4
 approxSizeMb: 0.0
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-10T17:56:47.000Z'

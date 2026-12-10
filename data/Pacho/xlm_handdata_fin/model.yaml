@@ -11,7 +11,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 2
+downloads: 4
 likes: 0
 modelId: Pacho/xlm_handdata_fin
 author: Pacho
@@ -39,7 +39,7 @@ config:
     sep_token: </s>
     unk_token: <unk>
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -52,7 +52,7 @@ siblings:
 spaces: []
 createdAt: '2023-01-08T04:30:16.000Z'
 usedStorage: 2241527202
-downloadsAllTime: 258
+downloadsAllTime: 294
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: xlm_handdata
@@ -91,4 +91,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-10T17:56:47.000Z'

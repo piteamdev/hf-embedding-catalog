@@ -10,7 +10,7 @@ tags:
 - feature-extraction
 - endpoints_compatible
 - region:us
-downloads: 3
+downloads: 2
 likes: 0
 modelId: batalovme/my-awesome-model
 author: batalovme
@@ -23,7 +23,7 @@ config:
   - T5Model
   model_type: t5
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -32,8 +32,12 @@ siblings:
 - rfilename: model.safetensors
 spaces: []
 createdAt: '2023-11-08T21:20:35.000Z'
+safetensors:
+  parameters:
+    F32: 222903552
+  total: 222903552
 usedStorage: 891644712
-downloadsAllTime: 25
+downloadsAllTime: 52
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: ./checkpoint-38000
@@ -96,5 +100,5 @@ configJson:
   vocab_size: 32128
 onnxFiles: {}
 safetensorsSizeMb: 891.6
-approxSizeMb: 0.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+approxSizeMb: 891.6
+fetchedAt: '2026-12-10T17:56:47.000Z'

@@ -11,7 +11,7 @@ tags:
 - license:mit
 - endpoints_compatible
 - region:us
-downloads: 15
+downloads: 3
 likes: 1
 modelId: ogrnz/t5-chat-titles
 author: ogrnz
@@ -27,7 +27,7 @@ config:
 cardData:
   license: mit
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -43,7 +43,7 @@ safetensors:
     F32: 60506624
   total: 60506624
 usedStorage: 242041896
-downloadsAllTime: 26
+downloadsAllTime: 67
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: results/checkpoint-20000
@@ -102,4 +102,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 242.0
 approxSizeMb: 242.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-10T17:56:47.000Z'

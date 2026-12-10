@@ -12,7 +12,7 @@ tags:
 - arxiv:1910.09700
 - endpoints_compatible
 - region:us
-downloads: 3
+downloads: 1
 likes: 0
 modelId: liqi03/whisper-large-v3-pt-aug3
 author: liqi03
@@ -34,7 +34,7 @@ cardData:
   library_name: transformers
   tags: []
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoProcessor
 siblings:
@@ -61,8 +61,6 @@ safetensors:
     F32: 1543490560
   total: 1543490560
 usedStorage: 7354822280
-downloadsAllTime: 6
-inferenceProviderMapping: {}
 configJson:
   _name_or_path: ./whisper-large-v3-pt-aug3
   activation_dropout: 0.0
@@ -115,4 +113,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 6174.1
 approxSizeMb: 6174.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-10T17:56:47.000Z'

@@ -14,7 +14,7 @@ tags:
 - 8-bit
 - compressed-tensors
 - region:us
-downloads: 2
+downloads: 4
 likes: 0
 modelId: Wfiles/MNLP_M2_quantized_model
 author: Wfiles
@@ -28,6 +28,13 @@ config:
   - Qwen3Model
   model_type: qwen3
   quantization_config:
+    config_groups:
+      group_0:
+        targets:
+        - Linear
+        weights:
+          num_bits: 8
+    format: int-quantized
     quant_method: compressed-tensors
   tokenizer_config:
     bos_token: null
@@ -74,7 +81,7 @@ cardData:
   library_name: transformers
   tags: []
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -96,7 +103,7 @@ safetensors:
     I8: 440401920
   total: 596393984
 usedStorage: 763863129
-downloadsAllTime: 4
+downloadsAllTime: 40
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -165,4 +172,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 752.4
 approxSizeMb: 752.4
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-10T17:56:47.000Z'

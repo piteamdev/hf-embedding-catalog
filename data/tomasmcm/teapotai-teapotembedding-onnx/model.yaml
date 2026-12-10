@@ -66,7 +66,7 @@ siblings:
 spaces: []
 createdAt: '2025-04-06T13:14:39.000Z'
 usedStorage: 845850407
-downloadsAllTime: 56
+downloadsAllTime: 91
 inferenceProviderMapping: {}
 configJson:
   _attn_implementation_autoset: true
@@ -91,7 +91,15 @@ configJson:
   torch_dtype: float32
   transformers_version: 4.49.0
   vocab_size: 30522
-onnxFiles: {}
+onnxFiles:
+  onnx/model.onnx: 265.6
+  onnx/model_bnb4.onnx: 119.6
+  onnx/model_fp16.onnx: 132.8
+  onnx/model_int8.onnx: 66.9
+  onnx/model_q4.onnx: 122.2
+  onnx/model_q4f16.onnx: 71.8
+  onnx/model_quantized.onnx: 66.9
+  onnx/model_uint8.onnx: 66.9
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-10T17:56:47.000Z'

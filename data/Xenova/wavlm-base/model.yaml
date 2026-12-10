@@ -11,7 +11,7 @@ tags:
 - base_model:microsoft/wavlm-base
 - base_model:quantized:microsoft/wavlm-base
 - region:us
-downloads: 16
+downloads: 82
 likes: 0
 modelId: Xenova/wavlm-base
 author: Xenova
@@ -28,7 +28,7 @@ cardData:
   base_model: microsoft/wavlm-base
   library_name: transformers.js
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoProcessor
 siblings:
@@ -43,7 +43,7 @@ siblings:
 spaces: []
 createdAt: '2023-09-04T02:04:57.000Z'
 usedStorage: 1136441830
-downloadsAllTime: 394
+downloadsAllTime: 1083
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: microsoft/wavlm-base
@@ -163,4 +163,4 @@ onnxFiles:
   onnx/model_quantized.onnx: 95.4
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-10T17:56:47.000Z'

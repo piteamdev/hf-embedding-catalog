@@ -13,7 +13,7 @@ tags:
 - endpoints_compatible
 - compressed-tensors
 - region:us
-downloads: 2
+downloads: 3
 likes: 0
 modelId: sopogen/llama-3.2
 author: sopogen
@@ -27,6 +27,14 @@ config:
   - LlamaModel
   model_type: llama
   quantization_config:
+    config_groups:
+      group_0:
+        format: pack-quantized
+        targets:
+        - Linear
+        weights:
+          num_bits: 4
+    format: pack-quantized
     quant_method: compressed-tensors
   tokenizer_config:
     bos_token: <|begin_of_text|>
@@ -92,7 +100,7 @@ safetensors:
     F16: 270338048
   total: 1243416800
 usedStorage: 1044466724
-downloadsAllTime: 3
+downloadsAllTime: 37
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -159,4 +167,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1027.3
 approxSizeMb: 4433.0
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-10T17:56:47.000Z'

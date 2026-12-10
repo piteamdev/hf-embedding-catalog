@@ -10,7 +10,7 @@ tags:
 - feature-extraction
 - endpoints_compatible
 - region:us
-downloads: 4
+downloads: 3
 likes: 0
 modelId: hf-tiny-model-private/tiny-random-NystromformerModel
 author: hf-tiny-model-private
@@ -18,6 +18,7 @@ sha: 8f85f9fe89ef960ccb3f14538d98c939b437397b
 lastModified: '2023-03-29T19:14:50.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 config:
   architectures:
   - NystromformerModel
@@ -37,7 +38,7 @@ config:
     sep_token: '[SEP]'
     unk_token: <unk>
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -51,7 +52,7 @@ siblings:
 spaces: []
 createdAt: '2023-03-29T19:14:45.000Z'
 usedStorage: 8905791
-downloadsAllTime: 286
+downloadsAllTime: 346
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -81,4 +82,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-10T17:56:47.000Z'

@@ -11,7 +11,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 1
+downloads: 3
 likes: 0
 modelId: chan1223/dse
 author: chan1223
@@ -19,7 +19,7 @@ sha: 8de5e7326b874a8ac96762db0b0dc47e5d2b67ea
 lastModified: '2023-04-16T07:24:28.000Z'
 gated: false
 disabled: false
-mask_token: <mask>
+mask_token: '[MASK]'
 config:
   architectures:
   - RobertaModel
@@ -33,7 +33,7 @@ config:
     sep_token: '[SEP]'
     unk_token: '[UNK]'
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -47,7 +47,7 @@ siblings:
 spaces: []
 createdAt: '2023-04-16T07:22:34.000Z'
 usedStorage: 885038137
-downloadsAllTime: 252
+downloadsAllTime: 284
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: /home/helpme/15
@@ -79,4 +79,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-10T17:56:47.000Z'

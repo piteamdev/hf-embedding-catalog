@@ -16,13 +16,13 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 3
+downloads: 0
 likes: 2
 modelId: mjaliz/siglip-text-encoder
 author: mjaliz
 sha: 941a25bdc19b1b43ffdadfe4a1c8227c3c8ff37a
 lastModified: '2025-12-15T12:21:28.000Z'
-gated: false
+gated: manual
 disabled: false
 mask_token: <mask>
 model-index: null
@@ -61,34 +61,10 @@ safetensors:
     F32: 567754752
   total: 567754752
 usedStorage: 4559211711
-downloadsAllTime: 44
+downloadsAllTime: 179
 inferenceProviderMapping: {}
-configJson:
-  architectures:
-  - XLMRobertaModel
-  attention_probs_dropout_prob: 0.1
-  bos_token_id: 0
-  classifier_dropout: null
-  dtype: float32
-  eos_token_id: 2
-  hidden_act: gelu
-  hidden_dropout_prob: 0.1
-  hidden_size: 1024
-  initializer_range: 0.02
-  intermediate_size: 4096
-  layer_norm_eps: 1.0e-05
-  max_position_embeddings: 8194
-  model_type: xlm-roberta
-  num_attention_heads: 16
-  num_hidden_layers: 24
-  output_past: true
-  pad_token_id: 1
-  position_embedding_type: absolute
-  transformers_version: 4.57.3
-  type_vocab_size: 1
-  use_cache: true
-  vocab_size: 250002
+configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 2271.1
 approxSizeMb: 2271.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-10T17:56:47.000Z'

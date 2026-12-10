@@ -12,7 +12,7 @@ tags:
 - generated_from_trainer
 - endpoints_compatible
 - region:us
-downloads: 2
+downloads: 8
 likes: 0
 modelId: bilbo991/clip-roberta-100k
 author: bilbo991
@@ -20,6 +20,7 @@ sha: 77420c5c51c67b6a7699cb83f856848cc796dc56
 lastModified: '2023-08-10T21:50:57.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index:
 - name: clip-roberta-100k
   results: []
@@ -49,7 +50,7 @@ cardData:
   - name: clip-roberta-100k
     results: []
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoProcessor
 siblings:
@@ -72,7 +73,7 @@ siblings:
 spaces: []
 createdAt: '2023-08-10T19:30:22.000Z'
 usedStorage: 5878183977
-downloadsAllTime: 217
+downloadsAllTime: 259
 inferenceProviderMapping: {}
 configJson:
   _commit_hash: null
@@ -240,4 +241,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-13T07:03:53.000Z'
+fetchedAt: '2026-12-10T17:56:47.000Z'

@@ -20,6 +20,7 @@ sha: fe4159b2ee4c57e1f1497412f76d40f0d91b88c4
 lastModified: '2023-08-13T17:47:12.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index:
 - name: clip-based-10k
   results: []
@@ -49,7 +50,7 @@ cardData:
   - name: clip-based-10k
     results: []
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoProcessor
 siblings:
@@ -72,7 +73,7 @@ siblings:
 spaces: []
 createdAt: '2023-08-13T16:45:29.000Z'
 usedStorage: 5878163785
-downloadsAllTime: 212
+downloadsAllTime: 247
 inferenceProviderMapping: {}
 configJson:
   _commit_hash: null
@@ -242,4 +243,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-10T17:56:47.000Z'

@@ -10,7 +10,7 @@ tags:
 - feature-extraction
 - endpoints_compatible
 - region:us
-downloads: 3
+downloads: 2
 likes: 0
 modelId: Tirthankar/tirtho-finetuned
 author: Tirthankar
@@ -28,7 +28,7 @@ config:
     pad_token: '[PAD]'
     unk_token: '[UNK]'
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoProcessor
 siblings:
@@ -46,7 +46,7 @@ safetensors:
     F32: 964648576
   total: 964648576
 usedStorage: 3858722072
-downloadsAllTime: 15
+downloadsAllTime: 47
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: /root/openstream/kashmiri/huggingface/models/mms_kas_speed
@@ -151,4 +151,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 3858.7
 approxSizeMb: 3858.6
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-10T17:56:47.000Z'

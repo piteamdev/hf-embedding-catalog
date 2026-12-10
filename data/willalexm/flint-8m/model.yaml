@@ -1,0 +1,417 @@
+_id: 6b1aa97ab7ebf47986bec79c
+id: willalexm/flint-8m
+private: false
+pipeline_tag: feature-extraction
+library_name: sentence-transformers
+tags:
+- sentence-transformers
+- onnx
+- safetensors
+- sentence-similarity
+- feature-extraction
+- static-embeddings
+- matryoshka
+- quantization
+- int8
+- retrieval
+- edge-ai
+- flint
+- en
+- dataset:lightonai/embeddings-pre-training-curated
+- dataset:lightonai/embeddings-fine-tuning-filtered-en
+- dataset:sentence-transformers/all-nli
+- dataset:sentence-transformers/paq
+- dataset:sentence-transformers/gooaq
+- dataset:sentence-transformers/natural-questions
+- dataset:sentence-transformers/squad
+- dataset:sentence-transformers/trivia-qa
+- dataset:sentence-transformers/hotpotqa
+- license:apache-2.0
+- model-index
+- endpoints_compatible
+- region:us
+downloads: 0
+likes: 0
+modelId: willalexm/flint-8m
+author: willalexm
+sha: 6dd115c5a66921cabf7ca6bd0ffd308b7670f264
+lastModified: '2026-12-10T14:09:09.000Z'
+gated: false
+disabled: false
+model-index:
+- name: flint-8m
+  results:
+  - task:
+      type: semantic-textual-similarity
+    dataset:
+      name: STS-B (test)
+      type: sentence-transformers/stsb
+      split: test
+    metrics:
+    - name: Cosine Spearman
+      type: spearmanr
+      value: 75.62
+      verified: false
+  - task:
+      type: retrieval
+    dataset:
+      name: NanoBEIR (13 tasks avg)
+      type: NanoBEIR
+    metrics:
+    - name: NDCG@10
+      type: ndcg_at_10
+      value: 51.84
+      verified: false
+    - name: MRR@10
+      type: mrr_at_10
+      value: 57.63
+      verified: false
+  - task:
+      type: retrieval
+    dataset:
+      name: NanoMSMARCO
+      type: zeta-alpha-ai/NanoMSMARCO
+    metrics:
+    - name: NDCG@10
+      type: ndcg_at_10
+      value: 46.81
+      verified: false
+  - task:
+      type: retrieval
+    dataset:
+      name: NanoNFCorpus
+      type: zeta-alpha-ai/NanoNFCorpus
+    metrics:
+    - name: NDCG@10
+      type: ndcg_at_10
+      value: 31.83
+      verified: false
+  - task:
+      type: retrieval
+    dataset:
+      name: NanoFiQA2018
+      type: zeta-alpha-ai/NanoFiQA2018
+    metrics:
+    - name: NDCG@10
+      type: ndcg_at_10
+      value: 38
+      verified: false
+  - task:
+      type: retrieval
+    dataset:
+      name: NanoSCIDOCS
+      type: zeta-alpha-ai/NanoSCIDOCS
+    metrics:
+    - name: NDCG@10
+      type: ndcg_at_10
+      value: 32.74
+      verified: false
+  - task:
+      type: retrieval
+    dataset:
+      name: NanoSciFact
+      type: zeta-alpha-ai/NanoSciFact
+    metrics:
+    - name: NDCG@10
+      type: ndcg_at_10
+      value: 60.31
+      verified: false
+  - task:
+      type: retrieval
+    dataset:
+      name: NanoArguAna
+      type: zeta-alpha-ai/NanoArguAna
+    metrics:
+    - name: NDCG@10
+      type: ndcg_at_10
+      value: 38.44
+      verified: false
+  - task:
+      type: retrieval
+    dataset:
+      name: NanoClimateFEVER
+      type: zeta-alpha-ai/NanoClimateFEVER
+    metrics:
+    - name: NDCG@10
+      type: ndcg_at_10
+      value: 35.76
+      verified: false
+  - task:
+      type: retrieval
+    dataset:
+      name: NanoDBPedia
+      type: zeta-alpha-ai/NanoDBPedia
+    metrics:
+    - name: NDCG@10
+      type: ndcg_at_10
+      value: 56.5
+      verified: false
+  - task:
+      type: retrieval
+    dataset:
+      name: NanoFEVER
+      type: zeta-alpha-ai/NanoFEVER
+    metrics:
+    - name: NDCG@10
+      type: ndcg_at_10
+      value: 71.26
+      verified: false
+  - task:
+      type: retrieval
+    dataset:
+      name: NanoHotpotQA
+      type: zeta-alpha-ai/NanoHotpotQA
+    metrics:
+    - name: NDCG@10
+      type: ndcg_at_10
+      value: 70.42
+      verified: false
+  - task:
+      type: retrieval
+    dataset:
+      name: NanoNQ
+      type: zeta-alpha-ai/NanoNQ
+    metrics:
+    - name: NDCG@10
+      type: ndcg_at_10
+      value: 43.48
+      verified: false
+  - task:
+      type: retrieval
+    dataset:
+      name: NanoQuoraRetrieval
+      type: zeta-alpha-ai/NanoQuoraRetrieval
+    metrics:
+    - name: NDCG@10
+      type: ndcg_at_10
+      value: 91.91
+      verified: false
+  - task:
+      type: retrieval
+    dataset:
+      name: NanoTouche2020
+      type: zeta-alpha-ai/NanoTouche2020
+    metrics:
+    - name: NDCG@10
+      type: ndcg_at_10
+      value: 56.4
+      verified: false
+config: {}
+cardData:
+  language:
+  - en
+  license: apache-2.0
+  library_name: sentence-transformers
+  pipeline_tag: feature-extraction
+  tags:
+  - sentence-similarity
+  - feature-extraction
+  - static-embeddings
+  - matryoshka
+  - quantization
+  - int8
+  - onnx
+  - retrieval
+  - edge-ai
+  - flint
+  datasets:
+  - lightonai/embeddings-pre-training-curated
+  - lightonai/embeddings-fine-tuning-filtered-en
+  - sentence-transformers/all-nli
+  - sentence-transformers/paq
+  - sentence-transformers/gooaq
+  - sentence-transformers/natural-questions
+  - sentence-transformers/squad
+  - sentence-transformers/trivia-qa
+  - sentence-transformers/hotpotqa
+  model-index:
+  - name: flint-8m
+    results:
+    - task:
+        type: semantic-textual-similarity
+      dataset:
+        name: STS-B (test)
+        type: sentence-transformers/stsb
+        split: test
+      metrics:
+      - name: Cosine Spearman
+        type: spearmanr
+        value: 75.62
+        verified: false
+    - task:
+        type: retrieval
+      dataset:
+        name: NanoBEIR (13 tasks avg)
+        type: NanoBEIR
+      metrics:
+      - name: NDCG@10
+        type: ndcg_at_10
+        value: 51.84
+        verified: false
+      - name: MRR@10
+        type: mrr_at_10
+        value: 57.63
+        verified: false
+    - task:
+        type: retrieval
+      dataset:
+        name: NanoMSMARCO
+        type: zeta-alpha-ai/NanoMSMARCO
+      metrics:
+      - name: NDCG@10
+        type: ndcg_at_10
+        value: 46.81
+        verified: false
+    - task:
+        type: retrieval
+      dataset:
+        name: NanoNFCorpus
+        type: zeta-alpha-ai/NanoNFCorpus
+      metrics:
+      - name: NDCG@10
+        type: ndcg_at_10
+        value: 31.83
+        verified: false
+    - task:
+        type: retrieval
+      dataset:
+        name: NanoFiQA2018
+        type: zeta-alpha-ai/NanoFiQA2018
+      metrics:
+      - name: NDCG@10
+        type: ndcg_at_10
+        value: 38
+        verified: false
+    - task:
+        type: retrieval
+      dataset:
+        name: NanoSCIDOCS
+        type: zeta-alpha-ai/NanoSCIDOCS
+      metrics:
+      - name: NDCG@10
+        type: ndcg_at_10
+        value: 32.74
+        verified: false
+    - task:
+        type: retrieval
+      dataset:
+        name: NanoSciFact
+        type: zeta-alpha-ai/NanoSciFact
+      metrics:
+      - name: NDCG@10
+        type: ndcg_at_10
+        value: 60.31
+        verified: false
+    - task:
+        type: retrieval
+      dataset:
+        name: NanoArguAna
+        type: zeta-alpha-ai/NanoArguAna
+      metrics:
+      - name: NDCG@10
+        type: ndcg_at_10
+        value: 38.44
+        verified: false
+    - task:
+        type: retrieval
+      dataset:
+        name: NanoClimateFEVER
+        type: zeta-alpha-ai/NanoClimateFEVER
+      metrics:
+      - name: NDCG@10
+        type: ndcg_at_10
+        value: 35.76
+        verified: false
+    - task:
+        type: retrieval
+      dataset:
+        name: NanoDBPedia
+        type: zeta-alpha-ai/NanoDBPedia
+      metrics:
+      - name: NDCG@10
+        type: ndcg_at_10
+        value: 56.5
+        verified: false
+    - task:
+        type: retrieval
+      dataset:
+        name: NanoFEVER
+        type: zeta-alpha-ai/NanoFEVER
+      metrics:
+      - name: NDCG@10
+        type: ndcg_at_10
+        value: 71.26
+        verified: false
+    - task:
+        type: retrieval
+      dataset:
+        name: NanoHotpotQA
+        type: zeta-alpha-ai/NanoHotpotQA
+      metrics:
+      - name: NDCG@10
+        type: ndcg_at_10
+        value: 70.42
+        verified: false
+    - task:
+        type: retrieval
+      dataset:
+        name: NanoNQ
+        type: zeta-alpha-ai/NanoNQ
+      metrics:
+      - name: NDCG@10
+        type: ndcg_at_10
+        value: 43.48
+        verified: false
+    - task:
+        type: retrieval
+      dataset:
+        name: NanoQuoraRetrieval
+        type: zeta-alpha-ai/NanoQuoraRetrieval
+      metrics:
+      - name: NDCG@10
+        type: ndcg_at_10
+        value: 91.91
+        verified: false
+    - task:
+        type: retrieval
+      dataset:
+        name: NanoTouche2020
+        type: zeta-alpha-ai/NanoTouche2020
+      metrics:
+      - name: NDCG@10
+        type: ndcg_at_10
+        value: 56.4
+        verified: false
+siblings:
+- rfilename: .gitattributes
+- rfilename: 0_StaticEmbedding/model.safetensors
+- rfilename: 0_StaticEmbedding/tokenizer.json
+- rfilename: README.md
+- rfilename: assets/flint-architecture.png
+- rfilename: assets/flint-architecture.svg
+- rfilename: assets/flint-benchmarks.png
+- rfilename: assets/flint-benchmarks.svg
+- rfilename: assets/flint-comparison.png
+- rfilename: assets/flint-comparison.svg
+- rfilename: assets/flint-logo.png
+- rfilename: assets/flint-logo.svg
+- rfilename: assets/flint-pipeline.png
+- rfilename: assets/flint-pipeline.svg
+- rfilename: config_sentence_transformers.json
+- rfilename: flint.py
+- rfilename: flint_config.json
+- rfilename: model_int8.safetensors
+- rfilename: modules.json
+- rfilename: onnx/model.onnx
+- rfilename: tokenizer.json
+spaces: []
+createdAt: '2026-12-10T13:30:34.000Z'
+usedStorage: 79452464
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson: null
+onnxFiles:
+  onnx/model.onnx: 31.3
+safetensorsSizeMb: 39.1
+approxSizeMb: 0.0
+fetchedAt: '2026-12-10T17:56:47.000Z'

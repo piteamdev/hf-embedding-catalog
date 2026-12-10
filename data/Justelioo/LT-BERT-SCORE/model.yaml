@@ -12,7 +12,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 3
+downloads: 4
 likes: 0
 modelId: Justelioo/LT-BERT-SCORE
 author: Justelioo
@@ -20,6 +20,7 @@ sha: 3e9d9dc2d4339686a4052306969ddc76bc4f4c8f
 lastModified: '2026-01-25T18:45:58.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -35,7 +36,7 @@ cardData:
   library_name: transformers
   tags: []
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -53,7 +54,7 @@ safetensors:
     F32: 159483648
   total: 159483648
 usedStorage: 637947640
-downloadsAllTime: 150
+downloadsAllTime: 180
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -98,4 +99,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 637.9
 approxSizeMb: 637.9
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-10T17:56:47.000Z'

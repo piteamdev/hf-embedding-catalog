@@ -1,0 +1,145 @@
+_id: 6b18d2521c2376dcd3fb558f
+id: AugmentationAI/augmem
+private: false
+pipeline_tag: feature-extraction
+library_name: safetensors
+tags:
+- safetensors
+- augmem
+- memory
+- retrieval
+- bm25
+- longmemeval
+- mcp
+- local-first
+- rust
+- scripted-tools
+- feature-extraction
+- en
+- base_model:nomic-ai/nomic-embed-text-v1.5
+- base_model:finetune:nomic-ai/nomic-embed-text-v1.5
+- license:agpl-3.0
+- model-index
+- region:us
+downloads: 19
+likes: 0
+modelId: AugmentationAI/augmem
+author: AugmentationAI
+sha: 33d7347ab7947eae23a7b1053ccac65d8963ad86
+lastModified: '2026-12-09T04:23:32.000Z'
+gated: false
+disabled: false
+model-index:
+- name: augmem-basic-v1
+  results:
+  - task:
+      type: feature-extraction
+      name: Local Memory Retrieval Adapter
+    dataset:
+      type: synthetic-cleanroom-60q
+      name: Clean-Room Synthetic Disjoint 60-Query / 180-Doc Eval (seed 20261208)
+    metrics:
+    - type: recall_at_1
+      value: 95
+      name: Recall@1 (%)
+      verified: false
+    - type: recall_at_3
+      value: 100
+      name: Recall@3 (%)
+      verified: false
+    - type: mrr
+      value: 0.9722
+      name: Mean Reciprocal Rank (MRR)
+      verified: false
+config: {}
+cardData:
+  license: agpl-3.0
+  license_name: agpl-3.0-or-later
+  license_link: LICENSE
+  language:
+  - en
+  library_name: safetensors
+  pipeline_tag: feature-extraction
+  base_model: nomic-ai/nomic-embed-text-v1.5
+  tags:
+  - augmem
+  - memory
+  - retrieval
+  - bm25
+  - longmemeval
+  - mcp
+  - local-first
+  - rust
+  - scripted-tools
+  model-index:
+  - name: augmem-basic-v1
+    results:
+    - task:
+        type: feature-extraction
+        name: Local Memory Retrieval Adapter
+      dataset:
+        type: synthetic-cleanroom-60q
+        name: Clean-Room Synthetic Disjoint 60-Query / 180-Doc Eval (seed 20261208)
+      metrics:
+      - type: recall_at_1
+        value: 95
+        name: Recall@1 (%)
+        verified: false
+      - type: recall_at_3
+        value: 100
+        name: Recall@3 (%)
+        verified: false
+      - type: mrr
+        value: 0.9722
+        name: Mean Reciprocal Rank (MRR)
+        verified: false
+siblings:
+- rfilename: .gitattributes
+- rfilename: CITATION.cff
+- rfilename: LICENSE
+- rfilename: NOTICE
+- rfilename: README.md
+- rfilename: SHA256SUMS
+- rfilename: adapters/augmem-basic-v1.safetensors
+- rfilename: config.json
+- rfilename: eval/reproduce_basic_adapter_eval.py
+spaces: []
+createdAt: '2026-12-09T04:00:18.000Z'
+usedStorage: 196836
+downloadsAllTime: 19
+inferenceProviderMapping: {}
+configJson:
+  schema: augmem-residual-adapter-config/1
+  adapter_name: augmem-basic-v1
+  version: 0.3.0
+  license_spdx: AGPL-3.0-or-later
+  organization: Augmentation AI (2821478 ALBERTA INC.)
+  contact_email: augmentationaiadmin@gmail.com
+  download_url: https://augmentationai.com/download/
+  base_model: nomic-ai/nomic-embed-text-v1.5
+  architecture: low-rank-residual-mlp
+  input_dim: 768
+  bottleneck_dim: 32
+  dtype: F32
+  scale: 0.5
+  weights_file: adapters/augmem-basic-v1.safetensors
+  weights_bytes: 196836
+  weights_sha256: 553a749436ca3249b236ebdf71ef617b42b87b70367eecbe07674ac78dfd677d
+  tensors:
+    head.a:
+    - 32
+    - 768
+    head.b:
+    - 768
+    - 32
+    head.scale:
+    - 1
+  clean_room_cpu_trained: true
+  training_seed: 20261208
+  open_core_boundary_refs:
+  - '#23384'
+  - '#24910'
+onnxFiles: {}
+safetensorsSizeMb: 0.2
+approxSizeMb: 0.0
+fetchedAt: '2026-12-10T17:56:47.000Z'

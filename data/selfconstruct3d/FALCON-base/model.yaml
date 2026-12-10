@@ -12,7 +12,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 3
+downloads: 2
 likes: 0
 modelId: selfconstruct3d/FALCON-base
 author: selfconstruct3d
@@ -20,6 +20,7 @@ sha: 06b2a4e4409065d2268f564d9793d3296f599f0c
 lastModified: '2026-02-09T16:27:28.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -35,7 +36,7 @@ cardData:
   library_name: transformers
   tags: []
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -52,7 +53,7 @@ safetensors:
     F32: 149370624
   total: 149370624
 usedStorage: 597495544
-downloadsAllTime: 19
+downloadsAllTime: 50
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -129,4 +130,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 597.5
 approxSizeMb: 597.5
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-10T17:56:47.000Z'

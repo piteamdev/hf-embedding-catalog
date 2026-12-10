@@ -18,7 +18,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 2
+downloads: 4
 likes: 1
 modelId: jrc2139/granite-embedding-english-r2-ONNX
 author: jrc2139
@@ -26,6 +26,7 @@ sha: a9b13a14110f459af1102a66dcab33b47214da4f
 lastModified: '2026-02-06T13:52:11.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -49,7 +50,7 @@ cardData:
   base_model: ibm-granite/granite-embedding-english-r2
   library_name: sentence-transformers
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -72,7 +73,7 @@ siblings:
 spaces: []
 createdAt: '2025-12-11T14:07:27.000Z'
 usedStorage: 1871684206
-downloadsAllTime: 105
+downloadsAllTime: 140
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -129,4 +130,4 @@ onnxFiles:
   onnx/model_quint8_avx2.onnx: 150.8
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-10T17:56:47.000Z'

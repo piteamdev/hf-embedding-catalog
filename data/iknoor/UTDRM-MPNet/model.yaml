@@ -12,7 +12,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 4
+downloads: 3
 likes: 0
 modelId: iknoor/UTDRM-MPNet
 author: iknoor
@@ -20,6 +20,7 @@ sha: 05db10027003986cd4d8c8da392ada1fa09625d4
 lastModified: '2024-01-24T16:15:17.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -36,7 +37,7 @@ config:
 cardData:
   license: mit
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -55,7 +56,7 @@ siblings:
 spaces: []
 createdAt: '2024-01-24T16:14:42.000Z'
 usedStorage: 875986641
-downloadsAllTime: 167
+downloadsAllTime: 208
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: /home/iknoor/.cache/torch/sentence_transformers/sentence-transformers_all-mpnet-base-v2/
@@ -82,4 +83,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-10T17:56:47.000Z'

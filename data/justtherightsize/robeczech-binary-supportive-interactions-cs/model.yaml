@@ -13,7 +13,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 1
+downloads: 3
 likes: 0
 modelId: justtherightsize/robeczech-binary-supportive-interactions-cs
 author: justtherightsize
@@ -21,7 +21,7 @@ sha: 437beb06f1d8bd82b7f55b934a32cb8565a73853
 lastModified: '2023-10-16T08:08:46.000Z'
 gated: false
 disabled: false
-mask_token: <mask>
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -82,7 +82,7 @@ cardData:
   language:
   - cs
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -98,7 +98,7 @@ siblings:
 spaces: []
 createdAt: '2023-10-16T07:57:24.000Z'
 usedStorage: 1511528250
-downloadsAllTime: 226
+downloadsAllTime: 259
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: ./results/171/2/split-2_eacl_256_02c_ts0_id-171
@@ -130,4 +130,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-10T17:56:47.000Z'

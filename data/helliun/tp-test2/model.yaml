@@ -19,6 +19,7 @@ sha: 6385d14d9b2c80b2d20d75a5accb1a66f67352ce
 lastModified: '2023-05-09T17:31:06.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 config:
   architectures:
   - MPNetModel
@@ -32,7 +33,7 @@ config:
     sep_token: </s>
     unk_token: '[UNK]'
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -46,7 +47,7 @@ siblings:
 spaces: []
 createdAt: '2023-05-09T17:25:40.000Z'
 usedStorage: 875985549
-downloadsAllTime: 24
+downloadsAllTime: 65
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: deepset/all-mpnet-base-v2-table
@@ -73,4 +74,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-10T17:56:47.000Z'

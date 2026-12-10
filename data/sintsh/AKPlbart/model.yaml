@@ -12,7 +12,7 @@ tags:
 - arxiv:1910.09700
 - endpoints_compatible
 - region:us
-downloads: 2
+downloads: 4
 likes: 0
 modelId: sintsh/AKPlbart
 author: sintsh
@@ -20,6 +20,7 @@ sha: 2e4c20e8fb6cf288e0f8cbf643320e840d2bc294
 lastModified: '2024-10-30T06:33:50.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -37,7 +38,7 @@ cardData:
   library_name: transformers
   tags: []
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -163,7 +164,7 @@ safetensors:
     F32: 139220736
   total: 139220736
 usedStorage: 558457762
-downloadsAllTime: 3
+downloadsAllTime: 33
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: F:\SZ\AAU\ResearchPaper\Implementation\AKPlbart_model\
@@ -200,4 +201,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 556.9
 approxSizeMb: 556.9
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-10T17:56:47.000Z'

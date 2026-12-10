@@ -11,7 +11,7 @@ tags:
 - arxiv:1910.09700
 - endpoints_compatible
 - region:us
-downloads: 2
+downloads: 3
 likes: 0
 modelId: driwnet/mental-longformer-large-ingles
 author: driwnet
@@ -37,7 +37,7 @@ cardData:
   library_name: transformers
   tags: []
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -52,8 +52,12 @@ siblings:
 - rfilename: vocab.json
 spaces: []
 createdAt: '2025-02-10T10:00:11.000Z'
+safetensors:
+  parameters:
+    F32: 434600960
+  total: 434600960
 usedStorage: 1738466648
-downloadsAllTime: 25
+downloadsAllTime: 61
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -108,5 +112,5 @@ configJson:
   vocab_size: 50265
 onnxFiles: {}
 safetensorsSizeMb: 1738.5
-approxSizeMb: 0.0
-fetchedAt: '2026-06-12T07:58:51.000Z'
+approxSizeMb: 1738.4
+fetchedAt: '2026-12-10T17:56:47.000Z'

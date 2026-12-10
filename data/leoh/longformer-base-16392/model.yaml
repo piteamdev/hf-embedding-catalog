@@ -10,7 +10,7 @@ tags:
 - feature-extraction
 - endpoints_compatible
 - region:us
-downloads: 1
+downloads: 4
 likes: 0
 modelId: leoh/longformer-base-16392
 author: leoh
@@ -74,7 +74,7 @@ config:
       normalized: true
       __type: AddedToken
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -88,7 +88,7 @@ siblings:
 spaces: []
 createdAt: '2023-03-15T13:38:51.000Z'
 usedStorage: 1897713338
-downloadsAllTime: 399
+downloadsAllTime: 436
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: allenai/longformer-base-4096
@@ -135,4 +135,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-10T17:56:47.000Z'

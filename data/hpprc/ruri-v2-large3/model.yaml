@@ -1,0 +1,97 @@
+_id: 6752e48a03327480f0ce86f8
+id: hpprc/ruri-v2-large3
+private: false
+pipeline_tag: sentence-similarity
+library_name: sentence-transformers
+tags:
+- sentence-transformers
+- safetensors
+- bert
+- sentence-similarity
+- feature-extraction
+- base_model:cl-nagoya/ruri-pt-large-v2
+- base_model:finetune:cl-nagoya/ruri-pt-large-v2
+- endpoints_compatible
+- region:us
+downloads: 0
+likes: 0
+modelId: hpprc/ruri-v2-large3
+author: hpprc
+sha: 86a9083cd252a2f6c66838607a0bcbab06ffed35
+lastModified: '2024-12-06T11:49:32.000Z'
+gated: false
+disabled: false
+mask_token: '[MASK]'
+widgetData:
+- source_sentence: That is a happy person
+  sentences:
+  - That is a happy dog
+  - That is a very happy person
+  - Today is a sunny day
+model-index: null
+config:
+  architectures:
+  - BertModel
+  model_type: bert
+  tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
+    cls_token: '[CLS]'
+    mask_token: '[MASK]'
+cardData:
+  base_model: hpprc/ruri-v2-pt-large-m
+  library_name: sentence-transformers
+  pipeline_tag: sentence-similarity
+  tags:
+  - sentence-transformers
+  - sentence-similarity
+  - feature-extraction
+siblings:
+- rfilename: .gitattributes
+- rfilename: 1_Pooling/config.json
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: config_sentence_transformers.json
+- rfilename: model.safetensors
+- rfilename: modules.json
+- rfilename: sentence_bert_config.json
+- rfilename: special_tokens_map.json
+- rfilename: tokenizer_config.json
+- rfilename: vocab.txt
+spaces: []
+createdAt: '2024-12-06T11:48:26.000Z'
+safetensors:
+  parameters:
+    F32: 337441792
+  total: 337441792
+usedStorage: 1349812056
+downloadsAllTime: 4
+inferenceProviderMapping: {}
+configJson:
+  _name_or_path: outputs/ft/hpprc__ruri-v2-pt-large-m/B512E1L512LR3e-06Neg15Temp0.01/15_2/default
+  architectures:
+  - BertModel
+  attention_probs_dropout_prob: 0.1
+  classifier_dropout: null
+  hidden_act: gelu
+  hidden_dropout_prob: 0.1
+  hidden_size: 1024
+  initializer_range: 0.02
+  intermediate_size: 4096
+  layer_norm_eps: 1.0e-12
+  max_position_embeddings: 512
+  model_type: bert
+  num_attention_heads: 16
+  num_hidden_layers: 24
+  pad_token_id: 0
+  position_embedding_type: absolute
+  torch_dtype: float32
+  transformers_version: 4.45.1
+  type_vocab_size: 2
+  use_cache: true
+  vocab_size: 32768
+onnxFiles: {}
+safetensorsSizeMb: 1349.8
+approxSizeMb: 1349.8
+fetchedAt: '2026-12-10T17:56:47.000Z'

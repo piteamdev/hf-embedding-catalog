@@ -11,7 +11,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 2
+downloads: 4
 likes: 0
 modelId: Subbu/dummy-model
 author: Subbu
@@ -19,7 +19,7 @@ sha: d00190e2f821e45e126d89d9b4d175c4250aa21b
 lastModified: '2023-05-16T20:16:59.000Z'
 gated: false
 disabled: false
-mask_token: '[MASK]'
+mask_token: <mask>
 config:
   architectures:
   - BertModel
@@ -54,7 +54,7 @@ siblings:
 spaces: []
 createdAt: '2023-05-16T19:36:47.000Z'
 usedStorage: 1310080886
-downloadsAllTime: 36
+downloadsAllTime: 64
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: ./saved_models/bert-base-cased
@@ -83,4 +83,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-12T07:58:51.000Z'
+fetchedAt: '2026-12-10T17:56:47.000Z'

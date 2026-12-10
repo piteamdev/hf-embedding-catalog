@@ -12,7 +12,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 3
+downloads: 4
 likes: 0
 modelId: aromo17/modernbert-embed-base
 author: aromo17
@@ -20,6 +20,7 @@ sha: 9856f9d79a4a8012618ca92c4aee7af9db73a029
 lastModified: '2025-01-25T15:53:41.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -35,7 +36,7 @@ cardData:
   library_name: transformers
   tags: []
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -53,7 +54,7 @@ safetensors:
     F32: 150267648
   total: 150267648
 usedStorage: 601083640
-downloadsAllTime: 5
+downloadsAllTime: 54
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: nomic-ai/modernbert-embed-base
@@ -103,4 +104,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 601.1
 approxSizeMb: 601.1
-fetchedAt: '2026-06-11T08:11:04.000Z'
+fetchedAt: '2026-12-10T17:56:47.000Z'

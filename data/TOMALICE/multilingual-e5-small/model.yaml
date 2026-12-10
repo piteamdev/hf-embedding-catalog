@@ -11,7 +11,7 @@ tags:
 - base_model:intfloat/multilingual-e5-small
 - base_model:quantized:intfloat/multilingual-e5-small
 - region:us
-downloads: 15
+downloads: 4
 likes: 0
 modelId: TOMALICE/multilingual-e5-small
 author: TOMALICE
@@ -19,7 +19,7 @@ sha: 68c4d2b7e0fd95f62bc37cedb191e12d7cc3586f
 lastModified: '2026-06-03T11:38:36.000Z'
 gated: false
 disabled: false
-mask_token: '[MASK]'
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -66,7 +66,7 @@ siblings:
 spaces: []
 createdAt: '2026-06-03T11:38:36.000Z'
 usedStorage: 4165847926
-downloadsAllTime: 15
+downloadsAllTime: 47
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: intfloat/multilingual-e5-small
@@ -102,4 +102,4 @@ onnxFiles:
   onnx/model_uint8.onnx: 118.1
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-10T17:56:47.000Z'

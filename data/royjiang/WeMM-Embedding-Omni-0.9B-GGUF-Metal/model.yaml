@@ -1,0 +1,64 @@
+_id: 6b1b110fe3099b07f98f2826
+id: royjiang/WeMM-Embedding-Omni-0.9B-GGUF-Metal
+private: false
+pipeline_tag: feature-extraction
+tags:
+- omnimodal
+- multimodal
+- embeddings
+- gguf
+- llama.cpp
+- apple-silicon
+- metal
+- matryoshka
+- feature-extraction
+- base_model:tencent/WeMM-Embedding-Omni-0.9B-GGUF
+- base_model:finetune:tencent/WeMM-Embedding-Omni-0.9B-GGUF
+- license:apache-2.0
+- region:us
+downloads: 0
+likes: 0
+modelId: royjiang/WeMM-Embedding-Omni-0.9B-GGUF-Metal
+author: royjiang
+sha: 58eca564a39a1649da1002dfd550c50700362005
+lastModified: '2026-12-10T20:52:32.000Z'
+gated: false
+disabled: false
+model-index: null
+config: {}
+cardData:
+  license: apache-2.0
+  base_model:
+  - tencent/WeMM-Embedding-Omni-0.9B-GGUF
+  tags:
+  - omnimodal
+  - multimodal
+  - embeddings
+  - gguf
+  - llama.cpp
+  - apple-silicon
+  - metal
+  - matryoshka
+  pipeline_tag: feature-extraction
+siblings:
+- rfilename: .gitattributes
+- rfilename: .gitignore
+- rfilename: LICENSE
+- rfilename: README.md
+- rfilename: examples/com.example.wemm-omni-server.plist
+- rfilename: examples/serve.py
+- rfilename: metal-server-config.json
+- rfilename: patches/wemm-metal-server.patch
+- rfilename: scripts/build_metal.sh
+- rfilename: scripts/download_gguf.sh
+- rfilename: src/omni_server.cpp
+spaces: []
+createdAt: '2026-12-10T20:52:31.000Z'
+usedStorage: 0
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson: null
+onnxFiles: {}
+safetensorsSizeMb: 0.0
+approxSizeMb: 0.0
+fetchedAt: '2026-12-11T19:17:20.000Z'

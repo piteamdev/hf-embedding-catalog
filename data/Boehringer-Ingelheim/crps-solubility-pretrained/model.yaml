@@ -1,0 +1,144 @@
+_id: 6b1a5f9590f388d4442eb771
+id: Boehringer-Ingelheim/crps-solubility-pretrained
+private: false
+pipeline_tag: feature-extraction
+library_name: transformers
+tags:
+- transformers
+- safetensors
+- crps_solubility
+- feature-extraction
+- chemistry
+- solubility
+- graph-neural-network
+- uncertainty
+- crps
+- custom_code
+- license:mit
+- region:us
+downloads: 5
+likes: 0
+modelId: Boehringer-Ingelheim/crps-solubility-pretrained
+author: Boehringer-Ingelheim
+sha: 89a545404bc71c68ba6f69acac02136bc45b86a2
+lastModified: '2026-12-11T14:31:21.000Z'
+gated: false
+disabled: false
+model-index: null
+config:
+  architectures:
+  - CRPSSolubilityModel
+  auto_map:
+    AutoConfig: configuration_crps.CRPSSolubilityConfig
+    AutoModel: modeling_crps.CRPSSolubilityModel
+  model_type: crps_solubility
+cardData:
+  library_name: transformers
+  license: mit
+  tags:
+  - chemistry
+  - solubility
+  - graph-neural-network
+  - uncertainty
+  - crps
+transformersInfo:
+  auto_model: AutoModel
+  custom_class: modeling_crps.CRPSSolubilityModel
+  pipeline_tag: feature-extraction
+siblings:
+- rfilename: .gitattributes
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: configuration_crps.py
+- rfilename: model.safetensors
+- rfilename: modeling_crps.py
+spaces: []
+createdAt: '2026-12-10T08:15:17.000Z'
+safetensors:
+  parameters:
+    F32: 11112342
+  total: 11112342
+usedStorage: 44461592
+downloadsAllTime: 5
+inferenceProviderMapping: {}
+configJson:
+  active_targets:
+  - cosmo_log_sol_rel
+  architectures:
+  - CRPSSolubilityModel
+  attn_heads: 16
+  auto_map:
+    AutoConfig: configuration_crps.CRPSSolubilityConfig
+    AutoModel: modeling_crps.CRPSSolubilityModel
+  bin_edges:
+    cosmo_log_sol_rel:
+    - -20.90310445059
+    - -16.7287025982
+    - -12.7530817864
+    - -8.7774609746
+    - -4.8018401628
+    - -0.8262193509999989
+    - 3.1494014608
+    - 7.1250222726000025
+    - 11.100643084400001
+    - 15.076263896200004
+    - 19.051884708000003
+    - 23.027505519800002
+    - 27.0031263316
+    - 30.9787471434
+    - 34.954367955200006
+    - 38.929988767000005
+    - 42.905609578800004
+    - 46.88123039060001
+    - 50.85685120240001
+    - 54.83247201420001
+    - 58.808092826000006
+    - 62.783713637800005
+    - 66.7593344496
+    - 70.7349552614
+    - 74.7105760732
+    - 78.686196885
+    - 82.6618176968
+    - 86.63743850860001
+    - 90.61305932040001
+    - 94.58868013220001
+    - 98.56430094400001
+    - 102.53992175580001
+    - 106.51554256760001
+    - 110.4911633794
+    - 114.46678419120002
+    - 118.442405003
+    - 122.41802581480002
+    - 126.3936466266
+    - 130.36926743840002
+    - 134.3448882502
+    - 138.320509062
+    - 142.2961298738
+    - 146.2717506856
+    - 150.24737149740002
+    - 154.2229923092
+    - 158.19861312100002
+    - 162.1742339328
+    - 166.14985474460002
+    - 170.1254755564
+    - 174.10109636820002
+    - 178.07671718
+  bins: 50
+  dropout: 0.0
+  dtype: float32
+  edge_dim: 17
+  embedding_size: 128
+  layers: 4
+  model_type: crps_solubility
+  readout_layers: 5
+  residual_interval: 1
+  targets:
+  - log_sol_mol_per_l
+  - log_sol_mg_per_g
+  - cosmo_log_sol_rel
+  transformers_version: 4.57.6
+  x_dim: 82
+onnxFiles: {}
+safetensorsSizeMb: 44.5
+approxSizeMb: 44.4
+fetchedAt: '2026-12-11T19:17:20.000Z'

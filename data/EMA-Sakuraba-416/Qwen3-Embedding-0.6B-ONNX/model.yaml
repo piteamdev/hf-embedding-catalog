@@ -11,7 +11,7 @@ tags:
 - base_model:Qwen/Qwen3-Embedding-0.6B
 - base_model:quantized:Qwen/Qwen3-Embedding-0.6B
 - region:us
-downloads: 7
+downloads: 4
 likes: 0
 modelId: EMA-Sakuraba-416/Qwen3-Embedding-0.6B-ONNX
 author: EMA-Sakuraba-416
@@ -105,7 +105,7 @@ cardData:
   base_model: Qwen/Qwen3-Embedding-0.6B
   pipeline_tag: feature-extraction
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -133,7 +133,7 @@ siblings:
 spaces: []
 createdAt: '2026-05-03T11:38:34.000Z'
 usedStorage: 0
-downloadsAllTime: 23
+downloadsAllTime: 51
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -210,4 +210,4 @@ onnxFiles:
   onnx/model_uint8.onnx: 613.5
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-10T07:15:01.000Z'
+fetchedAt: '2026-12-11T19:17:20.000Z'

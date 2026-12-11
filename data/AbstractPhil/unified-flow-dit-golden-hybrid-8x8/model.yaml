@@ -1,0 +1,131 @@
+_id: 6b1c1ebff7f80d0f91b56d47
+id: AbstractPhil/unified-flow-dit-golden-hybrid-8x8
+private: false
+pipeline_tag: feature-extraction
+library_name: transformers
+tags:
+- transformers
+- safetensors
+- unified_flow_dit
+- feature-extraction
+- geofractal
+- rectified-flow
+- dit
+- rotary-find
+- hybrid-chordal
+- zero-born-specialist
+- kl-abstention
+- phema
+- custom_code
+- license:mit
+- region:us
+downloads: 0
+likes: 0
+modelId: AbstractPhil/unified-flow-dit-golden-hybrid-8x8
+author: AbstractPhil
+sha: 2e521fa3843a2e8097346d1035058203367061d6
+lastModified: '2026-12-11T16:03:21.000Z'
+gated: false
+disabled: false
+model-index: null
+config:
+  architectures:
+  - UnifiedFlowDiTForConditionalFlow
+  auto_map:
+    AutoConfig: configuration_unified_flow_dit.UnifiedFlowDiTPretrainedConfig
+    AutoModel: modeling_unified_flow_dit.UnifiedFlowDiTForConditionalFlow
+  model_type: unified_flow_dit
+cardData:
+  library_name: transformers
+  license: mit
+  tags:
+  - geofractal
+  - rectified-flow
+  - dit
+  - rotary-find
+  - hybrid-chordal
+  - zero-born-specialist
+  - kl-abstention
+  - phema
+  - custom_code
+transformersInfo:
+  auto_model: AutoModel
+  custom_class: modeling_unified_flow_dit.UnifiedFlowDiTForConditionalFlow
+  pipeline_tag: feature-extraction
+siblings:
+- rfilename: .gitattributes
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: configuration_unified_flow_dit.py
+- rfilename: example_inference.py
+- rfilename: flow_dit.py
+- rfilename: kl_specialist.py
+- rfilename: metrics.json
+- rfilename: model.safetensors
+- rfilename: modeling_unified_flow_dit.py
+- rfilename: rotary_find.py
+- rfilename: stage1_phema_seed1.png
+spaces: []
+createdAt: '2026-12-11T16:03:11.000Z'
+safetensors:
+  parameters:
+    F32: 15232688
+  total: 15232688
+usedStorage: 60962736
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson:
+  architectures:
+  - UnifiedFlowDiTForConditionalFlow
+  auto_map:
+    AutoConfig: configuration_unified_flow_dit.UnifiedFlowDiTPretrainedConfig
+    AutoModel: modeling_unified_flow_dit.UnifiedFlowDiTForConditionalFlow
+  model_type: unified_flow_dit
+  patch_dim: 48
+  hidden_dim: 256
+  cond_dim: 128
+  num_layers: 8
+  num_heads: 4
+  mlp_ratio: 4.0
+  rotary_kind: golden_irrational
+  rotary_theta: 10000.0
+  layer_modes:
+  - chordal
+  - softmax
+  - chordal
+  - softmax
+  - chordal
+  - softmax
+  - chordal
+  - softmax
+  find_layers:
+  - 1
+  - 3
+  - 5
+  - 7
+  phase_pairs: 16
+  init_find_gain: 12.0
+  time_dim: 256
+  grid_size: 8
+  patch_side: 4
+  active_objects: 12
+  attached_specialists:
+  - name: specialist_kl_abstain
+    layer_indices:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    hidden_mult: 2.0
+    use_find_cross_attn: true
+    scale: 1.0
+  attached_sliders: []
+  torch_dtype: float32
+onnxFiles: {}
+safetensorsSizeMb: 61.0
+approxSizeMb: 60.9
+fetchedAt: '2026-12-11T19:17:20.000Z'

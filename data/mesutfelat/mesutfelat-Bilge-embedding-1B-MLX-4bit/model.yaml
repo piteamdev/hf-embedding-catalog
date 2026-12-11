@@ -1,0 +1,123 @@
+_id: 6b1c2a6471b3962897e714e0
+id: mesutfelat/mesutfelat-Bilge-embedding-1B-MLX-4bit
+private: false
+pipeline_tag: sentence-similarity
+library_name: mlx
+tags:
+- mlx
+- safetensors
+- llama
+- embeddings
+- sentence-similarity
+- feature-extraction
+- retrieval
+- turkish
+- tr
+- en
+- base_model:BILGEM-AI/Bilge-embedding-1B
+- base_model:quantized:BILGEM-AI/Bilge-embedding-1B
+- license:other
+- region:us
+downloads: 0
+likes: 0
+modelId: mesutfelat/mesutfelat-Bilge-embedding-1B-MLX-4bit
+author: mesutfelat
+sha: d3701d825beaaa92d12196ccb609f63b0e74dada
+lastModified: '2026-12-11T16:53:17.000Z'
+gated: false
+disabled: false
+mask_token: <|mask|>
+model-index: null
+config:
+  architectures:
+  - LlamaModel
+  model_type: llama
+  tokenizer_config:
+    bos_token: <|begin_of_text|>
+    eos_token: <|end_of_text|>
+    pad_token: <|pad|>
+    mask_token: <|mask|>
+cardData:
+  license: other
+  license_name: bilge-community-1.0
+  license_link: LICENSE
+  base_model: BILGEM-AI/Bilge-embedding-1B
+  base_model_relation: quantized
+  library_name: mlx
+  pipeline_tag: sentence-similarity
+  tags:
+  - mlx
+  - embeddings
+  - sentence-similarity
+  - feature-extraction
+  - retrieval
+  - turkish
+  language:
+  - tr
+  - en
+siblings:
+- rfilename: .gitattributes
+- rfilename: 1_Pooling/config.json
+- rfilename: 2_Normalize/config.json
+- rfilename: LICENSE
+- rfilename: NOTICE
+- rfilename: README.md
+- rfilename: TRADEMARK.md
+- rfilename: bilge_embedding_mlx.py
+- rfilename: config.json
+- rfilename: config_sentence_transformers.json
+- rfilename: model.safetensors
+- rfilename: modules.json
+- rfilename: sentence_bert_config.json
+- rfilename: special_tokens_map.json
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+spaces: []
+createdAt: '2026-12-11T16:52:52.000Z'
+safetensors:
+  parameters:
+    U32: 1267990528
+    BF16: 67584
+  total: 1268058112
+usedStorage: 724276708
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson:
+  architectures:
+  - LlamaModel
+  attention_bias: false
+  attention_dropout: 0.0
+  bos_token_id: 0
+  dtype: bfloat16
+  eos_token_id: 1
+  head_dim: 64
+  hidden_act: silu
+  hidden_size: 2048
+  initializer_range: 0.02
+  intermediate_size: 8192
+  max_position_embeddings: 131072
+  mlp_bias: false
+  model_type: llama
+  num_attention_heads: 32
+  num_hidden_layers: 16
+  num_key_value_heads: 8
+  pretraining_tp: 1
+  rms_norm_eps: 1.0e-05
+  rope_scaling:
+    factor: 32.0
+    high_freq_factor: 4.0
+    low_freq_factor: 1.0
+    original_max_position_embeddings: 8192
+    rope_type: llama3
+  rope_theta: 500000.0
+  tie_word_embeddings: true
+  transformers_version: 4.57.1
+  use_cache: false
+  vocab_size: 144000
+  quantization:
+    group_size: 64
+    bits: 4
+onnxFiles: {}
+safetensorsSizeMb: 713.4
+approxSizeMb: 5072.1
+fetchedAt: '2026-12-11T19:17:20.000Z'

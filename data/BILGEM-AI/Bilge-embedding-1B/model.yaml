@@ -1,0 +1,108 @@
+_id: 6a5a2c8848daf3877ff08bcb
+id: BILGEM-AI/Bilge-embedding-1B
+private: false
+pipeline_tag: sentence-similarity
+library_name: sentence-transformers
+tags:
+- sentence-transformers
+- safetensors
+- llama
+- feature-extraction
+- sentence-similarity
+- transformers
+- embeddings
+- retrieval
+- turkish
+- custom_code
+- tr
+- en
+- license:other
+- text-embeddings-inference
+- endpoints_compatible
+- region:us
+downloads: 7
+likes: 93
+modelId: BILGEM-AI/Bilge-embedding-1B
+author: BILGEM-AI
+sha: fe3d333f21dca7dc28d62bffc9d9a8660f2efd16
+lastModified: '2026-12-11T07:30:13.000Z'
+gated: auto
+disabled: false
+mask_token: <|mask|>
+model-index: null
+config:
+  architectures:
+  - LlamaModel
+  auto_map:
+    AutoModel: modeling_llama_bidirect.LlamaModel
+    AutoModelForCausalLM: modeling_llama_bidirect.LlamaForCausalLM
+    AutoModelForMaskedLM: modeling_llama_bidirect.LlamaForMaskedLM
+    AutoModelForSequenceClassification: modeling_llama_bidirect.LlamaForSequenceClassification
+  model_type: llama
+  tokenizer_config:
+    bos_token: <|begin_of_text|>
+    eos_token: <|end_of_text|>
+    pad_token: <|pad|>
+    mask_token: <|mask|>
+cardData:
+  license: other
+  license_name: bilge-community-1.0
+  license_link: LICENSE
+  pipeline_tag: sentence-similarity
+  library_name: sentence-transformers
+  tags:
+  - sentence-transformers
+  - sentence-similarity
+  - feature-extraction
+  - transformers
+  - embeddings
+  - retrieval
+  - turkish
+  language:
+  - tr
+  - en
+  extra_gated_heading: Access Bilge-embedding-1B on Hugging Face
+  extra_gated_prompt: To access this model, you must review and agree to the TÜBİTAK Bilge Community License Agreement (bilge-community-1.0),
+    including its Acceptable Use terms, and the TÜBİTAK Bilge Trademark and Naming Policy. The full texts are available at
+    [bilge.gov.tr/license](https://bilge.gov.tr/license).
+  extra_gated_fields:
+    I have read and agree to the TÜBİTAK Bilge Community License Agreement and the TÜBİTAK Bilge Trademark and Naming Policy: checkbox
+  extra_gated_button_content: Agree and access
+transformersInfo:
+  auto_model: AutoModel
+  pipeline_tag: feature-extraction
+  processor: AutoTokenizer
+siblings:
+- rfilename: .gitattributes
+- rfilename: 1_Pooling/config.json
+- rfilename: 2_Normalize/config.json
+- rfilename: LICENSE
+- rfilename: NOTICE
+- rfilename: README.md
+- rfilename: TRADEMARK.md
+- rfilename: config.json
+- rfilename: config_sentence_transformers.json
+- rfilename: model.safetensors
+- rfilename: modeling_llama_bidirect.py
+- rfilename: modules.json
+- rfilename: sentence_bert_config.json
+- rfilename: special_tokens_map.json
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+spaces:
+- Guldeniz/turkish-embedding-model-playground
+- kacmaz/gizli-kelime
+- kacmaz/hangi-filmdi
+createdAt: '2026-07-17T13:22:16.000Z'
+safetensors:
+  parameters:
+    BF16: 1268058112
+  total: 1268058112
+usedStorage: 2546989848
+downloadsAllTime: 12
+inferenceProviderMapping: {}
+configJson: null
+onnxFiles: {}
+safetensorsSizeMb: 2536.1
+approxSizeMb: 2536.1
+fetchedAt: '2026-12-11T19:17:20.000Z'

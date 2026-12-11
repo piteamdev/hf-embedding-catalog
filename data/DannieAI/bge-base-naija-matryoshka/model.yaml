@@ -1,0 +1,1535 @@
+_id: 6b1b72e555878f4335d5e8ca
+id: DannieAI/bge-base-naija-matryoshka
+private: false
+pipeline_tag: sentence-similarity
+library_name: sentence-transformers
+tags:
+- sentence-transformers
+- safetensors
+- bert
+- sentence-similarity
+- feature-extraction
+- dense
+- generated_from_trainer
+- dataset_size:5184
+- loss:MatryoshkaLoss
+- loss:MultipleNegativesRankingLoss
+- en
+- arxiv:1908.10084
+- arxiv:2205.13147
+- arxiv:1807.03748
+- base_model:BAAI/bge-base-en-v1.5
+- base_model:finetune:BAAI/bge-base-en-v1.5
+- license:apache-2.0
+- model-index
+- text-embeddings-inference
+- endpoints_compatible
+- region:us
+downloads: 6
+likes: 0
+modelId: DannieAI/bge-base-naija-matryoshka
+author: DannieAI
+sha: 2add236e557120c0871ff14258c8c1aafbeb9249
+lastModified: '2026-12-11T03:50:14.000Z'
+gated: false
+disabled: false
+mask_token: '[MASK]'
+widgetData:
+- source_sentence: "or adopted by the Commission; and\nd. carry out such other functions as may be conferred upon it by an\n\
+    Act of the National Assembly.\n2. The posts mentioned in sub-paragraph (1) (a) and (b) of this paragraph\nshall include\
+    \ those of the Permanent Secretaries, Directors-General in\nExtra-Ministerial Departments and parastatals, Directors in\
+    \ Ministries\nand Extra-Ministerial Departments, senior military officers, senior\ndiplomatic posts and managerial cadres\
+    \ in the Federal and State\nparastatals, bodies, agencies and institutions.\n3. Notwithstanding any provision in any other\
+    \ law or enactment, the\nCommission shall ensure that every public company or corporation\nreflects the federal character\
+    \ in the appointments of its directors and\nsenior management staff.\n9. It shall be the duty of the Board of Directors\
+    \ of every state-owned enterprise to\nrecognise and promote the principle of federal character in the ownership and\n\
+    management structure of the company.\nD. Federal Civil Service Commission\n10. The Federal Civil Service Commission shall\
+    \ comprise the following members-\na. a Chairman; and\nb. not more than fifteen other members,\nwho shall, in the opinion\
+    \ of the President, be persons of unquestionable integrity\nand sound political judgment.\n1. \n11. \nThe Commission shall\
+    \ without prejudice to the powers vested in the\nPresident, the National Judicial Council, the Federal Judicial Service\n\
+    Commission, the National Population Commission and the Police Service\nCommission, have power-\na. to appoint persons\
+    \ to offices in the Federal Civil Service; and\nb. to dismiss and exercise disciplinary control over persons holding\n\
+    such offices.\n2. The Commission shall not exercise any of its powers under sub-paragraph\n(1) of this paragraph in respect\
+    \ of such offices of heads of divisions of\nMinistries or of departments of the government of the Federation as may,\n\
+    from time to time, be designated by an order made by the President\nexcept after consultation with the Head of the Civil\
+    \ Service of the\nFederation.\nEstablishment of judicial councilconstituteproject.org\nPDF generated: 17 Jul 2026, 06:04\n\
+    Nigeria 1999 (rev. 2023)\nPage 130\nE. Federal Judicial Service Commission\n12. The Federal Judicial Service Commission\
+    \ shall comprise the following members-\na. the Chief Justice of Nigeria, who shall be the Chairman;\nb. the President\
+    \ of the Court of Appeal;\nc. the Attorney-General of the Federation;\nd. the Chief Judge of the Federal High Court;\n\
+    dd. the President of the National Industrial Court;\ne. two persons, each of whom has been qualified to practice as a\
+    \ legal\npractitioner in Nigeria for a period of not less than fifteen years, from a list\nof not less than four persons\
+    \ so qualified and recommended by the\nNigerian Bar Association; and\nf. two other persons, not being legal practitioners,\
+    \ who in the opinion of the\nPresident are of unquestionable integrity.\n13. The Commission shall have power to-\na. advise\
+    \ the National Judicial Council in nominating persons for\nappointment, as respects appointments to the office of-\ni.\
+    \ the Chief Justice of Nigeria;\nii. a Justice of the Supreme Court;\niii. the President of the Court of Appeal;\niv.\
+    \ a Justice of the Court of Appeal;\nv. the Chief Judge of the Federal High Court;\nvi. a Judge of the Federal High Court;\
+    \ and\nvia. the President of the National Industrial Court;\nvib. a Judge of the National Industrial Court, and\nvii.\
+    \ the Chairman and members of the Code of Conduct Tribunal;\nb. recommend to the National Judicial Council, the removal\
+    \ from office of the"
+  sentences:
+  - Who is allowed to run for public office in Nigeria according to the revised 1999 constitution?
+  - who qualifies to be appointed as a judge of the state customary court of appeal according to the constitution?
+  - who heads the federal judicial service commission in nigeria?
+- source_sentence: 'Attorney general . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+    . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+    Budget bills . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+    . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+    Cabinet selection . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+    . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+    Campaign financing . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+    . . . . . . . . . . . . . . . . . .
+
+    Census . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+    . . . . . . . . . . . . . . . . .
+
+    Central bank . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+    . . . . . . . . . . . . . . . . . . . . . .
+
+    Compensation of legislators . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+    . . . . . . . . . . . . . . . . . . . . . .
+
+    Compulsory education . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+    . . . . . . . . . . . . . . . . . . . . . . .
+
+    Conditions for revoking citizenship . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+    . . . . . . . . . . . . . . . . . . . . .
+
+    Constitution amendment procedure . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+    . . . . . . . . . . . . . . . . . .'
+  sentences:
+  - How does the government foster a sense of belonging among diverse ethnic groups in Nigeria constitutionally speaking?
+  - what does the revenue mobilisation allocation commission do according to the constitution?
+  - can the state legally strip someone of their citizen status?
+- source_sentence: 'Representatives that he is now available to resume his functions as President.
+
+    146
+
+    1. The Vice-President shall hold the office of President if the office of President
+
+    becomes vacant by reason of death or resignation, impeachment, permanent
+
+    incapacity or the removal of the President from office for any other reason in
+
+    accordance with section 143 of this Constitution.
+
+    2. Where any vacancy occurs in the circumstances mentioned in subsection (1) of
+
+    this section during a period when the office of Vice-President is also vacant, the
+
+    President of the Senate shall hold the office of President for a period of not more
+
+    than three months, during which there shall be an election of a new President,
+
+    who shall hold office for the unexpired term of office of the last holder of the
+
+    office.
+
+    3. Where the office of Vice-President becomes vacant:-
+
+    a. by reason of death or resignation, impeachment, permanent incapacity or
+
+    removal in accordance with section 143 or 144 of this Constitution;
+
+    b. by his assumption of the office of President in accordance with subsection
+
+    (1) of this section; or
+
+    c. for any other reason,
+
+    the President shall nominate and, with the approval of each House of the
+
+    National Assembly, appoint a new Vice-President.
+
+    147
+
+    1. There shall be such offices of Ministers of the Government of the Federation as
+
+    may be established by the President.
+
+    2. Any appointment to the office of Minister of the Government of the Federation
+
+    shall, if the nomination of any person to such office is confirmed by the Senate, be
+
+    made by the President.
+
+    Deputy executive
+
+    Deputy executive
+
+    Head of state replacement
+
+    Head of state replacement
+
+    Establishment of cabinet/ministers
+
+    Cabinet selectionconstituteproject.org
+
+    PDF generated: 17 Jul 2026, 06:04
+
+    Nigeria 1999 (rev. 2023)
+
+    Page 56
+
+    3. Any appointment under subsection (2) of this section by the President shall be in
+
+    conformity with the provisions of section 14(3) of this Constitution:
+
+    Provided that in giving effect to the provisions aforesaid the President shall
+
+    appoint at least one Minister from each State, who shall be an indigene of such
+
+    State.
+
+    4. Where a member of the National Assembly or of a House of Assembly is
+
+    appointed as Minister of the Government of the Federation, he shall be deemed
+
+    to have resigned his membership of the National Assembly or of the House of
+
+    Assembly on his taking the oath of office as Minister.
+
+    5. No person shall be appointed as a Minister of the Government of the Federation
+
+    unless he is qualified for election as a member of the House of Representatives.
+
+    6. An appointment to any of the offices aforesaid shall be deemed to have been
+
+    made where no return has been received from the Senate within twenty-one
+
+    working days of the receipt of nomination by the Senate.
+
+    148
+
+    1. The President may, in his discretion, assign to the Vice-President or any Minister
+
+    of the Government of the Federation responsibility for any business of the
+
+    Government of the Federation, including the administration of any department of
+
+    government.
+
+    2. The President shall hold regular meetings with the Vice-President and all the
+
+    Ministers of the Government of the Federation for the purposes of-
+
+    a. determining the general direction of domestic and foreign policies of the
+
+    Government of the Federation;
+
+    b. co-ordinating the activities of the President, the Vice-President and the
+
+    Ministers of the Government of the Federation in the discharge of their
+
+    executive responsibilities; and
+
+    c. advising the President generally in discharge of his executive functions
+
+    other than those functions with respect to which he is required by this
+
+    Constitution to seek the advice or act on the recommendation of any'
+  sentences:
+  - Does constitutional law require at least 1 minister per state who is a native of that state?
+  - how does one get appointed as a justice of the supreme court in nigeria?
+  - Do you need 10 years of legal experience to be a high court judge in Abuja?
+- source_sentence: "in respect of preparation for an election.\nPart IV. Supplemental\n286\n1. Subject to the provisions of\
+    \ this Constitution-\na. where by the Law of a State jurisdiction is conferred upon any court for\nthe hearing and determination\
+    \ of civil causes and of appeals arising out of\nsuch causes, the court shall have like jurisdiction with respect to the\n\
+    hearing and determination of Federal causes and of appeals arising out of\nsuch causes;\nb. where by the Law of a State\
+    \ jurisdiction is conferred upon any court for\nthe investigation, inquiry into, or trial of persons accused of offences\n\
+    against the Laws of the State and with respect to the hearing and\ndetermination of appeals arising out of any such trial\
+    \ or out of any\nproceedings connected therewith, the court shall have like jurisdiction\nwith respect to the investigation,\
+    \ inquiry into, or trial of persons for\nFederal offences and the hearing and determination of appeals arising out\nof\
+    \ the trial or proceedings; and\nc. the jurisdiction conferred on a court of a state pursuant to the provisions\nof this\
+    \ section shall be exercised in conformity with the practice and\nprocedure for the time being prescribed in relation\
+    \ to its jurisdiction over\ncivil or criminal causes other than Federal causes.\n2. Nothing in the provisions of this\
+    \ section shall be construed, except in so far as\nother provisions have been made by the operation of sections 299 and\
+    \ 301 of\nthis Constitution, as conferring jurisdiction as respects Federal causes or Federal\noffences upon a court presided\
+    \ over by a person who is not or has not been\nqualified to practice as a legal practitioner in Nigeria.\n3. In this section,\
+    \ unless the context otherwise requires-\n“causes” includes matter;\n“Federal cause” means civil or criminal cause relating\
+    \ to provisions of the\nNational Assembly has power to make laws; andconstituteproject.org\nPDF generated: 17 Jul 2026,\
+    \ 06:04\nNigeria 1999 (rev. 2023)\nPage 102\n3. \n“Federal offence” means an offence contrary to the provisions of Act\
+    \ of\nthe National Assembly or any law having effect as if so enacted.\n287\n1. The decisions of the Supreme court shall\
+    \ be enforced in any part of the\nFederation by all authorities and persons, and by courts with subordinate\njurisdiction\
+    \ to that of the supreme Court.\n2. The decisions of the Court of Appeal shall be enforced in any part of the\nFederation\
+    \ by all authorities and persons, and by courts with subordinate\njurisdiction to that of the Court of Appeal.\n3. The\
+    \ decisions of the Federal High Court, the National Industrial Court, a High\nCourt and of all other courts established\
+    \ by this Constitution shall be enforced in\nany part of the Federation by all authorities and persons, and by other courts\
+    \ of\nlaw with subordinate jurisdiction to that of the Federal High Court, the National\nIndustrial Court, a High Court\
+    \ and those other courts, respectively.\n288\n1. In exercising his powers under the foregoing provisions of this Chapter\
+    \ in respect\nof appointments to the offices of Justices of the Supreme court and Justices of\nthe Court of Appeal, the\
+    \ President shall have regard to the need to ensure that\nthere are among the holders of such offices persons learned\
+    \ in Islamic personal\nlaw and persons learned in Customary law.\n2. For the purposes of subsection (1) of this section-\n\
+    a. a person shall be deemed to be learned in Islamic personal law if he is a\nlegal practitioner in Nigeria and has been\
+    \ so qualified for a period of not\nless than fifteen years in the case of a Justice of the Supreme Court or not\nless\
+    \ than twelve years in the case of a Justice of the Court of Appeal and\nhas in either case obtained a recognized qualification\
+    \ in Islamic law from\nan institution acceptable to the National Judicial Council; and"
+  sentences:
+  - what is the standard oath of office for court of appeal justices in Nigeria?
+  - does constitutional immunity in nigeria stop civil cases against governor in official capacity?
+  - Is there a specific number of years a legal practitioner must be qualified to be deemed an expert in Islamic personal
+    law for appellate courts?
+- source_sentence: 'equality and justice, and for the purpose of consolidating the unity of our people
+
+    DO HEREBY make, enact and give to ourselves the following Constitution:-
+
+    Chapter I. General Provisions
+
+    Part I. Federal Republic of Nigeria
+
+    1
+
+    1. This Constitution is Supreme and its provisions shall have binding force on the
+
+    authorities and persons throughout the Federal Republic of Nigeria.
+
+    2. The Federal Republic of Nigeria shall not be governed, nor shall any persons or
+
+    group of persons take control of the Government of Nigeria or any part thereof,
+
+    except in accordance with the provisions of this Constitution.
+
+    3. If any other law is inconsistent with the provisions of this Constitution, this
+
+    Constitution shall prevail, and that other law shall, to the extent of the
+
+    inconsistency, be void.
+
+    2
+
+    1. Nigeria is one indivisible and indissoluble sovereign state to be known by the
+
+    name of the Federal Republic of Nigeria.
+
+    2. Nigeria shall be a Federation consisting of States and a Federal Capital Territory.
+
+    3
+
+    1. There shall be 36 states in Nigeria, that is to say, Abia, Adamawa, Akwa Ibom,
+
+    Anambra, Bauchi, Bayelsa, Benue, Borno, Cross River, Delta, Ebonyi, Edo, Ekiti,
+
+    Enugu, Gombe, Imo, Jigawa, Kaduna, Kano, Katsina, Kebbi, Kogi, Kwara, Lagos,
+
+    Nasarawa, Niger, Ogun, Ondo, Osun, Oyo, Plateau, Rivers, Sokoto, Taraba, Yobe
+
+    and Zamfara.
+
+    2. Each state of Nigeria, named in the first column of Part I of the First Schedule to
+
+    this Constitution, shall consist of the area shown opposite thereto in the second
+
+    column of that Schedule.
+
+    3. The headquarters of the Governor of each State shall be known as the Capital
+
+    City of that State as shown in the third column of the said Part I of the First
+
+    Schedule opposite the State named in the first column thereof.
+
+    Preamble
+
+    Motives for writing constitution
+
+    Source of constitutional authority
+
+    God or other deities
+
+    Reference to fraternity/solidarity
+
+    Regional group(s)
+
+    Constitutionality of legislation
+
+    Type of government envisioned
+
+    Size of second chamberconstituteproject.org
+
+    PDF generated: 17 Jul 2026, 06:04
+
+    Nigeria 1999 (rev. 2023)
+
+    Page 5
+
+    4. The Federal Capital Territory, Abuja, shall be as defined in Part II of the First
+
+    Scheduled to this Constitution.
+
+    5. The provisions of this Constitution in Part I of Chapter VIII hereof shall in relation
+
+    to the Federal Capital Territory, Abuja, have effect in the manner set out
+
+    thereunder.
+
+    6. There shall be 768 Local Government Areas in Nigeria as shown in the second
+
+    column of Part I of the First Schedule to this Constitution and six area councils as
+
+    shown in Part II of that Schedule.
+
+    Part II. Powers of the Federal Republic of Nigeria
+
+    4
+
+    1. The legislative powers of the Federal Republic of Nigeria shall be vested in a
+
+    National Assembly for the Federation, which shall consist of a Senate and a
+
+    House of Representatives.
+
+    2. The National Assembly shall have power to make laws for the peace, order and
+
+    good government of the Federation or any part thereof with respect to any
+
+    matter included in the Exclusive Legislative List set out in Part I of the Second
+
+    Schedule to this Constitution.
+
+    3. The power of the National Assembly to make laws for the peace, order and good
+
+    government of the Federation with respect to any matter included in the
+
+    Exclusive Legislative List shall, save as otherwise provided in this Constitution,'
+  sentences:
+  - what oaths does the chief justice administer to the incoming Nigerian president?
+  - Can a state house of assembly bypass the governor if he rejects a bill?
+  - Does the nigerian constitution override any law that contradicts it?
+model-index:
+- name: BGE base Naija Matryoshka
+  results:
+  - task:
+      type: information-retrieval
+      name: Information Retrieval
+    dataset:
+      name: dim 768
+      type: dim_768
+    metrics:
+    - type: cosine_accuracy@1
+      value: 0.4774305555555556
+      name: Cosine Accuracy@1
+      verified: false
+    - type: cosine_accuracy@3
+      value: 0.4774305555555556
+      name: Cosine Accuracy@3
+      verified: false
+    - type: cosine_accuracy@5
+      value: 0.4774305555555556
+      name: Cosine Accuracy@5
+      verified: false
+    - type: cosine_accuracy@10
+      value: 0.4774305555555556
+      name: Cosine Accuracy@10
+      verified: false
+    - type: cosine_precision@1
+      value: 0.4774305555555556
+      name: Cosine Precision@1
+      verified: false
+    - type: cosine_precision@3
+      value: 0.4774305555555556
+      name: Cosine Precision@3
+      verified: false
+    - type: cosine_precision@5
+      value: 0.4774305555555556
+      name: Cosine Precision@5
+      verified: false
+    - type: cosine_precision@10
+      value: 0.4774305555555556
+      name: Cosine Precision@10
+      verified: false
+    - type: cosine_recall@1
+      value: 0.023871527777777776
+      name: Cosine Recall@1
+      verified: false
+    - type: cosine_recall@3
+      value: 0.07161458333333333
+      name: Cosine Recall@3
+      verified: false
+    - type: cosine_recall@5
+      value: 0.1193576388888889
+      name: Cosine Recall@5
+      verified: false
+    - type: cosine_recall@10
+      value: 0.2387152777777778
+      name: Cosine Recall@10
+      verified: false
+    - type: cosine_ndcg@10
+      value: 0.4774305555555556
+      name: Cosine Ndcg@10
+      verified: false
+    - type: cosine_mrr@10
+      value: 0.4774305555555556
+      name: Cosine Mrr@10
+      verified: false
+    - type: cosine_map@100
+      value: 0.5709588139620052
+      name: Cosine Map@100
+      verified: false
+  - task:
+      type: information-retrieval
+      name: Information Retrieval
+    dataset:
+      name: dim 512
+      type: dim_512
+    metrics:
+    - type: cosine_accuracy@1
+      value: 0.4791666666666667
+      name: Cosine Accuracy@1
+      verified: false
+    - type: cosine_accuracy@3
+      value: 0.4791666666666667
+      name: Cosine Accuracy@3
+      verified: false
+    - type: cosine_accuracy@5
+      value: 0.4791666666666667
+      name: Cosine Accuracy@5
+      verified: false
+    - type: cosine_accuracy@10
+      value: 0.4791666666666667
+      name: Cosine Accuracy@10
+      verified: false
+    - type: cosine_precision@1
+      value: 0.4791666666666667
+      name: Cosine Precision@1
+      verified: false
+    - type: cosine_precision@3
+      value: 0.4791666666666667
+      name: Cosine Precision@3
+      verified: false
+    - type: cosine_precision@5
+      value: 0.4791666666666667
+      name: Cosine Precision@5
+      verified: false
+    - type: cosine_precision@10
+      value: 0.4791666666666667
+      name: Cosine Precision@10
+      verified: false
+    - type: cosine_recall@1
+      value: 0.023958333333333335
+      name: Cosine Recall@1
+      verified: false
+    - type: cosine_recall@3
+      value: 0.071875
+      name: Cosine Recall@3
+      verified: false
+    - type: cosine_recall@5
+      value: 0.11979166666666667
+      name: Cosine Recall@5
+      verified: false
+    - type: cosine_recall@10
+      value: 0.23958333333333334
+      name: Cosine Recall@10
+      verified: false
+    - type: cosine_ndcg@10
+      value: 0.4791666666666667
+      name: Cosine Ndcg@10
+      verified: false
+    - type: cosine_mrr@10
+      value: 0.4791666666666667
+      name: Cosine Mrr@10
+      verified: false
+    - type: cosine_map@100
+      value: 0.570120059552268
+      name: Cosine Map@100
+      verified: false
+  - task:
+      type: information-retrieval
+      name: Information Retrieval
+    dataset:
+      name: dim 256
+      type: dim_256
+    metrics:
+    - type: cosine_accuracy@1
+      value: 0.4895833333333333
+      name: Cosine Accuracy@1
+      verified: false
+    - type: cosine_accuracy@3
+      value: 0.4895833333333333
+      name: Cosine Accuracy@3
+      verified: false
+    - type: cosine_accuracy@5
+      value: 0.4895833333333333
+      name: Cosine Accuracy@5
+      verified: false
+    - type: cosine_accuracy@10
+      value: 0.4895833333333333
+      name: Cosine Accuracy@10
+      verified: false
+    - type: cosine_precision@1
+      value: 0.4895833333333333
+      name: Cosine Precision@1
+      verified: false
+    - type: cosine_precision@3
+      value: 0.4895833333333333
+      name: Cosine Precision@3
+      verified: false
+    - type: cosine_precision@5
+      value: 0.4895833333333333
+      name: Cosine Precision@5
+      verified: false
+    - type: cosine_precision@10
+      value: 0.4895833333333333
+      name: Cosine Precision@10
+      verified: false
+    - type: cosine_recall@1
+      value: 0.024479166666666666
+      name: Cosine Recall@1
+      verified: false
+    - type: cosine_recall@3
+      value: 0.07343749999999999
+      name: Cosine Recall@3
+      verified: false
+    - type: cosine_recall@5
+      value: 0.12239583333333333
+      name: Cosine Recall@5
+      verified: false
+    - type: cosine_recall@10
+      value: 0.24479166666666666
+      name: Cosine Recall@10
+      verified: false
+    - type: cosine_ndcg@10
+      value: 0.4895833333333333
+      name: Cosine Ndcg@10
+      verified: false
+    - type: cosine_mrr@10
+      value: 0.4895833333333333
+      name: Cosine Mrr@10
+      verified: false
+    - type: cosine_map@100
+      value: 0.578849398157928
+      name: Cosine Map@100
+      verified: false
+  - task:
+      type: information-retrieval
+      name: Information Retrieval
+    dataset:
+      name: dim 128
+      type: dim_128
+    metrics:
+    - type: cosine_accuracy@1
+      value: 0.5
+      name: Cosine Accuracy@1
+      verified: false
+    - type: cosine_accuracy@3
+      value: 0.5
+      name: Cosine Accuracy@3
+      verified: false
+    - type: cosine_accuracy@5
+      value: 0.5
+      name: Cosine Accuracy@5
+      verified: false
+    - type: cosine_accuracy@10
+      value: 0.5
+      name: Cosine Accuracy@10
+      verified: false
+    - type: cosine_precision@1
+      value: 0.5
+      name: Cosine Precision@1
+      verified: false
+    - type: cosine_precision@3
+      value: 0.5
+      name: Cosine Precision@3
+      verified: false
+    - type: cosine_precision@5
+      value: 0.5
+      name: Cosine Precision@5
+      verified: false
+    - type: cosine_precision@10
+      value: 0.5
+      name: Cosine Precision@10
+      verified: false
+    - type: cosine_recall@1
+      value: 0.025
+      name: Cosine Recall@1
+      verified: false
+    - type: cosine_recall@3
+      value: 0.07500000000000001
+      name: Cosine Recall@3
+      verified: false
+    - type: cosine_recall@5
+      value: 0.125
+      name: Cosine Recall@5
+      verified: false
+    - type: cosine_recall@10
+      value: 0.25
+      name: Cosine Recall@10
+      verified: false
+    - type: cosine_ndcg@10
+      value: 0.5
+      name: Cosine Ndcg@10
+      verified: false
+    - type: cosine_mrr@10
+      value: 0.5
+      name: Cosine Mrr@10
+      verified: false
+    - type: cosine_map@100
+      value: 0.5857530686545094
+      name: Cosine Map@100
+      verified: false
+  - task:
+      type: information-retrieval
+      name: Information Retrieval
+    dataset:
+      name: dim 64
+      type: dim_64
+    metrics:
+    - type: cosine_accuracy@1
+      value: 0.4427083333333333
+      name: Cosine Accuracy@1
+      verified: false
+    - type: cosine_accuracy@3
+      value: 0.4427083333333333
+      name: Cosine Accuracy@3
+      verified: false
+    - type: cosine_accuracy@5
+      value: 0.4427083333333333
+      name: Cosine Accuracy@5
+      verified: false
+    - type: cosine_accuracy@10
+      value: 0.4427083333333333
+      name: Cosine Accuracy@10
+      verified: false
+    - type: cosine_precision@1
+      value: 0.4427083333333333
+      name: Cosine Precision@1
+      verified: false
+    - type: cosine_precision@3
+      value: 0.4427083333333333
+      name: Cosine Precision@3
+      verified: false
+    - type: cosine_precision@5
+      value: 0.4427083333333333
+      name: Cosine Precision@5
+      verified: false
+    - type: cosine_precision@10
+      value: 0.4427083333333333
+      name: Cosine Precision@10
+      verified: false
+    - type: cosine_recall@1
+      value: 0.022135416666666668
+      name: Cosine Recall@1
+      verified: false
+    - type: cosine_recall@3
+      value: 0.06640625
+      name: Cosine Recall@3
+      verified: false
+    - type: cosine_recall@5
+      value: 0.11067708333333333
+      name: Cosine Recall@5
+      verified: false
+    - type: cosine_recall@10
+      value: 0.22135416666666666
+      name: Cosine Recall@10
+      verified: false
+    - type: cosine_ndcg@10
+      value: 0.4427083333333333
+      name: Cosine Ndcg@10
+      verified: false
+    - type: cosine_mrr@10
+      value: 0.4427083333333333
+      name: Cosine Mrr@10
+      verified: false
+    - type: cosine_map@100
+      value: 0.5337717432397953
+      name: Cosine Map@100
+      verified: false
+config:
+  architectures:
+  - BertModel
+  model_type: bert
+  tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
+    cls_token: '[CLS]'
+    mask_token: '[MASK]'
+cardData:
+  language:
+  - en
+  license: apache-2.0
+  tags:
+  - sentence-transformers
+  - sentence-similarity
+  - feature-extraction
+  - dense
+  - generated_from_trainer
+  - dataset_size:5184
+  - loss:MatryoshkaLoss
+  - loss:MultipleNegativesRankingLoss
+  base_model: BAAI/bge-base-en-v1.5
+  widget:
+  - source_sentence: "or adopted by the Commission; and\nd. carry out such other functions as may be conferred upon it by\
+      \ an\nAct of the National Assembly.\n2. The posts mentioned in sub-paragraph (1) (a) and (b) of this paragraph\nshall\
+      \ include those of the Permanent Secretaries, Directors-General in\nExtra-Ministerial Departments and parastatals, Directors\
+      \ in Ministries\nand Extra-Ministerial Departments, senior military officers, senior\ndiplomatic posts and managerial\
+      \ cadres in the Federal and State\nparastatals, bodies, agencies and institutions.\n3. Notwithstanding any provision\
+      \ in any other law or enactment, the\nCommission shall ensure that every public company or corporation\nreflects the\
+      \ federal character in the appointments of its directors and\nsenior management staff.\n9. It shall be the duty of the\
+      \ Board of Directors of every state-owned enterprise to\nrecognise and promote the principle of federal character in\
+      \ the ownership and\nmanagement structure of the company.\nD. Federal Civil Service Commission\n10. The Federal Civil\
+      \ Service Commission shall comprise the following members-\na. a Chairman; and\nb. not more than fifteen other members,\n\
+      who shall, in the opinion of the President, be persons of unquestionable integrity\nand sound political judgment.\n\
+      1. \n11. \nThe Commission shall without prejudice to the powers vested in the\nPresident, the National Judicial Council,\
+      \ the Federal Judicial Service\nCommission, the National Population Commission and the Police Service\nCommission, have\
+      \ power-\na. to appoint persons to offices in the Federal Civil Service; and\nb. to dismiss and exercise disciplinary\
+      \ control over persons holding\nsuch offices.\n2. The Commission shall not exercise any of its powers under sub-paragraph\n\
+      (1) of this paragraph in respect of such offices of heads of divisions of\nMinistries or of departments of the government\
+      \ of the Federation as may,\nfrom time to time, be designated by an order made by the President\nexcept after consultation\
+      \ with the Head of the Civil Service of the\nFederation.\nEstablishment of judicial councilconstituteproject.org\nPDF\
+      \ generated: 17 Jul 2026, 06:04\nNigeria 1999 (rev. 2023)\nPage 130\nE. Federal Judicial Service Commission\n12. The\
+      \ Federal Judicial Service Commission shall comprise the following members-\na. the Chief Justice of Nigeria, who shall\
+      \ be the Chairman;\nb. the President of the Court of Appeal;\nc. the Attorney-General of the Federation;\nd. the Chief\
+      \ Judge of the Federal High Court;\ndd. the President of the National Industrial Court;\ne. two persons, each of whom\
+      \ has been qualified to practice as a legal\npractitioner in Nigeria for a period of not less than fifteen years, from\
+      \ a list\nof not less than four persons so qualified and recommended by the\nNigerian Bar Association; and\nf. two other\
+      \ persons, not being legal practitioners, who in the opinion of the\nPresident are of unquestionable integrity.\n13.\
+      \ The Commission shall have power to-\na. advise the National Judicial Council in nominating persons for\nappointment,\
+      \ as respects appointments to the office of-\ni. the Chief Justice of Nigeria;\nii. a Justice of the Supreme Court;\n\
+      iii. the President of the Court of Appeal;\niv. a Justice of the Court of Appeal;\nv. the Chief Judge of the Federal\
+      \ High Court;\nvi. a Judge of the Federal High Court; and\nvia. the President of the National Industrial Court;\nvib.\
+      \ a Judge of the National Industrial Court, and\nvii. the Chairman and members of the Code of Conduct Tribunal;\nb.\
+      \ recommend to the National Judicial Council, the removal from office of the"
+    sentences:
+    - Who is allowed to run for public office in Nigeria according to the revised 1999 constitution?
+    - who qualifies to be appointed as a judge of the state customary court of appeal according to the constitution?
+    - who heads the federal judicial service commission in nigeria?
+  - source_sentence: 'Attorney general . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+      . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+      Budget bills . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+      . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+      Cabinet selection . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+      . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+      Campaign financing . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+      . . . . . . . . . . . . . . . . . . .
+
+      Census . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+      . . . . . . . . . . . . . . . . . .
+
+      Central bank . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+      . . . . . . . . . . . . . . . . . . . . . . .
+
+      Compensation of legislators . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+      . . . . . . . . . . . . . . . . . . . . . . .
+
+      Compulsory education . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+      . . . . . . . . . . . . . . . . . . . . . . . .
+
+      Conditions for revoking citizenship . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+      . . . . . . . . . . . . . . . . . . . . . .
+
+      Constitution amendment procedure . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+      . . . . . . . . . . . . . . . . . . .'
+    sentences:
+    - How does the government foster a sense of belonging among diverse ethnic groups in Nigeria constitutionally speaking?
+    - what does the revenue mobilisation allocation commission do according to the constitution?
+    - can the state legally strip someone of their citizen status?
+  - source_sentence: 'Representatives that he is now available to resume his functions as President.
+
+      146
+
+      1. The Vice-President shall hold the office of President if the office of President
+
+      becomes vacant by reason of death or resignation, impeachment, permanent
+
+      incapacity or the removal of the President from office for any other reason in
+
+      accordance with section 143 of this Constitution.
+
+      2. Where any vacancy occurs in the circumstances mentioned in subsection (1) of
+
+      this section during a period when the office of Vice-President is also vacant, the
+
+      President of the Senate shall hold the office of President for a period of not more
+
+      than three months, during which there shall be an election of a new President,
+
+      who shall hold office for the unexpired term of office of the last holder of the
+
+      office.
+
+      3. Where the office of Vice-President becomes vacant:-
+
+      a. by reason of death or resignation, impeachment, permanent incapacity or
+
+      removal in accordance with section 143 or 144 of this Constitution;
+
+      b. by his assumption of the office of President in accordance with subsection
+
+      (1) of this section; or
+
+      c. for any other reason,
+
+      the President shall nominate and, with the approval of each House of the
+
+      National Assembly, appoint a new Vice-President.
+
+      147
+
+      1. There shall be such offices of Ministers of the Government of the Federation as
+
+      may be established by the President.
+
+      2. Any appointment to the office of Minister of the Government of the Federation
+
+      shall, if the nomination of any person to such office is confirmed by the Senate, be
+
+      made by the President.
+
+      Deputy executive
+
+      Deputy executive
+
+      Head of state replacement
+
+      Head of state replacement
+
+      Establishment of cabinet/ministers
+
+      Cabinet selectionconstituteproject.org
+
+      PDF generated: 17 Jul 2026, 06:04
+
+      Nigeria 1999 (rev. 2023)
+
+      Page 56
+
+      3. Any appointment under subsection (2) of this section by the President shall be in
+
+      conformity with the provisions of section 14(3) of this Constitution:
+
+      Provided that in giving effect to the provisions aforesaid the President shall
+
+      appoint at least one Minister from each State, who shall be an indigene of such
+
+      State.
+
+      4. Where a member of the National Assembly or of a House of Assembly is
+
+      appointed as Minister of the Government of the Federation, he shall be deemed
+
+      to have resigned his membership of the National Assembly or of the House of
+
+      Assembly on his taking the oath of office as Minister.
+
+      5. No person shall be appointed as a Minister of the Government of the Federation
+
+      unless he is qualified for election as a member of the House of Representatives.
+
+      6. An appointment to any of the offices aforesaid shall be deemed to have been
+
+      made where no return has been received from the Senate within twenty-one
+
+      working days of the receipt of nomination by the Senate.
+
+      148
+
+      1. The President may, in his discretion, assign to the Vice-President or any Minister
+
+      of the Government of the Federation responsibility for any business of the
+
+      Government of the Federation, including the administration of any department of
+
+      government.
+
+      2. The President shall hold regular meetings with the Vice-President and all the
+
+      Ministers of the Government of the Federation for the purposes of-
+
+      a. determining the general direction of domestic and foreign policies of the
+
+      Government of the Federation;
+
+      b. co-ordinating the activities of the President, the Vice-President and the
+
+      Ministers of the Government of the Federation in the discharge of their
+
+      executive responsibilities; and
+
+      c. advising the President generally in discharge of his executive functions
+
+      other than those functions with respect to which he is required by this
+
+      Constitution to seek the advice or act on the recommendation of any'
+    sentences:
+    - Does constitutional law require at least 1 minister per state who is a native of that state?
+    - how does one get appointed as a justice of the supreme court in nigeria?
+    - Do you need 10 years of legal experience to be a high court judge in Abuja?
+  - source_sentence: "in respect of preparation for an election.\nPart IV. Supplemental\n286\n1. Subject to the provisions\
+      \ of this Constitution-\na. where by the Law of a State jurisdiction is conferred upon any court for\nthe hearing and\
+      \ determination of civil causes and of appeals arising out of\nsuch causes, the court shall have like jurisdiction with\
+      \ respect to the\nhearing and determination of Federal causes and of appeals arising out of\nsuch causes;\nb. where\
+      \ by the Law of a State jurisdiction is conferred upon any court for\nthe investigation, inquiry into, or trial of persons\
+      \ accused of offences\nagainst the Laws of the State and with respect to the hearing and\ndetermination of appeals arising\
+      \ out of any such trial or out of any\nproceedings connected therewith, the court shall have like jurisdiction\nwith\
+      \ respect to the investigation, inquiry into, or trial of persons for\nFederal offences and the hearing and determination\
+      \ of appeals arising out\nof the trial or proceedings; and\nc. the jurisdiction conferred on a court of a state pursuant\
+      \ to the provisions\nof this section shall be exercised in conformity with the practice and\nprocedure for the time\
+      \ being prescribed in relation to its jurisdiction over\ncivil or criminal causes other than Federal causes.\n2. Nothing\
+      \ in the provisions of this section shall be construed, except in so far as\nother provisions have been made by the\
+      \ operation of sections 299 and 301 of\nthis Constitution, as conferring jurisdiction as respects Federal causes or\
+      \ Federal\noffences upon a court presided over by a person who is not or has not been\nqualified to practice as a legal\
+      \ practitioner in Nigeria.\n3. In this section, unless the context otherwise requires-\n“causes” includes matter;\n\
+      “Federal cause” means civil or criminal cause relating to provisions of the\nNational Assembly has power to make laws;\
+      \ andconstituteproject.org\nPDF generated: 17 Jul 2026, 06:04\nNigeria 1999 (rev. 2023)\nPage 102\n3. \n“Federal offence”\
+      \ means an offence contrary to the provisions of Act of\nthe National Assembly or any law having effect as if so enacted.\n\
+      287\n1. The decisions of the Supreme court shall be enforced in any part of the\nFederation by all authorities and persons,\
+      \ and by courts with subordinate\njurisdiction to that of the supreme Court.\n2. The decisions of the Court of Appeal\
+      \ shall be enforced in any part of the\nFederation by all authorities and persons, and by courts with subordinate\n\
+      jurisdiction to that of the Court of Appeal.\n3. The decisions of the Federal High Court, the National Industrial Court,\
+      \ a High\nCourt and of all other courts established by this Constitution shall be enforced in\nany part of the Federation\
+      \ by all authorities and persons, and by other courts of\nlaw with subordinate jurisdiction to that of the Federal High\
+      \ Court, the National\nIndustrial Court, a High Court and those other courts, respectively.\n288\n1. In exercising his\
+      \ powers under the foregoing provisions of this Chapter in respect\nof appointments to the offices of Justices of the\
+      \ Supreme court and Justices of\nthe Court of Appeal, the President shall have regard to the need to ensure that\nthere\
+      \ are among the holders of such offices persons learned in Islamic personal\nlaw and persons learned in Customary law.\n\
+      2. For the purposes of subsection (1) of this section-\na. a person shall be deemed to be learned in Islamic personal\
+      \ law if he is a\nlegal practitioner in Nigeria and has been so qualified for a period of not\nless than fifteen years\
+      \ in the case of a Justice of the Supreme Court or not\nless than twelve years in the case of a Justice of the Court\
+      \ of Appeal and\nhas in either case obtained a recognized qualification in Islamic law from\nan institution acceptable\
+      \ to the National Judicial Council; and"
+    sentences:
+    - what is the standard oath of office for court of appeal justices in Nigeria?
+    - does constitutional immunity in nigeria stop civil cases against governor in official capacity?
+    - Is there a specific number of years a legal practitioner must be qualified to be deemed an expert in Islamic personal
+      law for appellate courts?
+  - source_sentence: 'equality and justice, and for the purpose of consolidating the unity of our people
+
+      DO HEREBY make, enact and give to ourselves the following Constitution:-
+
+      Chapter I. General Provisions
+
+      Part I. Federal Republic of Nigeria
+
+      1
+
+      1. This Constitution is Supreme and its provisions shall have binding force on the
+
+      authorities and persons throughout the Federal Republic of Nigeria.
+
+      2. The Federal Republic of Nigeria shall not be governed, nor shall any persons or
+
+      group of persons take control of the Government of Nigeria or any part thereof,
+
+      except in accordance with the provisions of this Constitution.
+
+      3. If any other law is inconsistent with the provisions of this Constitution, this
+
+      Constitution shall prevail, and that other law shall, to the extent of the
+
+      inconsistency, be void.
+
+      2
+
+      1. Nigeria is one indivisible and indissoluble sovereign state to be known by the
+
+      name of the Federal Republic of Nigeria.
+
+      2. Nigeria shall be a Federation consisting of States and a Federal Capital Territory.
+
+      3
+
+      1. There shall be 36 states in Nigeria, that is to say, Abia, Adamawa, Akwa Ibom,
+
+      Anambra, Bauchi, Bayelsa, Benue, Borno, Cross River, Delta, Ebonyi, Edo, Ekiti,
+
+      Enugu, Gombe, Imo, Jigawa, Kaduna, Kano, Katsina, Kebbi, Kogi, Kwara, Lagos,
+
+      Nasarawa, Niger, Ogun, Ondo, Osun, Oyo, Plateau, Rivers, Sokoto, Taraba, Yobe
+
+      and Zamfara.
+
+      2. Each state of Nigeria, named in the first column of Part I of the First Schedule to
+
+      this Constitution, shall consist of the area shown opposite thereto in the second
+
+      column of that Schedule.
+
+      3. The headquarters of the Governor of each State shall be known as the Capital
+
+      City of that State as shown in the third column of the said Part I of the First
+
+      Schedule opposite the State named in the first column thereof.
+
+      Preamble
+
+      Motives for writing constitution
+
+      Source of constitutional authority
+
+      God or other deities
+
+      Reference to fraternity/solidarity
+
+      Regional group(s)
+
+      Constitutionality of legislation
+
+      Type of government envisioned
+
+      Size of second chamberconstituteproject.org
+
+      PDF generated: 17 Jul 2026, 06:04
+
+      Nigeria 1999 (rev. 2023)
+
+      Page 5
+
+      4. The Federal Capital Territory, Abuja, shall be as defined in Part II of the First
+
+      Scheduled to this Constitution.
+
+      5. The provisions of this Constitution in Part I of Chapter VIII hereof shall in relation
+
+      to the Federal Capital Territory, Abuja, have effect in the manner set out
+
+      thereunder.
+
+      6. There shall be 768 Local Government Areas in Nigeria as shown in the second
+
+      column of Part I of the First Schedule to this Constitution and six area councils as
+
+      shown in Part II of that Schedule.
+
+      Part II. Powers of the Federal Republic of Nigeria
+
+      4
+
+      1. The legislative powers of the Federal Republic of Nigeria shall be vested in a
+
+      National Assembly for the Federation, which shall consist of a Senate and a
+
+      House of Representatives.
+
+      2. The National Assembly shall have power to make laws for the peace, order and
+
+      good government of the Federation or any part thereof with respect to any
+
+      matter included in the Exclusive Legislative List set out in Part I of the Second
+
+      Schedule to this Constitution.
+
+      3. The power of the National Assembly to make laws for the peace, order and good
+
+      government of the Federation with respect to any matter included in the
+
+      Exclusive Legislative List shall, save as otherwise provided in this Constitution,'
+    sentences:
+    - what oaths does the chief justice administer to the incoming Nigerian president?
+    - Can a state house of assembly bypass the governor if he rejects a bill?
+    - Does the nigerian constitution override any law that contradicts it?
+  pipeline_tag: sentence-similarity
+  library_name: sentence-transformers
+  metrics:
+  - cosine_accuracy@1
+  - cosine_accuracy@3
+  - cosine_accuracy@5
+  - cosine_accuracy@10
+  - cosine_precision@1
+  - cosine_precision@3
+  - cosine_precision@5
+  - cosine_precision@10
+  - cosine_recall@1
+  - cosine_recall@3
+  - cosine_recall@5
+  - cosine_recall@10
+  - cosine_ndcg@10
+  - cosine_mrr@10
+  - cosine_map@100
+  model-index:
+  - name: BGE base Naija Matryoshka
+    results:
+    - task:
+        type: information-retrieval
+        name: Information Retrieval
+      dataset:
+        name: dim 768
+        type: dim_768
+      metrics:
+      - type: cosine_accuracy@1
+        value: 0.4774305555555556
+        name: Cosine Accuracy@1
+        verified: false
+      - type: cosine_accuracy@3
+        value: 0.4774305555555556
+        name: Cosine Accuracy@3
+        verified: false
+      - type: cosine_accuracy@5
+        value: 0.4774305555555556
+        name: Cosine Accuracy@5
+        verified: false
+      - type: cosine_accuracy@10
+        value: 0.4774305555555556
+        name: Cosine Accuracy@10
+        verified: false
+      - type: cosine_precision@1
+        value: 0.4774305555555556
+        name: Cosine Precision@1
+        verified: false
+      - type: cosine_precision@3
+        value: 0.4774305555555556
+        name: Cosine Precision@3
+        verified: false
+      - type: cosine_precision@5
+        value: 0.4774305555555556
+        name: Cosine Precision@5
+        verified: false
+      - type: cosine_precision@10
+        value: 0.4774305555555556
+        name: Cosine Precision@10
+        verified: false
+      - type: cosine_recall@1
+        value: 0.023871527777777776
+        name: Cosine Recall@1
+        verified: false
+      - type: cosine_recall@3
+        value: 0.07161458333333333
+        name: Cosine Recall@3
+        verified: false
+      - type: cosine_recall@5
+        value: 0.1193576388888889
+        name: Cosine Recall@5
+        verified: false
+      - type: cosine_recall@10
+        value: 0.2387152777777778
+        name: Cosine Recall@10
+        verified: false
+      - type: cosine_ndcg@10
+        value: 0.4774305555555556
+        name: Cosine Ndcg@10
+        verified: false
+      - type: cosine_mrr@10
+        value: 0.4774305555555556
+        name: Cosine Mrr@10
+        verified: false
+      - type: cosine_map@100
+        value: 0.5709588139620052
+        name: Cosine Map@100
+        verified: false
+    - task:
+        type: information-retrieval
+        name: Information Retrieval
+      dataset:
+        name: dim 512
+        type: dim_512
+      metrics:
+      - type: cosine_accuracy@1
+        value: 0.4791666666666667
+        name: Cosine Accuracy@1
+        verified: false
+      - type: cosine_accuracy@3
+        value: 0.4791666666666667
+        name: Cosine Accuracy@3
+        verified: false
+      - type: cosine_accuracy@5
+        value: 0.4791666666666667
+        name: Cosine Accuracy@5
+        verified: false
+      - type: cosine_accuracy@10
+        value: 0.4791666666666667
+        name: Cosine Accuracy@10
+        verified: false
+      - type: cosine_precision@1
+        value: 0.4791666666666667
+        name: Cosine Precision@1
+        verified: false
+      - type: cosine_precision@3
+        value: 0.4791666666666667
+        name: Cosine Precision@3
+        verified: false
+      - type: cosine_precision@5
+        value: 0.4791666666666667
+        name: Cosine Precision@5
+        verified: false
+      - type: cosine_precision@10
+        value: 0.4791666666666667
+        name: Cosine Precision@10
+        verified: false
+      - type: cosine_recall@1
+        value: 0.023958333333333335
+        name: Cosine Recall@1
+        verified: false
+      - type: cosine_recall@3
+        value: 0.071875
+        name: Cosine Recall@3
+        verified: false
+      - type: cosine_recall@5
+        value: 0.11979166666666667
+        name: Cosine Recall@5
+        verified: false
+      - type: cosine_recall@10
+        value: 0.23958333333333334
+        name: Cosine Recall@10
+        verified: false
+      - type: cosine_ndcg@10
+        value: 0.4791666666666667
+        name: Cosine Ndcg@10
+        verified: false
+      - type: cosine_mrr@10
+        value: 0.4791666666666667
+        name: Cosine Mrr@10
+        verified: false
+      - type: cosine_map@100
+        value: 0.570120059552268
+        name: Cosine Map@100
+        verified: false
+    - task:
+        type: information-retrieval
+        name: Information Retrieval
+      dataset:
+        name: dim 256
+        type: dim_256
+      metrics:
+      - type: cosine_accuracy@1
+        value: 0.4895833333333333
+        name: Cosine Accuracy@1
+        verified: false
+      - type: cosine_accuracy@3
+        value: 0.4895833333333333
+        name: Cosine Accuracy@3
+        verified: false
+      - type: cosine_accuracy@5
+        value: 0.4895833333333333
+        name: Cosine Accuracy@5
+        verified: false
+      - type: cosine_accuracy@10
+        value: 0.4895833333333333
+        name: Cosine Accuracy@10
+        verified: false
+      - type: cosine_precision@1
+        value: 0.4895833333333333
+        name: Cosine Precision@1
+        verified: false
+      - type: cosine_precision@3
+        value: 0.4895833333333333
+        name: Cosine Precision@3
+        verified: false
+      - type: cosine_precision@5
+        value: 0.4895833333333333
+        name: Cosine Precision@5
+        verified: false
+      - type: cosine_precision@10
+        value: 0.4895833333333333
+        name: Cosine Precision@10
+        verified: false
+      - type: cosine_recall@1
+        value: 0.024479166666666666
+        name: Cosine Recall@1
+        verified: false
+      - type: cosine_recall@3
+        value: 0.07343749999999999
+        name: Cosine Recall@3
+        verified: false
+      - type: cosine_recall@5
+        value: 0.12239583333333333
+        name: Cosine Recall@5
+        verified: false
+      - type: cosine_recall@10
+        value: 0.24479166666666666
+        name: Cosine Recall@10
+        verified: false
+      - type: cosine_ndcg@10
+        value: 0.4895833333333333
+        name: Cosine Ndcg@10
+        verified: false
+      - type: cosine_mrr@10
+        value: 0.4895833333333333
+        name: Cosine Mrr@10
+        verified: false
+      - type: cosine_map@100
+        value: 0.578849398157928
+        name: Cosine Map@100
+        verified: false
+    - task:
+        type: information-retrieval
+        name: Information Retrieval
+      dataset:
+        name: dim 128
+        type: dim_128
+      metrics:
+      - type: cosine_accuracy@1
+        value: 0.5
+        name: Cosine Accuracy@1
+        verified: false
+      - type: cosine_accuracy@3
+        value: 0.5
+        name: Cosine Accuracy@3
+        verified: false
+      - type: cosine_accuracy@5
+        value: 0.5
+        name: Cosine Accuracy@5
+        verified: false
+      - type: cosine_accuracy@10
+        value: 0.5
+        name: Cosine Accuracy@10
+        verified: false
+      - type: cosine_precision@1
+        value: 0.5
+        name: Cosine Precision@1
+        verified: false
+      - type: cosine_precision@3
+        value: 0.5
+        name: Cosine Precision@3
+        verified: false
+      - type: cosine_precision@5
+        value: 0.5
+        name: Cosine Precision@5
+        verified: false
+      - type: cosine_precision@10
+        value: 0.5
+        name: Cosine Precision@10
+        verified: false
+      - type: cosine_recall@1
+        value: 0.025
+        name: Cosine Recall@1
+        verified: false
+      - type: cosine_recall@3
+        value: 0.07500000000000001
+        name: Cosine Recall@3
+        verified: false
+      - type: cosine_recall@5
+        value: 0.125
+        name: Cosine Recall@5
+        verified: false
+      - type: cosine_recall@10
+        value: 0.25
+        name: Cosine Recall@10
+        verified: false
+      - type: cosine_ndcg@10
+        value: 0.5
+        name: Cosine Ndcg@10
+        verified: false
+      - type: cosine_mrr@10
+        value: 0.5
+        name: Cosine Mrr@10
+        verified: false
+      - type: cosine_map@100
+        value: 0.5857530686545094
+        name: Cosine Map@100
+        verified: false
+    - task:
+        type: information-retrieval
+        name: Information Retrieval
+      dataset:
+        name: dim 64
+        type: dim_64
+      metrics:
+      - type: cosine_accuracy@1
+        value: 0.4427083333333333
+        name: Cosine Accuracy@1
+        verified: false
+      - type: cosine_accuracy@3
+        value: 0.4427083333333333
+        name: Cosine Accuracy@3
+        verified: false
+      - type: cosine_accuracy@5
+        value: 0.4427083333333333
+        name: Cosine Accuracy@5
+        verified: false
+      - type: cosine_accuracy@10
+        value: 0.4427083333333333
+        name: Cosine Accuracy@10
+        verified: false
+      - type: cosine_precision@1
+        value: 0.4427083333333333
+        name: Cosine Precision@1
+        verified: false
+      - type: cosine_precision@3
+        value: 0.4427083333333333
+        name: Cosine Precision@3
+        verified: false
+      - type: cosine_precision@5
+        value: 0.4427083333333333
+        name: Cosine Precision@5
+        verified: false
+      - type: cosine_precision@10
+        value: 0.4427083333333333
+        name: Cosine Precision@10
+        verified: false
+      - type: cosine_recall@1
+        value: 0.022135416666666668
+        name: Cosine Recall@1
+        verified: false
+      - type: cosine_recall@3
+        value: 0.06640625
+        name: Cosine Recall@3
+        verified: false
+      - type: cosine_recall@5
+        value: 0.11067708333333333
+        name: Cosine Recall@5
+        verified: false
+      - type: cosine_recall@10
+        value: 0.22135416666666666
+        name: Cosine Recall@10
+        verified: false
+      - type: cosine_ndcg@10
+        value: 0.4427083333333333
+        name: Cosine Ndcg@10
+        verified: false
+      - type: cosine_mrr@10
+        value: 0.4427083333333333
+        name: Cosine Mrr@10
+        verified: false
+      - type: cosine_map@100
+        value: 0.5337717432397953
+        name: Cosine Map@100
+        verified: false
+siblings:
+- rfilename: .gitattributes
+- rfilename: 1_Pooling/config.json
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: config_sentence_transformers.json
+- rfilename: model.safetensors
+- rfilename: modules.json
+- rfilename: sentence_bert_config.json
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+spaces: []
+createdAt: '2026-12-11T03:49:57.000Z'
+safetensors:
+  parameters:
+    F32: 109482240
+  total: 109482240
+usedStorage: 437951328
+downloadsAllTime: 6
+inferenceProviderMapping: {}
+configJson:
+  add_cross_attention: false
+  architectures:
+  - BertModel
+  attention_probs_dropout_prob: 0.1
+  bos_token_id: null
+  classifier_dropout: null
+  dtype: float32
+  eos_token_id: null
+  gradient_checkpointing: false
+  hidden_act: gelu
+  hidden_dropout_prob: 0.1
+  hidden_size: 768
+  id2label:
+    '0': LABEL_0
+  initializer_range: 0.02
+  intermediate_size: 3072
+  is_decoder: false
+  label2id:
+    LABEL_0: 0
+  layer_norm_eps: 1.0e-12
+  max_position_embeddings: 512
+  model_type: bert
+  num_attention_heads: 12
+  num_hidden_layers: 12
+  pad_token_id: 0
+  position_embedding_type: absolute
+  tie_word_embeddings: true
+  transformers_version: 5.24.1
+  type_vocab_size: 2
+  use_cache: false
+  vocab_size: 30522
+onnxFiles: {}
+safetensorsSizeMb: 438.0
+approxSizeMb: 437.9
+fetchedAt: '2026-12-11T19:17:20.000Z'

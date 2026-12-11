@@ -1,0 +1,110 @@
+_id: 6b1bd3c79b887ef5d4c7d835
+id: guest363/frida-onnx-int8
+private: false
+pipeline_tag: feature-extraction
+library_name: onnx
+tags:
+- onnx
+- t5
+- int8
+- embeddings
+- russian
+- frida
+- semantic-search
+- feature-extraction
+- ru
+- en
+- base_model:ai-forever/FRIDA
+- base_model:quantized:ai-forever/FRIDA
+- license:mit
+- region:us
+downloads: 0
+likes: 0
+modelId: guest363/frida-onnx-int8
+author: guest363
+sha: 02149cffb4beacd35a92421c3d77c965fb371a01
+lastModified: '2026-12-11T11:24:24.000Z'
+gated: false
+disabled: false
+mask_token: <mask>
+model-index: null
+config:
+  architectures:
+  - T5EncoderModel
+  model_type: t5
+  tokenizer_config:
+    bos_token: <s>
+    eos_token: </s>
+    unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
+    mask_token: <mask>
+cardData:
+  license: mit
+  language:
+  - ru
+  - en
+  base_model: ai-forever/FRIDA
+  base_model_relation: quantized
+  library_name: onnx
+  pipeline_tag: feature-extraction
+  tags:
+  - onnx
+  - int8
+  - embeddings
+  - russian
+  - frida
+  - t5
+  - semantic-search
+  - feature-extraction
+siblings:
+- rfilename: .gitattributes
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: model_int8.onnx
+- rfilename: special_tokens_map.json
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+spaces: []
+createdAt: '2026-12-11T10:43:19.000Z'
+usedStorage: 864738478
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson:
+  _name_or_path: FRIDA
+  architectures:
+  - T5EncoderModel
+  bos_token_id: 1
+  classifier_dropout: 0.0
+  d_ff: 4096
+  d_kv: 64
+  d_model: 1536
+  decoder_start_token_id: 0
+  dense_act_fn: gelu_new
+  dropout_rate: 0.1
+  eos_token_id: 2
+  feed_forward_proj: gated-gelu
+  gradient_checkpointing: false
+  initializer_factor: 1.0
+  is_encoder_decoder: true
+  is_gated_act: true
+  layer_norm_epsilon: 1.0e-06
+  model_type: t5
+  num_decoder_layers: 24
+  num_heads: 24
+  num_layers: 24
+  output_past: true
+  pad_token_id: 0
+  relative_attention_max_distance: 128
+  relative_attention_num_buckets: 32
+  tie_word_embeddings: false
+  torch_dtype: float32
+  transformers_version: 4.40.1
+  use_cache: true
+  vocab_size: 93651
+onnxFiles:
+  model_int8.onnx: 864.7
+safetensorsSizeMb: 0.0
+approxSizeMb: 0.0
+fetchedAt: '2026-12-11T19:17:20.000Z'

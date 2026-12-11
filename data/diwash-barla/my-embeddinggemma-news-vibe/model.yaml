@@ -18,15 +18,16 @@ tags:
 - arxiv:1705.00652
 - base_model:google/embeddinggemma-300m
 - base_model:finetune:google/embeddinggemma-300m
+- license:openrail
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 0
+downloads: 3
 likes: 0
 modelId: diwash-barla/my-embeddinggemma-news-vibe
 author: diwash-barla
-sha: 1adb94abc75c811887fa318aa8e623a449ba00a2
-lastModified: '2026-06-14T02:13:18.000Z'
+sha: 58344cc7ea08e5bb1231fe06336b2b514f8cb76a
+lastModified: '2026-06-21T18:08:04.000Z'
 gated: false
 disabled: false
 widgetData:
@@ -59,6 +60,7 @@ cardData:
   base_model: google/embeddinggemma-300m
   pipeline_tag: sentence-similarity
   library_name: sentence-transformers
+  license: openrail
 siblings:
 - rfilename: .gitattributes
 - rfilename: 1_Pooling/config.json
@@ -83,7 +85,7 @@ safetensors:
     F32: 302863104
   total: 302863104
 usedStorage: 1263752103
-downloadsAllTime: 0
+downloadsAllTime: 418
 inferenceProviderMapping: {}
 configJson:
   _sliding_window_pattern: 6
@@ -145,4 +147,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1230.4
 approxSizeMb: 1211.5
-fetchedAt: '2026-06-14T07:54:01.000Z'
+fetchedAt: '2026-12-11T19:17:20.000Z'

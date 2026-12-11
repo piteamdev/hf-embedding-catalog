@@ -22,12 +22,12 @@ tags:
 - model-index
 - endpoints_compatible
 - region:us
-downloads: 0
+downloads: 25
 likes: 1
 modelId: Omarrran/koshur-diacritizer-byt5-small
 author: Omarrran
-sha: f8f289b946770dd5c15b0d831e6b53317521e253
-lastModified: '2026-06-13T17:13:39.000Z'
+sha: 508fb25e7de4ffaf3f5cb08aa186e9a7ba3f9802
+lastModified: '2026-06-14T12:58:48.000Z'
 gated: false
 disabled: false
 model-index:
@@ -93,7 +93,7 @@ cardData:
         verified: false
   library_name: transformers
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModelForSeq2SeqLM
   pipeline_tag: text2text-generation
   processor: AutoTokenizer
 siblings:
@@ -108,7 +108,6 @@ siblings:
 - rfilename: Source Code/ksdiac/metrics.py
 - rfilename: Source Code/ksdiac/model.py
 - rfilename: Source Code/ksdiac/normalize.py
-- rfilename: Source Code/ksdiac/report.py
 - rfilename: Source Code/ksdiac/train.py
 - rfilename: Source Code/modal_app.py
 - rfilename: Source Code/requirements.txt
@@ -146,9 +145,10 @@ siblings:
 - rfilename: training_args.bin
 spaces:
 - Omarrran/Koshur_Diacritizer
+- Omarrran/Koshur_Diacritizer_v2
 createdAt: '2026-06-13T07:34:26.000Z'
 usedStorage: 20376352240
-downloadsAllTime: 0
+downloadsAllTime: 934
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: Omarrran/koshur-diacritizer-byt5-small
@@ -184,4 +184,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-14T07:54:01.000Z'
+fetchedAt: '2026-12-11T19:17:20.000Z'

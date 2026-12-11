@@ -1,0 +1,84 @@
+_id: 6b1c12997e2c851c14924c4e
+id: risorc/risorc-Bilge-embedding-1B-GGUF-stock
+private: false
+pipeline_tag: feature-extraction
+library_name: gguf
+tags:
+- gguf
+- llama.cpp
+- embeddings
+- sentence-similarity
+- turkish
+- imatrix
+- feature-extraction
+- tr
+- en
+- base_model:BILGEM-AI/Bilge-embedding-1B
+- base_model:quantized:BILGEM-AI/Bilge-embedding-1B
+- license:other
+- endpoints_compatible
+- region:us
+downloads: 0
+likes: 0
+modelId: risorc/risorc-Bilge-embedding-1B-GGUF-stock
+author: risorc
+sha: 6737748282d1bd794688d141c1e7f1daf55dc116
+lastModified: '2026-12-11T17:19:44.000Z'
+gated: false
+disabled: false
+model-index: null
+config: {}
+cardData:
+  license: other
+  license_name: bilge-community-1.0
+  license_link: LICENSE
+  base_model: BILGEM-AI/Bilge-embedding-1B
+  base_model_relation: quantized
+  language:
+  - tr
+  - en
+  pipeline_tag: feature-extraction
+  library_name: gguf
+  tags:
+  - gguf
+  - llama.cpp
+  - embeddings
+  - sentence-similarity
+  - turkish
+  - imatrix
+gguf:
+  total: 1268058144
+  architecture: llama
+  context_length: 8192
+  causal: false
+  bos_token: <|begin_of_text|>
+  eos_token: <|end_of_text|>
+  pooling_type: 1
+  totalFileSize: 2541860992
+siblings:
+- rfilename: .gitattributes
+- rfilename: LICENSE
+- rfilename: NOTICE
+- rfilename: README.md
+- rfilename: TRADEMARK.md
+- rfilename: imatrix.dat
+- rfilename: risorc-Bilge-embedding-1B-F16.gguf
+- rfilename: risorc-Bilge-embedding-1B-IQ2_M.gguf
+- rfilename: risorc-Bilge-embedding-1B-IQ3_M.gguf
+- rfilename: risorc-Bilge-embedding-1B-Q2_K.gguf
+- rfilename: risorc-Bilge-embedding-1B-Q3_K_M.gguf
+- rfilename: risorc-Bilge-embedding-1B-Q4_0.gguf
+- rfilename: risorc-Bilge-embedding-1B-Q4_K_M.gguf
+- rfilename: risorc-Bilge-embedding-1B-Q5_K_M.gguf
+- rfilename: risorc-Bilge-embedding-1B-Q6_K.gguf
+- rfilename: risorc-Bilge-embedding-1B-Q8_0.gguf
+spaces: []
+createdAt: '2026-12-11T15:11:21.000Z'
+usedStorage: 10045663488
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson: null
+onnxFiles: {}
+safetensorsSizeMb: 0.0
+approxSizeMb: 0.0
+fetchedAt: '2026-12-11T19:17:20.000Z'

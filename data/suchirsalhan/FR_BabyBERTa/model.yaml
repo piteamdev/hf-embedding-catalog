@@ -10,7 +10,7 @@ tags:
 - feature-extraction
 - endpoints_compatible
 - region:us
-downloads: 2
+downloads: 5
 likes: 0
 modelId: suchirsalhan/FR_BabyBERTa
 author: suchirsalhan
@@ -38,7 +38,7 @@ config:
     sep_token: </s>
     unk_token: <unk>
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -260,7 +260,7 @@ siblings:
 spaces: []
 createdAt: '2024-04-17T08:36:10.000Z'
 usedStorage: 122747843
-downloadsAllTime: 227
+downloadsAllTime: 256
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: suchirsalhan/FR_BabyBERTa
@@ -289,4 +289,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-13T07:03:53.000Z'
+fetchedAt: '2026-12-11T19:17:20.000Z'

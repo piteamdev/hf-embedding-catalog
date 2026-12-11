@@ -2,28 +2,32 @@ _id: 6a2e384f5098e33c8200ddf5
 id: mlboydaisuke/Qwen3-Embedding-0.6B-CoreAI
 private: false
 pipeline_tag: sentence-similarity
+library_name: coreai
 tags:
 - coreai
+- coreai-aimodel
 - sentence-similarity
 - feature-extraction
 - apple-silicon
 - on-device
 - multilingual
 - base_model:Qwen/Qwen3-Embedding-0.6B
-- base_model:finetune:Qwen/Qwen3-Embedding-0.6B
+- base_model:quantized:Qwen/Qwen3-Embedding-0.6B
 - license:apache-2.0
 - region:us
-downloads: 0
+downloads: 66
 likes: 0
 modelId: mlboydaisuke/Qwen3-Embedding-0.6B-CoreAI
 author: mlboydaisuke
-sha: da65f89b633c3761bbfe3ad3e6173c35ff057610
-lastModified: '2026-06-14T06:05:05.000Z'
+sha: 726b1bab29e00b8d3cf83ec9acca73cf9ee8b76a
+lastModified: '2026-11-06T11:05:24.000Z'
 gated: false
 disabled: false
 model-index: null
-config: {}
+config:
+  model_type: coreai-aimodel
 cardData:
+  library_name: coreai
   license: apache-2.0
   base_model: Qwen/Qwen3-Embedding-0.6B
   tags:
@@ -35,9 +39,11 @@ cardData:
   language:
   - multilingual
   pipeline_tag: sentence-similarity
+  base_model_relation: quantized
 siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
+- rfilename: config.json
 - rfilename: qwen3-embedding-0.6b_float16_s512_static.aimodel/main.hash
 - rfilename: qwen3-embedding-0.6b_float16_s512_static.aimodel/main.mlirb
 - rfilename: qwen3-embedding-0.6b_float16_s512_static.aimodel/metadata.json
@@ -47,11 +53,16 @@ siblings:
 - rfilename: tokenizer/tokenizer_config.json
 spaces: []
 createdAt: '2026-06-14T05:12:47.000Z'
-usedStorage: 1203921675
-downloadsAllTime: 0
+usedStorage: 2396618976
+downloadsAllTime: 315
 inferenceProviderMapping: {}
-configJson: null
+configJson:
+  model_type: coreai-aimodel
+  format: aimodel
+  framework: Apple Core AI (iOS 27 / macOS 27)
+  repository: https://github.com/john-rocky/coreai-model-zoo
+  note: Converted .aimodel bundles for Apple's Core AI framework. See README.md for the bundle layout and run instructions.
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-14T07:54:01.000Z'
+fetchedAt: '2026-12-11T19:17:20.000Z'

@@ -1,0 +1,171 @@
+_id: 6b1ca53e28e44a0cf221c339
+id: lanicorp/embeddinggemma-2-onnx-q8
+private: false
+pipeline_tag: feature-extraction
+library_name: transformers.js
+tags:
+- transformers.js
+- onnx
+- embedding_gemma2
+- feature-extraction
+- embedding
+- sentence-similarity
+- int8
+- base_model:google/embeddinggemma-2
+- base_model:quantized:google/embeddinggemma-2
+- license:apache-2.0
+- region:us
+downloads: 29
+likes: 0
+modelId: lanicorp/embeddinggemma-2-onnx-q8
+author: lanicorp
+sha: 1d8efa571f139864d5d1245806b765e6828d2b52
+lastModified: '2026-12-12T01:37:09.000Z'
+gated: false
+disabled: false
+mask_token: <mask>
+model-index: null
+config:
+  architectures:
+  - EmbeddingGemma2Model
+  model_type: embedding_gemma2
+  tokenizer_config:
+    bos_token: <bos>
+    eos_token: <eos>
+    unk_token: <unk>
+    pad_token: <pad>
+    mask_token: <mask>
+cardData:
+  license: apache-2.0
+  library_name: transformers.js
+  pipeline_tag: feature-extraction
+  base_model:
+  - google/embeddinggemma-2
+  tags:
+  - embedding
+  - sentence-similarity
+  - onnx
+  - int8
+transformersInfo:
+  auto_model: AutoModel
+  pipeline_tag: feature-extraction
+  processor: AutoProcessor
+siblings:
+- rfilename: .gitattributes
+- rfilename: LICENSE
+- rfilename: NOTICE
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: onnx/model_quantized.onnx
+- rfilename: onnx/model_quantized.onnx_data
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+spaces: []
+createdAt: '2026-12-12T01:37:02.000Z'
+usedStorage: 346392460
+downloadsAllTime: 29
+inferenceProviderMapping: {}
+configJson:
+  architectures:
+  - EmbeddingGemma2Model
+  audio_token_id: 258881
+  boa_token_id: 256000
+  boi_token_id: 255999
+  dtype: bfloat16
+  eoa_token_index: 258883
+  eoi_token_id: 258882
+  image_token_id: 258880
+  initializer_range: 0.02
+  model_type: embedding_gemma2
+  text_config:
+    attention_bias: false
+    attention_dropout: 0.0
+    bos_token_id: 2
+    dtype: bfloat16
+    embedding_dim: 768
+    eos_token_id: 1
+    head_dim: 256
+    hidden_activation: gelu_pytorch_tanh
+    hidden_size: 512
+    hidden_size_per_layer_input: 512
+    initializer_range: 0.02
+    intermediate_size: 2048
+    layer_types:
+    - sliding_attention
+    - sliding_attention
+    - sliding_attention
+    - sliding_attention
+    - sliding_attention
+    - full_attention
+    - sliding_attention
+    - sliding_attention
+    - sliding_attention
+    - sliding_attention
+    - sliding_attention
+    - full_attention
+    - sliding_attention
+    - sliding_attention
+    - sliding_attention
+    - sliding_attention
+    - sliding_attention
+    - full_attention
+    - sliding_attention
+    - sliding_attention
+    - sliding_attention
+    - sliding_attention
+    - sliding_attention
+    - full_attention
+    max_position_embeddings: 262144
+    model_type: embedding_gemma2_text
+    num_attention_heads: 4
+    num_hidden_layers: 24
+    num_key_value_heads: 2
+    pad_token_id: 0
+    per_layer_config:
+      '05':
+        head_dim: 512
+        num_key_value_heads: 1
+      '11':
+        head_dim: 512
+        num_key_value_heads: 1
+      '17':
+        head_dim: 512
+        num_key_value_heads: 1
+      '23':
+        head_dim: 512
+        num_key_value_heads: 1
+    rms_norm_eps: 1.0e-06
+    rope_parameters:
+      full_attention:
+        rope_theta: 1000000.0
+        rope_type: default
+      sliding_attention:
+        rope_theta: 10000.0
+        rope_type: default
+    sliding_window: 512
+    vocab_size: 262144
+  transformers_version: 5.18.0.dev0
+  video_token_id: 258884
+  vision_soft_tokens_per_image: 280
+  transformers.js_config:
+    use_external_data_format:
+      audio_encoder.onnx: 1
+      audio_encoder_fp16.onnx: 1
+      audio_encoder_q4.onnx: 1
+      audio_encoder_q4f16.onnx: 1
+      audio_encoder_quantized.onnx: 1
+      model.onnx: 1
+      model_fp16.onnx: 1
+      model_q4.onnx: 1
+      model_q4f16.onnx: 1
+      model_quantized.onnx: 1
+      vision_encoder.onnx: 1
+      vision_encoder_fp16.onnx: 1
+      vision_encoder_q4.onnx: 1
+      vision_encoder_q4f16.onnx: 1
+      vision_encoder_quantized.onnx: 1
+onnxFiles:
+  onnx/model_quantized.onnx: 0.5
+safetensorsSizeMb: 0.0
+approxSizeMb: 0.0
+fetchedAt: '2026-12-12T17:57:23.000Z'

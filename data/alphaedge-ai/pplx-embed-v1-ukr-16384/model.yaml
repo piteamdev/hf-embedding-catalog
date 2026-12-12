@@ -10,7 +10,7 @@ tags:
 - trimmed
 - sentence-similarity
 - custom_code
-- ukr
+- uk
 - dataset:lbourdois/fineweb-2-trimming
 - arxiv:2602.11151
 - base_model:perplexity-ai/pplx-embed-v1-0.6b
@@ -19,12 +19,12 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:eu
-downloads: 0
+downloads: 30
 likes: 0
 modelId: alphaedge-ai/pplx-embed-v1-ukr-16384
 author: alphaedge-ai
-sha: 63784abe643d70bca29a08ed4e9d9e1bd8f62e76
-lastModified: '2026-05-21T11:15:14.000Z'
+sha: 76aa17b6f536446c59aab409225c492e5344548e
+lastModified: '2026-11-18T12:52:45.000Z'
 gated: false
 disabled: false
 model-index: null
@@ -36,13 +36,13 @@ config:
     AutoModel: modeling.PPLXQwen3Model
   model_type: bidirectional_pplx_qwen3
   tokenizer_config:
-    eos_token: <|endoftext|>
-    pad_token: <|endoftext|>
     bos_token: null
+    eos_token: <|endoftext|>
     unk_token: null
+    pad_token: <|endoftext|>
 cardData:
   pipeline_tag: sentence-similarity
-  language: ukr
+  language: uk
   license: mit
   tags:
   - trimmed
@@ -73,7 +73,7 @@ safetensors:
     BF16: 457244672
   total: 457244672
 usedStorage: 914522552
-downloadsAllTime: 0
+downloadsAllTime: 152
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -143,4 +143,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 914.5
 approxSizeMb: 914.5
-fetchedAt: '2026-06-15T09:31:23.000Z'
+fetchedAt: '2026-12-12T17:57:23.000Z'

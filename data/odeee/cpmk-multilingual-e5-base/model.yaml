@@ -1,0 +1,197 @@
+_id: 6b1d5fb698d9f84219b3cd05
+id: odeee/cpmk-multilingual-e5-base
+private: false
+pipeline_tag: sentence-similarity
+library_name: sentence-transformers
+tags:
+- sentence-transformers
+- safetensors
+- xlm-roberta
+- sentence-similarity
+- feature-extraction
+- dense
+- generated_from_trainer
+- dataset_size:2304
+- loss:CoSENTLoss
+- arxiv:1908.10084
+- base_model:intfloat/multilingual-e5-base
+- base_model:finetune:intfloat/multilingual-e5-base
+- model-index
+- text-embeddings-inference
+- endpoints_compatible
+- region:us
+downloads: 0
+likes: 0
+modelId: odeee/cpmk-multilingual-e5-base
+author: odeee
+sha: 1d696b07296effd0f70e496ff3c7b259a1a940bf
+lastModified: '2026-12-12T15:23:42.000Z'
+gated: false
+disabled: false
+mask_token: <mask>
+widgetData:
+- source_sentence: 'query: Memahami konsep basis data dan DBMS'
+  sentences:
+  - 'query: Menyebutkan Jenis Basis Data noSQL'
+  - 'query: Mahasiswa mampu mendesain dan merencanakan hak akses User'
+  - 'query: Memahami konsep database dan DBMS'
+- source_sentence: 'query: Menjelaskan konsep insertion Sort'
+  sentences:
+  - 'query: Mampu memahami dan menggunakan skema pengulangan dengan tepat'
+  - 'query: Mampu menguasai dan memahami dan menggunakan array'
+  - 'query: Mampu menguraikan konsep insertion Sort'
+- source_sentence: 'query: Menjelaskan model data relasional'
+  sentences:
+  - 'query: Mahasiswa mampu menjelaskan konsep Lingkungan Sistem Basis Data'
+  - 'query: Mahasiswa mampu memaparkan model data relasional'
+  - 'query: Mahasiswa mampu memaparkan konsep prosedur algoritmik rekursif'
+- source_sentence: 'query: Menjelaskan Pengertian Basis Data'
+  sentences:
+  - 'query: Mampu secara tepat memahami arsitektur system database'
+  - 'query: Mahasiswa mampu memaparkan konsep prosedur algoritmik rekursif'
+  - 'query: Mahasiswa mampu memaparkan Pengertian basis data'
+- source_sentence: 'query: Menguraikan aturan-aturan normalisasi'
+  sentences:
+  - 'query: Mahasiwa mampu Memahami sistem pencarian data'
+  - 'query: Mampu mengaplikasikan dan mempraktikkan temu kembali informasi'
+  - 'query: Mampu memahami konsep dan membuat algoritma searching pada array'
+model-index:
+- name: SentenceTransformer based on intfloat/multilingual-e5-base
+  results:
+  - task:
+      type: semantic-similarity
+      name: Semantic Similarity
+    dataset:
+      name: val cpmk
+      type: val_cpmk
+    metrics:
+    - type: pearson_cosine
+      value: 0.9620568979923129
+      name: Pearson Cosine
+      verified: false
+    - type: spearman_cosine
+      value: 0.9167937936732777
+      name: Spearman Cosine
+      verified: false
+config:
+  architectures:
+  - XLMRobertaModel
+  model_type: xlm-roberta
+  tokenizer_config:
+    bos_token: <s>
+    eos_token: </s>
+    unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
+    mask_token: <mask>
+cardData:
+  tags:
+  - sentence-transformers
+  - sentence-similarity
+  - feature-extraction
+  - dense
+  - generated_from_trainer
+  - dataset_size:2304
+  - loss:CoSENTLoss
+  base_model: intfloat/multilingual-e5-base
+  widget:
+  - source_sentence: 'query: Memahami konsep basis data dan DBMS'
+    sentences:
+    - 'query: Menyebutkan Jenis Basis Data noSQL'
+    - 'query: Mahasiswa mampu mendesain dan merencanakan hak akses User'
+    - 'query: Memahami konsep database dan DBMS'
+  - source_sentence: 'query: Menjelaskan konsep insertion Sort'
+    sentences:
+    - 'query: Mampu memahami dan menggunakan skema pengulangan dengan tepat'
+    - 'query: Mampu menguasai dan memahami dan menggunakan array'
+    - 'query: Mampu menguraikan konsep insertion Sort'
+  - source_sentence: 'query: Menjelaskan model data relasional'
+    sentences:
+    - 'query: Mahasiswa mampu menjelaskan konsep Lingkungan Sistem Basis Data'
+    - 'query: Mahasiswa mampu memaparkan model data relasional'
+    - 'query: Mahasiswa mampu memaparkan konsep prosedur algoritmik rekursif'
+  - source_sentence: 'query: Menjelaskan Pengertian Basis Data'
+    sentences:
+    - 'query: Mampu secara tepat memahami arsitektur system database'
+    - 'query: Mahasiswa mampu memaparkan konsep prosedur algoritmik rekursif'
+    - 'query: Mahasiswa mampu memaparkan Pengertian basis data'
+  - source_sentence: 'query: Menguraikan aturan-aturan normalisasi'
+    sentences:
+    - 'query: Mahasiwa mampu Memahami sistem pencarian data'
+    - 'query: Mampu mengaplikasikan dan mempraktikkan temu kembali informasi'
+    - 'query: Mampu memahami konsep dan membuat algoritma searching pada array'
+  pipeline_tag: sentence-similarity
+  library_name: sentence-transformers
+  metrics:
+  - pearson_cosine
+  - spearman_cosine
+  model-index:
+  - name: SentenceTransformer based on intfloat/multilingual-e5-base
+    results:
+    - task:
+        type: semantic-similarity
+        name: Semantic Similarity
+      dataset:
+        name: val cpmk
+        type: val_cpmk
+      metrics:
+      - type: pearson_cosine
+        value: 0.9620568979923129
+        name: Pearson Cosine
+        verified: false
+      - type: spearman_cosine
+        value: 0.9167937936732777
+        name: Spearman Cosine
+        verified: false
+siblings:
+- rfilename: .gitattributes
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: config_sentence_transformers.json
+- rfilename: model.safetensors
+- rfilename: modules.json
+- rfilename: sentence_bert_config.json
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+spaces: []
+createdAt: '2026-12-12T14:52:38.000Z'
+safetensors:
+  parameters:
+    F32: 278043648
+  total: 278043648
+usedStorage: 1129280083
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson:
+  add_cross_attention: false
+  architectures:
+  - XLMRobertaModel
+  attention_probs_dropout_prob: 0.1
+  bos_token_id: 0
+  classifier_dropout: null
+  dtype: float32
+  eos_token_id: 2
+  hidden_act: gelu
+  hidden_dropout_prob: 0.1
+  hidden_size: 768
+  initializer_range: 0.02
+  intermediate_size: 3072
+  is_decoder: false
+  layer_norm_eps: 1.0e-05
+  max_position_embeddings: 514
+  model_type: xlm-roberta
+  num_attention_heads: 12
+  num_hidden_layers: 12
+  output_past: true
+  pad_token_id: 1
+  position_embedding_type: absolute
+  tie_word_embeddings: true
+  transformers_version: 5.27.0
+  type_vocab_size: 1
+  use_cache: false
+  vocab_size: 250002
+onnxFiles: {}
+safetensorsSizeMb: 1112.2
+approxSizeMb: 1112.2
+fetchedAt: '2026-12-12T17:57:23.000Z'

@@ -22,7 +22,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 11
+downloads: 12
 likes: 0
 modelId: onnx-community/JobBERT-v2-ONNX
 author: onnx-community
@@ -30,6 +30,7 @@ sha: c684fd620bf6673f19c713ce30a1a5fb6f169f27
 lastModified: '2026-06-14T10:25:40.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 widgetData:
 - source_sentence: Program Coordinator RN
   sentences:
@@ -241,7 +242,7 @@ cardData:
   language:
   - en
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -263,7 +264,7 @@ siblings:
 spaces: []
 createdAt: '2026-06-14T10:25:29.000Z'
 usedStorage: 1118061118
-downloadsAllTime: 11
+downloadsAllTime: 113
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -297,4 +298,4 @@ onnxFiles:
   onnx/model_uint8.onnx: 109.6
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-15T09:31:23.000Z'
+fetchedAt: '2026-12-12T17:57:23.000Z'

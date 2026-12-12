@@ -1,0 +1,127 @@
+_id: 6b049966a0c3557e0192b05c
+id: DatologyAI/luxical-two
+private: false
+pipeline_tag: feature-extraction
+library_name: sentence-transformers
+tags:
+- sentence-transformers
+- safetensors
+- luxical-one
+- sentence-similarity
+- feature-extraction
+- transformers
+- luxical
+- code
+- custom_code
+- en
+- ar
+- zh
+- de
+- fr
+- hi
+- ja
+- pt
+- ru
+- es
+- multilingual
+- license:apache-2.0
+- endpoints_compatible
+- region:us
+downloads: 47
+likes: 0
+modelId: DatologyAI/luxical-two
+author: DatologyAI
+sha: 67c13217bc7118278505aee1b38d73bd807dd133
+lastModified: '2026-12-11T23:19:14.000Z'
+gated: false
+disabled: false
+model-index: null
+config:
+  auto_map:
+    AutoConfig: luxical_hf_wrapper.LuxicalOneConfig
+    AutoModel: luxical_hf_wrapper.LuxicalOneModel
+  model_type: luxical-one
+cardData:
+  language:
+  - en
+  - ar
+  - zh
+  - de
+  - fr
+  - hi
+  - ja
+  - pt
+  - ru
+  - es
+  - multilingual
+  license: apache-2.0
+  tags:
+  - sentence-similarity
+  - feature-extraction
+  - transformers
+  - sentence-transformers
+  - luxical
+  - code
+  pipeline_tag: feature-extraction
+transformersInfo:
+  auto_model: AutoModel
+siblings:
+- rfilename: .gitattributes
+- rfilename: LICENSE
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: luxical_hf_wrapper.py
+- rfilename: luxical_st_wrapper.py
+- rfilename: model.safetensors
+- rfilename: modules.json
+- rfilename: tokenizer.json
+spaces: []
+createdAt: '2026-11-23T19:52:06.000Z'
+safetensors:
+  parameters:
+    I64: 3000026
+    F32: 497068736
+    U32: 18000000
+  total: 518068762
+usedStorage: 2084276960
+downloadsAllTime: 47
+inferenceProviderMapping: {}
+configJson:
+  auto_map:
+    AutoConfig: luxical_hf_wrapper.LuxicalOneConfig
+    AutoModel: luxical_hf_wrapper.LuxicalOneModel
+  embedding_dim: 256
+  embedding_tiers:
+  - - 32000
+    - 480
+    - 1
+  - - 32000
+    - 400
+    - 1
+  - - 64000
+    - 320
+    - 1
+  - - 128000
+    - 272
+    - 1
+  - - 256000
+    - 224
+    - 1
+  - - 512000
+    - 176
+    - 1
+  - - 1024000
+    - 144
+    - 1
+  - - 952000
+    - 112
+    - 1
+  max_ngram_length: 5
+  model_type: luxical-one
+  thermal_temperatures: null
+  transformers_version: 4.57.1
+  vocab_size: 3000000
+onnxFiles: {}
+safetensorsSizeMb: 2084.3
+approxSizeMb: 2072.3
+fetchedAt: '2026-12-12T17:57:23.000Z'

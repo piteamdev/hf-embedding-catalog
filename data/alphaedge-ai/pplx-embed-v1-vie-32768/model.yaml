@@ -10,7 +10,7 @@ tags:
 - trimmed
 - sentence-similarity
 - custom_code
-- vie
+- vi
 - dataset:lbourdois/fineweb-2-trimming
 - arxiv:2602.11151
 - base_model:perplexity-ai/pplx-embed-v1-0.6b
@@ -19,12 +19,12 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:eu
-downloads: 0
+downloads: 30
 likes: 0
 modelId: alphaedge-ai/pplx-embed-v1-vie-32768
 author: alphaedge-ai
-sha: 1278f1b2542446f36b6d88b341e92d3f6c1cdcb6
-lastModified: '2026-05-21T11:13:21.000Z'
+sha: 9e743eaf6ed44fed5a2ddfff621504fd022cac5f
+lastModified: '2026-11-18T12:50:51.000Z'
 gated: false
 disabled: false
 model-index: null
@@ -36,13 +36,13 @@ config:
     AutoModel: modeling.PPLXQwen3Model
   model_type: bidirectional_pplx_qwen3
   tokenizer_config:
-    eos_token: <|endoftext|>
-    pad_token: <|endoftext|>
     bos_token: null
+    eos_token: <|endoftext|>
     unk_token: null
+    pad_token: <|endoftext|>
 cardData:
   pipeline_tag: sentence-similarity
-  language: vie
+  language: vi
   license: mit
   tags:
   - trimmed
@@ -73,7 +73,7 @@ safetensors:
     BF16: 474021888
   total: 474021888
 usedStorage: 948077008
-downloadsAllTime: 0
+downloadsAllTime: 141
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -143,4 +143,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 948.1
 approxSizeMb: 948.0
-fetchedAt: '2026-06-15T09:31:23.000Z'
+fetchedAt: '2026-12-12T17:57:23.000Z'

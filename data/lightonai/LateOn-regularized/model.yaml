@@ -7,6 +7,7 @@ tags:
 - PyLate
 - safetensors
 - modernbert
+- multi-vector
 - ColBERT
 - sentence-transformers
 - sentence-similarity
@@ -18,14 +19,15 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:eu
-downloads: 34
-likes: 2
+downloads: 129
+likes: 11
 modelId: lightonai/LateOn-regularized
 author: lightonai
-sha: 631f7b739ecbd65ee5dc52cc5a3976a72b39e5bf
-lastModified: '2026-06-15T07:42:25.000Z'
+sha: 4449aa20f8ca4b580b8ab46df7599fa392e9b076
+lastModified: '2026-08-17T12:02:33.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: That is a happy person
   sentences:
@@ -45,6 +47,7 @@ config:
     unk_token: '[UNK]'
 cardData:
   tags:
+  - multi-vector
   - ColBERT
   - PyLate
   - sentence-transformers
@@ -79,7 +82,7 @@ safetensors:
     F32: 149015808
   total: 149015808
 usedStorage: 615344304
-downloadsAllTime: 34
+downloadsAllTime: 4834
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -127,4 +130,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 615.3
 approxSizeMb: 596.1
-fetchedAt: '2026-06-15T09:31:23.000Z'
+fetchedAt: '2026-12-12T17:57:23.000Z'

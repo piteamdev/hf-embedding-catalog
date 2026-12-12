@@ -1,0 +1,267 @@
+_id: 6b1c708b98d9f8421994205b
+id: BTX24/BTX24-Bilge-Embedding-1B-INT3-G32
+private: false
+pipeline_tag: feature-extraction
+tags:
+- llama
+- embeddings
+- turkish
+- int3
+- feature-extraction
+- custom_code
+- tr
+- base_model:BILGEM-AI/Bilge-embedding-1B
+- base_model:quantized:BILGEM-AI/Bilge-embedding-1B
+- license:other
+- region:us
+downloads: 27
+likes: 0
+modelId: BTX24/BTX24-Bilge-Embedding-1B-INT3-G32
+author: BTX24
+sha: 514857309ec42de40f8c2e6b4d25902db59ab4a7
+lastModified: '2026-12-11T23:08:51.000Z'
+gated: false
+disabled: false
+mask_token: <|mask|>
+model-index: null
+config:
+  architectures:
+  - LlamaModel
+  auto_map:
+    AutoModel: modeling_llama_bidirect.LlamaModel
+    AutoModelForCausalLM: modeling_llama_bidirect.LlamaForCausalLM
+    AutoModelForMaskedLM: modeling_llama_bidirect.LlamaForMaskedLM
+    AutoModelForSequenceClassification: modeling_llama_bidirect.LlamaForSequenceClassification
+  model_type: llama
+  tokenizer_config:
+    bos_token: <|begin_of_text|>
+    eos_token: <|end_of_text|>
+    pad_token: <|pad|>
+    mask_token: <|mask|>
+cardData:
+  language:
+  - tr
+  license: other
+  license_name: bilge-community-1.0
+  license_link: LICENSE
+  base_model: BILGEM-AI/Bilge-embedding-1B
+  base_model_relation: quantized
+  pipeline_tag: feature-extraction
+  tags:
+  - embeddings
+  - turkish
+  - int3
+siblings:
+- rfilename: .gitattributes
+- rfilename: 1_Pooling/config.json
+- rfilename: 2_Normalize/config.json
+- rfilename: LICENSE
+- rfilename: NOTICE
+- rfilename: README.md
+- rfilename: TRADEMARK.md
+- rfilename: benchmarklar/tquad.json
+- rfilename: benchmarklar/tquad_karsilastirma.csv
+- rfilename: bilge_lowbit.py
+- rfilename: bilge_text.py
+- rfilename: config.json
+- rfilename: config_sentence_transformers.json
+- rfilename: lowbit.json
+- rfilename: modeling_llama_bidirect.py
+- rfilename: modules.json
+- rfilename: retrieval_results.json
+- rfilename: sentence_bert_config.json
+- rfilename: special_tokens_map.json
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+- rfilename: weights/embed_tokens.weight.safetensors
+- rfilename: weights/layers.0.input_layernorm.weight.safetensors
+- rfilename: weights/layers.0.mlp.down_proj.weight.safetensors
+- rfilename: weights/layers.0.mlp.gate_proj.weight.safetensors
+- rfilename: weights/layers.0.mlp.up_proj.weight.safetensors
+- rfilename: weights/layers.0.post_attention_layernorm.weight.safetensors
+- rfilename: weights/layers.0.self_attn.k_proj.weight.safetensors
+- rfilename: weights/layers.0.self_attn.o_proj.weight.safetensors
+- rfilename: weights/layers.0.self_attn.q_proj.weight.safetensors
+- rfilename: weights/layers.0.self_attn.v_proj.weight.safetensors
+- rfilename: weights/layers.1.input_layernorm.weight.safetensors
+- rfilename: weights/layers.1.mlp.down_proj.weight.safetensors
+- rfilename: weights/layers.1.mlp.gate_proj.weight.safetensors
+- rfilename: weights/layers.1.mlp.up_proj.weight.safetensors
+- rfilename: weights/layers.1.post_attention_layernorm.weight.safetensors
+- rfilename: weights/layers.1.self_attn.k_proj.weight.safetensors
+- rfilename: weights/layers.1.self_attn.o_proj.weight.safetensors
+- rfilename: weights/layers.1.self_attn.q_proj.weight.safetensors
+- rfilename: weights/layers.1.self_attn.v_proj.weight.safetensors
+- rfilename: weights/layers.10.input_layernorm.weight.safetensors
+- rfilename: weights/layers.10.mlp.down_proj.weight.safetensors
+- rfilename: weights/layers.10.mlp.gate_proj.weight.safetensors
+- rfilename: weights/layers.10.mlp.up_proj.weight.safetensors
+- rfilename: weights/layers.10.post_attention_layernorm.weight.safetensors
+- rfilename: weights/layers.10.self_attn.k_proj.weight.safetensors
+- rfilename: weights/layers.10.self_attn.o_proj.weight.safetensors
+- rfilename: weights/layers.10.self_attn.q_proj.weight.safetensors
+- rfilename: weights/layers.10.self_attn.v_proj.weight.safetensors
+- rfilename: weights/layers.11.input_layernorm.weight.safetensors
+- rfilename: weights/layers.11.mlp.down_proj.weight.safetensors
+- rfilename: weights/layers.11.mlp.gate_proj.weight.safetensors
+- rfilename: weights/layers.11.mlp.up_proj.weight.safetensors
+- rfilename: weights/layers.11.post_attention_layernorm.weight.safetensors
+- rfilename: weights/layers.11.self_attn.k_proj.weight.safetensors
+- rfilename: weights/layers.11.self_attn.o_proj.weight.safetensors
+- rfilename: weights/layers.11.self_attn.q_proj.weight.safetensors
+- rfilename: weights/layers.11.self_attn.v_proj.weight.safetensors
+- rfilename: weights/layers.12.input_layernorm.weight.safetensors
+- rfilename: weights/layers.12.mlp.down_proj.weight.safetensors
+- rfilename: weights/layers.12.mlp.gate_proj.weight.safetensors
+- rfilename: weights/layers.12.mlp.up_proj.weight.safetensors
+- rfilename: weights/layers.12.post_attention_layernorm.weight.safetensors
+- rfilename: weights/layers.12.self_attn.k_proj.weight.safetensors
+- rfilename: weights/layers.12.self_attn.o_proj.weight.safetensors
+- rfilename: weights/layers.12.self_attn.q_proj.weight.safetensors
+- rfilename: weights/layers.12.self_attn.v_proj.weight.safetensors
+- rfilename: weights/layers.13.input_layernorm.weight.safetensors
+- rfilename: weights/layers.13.mlp.down_proj.weight.safetensors
+- rfilename: weights/layers.13.mlp.gate_proj.weight.safetensors
+- rfilename: weights/layers.13.mlp.up_proj.weight.safetensors
+- rfilename: weights/layers.13.post_attention_layernorm.weight.safetensors
+- rfilename: weights/layers.13.self_attn.k_proj.weight.safetensors
+- rfilename: weights/layers.13.self_attn.o_proj.weight.safetensors
+- rfilename: weights/layers.13.self_attn.q_proj.weight.safetensors
+- rfilename: weights/layers.13.self_attn.v_proj.weight.safetensors
+- rfilename: weights/layers.14.input_layernorm.weight.safetensors
+- rfilename: weights/layers.14.mlp.down_proj.weight.safetensors
+- rfilename: weights/layers.14.mlp.gate_proj.weight.safetensors
+- rfilename: weights/layers.14.mlp.up_proj.weight.safetensors
+- rfilename: weights/layers.14.post_attention_layernorm.weight.safetensors
+- rfilename: weights/layers.14.self_attn.k_proj.weight.safetensors
+- rfilename: weights/layers.14.self_attn.o_proj.weight.safetensors
+- rfilename: weights/layers.14.self_attn.q_proj.weight.safetensors
+- rfilename: weights/layers.14.self_attn.v_proj.weight.safetensors
+- rfilename: weights/layers.15.input_layernorm.weight.safetensors
+- rfilename: weights/layers.15.mlp.down_proj.weight.safetensors
+- rfilename: weights/layers.15.mlp.gate_proj.weight.safetensors
+- rfilename: weights/layers.15.mlp.up_proj.weight.safetensors
+- rfilename: weights/layers.15.post_attention_layernorm.weight.safetensors
+- rfilename: weights/layers.15.self_attn.k_proj.weight.safetensors
+- rfilename: weights/layers.15.self_attn.o_proj.weight.safetensors
+- rfilename: weights/layers.15.self_attn.q_proj.weight.safetensors
+- rfilename: weights/layers.15.self_attn.v_proj.weight.safetensors
+- rfilename: weights/layers.2.input_layernorm.weight.safetensors
+- rfilename: weights/layers.2.mlp.down_proj.weight.safetensors
+- rfilename: weights/layers.2.mlp.gate_proj.weight.safetensors
+- rfilename: weights/layers.2.mlp.up_proj.weight.safetensors
+- rfilename: weights/layers.2.post_attention_layernorm.weight.safetensors
+- rfilename: weights/layers.2.self_attn.k_proj.weight.safetensors
+- rfilename: weights/layers.2.self_attn.o_proj.weight.safetensors
+- rfilename: weights/layers.2.self_attn.q_proj.weight.safetensors
+- rfilename: weights/layers.2.self_attn.v_proj.weight.safetensors
+- rfilename: weights/layers.3.input_layernorm.weight.safetensors
+- rfilename: weights/layers.3.mlp.down_proj.weight.safetensors
+- rfilename: weights/layers.3.mlp.gate_proj.weight.safetensors
+- rfilename: weights/layers.3.mlp.up_proj.weight.safetensors
+- rfilename: weights/layers.3.post_attention_layernorm.weight.safetensors
+- rfilename: weights/layers.3.self_attn.k_proj.weight.safetensors
+- rfilename: weights/layers.3.self_attn.o_proj.weight.safetensors
+- rfilename: weights/layers.3.self_attn.q_proj.weight.safetensors
+- rfilename: weights/layers.3.self_attn.v_proj.weight.safetensors
+- rfilename: weights/layers.4.input_layernorm.weight.safetensors
+- rfilename: weights/layers.4.mlp.down_proj.weight.safetensors
+- rfilename: weights/layers.4.mlp.gate_proj.weight.safetensors
+- rfilename: weights/layers.4.mlp.up_proj.weight.safetensors
+- rfilename: weights/layers.4.post_attention_layernorm.weight.safetensors
+- rfilename: weights/layers.4.self_attn.k_proj.weight.safetensors
+- rfilename: weights/layers.4.self_attn.o_proj.weight.safetensors
+- rfilename: weights/layers.4.self_attn.q_proj.weight.safetensors
+- rfilename: weights/layers.4.self_attn.v_proj.weight.safetensors
+- rfilename: weights/layers.5.input_layernorm.weight.safetensors
+- rfilename: weights/layers.5.mlp.down_proj.weight.safetensors
+- rfilename: weights/layers.5.mlp.gate_proj.weight.safetensors
+- rfilename: weights/layers.5.mlp.up_proj.weight.safetensors
+- rfilename: weights/layers.5.post_attention_layernorm.weight.safetensors
+- rfilename: weights/layers.5.self_attn.k_proj.weight.safetensors
+- rfilename: weights/layers.5.self_attn.o_proj.weight.safetensors
+- rfilename: weights/layers.5.self_attn.q_proj.weight.safetensors
+- rfilename: weights/layers.5.self_attn.v_proj.weight.safetensors
+- rfilename: weights/layers.6.input_layernorm.weight.safetensors
+- rfilename: weights/layers.6.mlp.down_proj.weight.safetensors
+- rfilename: weights/layers.6.mlp.gate_proj.weight.safetensors
+- rfilename: weights/layers.6.mlp.up_proj.weight.safetensors
+- rfilename: weights/layers.6.post_attention_layernorm.weight.safetensors
+- rfilename: weights/layers.6.self_attn.k_proj.weight.safetensors
+- rfilename: weights/layers.6.self_attn.o_proj.weight.safetensors
+- rfilename: weights/layers.6.self_attn.q_proj.weight.safetensors
+- rfilename: weights/layers.6.self_attn.v_proj.weight.safetensors
+- rfilename: weights/layers.7.input_layernorm.weight.safetensors
+- rfilename: weights/layers.7.mlp.down_proj.weight.safetensors
+- rfilename: weights/layers.7.mlp.gate_proj.weight.safetensors
+- rfilename: weights/layers.7.mlp.up_proj.weight.safetensors
+- rfilename: weights/layers.7.post_attention_layernorm.weight.safetensors
+- rfilename: weights/layers.7.self_attn.k_proj.weight.safetensors
+- rfilename: weights/layers.7.self_attn.o_proj.weight.safetensors
+- rfilename: weights/layers.7.self_attn.q_proj.weight.safetensors
+- rfilename: weights/layers.7.self_attn.v_proj.weight.safetensors
+- rfilename: weights/layers.8.input_layernorm.weight.safetensors
+- rfilename: weights/layers.8.mlp.down_proj.weight.safetensors
+- rfilename: weights/layers.8.mlp.gate_proj.weight.safetensors
+- rfilename: weights/layers.8.mlp.up_proj.weight.safetensors
+- rfilename: weights/layers.8.post_attention_layernorm.weight.safetensors
+- rfilename: weights/layers.8.self_attn.k_proj.weight.safetensors
+- rfilename: weights/layers.8.self_attn.o_proj.weight.safetensors
+- rfilename: weights/layers.8.self_attn.q_proj.weight.safetensors
+- rfilename: weights/layers.8.self_attn.v_proj.weight.safetensors
+- rfilename: weights/layers.9.input_layernorm.weight.safetensors
+- rfilename: weights/layers.9.mlp.down_proj.weight.safetensors
+- rfilename: weights/layers.9.mlp.gate_proj.weight.safetensors
+- rfilename: weights/layers.9.mlp.up_proj.weight.safetensors
+- rfilename: weights/layers.9.post_attention_layernorm.weight.safetensors
+- rfilename: weights/layers.9.self_attn.k_proj.weight.safetensors
+- rfilename: weights/layers.9.self_attn.o_proj.weight.safetensors
+- rfilename: weights/layers.9.self_attn.q_proj.weight.safetensors
+- rfilename: weights/layers.9.self_attn.v_proj.weight.safetensors
+- rfilename: weights/norm.weight.safetensors
+spaces: []
+createdAt: '2026-12-11T21:52:11.000Z'
+usedStorage: 565759176
+downloadsAllTime: 27
+inferenceProviderMapping: {}
+configJson:
+  architectures:
+  - LlamaModel
+  attention_bias: false
+  attention_dropout: 0.0
+  auto_map:
+    AutoModel: modeling_llama_bidirect.LlamaModel
+    AutoModelForCausalLM: modeling_llama_bidirect.LlamaForCausalLM
+    AutoModelForMaskedLM: modeling_llama_bidirect.LlamaForMaskedLM
+    AutoModelForSequenceClassification: modeling_llama_bidirect.LlamaForSequenceClassification
+  bos_token_id: 0
+  dtype: bfloat16
+  eos_token_id: 1
+  head_dim: 64
+  hidden_act: silu
+  hidden_size: 2048
+  initializer_range: 0.02
+  intermediate_size: 8192
+  max_position_embeddings: 131072
+  mlp_bias: false
+  model_type: llama
+  num_attention_heads: 32
+  num_hidden_layers: 16
+  num_key_value_heads: 8
+  pretraining_tp: 1
+  rms_norm_eps: 1.0e-05
+  rope_scaling:
+    factor: 32.0
+    high_freq_factor: 4.0
+    low_freq_factor: 1.0
+    original_max_position_embeddings: 8192
+    rope_type: llama3
+  rope_theta: 500000.0
+  tie_word_embeddings: true
+  transformers_version: 4.57.1
+  use_cache: false
+  vocab_size: 144000
+onnxFiles: {}
+safetensorsSizeMb: 554.9
+approxSizeMb: 0.0
+fetchedAt: '2026-12-12T17:57:23.000Z'

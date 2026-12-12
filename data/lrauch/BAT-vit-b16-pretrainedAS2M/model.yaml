@@ -7,9 +7,8 @@ tags:
 - transformers
 - safetensors
 - bat
-- image-feature-extraction
-- audio
 - feature-extraction
+- audio
 - self-supervised-learning
 - masked-modeling
 - audioset
@@ -17,8 +16,8 @@ tags:
 - custom_code
 - license:mit
 - region:us
-downloads: 19
-likes: 0
+downloads: 235
+likes: 1
 modelId: lrauch/BAT-vit-b16-pretrainedAS2M
 author: lrauch
 sha: 175109327540c72f4b678b149e7cfaf0ee45d3e9
@@ -49,7 +48,7 @@ cardData:
 transformersInfo:
   auto_model: AutoModel
   custom_class: modeling_bat.BatModel
-  pipeline_tag: image-feature-extraction
+  pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitattributes
 - rfilename: LICENSE
@@ -68,7 +67,7 @@ safetensors:
     F32: 92734464
   total: 92734464
 usedStorage: 370954272
-downloadsAllTime: 19
+downloadsAllTime: 660
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -113,4 +112,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 371.0
 approxSizeMb: 370.9
-fetchedAt: '2026-06-15T09:31:23.000Z'
+fetchedAt: '2026-12-12T17:57:23.000Z'

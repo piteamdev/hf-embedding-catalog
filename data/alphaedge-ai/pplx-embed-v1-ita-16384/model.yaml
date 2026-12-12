@@ -10,7 +10,7 @@ tags:
 - trimmed
 - sentence-similarity
 - custom_code
-- ita
+- it
 - dataset:lbourdois/fineweb-2-trimming
 - arxiv:2602.11151
 - base_model:perplexity-ai/pplx-embed-v1-0.6b
@@ -19,14 +19,20 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:eu
-downloads: 0
+downloads: 26
 likes: 0
 modelId: alphaedge-ai/pplx-embed-v1-ita-16384
 author: alphaedge-ai
-sha: 0375f012c70f5b643aedf4629d36f7376bcd7a72
-lastModified: '2026-05-21T11:14:22.000Z'
+sha: 936f11cc0a3bc04ab4f7cedab8933e712404559c
+lastModified: '2026-11-18T12:51:52.000Z'
 gated: false
 disabled: false
+widgetData:
+- source_sentence: Questa è una persona felice
+  sentences:
+  - Questo è un cane felice
+  - Questa è una persona molto felice
+  - Oggi è una giornata di sole
 model-index: null
 config:
   architectures:
@@ -36,13 +42,13 @@ config:
     AutoModel: modeling.PPLXQwen3Model
   model_type: bidirectional_pplx_qwen3
   tokenizer_config:
-    eos_token: <|endoftext|>
-    pad_token: <|endoftext|>
     bos_token: null
+    eos_token: <|endoftext|>
     unk_token: null
+    pad_token: <|endoftext|>
 cardData:
   pipeline_tag: sentence-similarity
-  language: ita
+  language: it
   license: mit
   tags:
   - trimmed
@@ -73,7 +79,7 @@ safetensors:
     BF16: 457244672
   total: 457244672
 usedStorage: 914522552
-downloadsAllTime: 0
+downloadsAllTime: 153
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -143,4 +149,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 914.5
 approxSizeMb: 914.5
-fetchedAt: '2026-06-15T09:31:23.000Z'
+fetchedAt: '2026-12-12T17:57:23.000Z'

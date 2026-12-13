@@ -6,7 +6,7 @@ library_name: sentence-transformers
 tags:
 - sentence-transformers
 - safetensors
-- bert
+- roberta
 - sentence-similarity
 - feature-extraction
 - generated_from_trainer
@@ -19,15 +19,15 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 15
+downloads: 9
 likes: 0
 modelId: Adel-Elgabry/arabic-semantic-search
 author: Adel-Elgabry
-sha: 186188a9ae41c5836906ebe3d17c41d25d1dabcd
-lastModified: '2026-06-15T10:27:11.000Z'
+sha: 2594bb3b2b2b022137c4278543b9bcb8d949e43f
+lastModified: '2026-06-16T12:25:06.000Z'
 gated: false
 disabled: false
-mask_token: '[MASK]'
+mask_token: <mask>
 widgetData:
 - source_sentence: حذر مهلك سب حدا الصحابه رضوان الله على ثبت صحيح ان رسول الله صل الله سلم قال أقول الله أعال عاد ولي قد
     اذنته حرب قال صل الله سلم سب اصحابي نفس بيداء نفق حدا جبل حدا ذهب بلغ مد حدا نصيف قال صل الله سلم الله الله اصحابي اتخذ
@@ -446,14 +446,16 @@ widgetData:
 model-index: null
 config:
   architectures:
-  - BertModel
-  model_type: bert
+  - RobertaForSequenceClassification
+  model_type: roberta
   tokenizer_config:
-    cls_token: '[CLS]'
-    mask_token: '[MASK]'
-    pad_token: '[PAD]'
-    sep_token: '[SEP]'
-    unk_token: '[UNK]'
+    bos_token: <s>
+    cls_token: <s>
+    eos_token: </s>
+    mask_token: <mask>
+    pad_token: <pad>
+    sep_token: </s>
+    unk_token: <unk>
 cardData:
   tags:
   - sentence-transformers
@@ -903,46 +905,78 @@ spaces: []
 createdAt: '2026-06-15T10:26:36.000Z'
 safetensors:
   parameters:
-    F32: 470926848
-  total: 470926848
-usedStorage: 1899724836
-downloadsAllTime: 15
+    F32: 124660243
+  total: 124660243
+usedStorage: 2401948823
+downloadsAllTime: 388
 inferenceProviderMapping: {}
 configJson:
   add_cross_attention: false
   architectures:
-  - BertModel
+  - RobertaForSequenceClassification
   attention_probs_dropout_prob: 0.1
-  bos_token_id: null
+  bos_token_id: 0
   classifier_dropout: null
-  directionality: bidi
   dtype: float32
-  eos_token_id: null
-  gradient_checkpointing: false
+  eos_token_id: 2
   hidden_act: gelu
   hidden_dropout_prob: 0.1
   hidden_size: 768
+  id2label:
+    '0': LABEL_0
+    '1': LABEL_1
+    '2': LABEL_2
+    '3': LABEL_3
+    '4': LABEL_4
+    '5': LABEL_5
+    '6': LABEL_6
+    '7': LABEL_7
+    '8': LABEL_8
+    '9': LABEL_9
+    '10': LABEL_10
+    '11': LABEL_11
+    '12': LABEL_12
+    '13': LABEL_13
+    '14': LABEL_14
+    '15': LABEL_15
+    '16': LABEL_16
+    '17': LABEL_17
+    '18': LABEL_18
   initializer_range: 0.02
   intermediate_size: 3072
   is_decoder: false
-  layer_norm_eps: 1.0e-12
-  max_position_embeddings: 512
-  model_type: bert
+  label2id:
+    LABEL_0: 0
+    LABEL_1: 1
+    LABEL_10: 10
+    LABEL_11: 11
+    LABEL_12: 12
+    LABEL_13: 13
+    LABEL_14: 14
+    LABEL_15: 15
+    LABEL_16: 16
+    LABEL_17: 17
+    LABEL_18: 18
+    LABEL_2: 2
+    LABEL_3: 3
+    LABEL_4: 4
+    LABEL_5: 5
+    LABEL_6: 6
+    LABEL_7: 7
+    LABEL_8: 8
+    LABEL_9: 9
+  layer_norm_eps: 1.0e-05
+  max_position_embeddings: 514
+  model_type: roberta
   num_attention_heads: 12
   num_hidden_layers: 12
-  pad_token_id: 0
-  pooler_fc_size: 768
-  pooler_num_attention_heads: 12
-  pooler_num_fc_layers: 3
-  pooler_size_per_head: 128
-  pooler_type: first_token_transform
-  position_embedding_type: absolute
+  pad_token_id: 1
   tie_word_embeddings: true
   transformers_version: 5.0.0
-  type_vocab_size: 2
-  use_cache: true
-  vocab_size: 501153
+  type_vocab_size: 1
+  use_cache: false
+  vocab_size: 50265
 onnxFiles: {}
-safetensorsSizeMb: 1886.1
-approxSizeMb: 1883.7
-fetchedAt: '2026-06-16T08:52:18.000Z'
+safetensorsSizeMb: 501.0
+approxSizeMb: 498.6
+fetchedAt: '2026-12-13T17:21:31.000Z'

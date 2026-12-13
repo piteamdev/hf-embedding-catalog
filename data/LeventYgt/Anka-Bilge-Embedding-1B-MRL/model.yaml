@@ -1,0 +1,84 @@
+_id: 6b1ebd33e518af92e6853cb8
+id: LeventYgt/Anka-Bilge-Embedding-1B-MRL
+private: false
+pipeline_tag: feature-extraction
+library_name: safetensors
+tags:
+- safetensors
+- turkish
+- bilge
+- matryoshka
+- binary-embeddings
+- int8-quantization
+- rag
+- idioms
+- sentence-similarity
+- BİLGEM
+- feature-extraction
+- tr
+- en
+- base_model:BILGEM-AI/Bilge-embedding-1B
+- base_model:adapter:BILGEM-AI/Bilge-embedding-1B
+- license:other
+- region:us
+downloads: 0
+likes: 0
+modelId: LeventYgt/Anka-Bilge-Embedding-1B-MRL
+author: LeventYgt
+sha: 10385e566e7ddea394e804e07248e88999851e63
+lastModified: '2026-12-13T15:47:20.000Z'
+gated: false
+disabled: false
+model-index: null
+config: {}
+cardData:
+  license: other
+  license_name: bilge-community-1.0
+  license_link: LICENSE
+  base_model: BILGEM-AI/Bilge-embedding-1B
+  base_model_relation: adapter
+  language:
+  - tr
+  - en
+  pipeline_tag: feature-extraction
+  library_name: safetensors
+  tags:
+  - turkish
+  - bilge
+  - matryoshka
+  - binary-embeddings
+  - int8-quantization
+  - rag
+  - idioms
+  - sentence-similarity
+  - BİLGEM
+siblings:
+- rfilename: .gitattributes
+- rfilename: .gitignore
+- rfilename: LICENSE
+- rfilename: NOTICE
+- rfilename: README.md
+- rfilename: TRADEMARK.md
+- rfilename: adapter.py
+- rfilename: bilge_plus_rag_app.py
+- rfilename: data/tdk_idioms_lexicon.json
+- rfilename: engine.py
+- rfilename: eval/run_v2_benchmark.py
+- rfilename: eval/v2_benchmark_results.json
+- rfilename: idiom_fusion.py
+- rfilename: requirements.txt
+- rfilename: server.py
+- rfilename: train_bilge_plus_v2.py
+- rfilename: train_colab_full_lora.py
+- rfilename: weights/adapter_config.json
+- rfilename: weights/bilge_mrl_adapter.safetensors
+spaces: []
+createdAt: '2026-12-13T15:43:47.000Z'
+usedStorage: 33608464
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson: null
+onnxFiles: {}
+safetensorsSizeMb: 33.6
+approxSizeMb: 0.0
+fetchedAt: '2026-12-13T17:21:31.000Z'

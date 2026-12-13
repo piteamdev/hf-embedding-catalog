@@ -1,0 +1,66 @@
+_id: 6b1e787202cea42b0681cced
+id: almax1989/pplx-embed-v2-context-0.6b-GGUF
+private: false
+pipeline_tag: feature-extraction
+library_name: gguf
+tags:
+- gguf
+- llama.cpp
+- embeddings
+- retrieval
+- contextual-embeddings
+- feature-extraction
+- base_model:perplexity-ai/pplx-embed-v2-context-0.6b
+- base_model:quantized:perplexity-ai/pplx-embed-v2-context-0.6b
+- license:mit
+- endpoints_compatible
+- region:us
+downloads: 0
+likes: 1
+modelId: almax1989/pplx-embed-v2-context-0.6b-GGUF
+author: almax1989
+sha: bb83a758595b82eb2d326a854c9975d073cff9d1
+lastModified: '2026-12-13T10:52:38.000Z'
+gated: false
+disabled: false
+model-index: null
+config: {}
+cardData:
+  license: mit
+  base_model: perplexity-ai/pplx-embed-v2-context-0.6b
+  base_model_relation: quantized
+  library_name: gguf
+  pipeline_tag: feature-extraction
+  tags:
+  - gguf
+  - llama.cpp
+  - embeddings
+  - retrieval
+  - contextual-embeddings
+gguf:
+  total: 493728704
+  architecture: qwen35
+  context_length: 262144
+  causal: false
+  eos_token: <|im_end|>
+  totalFileSize: 998754464
+siblings:
+- rfilename: .gitattributes
+- rfilename: LICENSE
+- rfilename: README.md
+- rfilename: SHA256SUMS
+- rfilename: contextual_head.safetensors
+- rfilename: examples/embed_llama_server.py
+- rfilename: pplx-embed-v2-context-0.6b-F16.gguf
+- rfilename: pplx-embed-v2-context-0.6b-Q8_0.gguf
+- rfilename: scripts/convert_context.py
+spaces: []
+createdAt: '2026-12-13T10:50:26.000Z'
+usedStorage: 1538998696
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson: null
+onnxFiles: {}
+safetensorsSizeMb: 4.2
+approxSizeMb: 0.0
+fetchedAt: '2026-12-13T17:21:31.000Z'

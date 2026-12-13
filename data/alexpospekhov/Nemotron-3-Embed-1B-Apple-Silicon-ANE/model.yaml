@@ -1,0 +1,146 @@
+_id: 6b1e3c3ed44746b72d9a3ad0
+id: alexpospekhov/Nemotron-3-Embed-1B-Apple-Silicon-ANE
+private: false
+pipeline_tag: feature-extraction
+library_name: coreml
+tags:
+- coreml
+- coreai
+- ministral3
+- aimodel
+- apple-silicon
+- ane
+- on-device
+- text-embeddings
+- matryoshka
+- rag
+- feature-extraction
+- multilingual
+- arxiv:2612.02850
+- base_model:nvidia/Nemotron-3-Embed-1B-BF16
+- base_model:quantized:nvidia/Nemotron-3-Embed-1B-BF16
+- doi:10.57967/hf/12396
+- license:other
+- region:us
+downloads: 0
+likes: 0
+modelId: alexpospekhov/Nemotron-3-Embed-1B-Apple-Silicon-ANE
+author: alexpospekhov
+sha: fdfd87ebde2ae685afa1a87d0887f07d6b555001
+lastModified: '2026-12-13T14:08:16.000Z'
+gated: false
+disabled: false
+model-index: null
+config:
+  architectures:
+  - Ministral3EmbedBC1S
+  model_type: ministral3
+  tokenizer_config:
+    bos_token: <s>
+    eos_token: </s>
+    unk_token: <unk>
+    pad_token: <pad>
+cardData:
+  license: other
+  license_name: openmdw-1.1
+  license_link: https://openmdw.ai/license/1-1/
+  base_model: nvidia/Nemotron-3-Embed-1B-BF16
+  base_model_relation: quantized
+  pipeline_tag: feature-extraction
+  library_name: coreml
+  language:
+  - multilingual
+  tags:
+  - coreml
+  - coreai
+  - aimodel
+  - apple-silicon
+  - ane
+  - on-device
+  - text-embeddings
+  - matryoshka
+  - rag
+  thumbnail: https://huggingface.co/alexpospekhov/Nemotron-3-Embed-1B-Apple-Silicon-ANE/resolve/main/assets/thumbnail.png
+siblings:
+- rfilename: .gitattributes
+- rfilename: LICENSE
+- rfilename: README.md
+- rfilename: SHA256SUMS
+- rfilename: assets/chart-lut8-split-dark.svg
+- rfilename: assets/chart-lut8-split-light.svg
+- rfilename: assets/demo-nemotron3-lut8-matrix-dark.svg
+- rfilename: assets/demo-nemotron3-lut8-matrix-light.svg
+- rfilename: assets/thumbnail.png
+- rfilename: checksums.json
+- rfilename: config.json
+- rfilename: nemotron3_embed_1b_s256_fp16_ane.h15c.aimodelc/main-h15c-delegates/MPSGraph/mpsExecutable.mpsgraphpackage/binary_0.llir.bundle/Manifest.json
+- rfilename: nemotron3_embed_1b_s256_fp16_ane.h15c.aimodelc/main-h15c-delegates/MPSGraph/mpsExecutable.mpsgraphpackage/binary_0.llir.bundle/main_9wemocz7YmEwKSHhsD5JpQ_0_ANE_region_0_0.bc/h15c/main_9wemocz7YmEwKSHhsD5JpQ_0_ANE_region_0_0.mlir.bc
+- rfilename: nemotron3_embed_1b_s256_fp16_ane.h15c.aimodelc/main-h15c-delegates/MPSGraph/mpsExecutable.mpsgraphpackage/binary_0.llir.bundle/main_9wemocz7YmEwKSHhsD5JpQ_0_ANE_region_0_0.bc/h15c/main_9wemocz7YmEwKSHhsD5JpQ_0_ANE_region_10_0.mlir.bc
+- rfilename: nemotron3_embed_1b_s256_fp16_ane.h15c.aimodelc/main-h15c-delegates/MPSGraph/mpsExecutable.mpsgraphpackage/binary_0.llir.bundle/main_9wemocz7YmEwKSHhsD5JpQ_0_ANE_region_0_0.bc/h15c/main_9wemocz7YmEwKSHhsD5JpQ_0_ANE_region_11_0.mlir.bc
+- rfilename: nemotron3_embed_1b_s256_fp16_ane.h15c.aimodelc/main-h15c-delegates/MPSGraph/mpsExecutable.mpsgraphpackage/binary_0.llir.bundle/main_9wemocz7YmEwKSHhsD5JpQ_0_ANE_region_0_0.bc/h15c/main_9wemocz7YmEwKSHhsD5JpQ_0_ANE_region_12_0.mlir.bc
+- rfilename: nemotron3_embed_1b_s256_fp16_ane.h15c.aimodelc/main-h15c-delegates/MPSGraph/mpsExecutable.mpsgraphpackage/binary_0.llir.bundle/main_9wemocz7YmEwKSHhsD5JpQ_0_ANE_region_0_0.bc/h15c/main_9wemocz7YmEwKSHhsD5JpQ_0_ANE_region_13_0.mlir.bc
+- rfilename: nemotron3_embed_1b_s256_fp16_ane.h15c.aimodelc/main-h15c-delegates/MPSGraph/mpsExecutable.mpsgraphpackage/binary_0.llir.bundle/main_9wemocz7YmEwKSHhsD5JpQ_0_ANE_region_0_0.bc/h15c/main_9wemocz7YmEwKSHhsD5JpQ_0_ANE_region_14_0.mlir.bc
+- rfilename: nemotron3_embed_1b_s256_fp16_ane.h15c.aimodelc/main-h15c-delegates/MPSGraph/mpsExecutable.mpsgraphpackage/binary_0.llir.bundle/main_9wemocz7YmEwKSHhsD5JpQ_0_ANE_region_0_0.bc/h15c/main_9wemocz7YmEwKSHhsD5JpQ_0_ANE_region_15_0.mlir.bc
+- rfilename: nemotron3_embed_1b_s256_fp16_ane.h15c.aimodelc/main-h15c-delegates/MPSGraph/mpsExecutable.mpsgraphpackage/binary_0.llir.bundle/main_9wemocz7YmEwKSHhsD5JpQ_0_ANE_region_0_0.bc/h15c/main_9wemocz7YmEwKSHhsD5JpQ_0_ANE_region_16_0.mlir.bc
+- rfilename: nemotron3_embed_1b_s256_fp16_ane.h15c.aimodelc/main-h15c-delegates/MPSGraph/mpsExecutable.mpsgraphpackage/binary_0.llir.bundle/main_9wemocz7YmEwKSHhsD5JpQ_0_ANE_region_0_0.bc/h15c/main_9wemocz7YmEwKSHhsD5JpQ_0_ANE_region_17_0.mlir.bc
+- rfilename: nemotron3_embed_1b_s256_fp16_ane.h15c.aimodelc/main-h15c-delegates/MPSGraph/mpsExecutable.mpsgraphpackage/binary_0.llir.bundle/main_9wemocz7YmEwKSHhsD5JpQ_0_ANE_region_0_0.bc/h15c/main_9wemocz7YmEwKSHhsD5JpQ_0_ANE_region_18_0.mlir.bc
+- rfilename: nemotron3_embed_1b_s256_fp16_ane.h15c.aimodelc/main-h15c-delegates/MPSGraph/mpsExecutable.mpsgraphpackage/binary_0.llir.bundle/main_9wemocz7YmEwKSHhsD5JpQ_0_ANE_region_0_0.bc/h15c/main_9wemocz7YmEwKSHhsD5JpQ_0_ANE_region_19_0.mlir.bc
+- rfilename: nemotron3_embed_1b_s256_fp16_ane.h15c.aimodelc/main-h15c-delegates/MPSGraph/mpsExecutable.mpsgraphpackage/binary_0.llir.bundle/main_9wemocz7YmEwKSHhsD5JpQ_0_ANE_region_0_0.bc/h15c/main_9wemocz7YmEwKSHhsD5JpQ_0_ANE_region_1_0.mlir.bc
+- rfilename: nemotron3_embed_1b_s256_fp16_ane.h15c.aimodelc/main-h15c-delegates/MPSGraph/mpsExecutable.mpsgraphpackage/binary_0.llir.bundle/main_9wemocz7YmEwKSHhsD5JpQ_0_ANE_region_0_0.bc/h15c/main_9wemocz7YmEwKSHhsD5JpQ_0_ANE_region_20_0.mlir.bc
+- rfilename: nemotron3_embed_1b_s256_fp16_ane.h15c.aimodelc/main-h15c-delegates/MPSGraph/mpsExecutable.mpsgraphpackage/binary_0.llir.bundle/main_9wemocz7YmEwKSHhsD5JpQ_0_ANE_region_0_0.bc/h15c/main_9wemocz7YmEwKSHhsD5JpQ_0_ANE_region_21_0.mlir.bc
+- rfilename: nemotron3_embed_1b_s256_fp16_ane.h15c.aimodelc/main-h15c-delegates/MPSGraph/mpsExecutable.mpsgraphpackage/binary_0.llir.bundle/main_9wemocz7YmEwKSHhsD5JpQ_0_ANE_region_0_0.bc/h15c/main_9wemocz7YmEwKSHhsD5JpQ_0_ANE_region_22_0.mlir.bc
+- rfilename: nemotron3_embed_1b_s256_fp16_ane.h15c.aimodelc/main-h15c-delegates/MPSGraph/mpsExecutable.mpsgraphpackage/binary_0.llir.bundle/main_9wemocz7YmEwKSHhsD5JpQ_0_ANE_region_0_0.bc/h15c/main_9wemocz7YmEwKSHhsD5JpQ_0_ANE_region_23_0.mlir.bc
+- rfilename: nemotron3_embed_1b_s256_fp16_ane.h15c.aimodelc/main-h15c-delegates/MPSGraph/mpsExecutable.mpsgraphpackage/binary_0.llir.bundle/main_9wemocz7YmEwKSHhsD5JpQ_0_ANE_region_0_0.bc/h15c/main_9wemocz7YmEwKSHhsD5JpQ_0_ANE_region_24_0.mlir.bc
+- rfilename: nemotron3_embed_1b_s256_fp16_ane.h15c.aimodelc/main-h15c-delegates/MPSGraph/mpsExecutable.mpsgraphpackage/binary_0.llir.bundle/main_9wemocz7YmEwKSHhsD5JpQ_0_ANE_region_0_0.bc/h15c/main_9wemocz7YmEwKSHhsD5JpQ_0_ANE_region_25_0.mlir.bc
+- rfilename: nemotron3_embed_1b_s256_fp16_ane.h15c.aimodelc/main-h15c-delegates/MPSGraph/mpsExecutable.mpsgraphpackage/binary_0.llir.bundle/main_9wemocz7YmEwKSHhsD5JpQ_0_ANE_region_0_0.bc/h15c/main_9wemocz7YmEwKSHhsD5JpQ_0_ANE_region_26_0.mlir.bc
+- rfilename: nemotron3_embed_1b_s256_fp16_ane.h15c.aimodelc/main-h15c-delegates/MPSGraph/mpsExecutable.mpsgraphpackage/binary_0.llir.bundle/main_9wemocz7YmEwKSHhsD5JpQ_0_ANE_region_0_0.bc/h15c/main_9wemocz7YmEwKSHhsD5JpQ_0_ANE_region_2_0.mlir.bc
+- rfilename: nemotron3_embed_1b_s256_fp16_ane.h15c.aimodelc/main-h15c-delegates/MPSGraph/mpsExecutable.mpsgraphpackage/binary_0.llir.bundle/main_9wemocz7YmEwKSHhsD5JpQ_0_ANE_region_0_0.bc/h15c/main_9wemocz7YmEwKSHhsD5JpQ_0_ANE_region_3_0.mlir.bc
+- rfilename: nemotron3_embed_1b_s256_fp16_ane.h15c.aimodelc/main-h15c-delegates/MPSGraph/mpsExecutable.mpsgraphpackage/binary_0.llir.bundle/main_9wemocz7YmEwKSHhsD5JpQ_0_ANE_region_0_0.bc/h15c/main_9wemocz7YmEwKSHhsD5JpQ_0_ANE_region_4_0.mlir.bc
+- rfilename: nemotron3_embed_1b_s256_fp16_ane.h15c.aimodelc/main-h15c-delegates/MPSGraph/mpsExecutable.mpsgraphpackage/binary_0.llir.bundle/main_9wemocz7YmEwKSHhsD5JpQ_0_ANE_region_0_0.bc/h15c/main_9wemocz7YmEwKSHhsD5JpQ_0_ANE_region_5_0.mlir.bc
+- rfilename: nemotron3_embed_1b_s256_fp16_ane.h15c.aimodelc/main-h15c-delegates/MPSGraph/mpsExecutable.mpsgraphpackage/binary_0.llir.bundle/main_9wemocz7YmEwKSHhsD5JpQ_0_ANE_region_0_0.bc/h15c/main_9wemocz7YmEwKSHhsD5JpQ_0_ANE_region_6_0.mlir.bc
+- rfilename: nemotron3_embed_1b_s256_fp16_ane.h15c.aimodelc/main-h15c-delegates/MPSGraph/mpsExecutable.mpsgraphpackage/binary_0.llir.bundle/main_9wemocz7YmEwKSHhsD5JpQ_0_ANE_region_0_0.bc/h15c/main_9wemocz7YmEwKSHhsD5JpQ_0_ANE_region_7_0.mlir.bc
+- rfilename: nemotron3_embed_1b_s256_fp16_ane.h15c.aimodelc/main-h15c-delegates/MPSGraph/mpsExecutable.mpsgraphpackage/binary_0.llir.bundle/main_9wemocz7YmEwKSHhsD5JpQ_0_ANE_region_0_0.bc/h15c/main_9wemocz7YmEwKSHhsD5JpQ_0_ANE_region_8_0.mlir.bc
+- rfilename: nemotron3_embed_1b_s256_fp16_ane.h15c.aimodelc/main-h15c-delegates/MPSGraph/mpsExecutable.mpsgraphpackage/binary_0.llir.bundle/main_9wemocz7YmEwKSHhsD5JpQ_0_ANE_region_0_0.bc/h15c/main_9wemocz7YmEwKSHhsD5JpQ_0_ANE_region_9_0.mlir.bc
+- rfilename: nemotron3_embed_1b_s256_fp16_ane.h15c.aimodelc/main-h15c-delegates/MPSGraph/mpsExecutable.mpsgraphpackage/manifest.plist
+- rfilename: nemotron3_embed_1b_s256_fp16_ane.h15c.aimodelc/main-h15c-delegates/MPSGraph/mpsExecutable.mpsgraphpackage/original_model_0.mpsgraph
+- rfilename: nemotron3_embed_1b_s256_fp16_ane.h15c.aimodelc/main-h15c-delegates/MPSGraph/mpsExecutable.mpsgraphpackage/resources.bin
+- rfilename: nemotron3_embed_1b_s256_fp16_ane.h15c.aimodelc/main-h15c-delegates/MPSGraph/mpsExecutable.mpsgraphpackage/specialized_model_1.mpsgraph
+- rfilename: nemotron3_embed_1b_s256_fp16_ane.h15c.aimodelc/main-h15c.mlirb
+- rfilename: nemotron3_embed_1b_s256_fp16_ane.h15c.aimodelc/main.hash
+- rfilename: nemotron3_embed_1b_s256_fp16_ane.h15c.aimodelc/metadata.json
+- rfilename: nemotron3_embed_1b_s256_fp16_ane.h15c.aimodelc/stats.json
+- rfilename: nemotron3_embed_1b_s256_lut8_g32_ane.mlpackage/Data/com.apple.CoreML/model.mlmodel
+- rfilename: nemotron3_embed_1b_s256_lut8_g32_ane.mlpackage/Data/com.apple.CoreML/weights/weight.bin
+- rfilename: nemotron3_embed_1b_s256_lut8_g32_ane.mlpackage/Manifest.json
+- rfilename: nemotron3_embed_tokens_f16.bin
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+spaces: []
+createdAt: '2026-12-13T06:33:34.000Z'
+usedStorage: 3179787582
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson:
+  architectures:
+  - Ministral3EmbedBC1S
+  model_type: ministral3
+  base_model: nvidia/Nemotron-3-Embed-1B-BF16
+  runtime: coreml
+  coremltools_version: '9.0'
+  coreai_build: 3610.5.4
+  seq_len: 256
+  hidden_size: 2048
+  num_hidden_layers: 16
+  matryoshka_dims:
+  - 2048
+  - 1024
+  - 512
+  - 256
+  - 128
+  preferred_compute: neural-engine
+  mlcomputeplan_ane_ops: 913
+  license: openmdw-1.1
+onnxFiles: {}
+safetensorsSizeMb: 0.0
+approxSizeMb: 0.0
+fetchedAt: '2026-12-13T17:21:31.000Z'

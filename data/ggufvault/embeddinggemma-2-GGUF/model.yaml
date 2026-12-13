@@ -1,0 +1,107 @@
+_id: 6b1e95bc8648667cba4566ff
+id: ggufvault/embeddinggemma-2-GGUF
+private: false
+pipeline_tag: feature-extraction
+library_name: transformers
+tags:
+- transformers
+- gguf
+- quantized
+- llama.cpp
+- embeddings
+- rag
+- f16
+- q8_0
+- q6_k
+- q5_k_m
+- q4_k_m
+- embedding
+- feature-extraction
+- sentence-transformers
+- multimodal-embedding
+- multimodal
+- vision
+- audio
+- video
+- multilingual
+- base_model:google/embeddinggemma-2
+- base_model:quantized:google/embeddinggemma-2
+- license:apache-2.0
+- endpoints_compatible
+- region:us
+downloads: 0
+likes: 0
+modelId: ggufvault/embeddinggemma-2-GGUF
+author: ggufvault
+sha: 588910b13cd5d6f1323d2e388e465d686216edc1
+lastModified: '2026-12-13T12:56:38.000Z'
+gated: false
+disabled: false
+model-index: null
+config: {}
+cardData:
+  base_model: google/embeddinggemma-2
+  base_model_relation: quantized
+  quantized_by: ggufvault
+  library_name: transformers
+  language:
+  - multilingual
+  license: apache-2.0
+  pipeline_tag: feature-extraction
+  tags:
+  - gguf
+  - quantized
+  - llama.cpp
+  - embeddings
+  - rag
+  - f16
+  - q8_0
+  - q6_k
+  - q5_k_m
+  - q4_k_m
+  - embedding
+  - feature-extraction
+  - sentence-transformers
+  - multimodal-embedding
+  - multimodal
+  - vision
+  - audio
+  - video
+transformersInfo:
+  auto_model: AutoModel
+gguf:
+  total: 271002648
+  architecture: gemma-embedding2
+  context_length: 262144
+  causal: false
+  chat_template: '{%- for msg in messages if msg.get(''role'') == ''system'' -%}{%- if msg.get(''content'') is string -%}{{
+    msg[''content''] }}{%- else -%}{%- for item in msg[''content''] if item.get(''type'') == ''text'' -%}{{ item[''text'']
+    }}{%- endfor -%}{%- endif -%}{%- endfor -%}{%- for msg in messages if msg.get(''role'') != ''system'' -%}{%- if msg.get(''content'')
+    is string -%}{{ msg[''content''] }}{%- else -%}{%- set existing_text = msg[''content''] | selectattr(''type'', ''equalto'',
+    ''text'') | map(attribute=''text'') | join -%}{%- set has_manual_placeholders = (''<|image|>'' in existing_text) or (''<|video|>''
+    in existing_text) or (''<|audio|>'' in existing_text) -%}{%- for item in msg[''content''] -%}{%- if item.get(''type'')
+    == ''text'' -%}{{ item[''text''] }}{%- elif not has_manual_placeholders and item.get(''type'') == ''image'' -%}<|image|>{%-
+    elif not has_manual_placeholders and item.get(''type'') == ''video'' -%}<|video|>{%- elif not has_manual_placeholders
+    and item.get(''type'') == ''audio'' -%}<|audio|>{%- endif -%}{%- endfor -%}{%- endif -%}{%- endfor -%}'
+  bos_token: <bos>
+  eos_token: <eos>
+  pooling_type: 1
+  totalFileSize: 431752416
+siblings:
+- rfilename: .gitattributes
+- rfilename: README.md
+- rfilename: embeddinggemma-2-F16.gguf
+- rfilename: embeddinggemma-2-Q4_K_M.gguf
+- rfilename: embeddinggemma-2-Q5_K_M.gguf
+- rfilename: embeddinggemma-2-Q6_K.gguf
+- rfilename: embeddinggemma-2-Q8_0.gguf
+spaces: []
+createdAt: '2026-12-13T12:55:24.000Z'
+usedStorage: 1532057696
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson: null
+onnxFiles: {}
+safetensorsSizeMb: 0.0
+approxSizeMb: 0.0
+fetchedAt: '2026-12-13T17:21:31.000Z'

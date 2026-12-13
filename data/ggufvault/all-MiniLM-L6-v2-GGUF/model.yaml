@@ -1,0 +1,111 @@
+_id: 6b1ec08d3b1621cfd5c4d41a
+id: ggufvault/all-MiniLM-L6-v2-GGUF
+private: false
+pipeline_tag: feature-extraction
+library_name: transformers
+tags:
+- transformers
+- gguf
+- quantized
+- llama.cpp
+- embeddings
+- rag
+- f16
+- q8_0
+- q6_k
+- q5_k_m
+- q4_k_m
+- sentence-transformers
+- feature-extraction
+- sentence-similarity
+- pytorch
+- tf
+- rust
+- onnx
+- openvino
+- en
+- dataset:s2orc
+- dataset:flax-sentence-embeddings/stackexchange_xml
+- dataset:ms_marco
+- dataset:gooaq
+- dataset:yahoo_answers_topics
+- dataset:code_search_net
+- base_model:sentence-transformers/all-MiniLM-L6-v2
+- base_model:quantized:sentence-transformers/all-MiniLM-L6-v2
+- license:apache-2.0
+- endpoints_compatible
+- region:us
+downloads: 0
+likes: 0
+modelId: ggufvault/all-MiniLM-L6-v2-GGUF
+author: ggufvault
+sha: 625df4fc475d22a51aad64b0c6a76619116eb67d
+lastModified: '2026-12-13T15:58:35.000Z'
+gated: false
+disabled: false
+model-index: null
+config: {}
+cardData:
+  base_model: sentence-transformers/all-MiniLM-L6-v2
+  base_model_relation: quantized
+  quantized_by: ggufvault
+  library_name: transformers
+  language:
+  - en
+  datasets:
+  - s2orc
+  - flax-sentence-embeddings/stackexchange_xml
+  - ms_marco
+  - gooaq
+  - yahoo_answers_topics
+  - code_search_net
+  license: apache-2.0
+  pipeline_tag: feature-extraction
+  tags:
+  - gguf
+  - quantized
+  - llama.cpp
+  - embeddings
+  - rag
+  - f16
+  - q8_0
+  - q6_k
+  - q5_k_m
+  - q4_k_m
+  - sentence-transformers
+  - feature-extraction
+  - sentence-similarity
+  - pytorch
+  - tf
+  - rust
+  - onnx
+  - openvino
+transformersInfo:
+  auto_model: AutoModel
+gguf:
+  total: 22565376
+  architecture: bert
+  context_length: 512
+  causal: false
+  bos_token: '[CLS]'
+  eos_token: '[SEP]'
+  pooling_type: 1
+  totalFileSize: 35238944
+siblings:
+- rfilename: .gitattributes
+- rfilename: README.md
+- rfilename: all-MiniLM-L6-v2-F16.gguf
+- rfilename: all-MiniLM-L6-v2-Q4_K_M.gguf
+- rfilename: all-MiniLM-L6-v2-Q5_K_M.gguf
+- rfilename: all-MiniLM-L6-v2-Q6_K.gguf
+- rfilename: all-MiniLM-L6-v2-Q8_0.gguf
+spaces: []
+createdAt: '2026-12-13T15:58:05.000Z'
+usedStorage: 128225440
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson: null
+onnxFiles: {}
+safetensorsSizeMb: 0.0
+approxSizeMb: 0.0
+fetchedAt: '2026-12-13T17:21:31.000Z'

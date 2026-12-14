@@ -1,0 +1,581 @@
+_id: 6b045a307727c3139326b095
+id: racai/borg
+private: false
+pipeline_tag: feature-extraction
+library_name: transformers
+tags:
+- transformers
+- pytorch
+- borg_cube
+- feature-extraction
+- universal-dependencies
+- dependency-parsing
+- pos-tagging
+- lemmatization
+- tokenization
+- deberta-v3
+- adapters
+- custom_code
+- multilingual
+- abq
+- ab
+- af
+- akk
+- aqz
+- sq
+- gsw
+- am
+- grc
+- hbo
+- apu
+- ar
+- hy
+- as
+- aii
+- ae
+- az
+- bm
+- eu
+- bar
+- bej
+- be
+- bn
+- bho
+- sab
+- peh
+- bor
+- brh
+- br
+- bg
+- bua
+- yue
+- cpg
+- ca
+- ceb
+- ckb
+- ce
+- zh
+- ctn
+- ckt
+- xcl
+- lzh
+- cop
+- hr
+- cux
+- cs
+- da
+- dar
+- dta
+- sce
+- nl
+- egy
+- en
+- myv
+- eo
+- et
+- eve
+- evn
+- fo
+- fi
+- fr
+- fsl
+- fy
+- gl
+- drs
+- ka
+- de
+- aln
+- hac
+- gor
+- got
+- el
+- gub
+- gn
+- gu
+- gwi
+- ht
+- ha
+- he
+- azz
+- hi
+- hit
+- hu
+- is
+- arh
+- id
+- ga
+- it
+- ja
+- jv
+- urb
+- kbc
+- xal
+- xnr
+- krl
+- krr
+- ks
+- kk
+- naq
+- quc
+- koi
+- kpv
+- ko
+- kfx
+- ky
+- ltg
+- la
+- lv
+- lzz
+- lij
+- lt
+- olo
+- nds
+- lb
+- mk
+- jaa
+- arq
+- mpu
+- ml
+- mt
+- mnc
+- mjl
+- gv
+- mr
+- gun
+- axm
+- frm
+- mga
+- mdf
+- mn
+- myu
+- nbi
+- pcm
+- gld
+- nap
+- neg
+- yrk
+- ne
+- yrl
+- se
+- kmr
+- gya
+- 'no'
+- nb
+- nn
+- oc
+- or
+- cu
+- orv
+- ang
+- fro
+- oge
+- sga
+- jpn
+- pro
+- osx
+- otk
+- oac
+- ota
+- pi
+- ps
+- pad
+- mvf
+- fa
+- pay
+- xpg
+- pl
+- qpm
+- pt
+- pra
+- pa
+- ro
+- ru
+- ruc
+- sa
+- sc
+- gd
+- sr
+- wuu
+- scn
+- sd
+- si
+- sms
+- sk
+- sl
+- ajp
+- sdh
+- es
+- ssp
+- sv
+- swl
+- bgs
+- tl
+- ta
+- txg
+- tt
+- tkm
+- te
+- th
+- ti
+- tn
+- mjg
+- tpn
+- tr
+- udi
+- uk
+- ulc
+- xum
+- hsb
+- ur
+- usp
+- ug
+- uz
+- vep
+- vi
+- wbp
+- cy
+- hyw
+- nhi
+- wo
+- xav
+- sjo
+- sah
+- yi
+- yo
+- ess
+- say
+- zza
+- dataset:universal-dependencies/universal_dependencies
+- arxiv:2612.10975
+- license:apache-2.0
+- region:us
+downloads: 173
+likes: 1
+modelId: racai/borg
+author: racai
+sha: a87f6cd4a53f8769e92d4c548349fd4dce086123
+lastModified: '2026-12-14T08:23:27.000Z'
+gated: false
+disabled: false
+model-index: null
+config:
+  architectures:
+  - BorgHFModel
+  auto_map:
+    AutoConfig: configuration_borg.BorgHFConfig
+    AutoModel: modeling_borg.BorgHFModel
+  model_type: borg_cube
+cardData:
+  language:
+  - multilingual
+  - abq
+  - ab
+  - af
+  - akk
+  - aqz
+  - sq
+  - gsw
+  - am
+  - grc
+  - hbo
+  - apu
+  - ar
+  - hy
+  - as
+  - aii
+  - ae
+  - az
+  - bm
+  - eu
+  - bar
+  - bej
+  - be
+  - bn
+  - bho
+  - sab
+  - peh
+  - bor
+  - brh
+  - br
+  - bg
+  - bua
+  - yue
+  - cpg
+  - ca
+  - ceb
+  - ckb
+  - ce
+  - zh
+  - ctn
+  - ckt
+  - xcl
+  - lzh
+  - cop
+  - hr
+  - cux
+  - cs
+  - da
+  - dar
+  - dta
+  - sce
+  - nl
+  - egy
+  - en
+  - myv
+  - eo
+  - et
+  - eve
+  - evn
+  - fo
+  - fi
+  - fr
+  - fsl
+  - fy
+  - gl
+  - drs
+  - ka
+  - de
+  - aln
+  - hac
+  - gor
+  - got
+  - el
+  - gub
+  - gn
+  - gu
+  - gwi
+  - ht
+  - ha
+  - he
+  - azz
+  - hi
+  - hit
+  - hu
+  - is
+  - arh
+  - id
+  - ga
+  - it
+  - ja
+  - jv
+  - urb
+  - kbc
+  - xal
+  - xnr
+  - krl
+  - krr
+  - ks
+  - kk
+  - naq
+  - quc
+  - koi
+  - kpv
+  - ko
+  - kfx
+  - ky
+  - ltg
+  - la
+  - lv
+  - lzz
+  - lij
+  - lt
+  - olo
+  - nds
+  - lb
+  - mk
+  - jaa
+  - arq
+  - mpu
+  - ml
+  - mt
+  - mnc
+  - mjl
+  - gv
+  - mr
+  - gun
+  - axm
+  - frm
+  - mga
+  - mdf
+  - mn
+  - myu
+  - nbi
+  - pcm
+  - gld
+  - nap
+  - neg
+  - yrk
+  - ne
+  - yrl
+  - se
+  - kmr
+  - gya
+  - 'no'
+  - nb
+  - nn
+  - oc
+  - or
+  - cu
+  - orv
+  - ang
+  - fro
+  - oge
+  - sga
+  - jpn
+  - pro
+  - osx
+  - otk
+  - oac
+  - ota
+  - pi
+  - ps
+  - pad
+  - mvf
+  - fa
+  - pay
+  - xpg
+  - pl
+  - qpm
+  - pt
+  - pra
+  - pa
+  - ro
+  - ru
+  - ruc
+  - sa
+  - sc
+  - gd
+  - sr
+  - wuu
+  - scn
+  - sd
+  - si
+  - sms
+  - sk
+  - sl
+  - ajp
+  - sdh
+  - es
+  - ssp
+  - sv
+  - swl
+  - bgs
+  - tl
+  - ta
+  - txg
+  - tt
+  - tkm
+  - te
+  - th
+  - ti
+  - tn
+  - mjg
+  - tpn
+  - tr
+  - udi
+  - uk
+  - ulc
+  - xum
+  - hsb
+  - ur
+  - usp
+  - ug
+  - uz
+  - vep
+  - vi
+  - wbp
+  - cy
+  - hyw
+  - nhi
+  - wo
+  - xav
+  - sjo
+  - sah
+  - yi
+  - yo
+  - ess
+  - say
+  - zza
+  license: apache-2.0
+  library_name: transformers
+  tags:
+  - universal-dependencies
+  - dependency-parsing
+  - pos-tagging
+  - lemmatization
+  - tokenization
+  - deberta-v3
+  - adapters
+  datasets:
+  - universal-dependencies/universal_dependencies
+transformersInfo:
+  auto_model: AutoModel
+  custom_class: modeling_borg.BorgHFModel
+  pipeline_tag: feature-extraction
+siblings:
+- rfilename: .gitattributes
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: configuration_borg.py
+- rfilename: eval/__init__.py
+- rfilename: eval/conll18_ud_eval.py
+- rfilename: modeling_borg.py
+- rfilename: pipeline.py
+- rfilename: pytorch_model.bin
+- rfilename: requirements.txt
+- rfilename: src/__init__.py
+- rfilename: src/config.py
+- rfilename: src/data/__init__.py
+- rfilename: src/data/conllu.py
+- rfilename: src/data/dataset.py
+- rfilename: src/models/__init__.py
+- rfilename: src/models/base.py
+- rfilename: src/models/checkpoints.py
+- rfilename: src/models/evaluation.py
+- rfilename: src/models/hub.py
+- rfilename: src/models/inference.py
+- rfilename: src/models/lemmatizer.py
+- rfilename: src/models/mwt.py
+- rfilename: src/models/parser.py
+- rfilename: src/models/tagger.py
+- rfilename: src/models/tokenizer.py
+- rfilename: src/pipeline/__init__.py
+- rfilename: src/pipeline/hf/__init__.py
+- rfilename: src/pipeline/hf/config.json
+- rfilename: src/pipeline/hf/configuration_borg.py
+- rfilename: src/pipeline/hf/export.py
+- rfilename: src/pipeline/hf/modeling_borg.py
+- rfilename: src/pipeline/hf/pipeline.py
+- rfilename: src/pipeline/pipeline.py
+spaces: []
+createdAt: '2026-11-23T15:22:24.000Z'
+usedStorage: 1619
+downloadsAllTime: 173
+inferenceProviderMapping: {}
+configJson:
+  architectures:
+  - BorgHFModel
+  auto_map:
+    AutoConfig: configuration_borg.BorgHFConfig
+    AutoModel: modeling_borg.BorgHFModel
+  borg_config: {}
+  checkpoint: best
+  components:
+  - tokenizer
+  - mwt
+  - tagger
+  - parser
+  - lemmatizer
+  custom_pipelines:
+    borg-cube:
+      impl: pipeline.BorgHFPipeline
+      pt:
+      - AutoModel
+      tf: []
+  dtype: float32
+  model_type: borg_cube
+  transformers_version: 4.57.6
+onnxFiles: {}
+safetensorsSizeMb: 0.0
+approxSizeMb: 0.0
+fetchedAt: '2026-12-14T18:56:16.000Z'

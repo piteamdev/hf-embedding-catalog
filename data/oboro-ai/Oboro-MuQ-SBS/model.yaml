@@ -1,0 +1,162 @@
+_id: 6b1fc97ba5fe652cbd181cef
+id: oboro-ai/Oboro-MuQ-SBS
+private: false
+pipeline_tag: feature-extraction
+library_name: muq
+tags:
+- muq
+- pytorch
+- safetensors
+- gguf
+- oboro
+- oboro-ai
+- oboro-loom
+- oboro-muq-sbs
+- sbs-music-training
+- mulan
+- xlm-roberta
+- fp32
+- audio
+- music
+- music-information-retrieval
+- audio-embeddings
+- music-search
+- text-to-music-retrieval
+- contrastive-learning
+- feature-extraction
+- en
+- zh
+- dataset:oboro-ai/SBS-Music-Training
+- base_model:OpenMuQ/MuQ-MuLan-large
+- base_model:finetune:OpenMuQ/MuQ-MuLan-large
+- license:cc-by-nc-4.0
+- region:us
+downloads: 4
+likes: 0
+modelId: oboro-ai/Oboro-MuQ-SBS
+author: oboro-ai
+sha: 2fe75f43a7af582572842f0edb3da37135ff56a8
+lastModified: '2026-12-14T10:50:20.000Z'
+gated: false
+disabled: false
+model-index: null
+config: {}
+cardData:
+  license: cc-by-nc-4.0
+  model_name: Oboro MuQ SBS
+  author: Oboro
+  library_name: muq
+  base_model: OpenMuQ/MuQ-MuLan-large
+  base_model_relation: finetune
+  pipeline_tag: feature-extraction
+  inference: false
+  language:
+  - en
+  - zh
+  datasets:
+  - oboro-ai/SBS-Music-Training
+  tags:
+  - oboro
+  - oboro-ai
+  - oboro-loom
+  - oboro-muq-sbs
+  - sbs-music-training
+  - muq
+  - mulan
+  - xlm-roberta
+  - pytorch
+  - safetensors
+  - gguf
+  - fp32
+  - audio
+  - music
+  - music-information-retrieval
+  - audio-embeddings
+  - music-search
+  - text-to-music-retrieval
+  - contrastive-learning
+gguf:
+  total: 1094656
+  architecture: oboro_muq_sbs
+  totalFileSize: 4381792
+siblings:
+- rfilename: .gitattributes
+- rfilename: LICENSE
+- rfilename: NOTICE
+- rfilename: Oboro-MuQ-SBS-F32.gguf
+- rfilename: Oboro-MuQ-SBS-Full-F32.gguf
+- rfilename: README.md
+- rfilename: SHA256SUMS
+- rfilename: SOURCES.md
+- rfilename: assets/oboro-muq-sbs.png
+- rfilename: components/audio/config.json
+- rfilename: components/text/config.json
+- rfilename: components/text/sentencepiece.bpe.model
+- rfilename: components/text/tokenizer.json
+- rfilename: components/text/tokenizer_config.json
+- rfilename: config.json
+- rfilename: licenses/MuQ-code-MIT.txt
+- rfilename: licenses/MuQ-weights-CC-BY-NC-4.0.txt
+- rfilename: licenses/XLM-R-MIT.txt
+- rfilename: merge_check.json
+- rfilename: model.safetensors
+- rfilename: muq_gguf.py
+- rfilename: oboro_muq.py
+- rfilename: profiles.json
+- rfilename: profiles.safetensors
+- rfilename: pytorch_model.bin
+- rfilename: ranking-audit.json
+- rfilename: requirements-muq.txt
+- rfilename: sha256.json
+- rfilename: tag-validation.json
+- rfilename: test-results.json
+- rfilename: validation-replay.json
+spaces:
+- biscet/Oboro-Music-Preview
+createdAt: '2026-12-14T10:48:27.000Z'
+safetensors:
+  parameters:
+    F32: 663403707
+  total: 663403707
+usedStorage: 7997032562
+downloadsAllTime: 4
+inferenceProviderMapping: {}
+configJson:
+  mulan:
+    sr: 24000
+    clip_secs: 10
+    dim_latent: 512
+    decoupled_contrastive_learning: true
+    hierarchical_contrastive_loss: false
+    hierarchical_contrastive_loss_layers: null
+    sigmoid_contrastive_loss: false
+    rank_contrast: true
+  audio_model:
+    name: OpenMuQ/MuQ-large-msd-iter
+    model_dim: 1024
+    use_layer_idx: -1
+  text_model:
+    name: xlm-roberta-base
+    model_dim: null
+    use_layer_idx: -1
+  audio_transformer:
+    dim: 768
+    tf_depth: 0
+    heads: 8
+    dim_head: 64
+    attn_dropout: 0
+    ff_dropout: 0
+    ff_mult: 4
+  text_transformer:
+    dim: 768
+    tf_depth: 8
+    max_seq_len: 1024
+    dim_head: 64
+    heads: 8
+    attn_dropout: 0
+    ff_dropout: 0
+    ff_mult: 4
+onnxFiles: {}
+safetensorsSizeMb: 2658.1
+approxSizeMb: 2653.6
+fetchedAt: '2026-12-14T18:56:16.000Z'

@@ -6,6 +6,7 @@ library_name: sentence-transformers
 tags:
 - sentence-transformers
 - safetensors
+- qwen3
 - feature-extraction
 - sentence-similarity
 - text-embedding
@@ -20,18 +21,22 @@ tags:
 - base_model:Qwen/Qwen3-Embedding-0.6B
 - base_model:adapter:Qwen/Qwen3-Embedding-0.6B
 - license:apache-2.0
+- text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 0
-likes: 1
+downloads: 21
+likes: 5
 modelId: BCCard/MoAI-Embedding-0.6B
 author: BCCard
-sha: 5e7f0c21d0663696b7c75b1bc251f70cd8b6af6d
-lastModified: '2026-06-17T08:33:44.000Z'
+sha: 73e02dbf4b93fa0b4ab52fe984042501b16c2792
+lastModified: '2026-06-24T02:27:35.000Z'
 gated: false
 disabled: false
 model-index: null
 config:
+  architectures:
+  - Qwen3Model
+  model_type: qwen3
   tokenizer_config:
     bos_token: null
     eos_token: <|im_end|>
@@ -100,15 +105,15 @@ siblings:
 - rfilename: .gitattributes
 - rfilename: 1_Pooling/config.json
 - rfilename: README.md
-- rfilename: adapter_config.json
-- rfilename: adapter_model.safetensors
 - rfilename: added_tokens.json
 - rfilename: chat_template.jinja
+- rfilename: config.json
 - rfilename: config_sentence_transformers.json
 - rfilename: figures/evaluation-test-1-1.png
 - rfilename: figures/evaluation-test-1-2.png
 - rfilename: figures/evaluation-train-1-1.png
 - rfilename: merges.txt
+- rfilename: model.safetensors
 - rfilename: modules.json
 - rfilename: sentence_bert_config.json
 - rfilename: special_tokens_map.json
@@ -117,11 +122,71 @@ siblings:
 - rfilename: vocab.json
 spaces: []
 createdAt: '2026-06-17T08:12:13.000Z'
-usedStorage: 185609020
-downloadsAllTime: 0
+safetensors:
+  parameters:
+    BF16: 595776512
+  total: 595776512
+usedStorage: 1284390926
+downloadsAllTime: 740
 inferenceProviderMapping: {}
-configJson: null
+configJson:
+  architectures:
+  - Qwen3Model
+  attention_bias: false
+  attention_dropout: 0.0
+  bos_token_id: 151643
+  dtype: bfloat16
+  eos_token_id: 151643
+  head_dim: 128
+  hidden_act: silu
+  hidden_size: 1024
+  initializer_range: 0.02
+  intermediate_size: 3072
+  layer_types:
+  - full_attention
+  - full_attention
+  - full_attention
+  - full_attention
+  - full_attention
+  - full_attention
+  - full_attention
+  - full_attention
+  - full_attention
+  - full_attention
+  - full_attention
+  - full_attention
+  - full_attention
+  - full_attention
+  - full_attention
+  - full_attention
+  - full_attention
+  - full_attention
+  - full_attention
+  - full_attention
+  - full_attention
+  - full_attention
+  - full_attention
+  - full_attention
+  - full_attention
+  - full_attention
+  - full_attention
+  - full_attention
+  max_position_embeddings: 32768
+  max_window_layers: 28
+  model_type: qwen3
+  num_attention_heads: 16
+  num_hidden_layers: 28
+  num_key_value_heads: 8
+  rms_norm_eps: 1.0e-06
+  rope_scaling: null
+  rope_theta: 1000000
+  sliding_window: null
+  tie_word_embeddings: true
+  transformers_version: 4.57.6
+  use_cache: true
+  use_sliding_window: false
+  vocab_size: 151669
 onnxFiles: {}
-safetensorsSizeMb: 80.8
-approxSizeMb: 0.0
-fetchedAt: '2026-06-17T08:33:59.000Z'
+safetensorsSizeMb: 1191.6
+approxSizeMb: 1191.6
+fetchedAt: '2026-12-14T18:56:16.000Z'

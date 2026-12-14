@@ -1,0 +1,157 @@
+_id: 6ab6089523516c440aeaad02
+id: Arushhh/amlc-e5-ft
+private: false
+pipeline_tag: sentence-similarity
+library_name: sentence-transformers
+tags:
+- sentence-transformers
+- safetensors
+- xlm-roberta
+- sentence-similarity
+- feature-extraction
+- generated_from_trainer
+- dataset_size:1499999
+- loss:MultipleNegativesRankingLoss
+- arxiv:1908.10084
+- arxiv:1705.00652
+- base_model:intfloat/multilingual-e5-large
+- base_model:finetune:intfloat/multilingual-e5-large
+- text-embeddings-inference
+- endpoints_compatible
+- region:us
+downloads: 0
+likes: 0
+modelId: Arushhh/amlc-e5-ft
+author: Arushhh
+sha: af8ae184cce6e6cad37d8ad5ef53d158c9c84b96
+lastModified: '2026-09-25T07:04:10.000Z'
+gated: false
+disabled: false
+mask_token: <mask>
+widgetData:
+- source_sentence: 'query: Larine D. Weeks, D.C., P.C. | 6908 Albaneen Court, Charlotte, NC'
+  sentences:
+  - 'query: VF Aerospace | Block A-612 L-2/38, Lig Hanuman Nagar, Lohia Nagar, Kankarbagh, Patna, Sampatchak, BR'
+  - 'query: LLC D. Weeks, D.C., Larine | 6908 ALBANEEN COURT, CHARLOTTE, NC'
+  - 'query: Larine D. Weeks, D.C., P.C. Inc | 6929 ALBANEEN CT, CHARLOTTE CITTY, NC'
+- source_sentence: 'query: All Technical Dynamics | 1000 Legacy Boulevard, Odenville, AL'
+  sentences:
+  - 'query: w & g motors inc | 6102 Cth T, Sturgeonn BAY, Wisconsin'
+  - 'query: All Dynamics Central [Services] | AL, ODENVILLE, 1003 LEGACY BLVD'
+  - 'query: All Technical  Dynamics | 1000 LEACY BLVD, SPRINGVILLE, AL'
+- source_sentence: 'query: St. Fellowship | 3 Sterling Road, Greenwood Lake, NY'
+  sentences:
+  - 'query: Oncology Clinic of Columbus | 970 RUBY AVE, COLUMBUS, OH'
+  - 'query: St. Féllowship Ltd | 14  STERLING RD, GREENWOOD LAKE, NY'
+  - 'query: St. Fellowship Inc | ##40 STERLING ROAD, GREENWOOD LAKE, NY'
+- source_sentence: 'query: AC Buildcon Private Limited | Basement 509/179-1 Bandi House, Dr Bn Road, Lucknow, Uttar Pradesh'
+  sentences:
+  - 'query: 70 5th Avenue Management | 31-D Florence Ln, KITTERY POINT, ME'
+  - 'query: AC Limited Limited Private [Buildcon] | Door No 29 Basement 509/179-1 Bandi House, Dr Bn Road, Lucknow, UP'
+  - 'query: NC  Buildcon Private Limited | Basement 09/179-3 Bandi House, Dr Bn Road, Lucknow, UP'
+- source_sentence: 'query: AAZ Rapid Greenfire | 94 Traver Road, La Grange, NY'
+  sentences:
+  - 'query: Custer Fancrsm LLC | 910 Waco Street, Fl 0, Weatherford, Texas'
+  - 'query: AAZ Rapid Greenfire LLC | 103 Traver Rd, Pleasant Alley CITY, New York'
+  - 'query: AAZ Rapid Services | New York, La Grange, 94 Traver Rd'
+model-index: null
+config:
+  architectures:
+  - XLMRobertaModel
+  model_type: xlm-roberta
+  tokenizer_config:
+    bos_token: <s>
+    eos_token: </s>
+    unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
+    mask_token: <mask>
+cardData:
+  tags:
+  - sentence-transformers
+  - sentence-similarity
+  - feature-extraction
+  - generated_from_trainer
+  - dataset_size:1499999
+  - loss:MultipleNegativesRankingLoss
+  base_model: intfloat/multilingual-e5-large
+  widget:
+  - source_sentence: 'query: Larine D. Weeks, D.C., P.C. | 6908 Albaneen Court, Charlotte, NC'
+    sentences:
+    - 'query: VF Aerospace | Block A-612 L-2/38, Lig Hanuman Nagar, Lohia Nagar, Kankarbagh, Patna, Sampatchak, BR'
+    - 'query: LLC D. Weeks, D.C., Larine | 6908 ALBANEEN COURT, CHARLOTTE, NC'
+    - 'query: Larine D. Weeks, D.C., P.C. Inc | 6929 ALBANEEN CT, CHARLOTTE CITTY, NC'
+  - source_sentence: 'query: All Technical Dynamics | 1000 Legacy Boulevard, Odenville, AL'
+    sentences:
+    - 'query: w & g motors inc | 6102 Cth T, Sturgeonn BAY, Wisconsin'
+    - 'query: All Dynamics Central [Services] | AL, ODENVILLE, 1003 LEGACY BLVD'
+    - 'query: All Technical  Dynamics | 1000 LEACY BLVD, SPRINGVILLE, AL'
+  - source_sentence: 'query: St. Fellowship | 3 Sterling Road, Greenwood Lake, NY'
+    sentences:
+    - 'query: Oncology Clinic of Columbus | 970 RUBY AVE, COLUMBUS, OH'
+    - 'query: St. Féllowship Ltd | 14  STERLING RD, GREENWOOD LAKE, NY'
+    - 'query: St. Fellowship Inc | ##40 STERLING ROAD, GREENWOOD LAKE, NY'
+  - source_sentence: 'query: AC Buildcon Private Limited | Basement 509/179-1 Bandi House, Dr Bn Road, Lucknow, Uttar Pradesh'
+    sentences:
+    - 'query: 70 5th Avenue Management | 31-D Florence Ln, KITTERY POINT, ME'
+    - 'query: AC Limited Limited Private [Buildcon] | Door No 29 Basement 509/179-1 Bandi House, Dr Bn Road, Lucknow, UP'
+    - 'query: NC  Buildcon Private Limited | Basement 09/179-3 Bandi House, Dr Bn Road, Lucknow, UP'
+  - source_sentence: 'query: AAZ Rapid Greenfire | 94 Traver Road, La Grange, NY'
+    sentences:
+    - 'query: Custer Fancrsm LLC | 910 Waco Street, Fl 0, Weatherford, Texas'
+    - 'query: AAZ Rapid Greenfire LLC | 103 Traver Rd, Pleasant Alley CITY, New York'
+    - 'query: AAZ Rapid Services | New York, La Grange, 94 Traver Rd'
+  pipeline_tag: sentence-similarity
+  library_name: sentence-transformers
+siblings:
+- rfilename: .gitattributes
+- rfilename: 1_Pooling/config.json
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: config_sentence_transformers.json
+- rfilename: model.safetensors
+- rfilename: modules.json
+- rfilename: sentence_bert_config.json
+- rfilename: special_tokens_map.json
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+- rfilename: train_log.json
+spaces: []
+createdAt: '2026-09-25T05:37:25.000Z'
+safetensors:
+  parameters:
+    F32: 559890432
+  total: 559890432
+usedStorage: 4531393162
+downloadsAllTime: 47
+inferenceProviderMapping: {}
+configJson:
+  architectures:
+  - XLMRobertaModel
+  attention_probs_dropout_prob: 0.1
+  bos_token_id: 0
+  classifier_dropout: null
+  eos_token_id: 2
+  hidden_act: gelu
+  hidden_dropout_prob: 0.1
+  hidden_size: 1024
+  initializer_range: 0.02
+  intermediate_size: 4096
+  layer_norm_eps: 1.0e-05
+  max_position_embeddings: 514
+  model_type: xlm-roberta
+  num_attention_heads: 16
+  num_hidden_layers: 24
+  output_past: true
+  pad_token_id: 1
+  position_embedding_type: absolute
+  torch_dtype: float32
+  transformers_version: 4.51.3
+  type_vocab_size: 1
+  use_cache: true
+  vocab_size: 250002
+onnxFiles: {}
+safetensorsSizeMb: 2239.6
+approxSizeMb: 2239.6
+fetchedAt: '2026-12-14T18:56:16.000Z'

@@ -1,0 +1,110 @@
+_id: 6b1fe83e4917b3312de86fc5
+id: Boehringer-Ingelheim/seismiq_finetuned
+private: false
+pipeline_tag: feature-extraction
+library_name: transformers
+tags:
+- transformers
+- seismiq
+- feature-extraction
+- chemistry
+- mass-spectrometry
+- cheminformatics
+- molecular-generation
+- drug-discovery
+- generative-ai
+- transformer
+- scientific-machine-learning
+- smiles
+- msms
+- structure-elucidation
+- metabolomics
+- analytical-chemistry
+- small-molecules
+- transfer-learning
+- pharmaceuticals
+- custom_code
+- license:cc-by-4.0
+- region:us
+downloads: 0
+likes: 1
+modelId: Boehringer-Ingelheim/seismiq_finetuned
+author: Boehringer-Ingelheim
+sha: fb3d677beddd729087f5509f95d90bb240b08d12
+lastModified: '2026-12-14T14:03:56.000Z'
+gated: false
+disabled: false
+model-index:
+- name: SEISMiQ
+  results: []
+config:
+  architectures:
+  - SeismiqForInference
+  auto_map:
+    AutoConfig: configuration_seismiq.SeismiqConfig
+    AutoModel: modeling_seismiq.SeismiqForInference
+  model_type: seismiq
+cardData:
+  license: cc-by-4.0
+  library_name: transformers
+  tags:
+  - chemistry
+  - mass-spectrometry
+  - cheminformatics
+  - molecular-generation
+  - drug-discovery
+  - generative-ai
+  - transformer
+  - scientific-machine-learning
+  - smiles
+  - msms
+  - structure-elucidation
+  - metabolomics
+  - analytical-chemistry
+  - small-molecules
+  - transfer-learning
+  - pharmaceuticals
+  model-index:
+  - name: SEISMiQ
+    results: []
+transformersInfo:
+  auto_model: AutoModel
+  custom_class: modeling_seismiq.SeismiqForInference
+  pipeline_tag: feature-extraction
+siblings:
+- rfilename: .gitattributes
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: configuration_seismiq.py
+- rfilename: modeling_seismiq.py
+- rfilename: poetry.lock
+- rfilename: predict.py
+- rfilename: pyproject.toml
+- rfilename: seismiq-finetuned.ckpt
+- rfilename: tokenizer.pkl
+spaces: []
+createdAt: '2026-12-14T12:59:42.000Z'
+usedStorage: 5922214064
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson:
+  architectures:
+  - SeismiqForInference
+  auto_map:
+    AutoConfig: configuration_seismiq.SeismiqConfig
+    AutoModel: modeling_seismiq.SeismiqForInference
+  checkpoint_file: seismiq-pretrained.ckpt
+  d_model: 1024
+  dim_feedforward: 4096
+  dropout: 0.2
+  model_type: seismiq
+  nhead: 16
+  num_decoder_layers: 16
+  peaks_dim: 512
+  tokenizer_file: tokenizer.pkl
+  transformers_version: 4.57.1
+  vocab_size: 305
+onnxFiles: {}
+safetensorsSizeMb: 0.0
+approxSizeMb: 0.0
+fetchedAt: '2026-12-14T18:56:16.000Z'

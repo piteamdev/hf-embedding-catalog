@@ -1,0 +1,104 @@
+_id: 6b1ee1a2e518af92e68ae671
+id: shreyaspantangi/song2vec-gte-lyrics
+private: false
+pipeline_tag: sentence-similarity
+library_name: sentence-transformers
+tags:
+- sentence-transformers
+- safetensors
+- gte
+- sentence-similarity
+- lyrics
+- en
+- base_model:Alibaba-NLP/gte-base-en-v1.5
+- base_model:finetune:Alibaba-NLP/gte-base-en-v1.5
+- endpoints_compatible
+- region:us
+downloads: 18
+likes: 0
+modelId: shreyaspantangi/song2vec-gte-lyrics
+author: shreyaspantangi
+sha: f9600ce57d9e51363eebc4f4649f1cae5038bfd8
+lastModified: '2026-12-13T18:19:38.000Z'
+gated: false
+disabled: false
+mask_token: '[MASK]'
+widgetData:
+- source_sentence: That is a happy person
+  sentences:
+  - That is a happy dog
+  - That is a very happy person
+  - Today is a sunny day
+model-index: null
+config:
+  architectures:
+  - GteModel
+  model_type: gte
+  tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
+    cls_token: '[CLS]'
+    mask_token: '[MASK]'
+cardData:
+  base_model: Alibaba-NLP/gte-base-en-v1.5
+  library_name: sentence-transformers
+  pipeline_tag: sentence-similarity
+  tags:
+  - sentence-transformers
+  - sentence-similarity
+  - lyrics
+  language:
+  - en
+siblings:
+- rfilename: .gitattributes
+- rfilename: 1_Pooling/config.json
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: config_sentence_transformers.json
+- rfilename: model.safetensors
+- rfilename: modules.json
+- rfilename: sentence_bert_config.json
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+spaces: []
+createdAt: '2026-12-13T18:19:14.000Z'
+safetensors:
+  parameters:
+    F32: 136776192
+  total: 136776192
+usedStorage: 547119128
+downloadsAllTime: 18
+inferenceProviderMapping: {}
+configJson:
+  architectures:
+  - GteModel
+  attention_probs_dropout_prob: 0.0
+  bos_token_id: null
+  classifier_dropout: null
+  dtype: float32
+  eos_token_id: null
+  hidden_act: gelu
+  hidden_dropout_prob: 0.1
+  hidden_size: 768
+  initializer_range: 0.02
+  intermediate_size: 3072
+  layer_norm_eps: 1.0e-12
+  max_position_embeddings: 8192
+  model_type: gte
+  num_attention_heads: 12
+  num_hidden_layers: 12
+  pad_token_id: 0
+  rope_parameters:
+    factor: 1.0218971486541166
+    rope_theta: 1000000.0
+    rope_type: linear
+  tie_word_embeddings: true
+  transformers_version: 5.26.0
+  type_vocab_size: 0
+  use_cache: false
+  vocab_size: 30528
+onnxFiles: {}
+safetensorsSizeMb: 547.1
+approxSizeMb: 547.1
+fetchedAt: '2026-12-14T18:56:16.000Z'

@@ -14,20 +14,23 @@ tags:
 - dataset_size:137745
 - loss:CosineSimilarityLoss
 - loss:MultipleNegativesRankingLoss
+- sk
+- dataset:slovak-nlp/sklep
+- arxiv:2606.13647
 - arxiv:1908.10084
-- arxiv:1705.00652
-- base_model:mrshu/e5-large-trim-sk
-- base_model:finetune:mrshu/e5-large-trim-sk
+- base_model:intfloat/multilingual-e5-large
+- base_model:finetune:intfloat/multilingual-e5-large
+- license:mit
 - model-index
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 0
-likes: 0
+downloads: 445
+likes: 5
 modelId: slovak-nlp/e5-sk-large
 author: slovak-nlp
-sha: 9b8582b433dfb9152803833a8f772a2c2ff3cbc2
-lastModified: '2026-03-31T14:37:28.000Z'
+sha: 1e67c6dd72ed42620055e168abe88ca49ba7b7da
+lastModified: '2026-06-18T13:42:31.000Z'
 gated: false
 disabled: false
 mask_token: <mask>
@@ -60,7 +63,7 @@ widgetData:
   - 4. mája 88 bolo unesených niekoľko honorárnych konzulov.
   - Existujú spoločnosti, ktoré majú rozdelené riadenie procesov výskumu a vývoja.
 model-index:
-- name: SentenceTransformer based on mrshu/e5-large-trim-sk
+- name: E5-sk-large
   results:
   - task:
       type: semantic-similarity
@@ -260,7 +263,8 @@ cardData:
   - dataset_size:137745
   - loss:CosineSimilarityLoss
   - loss:MultipleNegativesRankingLoss
-  base_model: mrshu/e5-large-trim-sk
+  base_model:
+  - intfloat/multilingual-e5-large
   widget:
   - source_sentence: Mor a epidémia sa očividne vymkli spod kontroly .
     sentences:
@@ -322,7 +326,7 @@ cardData:
   - validation_rte_cosine_mcc
   - validation_dev_overall
   model-index:
-  - name: SentenceTransformer based on mrshu/e5-large-trim-sk
+  - name: E5-sk-large
     results:
     - task:
         type: semantic-similarity
@@ -500,6 +504,11 @@ cardData:
         value: 0.5003451457964254
         name: Validation Dev Overall
         verified: false
+  license: mit
+  datasets:
+  - slovak-nlp/sklep
+  language:
+  - sk
 siblings:
 - rfilename: .gitattributes
 - rfilename: 1_Pooling/config.json
@@ -523,7 +532,7 @@ safetensors:
     F32: 365330432
   total: 365330432
 usedStorage: 1466435739
-downloadsAllTime: 0
+downloadsAllTime: 2734
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -571,4 +580,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1461.4
 approxSizeMb: 1461.3
-fetchedAt: '2026-06-17T08:33:59.000Z'
+fetchedAt: '2026-12-14T18:56:16.000Z'

@@ -1,0 +1,73 @@
+_id: 6a354f90cc77422e209470ef
+id: oelemento/VoiceFM
+private: false
+pipeline_tag: feature-extraction
+tags:
+- voicefm-whisper-encoder
+- audio
+- voice
+- speech
+- clinical
+- biomarker
+- foundation-model
+- feature-extraction
+- en
+- license:other
+- region:us
+downloads: 0
+likes: 0
+modelId: oelemento/VoiceFM
+author: oelemento
+sha: 9c28027ffb671f7bd239f2a370182710ccbf72fa
+lastModified: '2026-12-14T15:53:27.000Z'
+gated: manual
+disabled: false
+model-index: null
+config:
+  model_type: voicefm-whisper-encoder
+cardData:
+  license: other
+  license_name: voicefm-research-license
+  license_link: LICENSE
+  language:
+  - en
+  tags:
+  - audio
+  - voice
+  - speech
+  - clinical
+  - biomarker
+  - foundation-model
+  pipeline_tag: feature-extraction
+  extra_gated_heading: Request access to VoiceFM (research use — individually approved)
+  extra_gated_description: Access is gated. Each request is reviewed and approved individually by the maintainer.
+  extra_gated_prompt: 'VoiceFM is a research model trained on de-identified clinical voice data. By requesting access you
+    agree that: (1) use is limited to **non-commercial academic research**; (2) you will **not redistribute** the model weights;
+    (3) you will **not attempt to re-identify** any individual; (4) you will **not use the model for speaker identification,
+    surveillance, or any biometric-identification purpose**; (5) the model is **not a medical device and is not approved for
+    clinical use** — you will not use it for clinical decision-making; (6) you will **cite** the associated publication. Access
+    is reviewed and approved individually by the maintainer, granted at the maintainer''s discretion, and may be revoked.'
+  extra_gated_fields:
+    Full name: text
+    Institution: text
+    Academic / institutional email: text
+    Country: text
+    Intended research use: text
+    I agree to the terms above: checkbox
+  extra_gated_button_content: Request access
+siblings:
+- rfilename: .gitattributes
+- rfilename: LICENSE
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: voicefm_whisper_encoder.safetensors
+spaces: []
+createdAt: '2026-06-19T14:17:52.000Z'
+usedStorage: 2559320424
+downloadsAllTime: 2
+inferenceProviderMapping: {}
+configJson: null
+onnxFiles: {}
+safetensorsSizeMb: 2559.3
+approxSizeMb: 0.0
+fetchedAt: '2026-12-14T18:56:16.000Z'

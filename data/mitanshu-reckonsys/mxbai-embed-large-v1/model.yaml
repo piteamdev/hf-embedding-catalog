@@ -21,7 +21,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 0
+downloads: 32
 likes: 0
 modelId: mitanshu-reckonsys/mxbai-embed-large-v1
 author: mitanshu-reckonsys
@@ -7231,6 +7231,7 @@ gguf:
   causal: false
   bos_token: '[CLS]'
   eos_token: '[SEP]'
+  pooling_type: 2
   totalFileSize: 669603712
 siblings:
 - rfilename: .gitattributes
@@ -7261,7 +7262,7 @@ safetensors:
     F16: 335141888
   total: 335141888
 usedStorage: 6692163678
-downloadsAllTime: 0
+downloadsAllTime: 637
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: mixedbread-ai/mxbai-embed-large-v1
@@ -7293,4 +7294,4 @@ onnxFiles:
   onnx/model_quantized.onnx: 337.0
 safetensorsSizeMb: 670.3
 approxSizeMb: 670.3
-fetchedAt: '2026-06-17T08:33:59.000Z'
+fetchedAt: '2026-12-14T18:56:16.000Z'

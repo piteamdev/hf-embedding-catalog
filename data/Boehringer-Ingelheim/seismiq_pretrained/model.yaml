@@ -1,0 +1,112 @@
+_id: 6b1c18f592de2f0b69f67d4c
+id: Boehringer-Ingelheim/seismiq_pretrained
+private: false
+pipeline_tag: feature-extraction
+library_name: transformers
+tags:
+- transformers
+- seismiq
+- feature-extraction
+- chemistry
+- mass-spectrometry
+- cheminformatics
+- molecular-generation
+- drug-discovery
+- generative-ai
+- transformer
+- scientific-machine-learning
+- smiles
+- msms
+- structure-elucidation
+- metabolomics
+- analytical-chemistry
+- small-molecules
+- transfer-learning
+- pharmaceuticals
+- custom_code
+- license:cc-by-4.0
+- region:us
+downloads: 0
+likes: 2
+modelId: Boehringer-Ingelheim/seismiq_pretrained
+author: Boehringer-Ingelheim
+sha: 73a14fa5ddb84a5aeb0b7e2dc5a3991b9e22e68f
+lastModified: '2026-12-14T14:03:11.000Z'
+gated: false
+disabled: false
+model-index:
+- name: SEISMiQ
+  results: []
+config:
+  architectures:
+  - SeismiqForInference
+  auto_map:
+    AutoConfig: configuration_seismiq.SeismiqConfig
+    AutoModel: modeling_seismiq.SeismiqForInference
+  model_type: seismiq
+cardData:
+  license: cc-by-4.0
+  library_name: transformers
+  tags:
+  - chemistry
+  - mass-spectrometry
+  - cheminformatics
+  - molecular-generation
+  - drug-discovery
+  - generative-ai
+  - transformer
+  - scientific-machine-learning
+  - smiles
+  - msms
+  - structure-elucidation
+  - metabolomics
+  - analytical-chemistry
+  - small-molecules
+  - transfer-learning
+  - pharmaceuticals
+  model-index:
+  - name: SEISMiQ
+    results: []
+transformersInfo:
+  auto_model: AutoModel
+  custom_class: modeling_seismiq.SeismiqForInference
+  pipeline_tag: feature-extraction
+siblings:
+- rfilename: .gitattributes
+- rfilename: .gitignore
+- rfilename: LICENSE
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: configuration_seismiq.py
+- rfilename: modeling_seismiq.py
+- rfilename: poetry.lock
+- rfilename: predict.py
+- rfilename: pyproject.toml
+- rfilename: seismiq-pretrained.ckpt
+- rfilename: tokenizer.pkl
+spaces: []
+createdAt: '2026-12-11T15:38:29.000Z'
+usedStorage: 5922211549
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson:
+  architectures:
+  - SeismiqForInference
+  auto_map:
+    AutoConfig: configuration_seismiq.SeismiqConfig
+    AutoModel: modeling_seismiq.SeismiqForInference
+  checkpoint_file: seismiq-pretrained.ckpt
+  d_model: 1024
+  dim_feedforward: 4096
+  dropout: 0.2
+  model_type: seismiq
+  nhead: 16
+  num_decoder_layers: 16
+  peaks_dim: 512
+  tokenizer_file: tokenizer.pkl
+  transformers_version: 4.57.1
+  vocab_size: 305
+onnxFiles: {}
+safetensorsSizeMb: 0.0
+approxSizeMb: 0.0
+fetchedAt: '2026-12-14T18:56:16.000Z'

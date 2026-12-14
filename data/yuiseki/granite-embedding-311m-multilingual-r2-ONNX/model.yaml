@@ -30,7 +30,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 0
+downloads: 17
 likes: 0
 modelId: yuiseki/granite-embedding-311m-multilingual-r2-ONNX
 author: yuiseki
@@ -38,6 +38,7 @@ sha: bd0f329d4b4d39d9225b1f1a037283c3b29d337a
 lastModified: '2026-06-17T07:55:33.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -78,7 +79,7 @@ cardData:
   - nl
   - zh
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -100,8 +101,8 @@ siblings:
 - rfilename: tokenizer_config.json
 spaces: []
 createdAt: '2026-06-17T07:54:04.000Z'
-usedStorage: 9475034962
-downloadsAllTime: 0
+usedStorage: 4737517481
+downloadsAllTime: 93
 inferenceProviderMapping: {}
 configJson:
   _attn_implementation_autoset: true
@@ -161,4 +162,4 @@ onnxFiles:
   onnx/model_uint8.onnx: 312.9
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-17T08:33:59.000Z'
+fetchedAt: '2026-12-14T18:56:16.000Z'

@@ -17,14 +17,15 @@ tags:
 - model_hub_mixin
 - pytorch_model_hub_mixin
 - feature-extraction
+- dataset:TUEG
 - license:bsd-3-clause
 - region:us
-downloads: 0
+downloads: 1096
 likes: 0
 modelId: braindecode/eegdino-small-pretrained
 author: braindecode
-sha: 13d00f1967a01121876701f2d09bbbbb0bf3fc0b
-lastModified: '2026-06-16T10:33:39.000Z'
+sha: 14fec6c30b1527e64421da39672168ed8af5516a
+lastModified: '2026-11-08T16:46:58.000Z'
 gated: false
 disabled: false
 model-index: null
@@ -45,10 +46,13 @@ cardData:
   - braindecode
   - model_hub_mixin
   - pytorch_model_hub_mixin
+  datasets:
+  - TUEG
 siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
 - rfilename: config.json
+- rfilename: convert_eegdino_checkpoints.py
 - rfilename: model.safetensors
 - rfilename: pytorch_model.bin
 spaces: []
@@ -57,8 +61,8 @@ safetensors:
   parameters:
     F32: 4539596
   total: 4539596
-usedStorage: 71951686
-downloadsAllTime: 0
+usedStorage: 144749348
+downloadsAllTime: 23982
 inferenceProviderMapping: {}
 configJson:
   n_outputs: 2
@@ -90,9 +94,11 @@ configJson:
     - 1
     - - 5
       - 25
+  n_channel_embeddings: 19
   n_global_tokens: 1
   global_token_layer: 1
   activation: torch.nn.modules.activation.GELU
+  patch_activation: torch.nn.modules.activation.GELU
   drop_prob: 0.1
   return_features: false
   return_encoder_output: false
@@ -100,4 +106,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 18.2
 approxSizeMb: 18.2
-fetchedAt: '2026-06-17T08:33:59.000Z'
+fetchedAt: '2026-12-14T18:56:16.000Z'

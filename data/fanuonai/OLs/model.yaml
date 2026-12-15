@@ -1,0 +1,95 @@
+_id: 6b2158ef47b0f28e7b965432
+id: fanuonai/OLs
+private: false
+pipeline_tag: feature-extraction
+library_name: transformers
+tags:
+- transformers
+- safetensors
+- ols
+- feature-extraction
+- structured-prediction
+- intervention-model
+- numeric-model
+- fanuonai
+- custom_code
+- license:other
+- region:us
+downloads: 0
+likes: 1
+modelId: fanuonai/OLs
+author: fanuonai
+sha: 4fe3b02a387df51bd35c437088ffb24783d72953
+lastModified: '2026-12-15T15:35:48.000Z'
+gated: false
+disabled: false
+model-index: null
+config:
+  architectures:
+  - OLSForOutcomePrediction
+  auto_map:
+    AutoConfig: config.OLSConfig
+    AutoModel: model.OLSForOutcomePrediction
+  model_type: ols
+cardData:
+  license: other
+  license_name: ps-nc-1.0
+  license_link: LICENSE
+  library_name: transformers
+  tags:
+  - structured-prediction
+  - intervention-model
+  - numeric-model
+  - fanuonai
+transformersInfo:
+  auto_model: AutoModel
+  custom_class: model.OLSForOutcomePrediction
+  pipeline_tag: feature-extraction
+siblings:
+- rfilename: LICENSE
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: config.py
+- rfilename: features.json
+- rfilename: model.py
+- rfilename: model.safetensors
+- rfilename: preprocessor.json
+- rfilename: processor.py
+spaces: []
+createdAt: '2026-12-15T15:12:47.000Z'
+safetensors:
+  parameters:
+    F32: 49831941
+  total: 49831941
+usedStorage: 199334924
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson:
+  action_features: 4
+  architectures:
+  - OLSForOutcomePrediction
+  company: FanuonAI
+  depth: 11
+  dropout: 0.05
+  dtype: float32
+  hidden_dim: 2100
+  hidden_size: 2100
+  input_dim: 448
+  license: Ps-NC-1.0
+  model_type: ols
+  node_features: 8
+  num_hidden_layers: 11
+  num_nodes: 16
+  parameter_count: 49831963
+  target_parameters: 50000000
+  task: structured_intervention_outcome_prediction
+  tie_word_embeddings: false
+  auto_map:
+    AutoConfig: config.OLSConfig
+    AutoModel: model.OLSForOutcomePrediction
+onnxFiles: {}
+safetensorsSizeMb: 199.3
+approxSizeMb: 199.3
+fetchedAt: '2026-12-15T22:54:00.000Z'

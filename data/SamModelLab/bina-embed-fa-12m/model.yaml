@@ -1,0 +1,80 @@
+_id: 6b1dbbd20118c08cae0b08e8
+id: SamModelLab/bina-embed-fa-12m
+private: false
+pipeline_tag: feature-extraction
+tags:
+- model2vec
+- static-embeddings
+- persian
+- bilingual
+- int8
+- mteb
+- feature-extraction
+- fa
+- en
+- license:apache-2.0
+- region:us
+downloads: 0
+likes: 3
+modelId: SamModelLab/bina-embed-fa-12m
+author: SamModelLab
+sha: e46f7b90bf16eb1e15465564a3bfa989d93c4a14
+lastModified: '2026-12-15T19:12:46.000Z'
+gated: false
+disabled: false
+model-index: null
+config:
+  architectures:
+  - StaticModel
+  model_type: model2vec
+cardData:
+  license: apache-2.0
+  language:
+  - fa
+  - en
+  pipeline_tag: feature-extraction
+  tags:
+  - static-embeddings
+  - persian
+  - bilingual
+  - int8
+  - mteb
+siblings:
+- rfilename: .gitattributes
+- rfilename: LICENSE
+- rfilename: README.md
+- rfilename: assets/banner.jpg
+- rfilename: assets/benchmarks.png
+- rfilename: config.json
+- rfilename: model_int8.safetensors
+- rfilename: normalizer.py
+- rfilename: tokenizer.json
+spaces: []
+createdAt: '2026-12-12T21:25:38.000Z'
+usedStorage: 150053832
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson:
+  model_type: model2vec
+  architectures:
+  - StaticModel
+  vocab_size: 48000
+  hidden_dim: 256
+  seq_length: 512
+  normalize: true
+  pooling: mean
+  apply_zipf: false
+  zero_pad_and_unk: true
+  matryoshka_dims:
+  - 256
+  - 192
+  - 128
+  - 64
+  teacher: Qwen/Qwen3-Embedding-4B (+ BAAI/bge-m3 Gram)
+  dtype: int8_per_row
+onnxFiles: {}
+safetensorsSizeMb: 12.4
+approxSizeMb: 0.0
+fetchedAt: '2026-12-15T22:54:00.000Z'

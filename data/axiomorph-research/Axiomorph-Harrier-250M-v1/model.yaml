@@ -1,0 +1,138 @@
+_id: 6b20bc7b29cbba598421d545
+id: axiomorph-research/Axiomorph-Harrier-250M-v1
+private: false
+pipeline_tag: feature-extraction
+library_name: sentence-transformers
+tags:
+- sentence-transformers
+- safetensors
+- gemma3_text
+- feature-extraction
+- sentence-similarity
+- mteb
+- embeddings
+- en
+- base_model:microsoft/harrier-oss-v1-270m
+- base_model:finetune:microsoft/harrier-oss-v1-270m
+- license:mit
+- text-embeddings-inference
+- endpoints_compatible
+- region:us
+downloads: 3
+likes: 0
+modelId: axiomorph-research/Axiomorph-Harrier-250M-v1
+author: axiomorph-research
+sha: c1fad814015a63ffc9df3a0b22d4ea872d3ab456
+lastModified: '2026-12-15T04:05:32.000Z'
+gated: false
+disabled: false
+mask_token: <mask>
+model-index: null
+config:
+  architectures:
+  - Gemma3TextModel
+  model_type: gemma3_text
+  tokenizer_config:
+    use_default_system_prompt: false
+    bos_token: <bos>
+    eos_token: <eos>
+    unk_token: <unk>
+    pad_token: <pad>
+    mask_token: <mask>
+cardData:
+  license: mit
+  language:
+  - en
+  tags:
+  - sentence-transformers
+  - feature-extraction
+  - sentence-similarity
+  - mteb
+  - embeddings
+  base_model: microsoft/harrier-oss-v1-270m
+  library_name: sentence-transformers
+siblings:
+- rfilename: .gitattributes
+- rfilename: 1_Pooling/config.json
+- rfilename: 2_Normalize/config.json
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: config_sentence_transformers.json
+- rfilename: model.safetensors
+- rfilename: modules.json
+- rfilename: sentence_bert_config.json
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+spaces:
+- mteb/leaderboard
+createdAt: '2026-12-15T04:05:15.000Z'
+safetensors:
+  parameters:
+    BF16: 249850496
+  total: 249850496
+usedStorage: 533111540
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 3
+inferenceProviderMapping: {}
+configJson:
+  _sliding_window_pattern: 1
+  architectures:
+  - Gemma3TextModel
+  attention_bias: false
+  attention_dropout: 0.0
+  attn_logit_softcapping: null
+  bos_token_id: 2
+  dtype: bfloat16
+  eos_token_id: 1
+  final_logit_softcapping: null
+  head_dim: 256
+  hidden_activation: gelu_pytorch_tanh
+  hidden_size: 640
+  initializer_range: 0.02
+  intermediate_size: 1520
+  layer_types:
+  - full_attention
+  - full_attention
+  - full_attention
+  - full_attention
+  - full_attention
+  - full_attention
+  - full_attention
+  - full_attention
+  - full_attention
+  - full_attention
+  - full_attention
+  - full_attention
+  - full_attention
+  - full_attention
+  - full_attention
+  - full_attention
+  - full_attention
+  - full_attention
+  max_position_embeddings: 32768
+  model_type: gemma3_text
+  num_attention_heads: 4
+  num_hidden_layers: 18
+  num_key_value_heads: 1
+  pad_token_id: 0
+  query_pre_attn_scalar: 256
+  rms_norm_eps: 1.0e-06
+  rope_parameters:
+    full_attention:
+      rope_theta: 1000000.0
+      rope_type: default
+    sliding_attention:
+      rope_theta: 10000.0
+      rope_type: default
+  sliding_window: 512
+  sliding_window_pattern: 1
+  tie_word_embeddings: true
+  transformers_version: 5.20.2
+  use_bidirectional_attention: false
+  use_cache: false
+  vocab_size: 262144
+onnxFiles: {}
+safetensorsSizeMb: 499.7
+approxSizeMb: 499.7
+fetchedAt: '2026-12-15T22:54:00.000Z'

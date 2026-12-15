@@ -1,0 +1,145 @@
+_id: 6b1cb0ef0e3093c3b127442b
+id: Younicorn/gte-modernbert-base-ONNX
+private: false
+pipeline_tag: sentence-similarity
+library_name: onnx
+tags:
+- onnx
+- modernbert
+- quantized
+- 8-bit precision
+- fp8
+- q8f16
+- int16
+- dynamic
+- feature-extraction
+- mteb
+- embedding
+- sentence-similarity
+- en
+- base_model:Alibaba-NLP/gte-modernbert-base
+- base_model:quantized:Alibaba-NLP/gte-modernbert-base
+- license:apache-2.0
+- text-embeddings-inference
+- endpoints_compatible
+- region:us
+downloads: 68
+likes: 0
+modelId: Younicorn/gte-modernbert-base-ONNX
+author: Younicorn
+sha: 78ae5b9e538d2d55473826592ab2ac6dfd9fc062
+lastModified: '2026-12-15T22:30:24.000Z'
+gated: false
+disabled: false
+mask_token: '[MASK]'
+widgetData:
+- source_sentence: That is a happy person
+  sentences:
+  - That is a happy dog
+  - That is a very happy person
+  - Today is a sunny day
+model-index: null
+config:
+  architectures:
+  - ModernBertModel
+  model_type: modernbert
+  tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
+    cls_token: '[CLS]'
+    mask_token: '[MASK]'
+cardData:
+  license: apache-2.0
+  base_model: Alibaba-NLP/gte-modernbert-base
+  library_name: onnx
+  pipeline_tag: sentence-similarity
+  language:
+  - en
+  tags:
+  - onnx
+  - quantized
+  - 8-bit precision
+  - fp8
+  - q8f16
+  - int16
+  - dynamic
+  - modernbert
+  - feature-extraction
+  - mteb
+  - embedding
+siblings:
+- rfilename: .gitattributes
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: manifest.json
+- rfilename: onnx/model_fp16.onnx
+- rfilename: onnx/model_fp8.onnx
+- rfilename: onnx/model_int16.onnx
+- rfilename: onnx/model_q8f16.onnx
+- rfilename: onnx/model_yd-q8mf16.onnx
+- rfilename: special_tokens_map.json
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+spaces: []
+createdAt: '2026-12-12T02:26:55.000Z'
+usedStorage: 1076435104
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 68
+inferenceProviderMapping: {}
+configJson:
+  architectures:
+  - ModernBertModel
+  attention_bias: false
+  attention_dropout: 0.0
+  bos_token_id: 50281
+  classifier_activation: gelu
+  classifier_bias: false
+  classifier_dropout: 0.0
+  classifier_pooling: mean
+  cls_token_id: 50281
+  decoder_bias: true
+  deterministic_flash_attn: false
+  dtype: float32
+  embedding_dropout: 0.0
+  eos_token_id: 50282
+  global_attn_every_n_layers: 3
+  global_rope_theta: 160000.0
+  gradient_checkpointing: false
+  hidden_activation: gelu
+  hidden_size: 768
+  initializer_cutoff_factor: 2.0
+  initializer_range: 0.02
+  intermediate_size: 1152
+  layer_norm_eps: 1.0e-05
+  local_attention: 128
+  local_rope_theta: 10000.0
+  max_position_embeddings: 8192
+  mlp_bias: false
+  mlp_dropout: 0.0
+  model_type: modernbert
+  norm_bias: false
+  norm_eps: 1.0e-05
+  num_attention_heads: 12
+  num_hidden_layers: 22
+  pad_token_id: 50283
+  position_embedding_type: absolute
+  repad_logits_with_grad: false
+  sep_token_id: 50282
+  sparse_pred_ignore_index: -100
+  sparse_prediction: false
+  transformers_version: 4.57.6
+  vocab_size: 50368
+  transformers.js_config:
+    free_dimension_overrides:
+      batch_size: 1
+onnxFiles:
+  onnx/model_fp16.onnx: 298.7
+  onnx/model_fp8.onnx: 150.1
+  onnx/model_int16.onnx: 266.8
+  onnx/model_q8f16.onnx: 195.3
+  onnx/model_yd-q8mf16.onnx: 165.6
+safetensorsSizeMb: 0.0
+approxSizeMb: 0.0
+fetchedAt: '2026-12-15T22:54:00.000Z'

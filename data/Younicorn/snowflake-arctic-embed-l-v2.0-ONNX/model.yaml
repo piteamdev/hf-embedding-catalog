@@ -1,0 +1,296 @@
+_id: 6b1cd699f24ef608ec4805b5
+id: Younicorn/snowflake-arctic-embed-l-v2.0-ONNX
+private: false
+pipeline_tag: sentence-similarity
+library_name: onnx
+tags:
+- onnx
+- xlm-roberta
+- quantized
+- 4-bit precision
+- 8-bit precision
+- fp8
+- q4f16
+- q8f16
+- int16
+- q4
+- q8
+- dynamic
+- feature-extraction
+- mteb
+- arctic
+- snowflake-arctic-embed
+- sentence-similarity
+- af
+- ar
+- az
+- be
+- bg
+- bn
+- ca
+- ceb
+- cs
+- cy
+- da
+- de
+- el
+- en
+- es
+- et
+- eu
+- fa
+- fi
+- fr
+- gl
+- gu
+- he
+- hi
+- hr
+- ht
+- hu
+- hy
+- id
+- is
+- it
+- ja
+- jv
+- ka
+- kk
+- km
+- kn
+- ko
+- ky
+- lo
+- lt
+- lv
+- mk
+- ml
+- mn
+- mr
+- ms
+- my
+- ne
+- nl
+- pa
+- pl
+- pt
+- qu
+- ro
+- ru
+- si
+- sk
+- sl
+- so
+- sq
+- sr
+- sv
+- sw
+- ta
+- te
+- th
+- tl
+- tr
+- uk
+- ur
+- vi
+- yo
+- zh
+- base_model:Snowflake/snowflake-arctic-embed-l-v2.0
+- base_model:quantized:Snowflake/snowflake-arctic-embed-l-v2.0
+- license:apache-2.0
+- text-embeddings-inference
+- endpoints_compatible
+- region:us
+downloads: 54
+likes: 0
+modelId: Younicorn/snowflake-arctic-embed-l-v2.0-ONNX
+author: Younicorn
+sha: 6428b37c402da6979ec0c191842ba4c99fa43c67
+lastModified: '2026-12-15T22:35:51.000Z'
+gated: false
+disabled: false
+mask_token: <mask>
+model-index: null
+config:
+  architectures:
+  - XLMRobertaModel
+  model_type: xlm-roberta
+  tokenizer_config:
+    bos_token: <s>
+    eos_token: </s>
+    unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
+    mask_token: <mask>
+cardData:
+  license: apache-2.0
+  base_model: Snowflake/snowflake-arctic-embed-l-v2.0
+  library_name: onnx
+  pipeline_tag: sentence-similarity
+  language:
+  - af
+  - ar
+  - az
+  - be
+  - bg
+  - bn
+  - ca
+  - ceb
+  - cs
+  - cy
+  - da
+  - de
+  - el
+  - en
+  - es
+  - et
+  - eu
+  - fa
+  - fi
+  - fr
+  - gl
+  - gu
+  - he
+  - hi
+  - hr
+  - ht
+  - hu
+  - hy
+  - id
+  - is
+  - it
+  - ja
+  - jv
+  - ka
+  - kk
+  - km
+  - kn
+  - ko
+  - ky
+  - lo
+  - lt
+  - lv
+  - mk
+  - ml
+  - mn
+  - mr
+  - ms
+  - my
+  - ne
+  - nl
+  - pa
+  - pl
+  - pt
+  - qu
+  - ro
+  - ru
+  - si
+  - sk
+  - sl
+  - so
+  - sq
+  - sr
+  - sv
+  - sw
+  - ta
+  - te
+  - th
+  - tl
+  - tr
+  - uk
+  - ur
+  - vi
+  - yo
+  - zh
+  tags:
+  - onnx
+  - quantized
+  - 4-bit precision
+  - 8-bit precision
+  - fp8
+  - q4f16
+  - q8f16
+  - int16
+  - q4
+  - q8
+  - dynamic
+  - xlm-roberta
+  - feature-extraction
+  - mteb
+  - arctic
+  - snowflake-arctic-embed
+siblings:
+- rfilename: .gitattributes
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: manifest.json
+- rfilename: onnx/model_fp16.onnx
+- rfilename: onnx/model_fp16.onnx_data
+- rfilename: onnx/model_fp8.onnx
+- rfilename: onnx/model_int16.onnx
+- rfilename: onnx/model_int16.onnx_data
+- rfilename: onnx/model_q4.onnx
+- rfilename: onnx/model_q4f16.onnx
+- rfilename: onnx/model_q8.onnx
+- rfilename: onnx/model_q8.onnx_data
+- rfilename: onnx/model_q8f16.onnx
+- rfilename: onnx/model_yd-q4sf16.onnx
+- rfilename: sentencepiece.bpe.model
+- rfilename: special_tokens_map.json
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+spaces: []
+createdAt: '2026-12-12T05:07:37.000Z'
+usedStorage: 7350731587
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 54
+inferenceProviderMapping: {}
+configJson:
+  architectures:
+  - XLMRobertaModel
+  attention_probs_dropout_prob: 0.1
+  bos_token_id: 0
+  classifier_dropout: null
+  dtype: float32
+  eos_token_id: 2
+  hidden_act: gelu
+  hidden_dropout_prob: 0.1
+  hidden_size: 1024
+  initializer_range: 0.02
+  intermediate_size: 4096
+  layer_norm_eps: 1.0e-05
+  matryoshka_dimensions:
+  - 256
+  max_position_embeddings: 8194
+  model_type: xlm-roberta
+  num_attention_heads: 16
+  num_hidden_layers: 24
+  output_past: true
+  pad_token_id: 1
+  position_embedding_type: absolute
+  transformers_version: 4.57.6
+  type_vocab_size: 1
+  use_cache: true
+  vocab_size: 250002
+  transformers.js_config:
+    use_external_data_format:
+      model: true
+      model_fp16: true
+      model_int16: true
+      model_q8: true
+    free_dimension_overrides:
+      batch_size: 1
+onnxFiles:
+  onnx/model_fp16.onnx: 0.7
+  onnx/model_fp8.onnx: 568.6
+  onnx/model_int16.onnx: 2.2
+  onnx/model_q4.onnx: 1219.8
+  onnx/model_q4f16.onnx: 699.9
+  onnx/model_q8.onnx: 0.8
+  onnx/model_q8f16.onnx: 850.9
+  onnx/model_yd-q4sf16.onnx: 355.0
+safetensorsSizeMb: 0.0
+approxSizeMb: 0.0
+fetchedAt: '2026-12-15T22:54:00.000Z'

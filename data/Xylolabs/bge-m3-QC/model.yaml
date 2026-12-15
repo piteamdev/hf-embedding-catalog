@@ -1,0 +1,78 @@
+_id: 6b20f40d8ae02eb70c694782
+id: Xylolabs/bge-m3-QC
+private: false
+pipeline_tag: feature-extraction
+library_name: onnxruntime
+tags:
+- onnxruntime
+- onnx
+- qualcomm
+- hexagon
+- qnn
+- onnxruntime-qnn
+- feature-extraction
+- en
+- ko
+- zh
+- multilingual
+- base_model:BAAI/bge-m3
+- base_model:quantized:BAAI/bge-m3
+- license:mit
+- region:us
+downloads: 0
+likes: 0
+modelId: Xylolabs/bge-m3-QC
+author: Xylolabs
+sha: e7420206a70fa57fe97267c1b4650b6f07b12654
+lastModified: '2026-12-15T08:02:44.000Z'
+gated: false
+disabled: false
+model-index: null
+config: {}
+cardData:
+  license: mit
+  base_model:
+  - BAAI/bge-m3
+  base_model_relation: quantized
+  library_name: onnxruntime
+  pipeline_tag: feature-extraction
+  language:
+  - en
+  - ko
+  - zh
+  - multilingual
+  tags:
+  - qualcomm
+  - hexagon
+  - qnn
+  - onnxruntime-qnn
+siblings:
+- rfilename: .gitattributes
+- rfilename: BENCHMARKS.md
+- rfilename: LICENSE
+- rfilename: MANIFEST
+- rfilename: NOTICE
+- rfilename: README.md
+- rfilename: embed_aux.npz
+- rfilename: manifest.json
+- rfilename: run_bge_m3_qc.py
+- rfilename: shard0_w8a16_htpv68_ctx.onnx
+- rfilename: shard0_w8a16_htpv68_ctx_qnn.bin
+- rfilename: shard1_w8a16_htpv68_ctx.onnx
+- rfilename: shard1_w8a16_htpv68_ctx_qnn.bin
+- rfilename: tokenizer.json
+- rfilename: word_embeddings.fp16.npy
+spaces: []
+createdAt: '2026-12-15T08:02:21.000Z'
+usedStorage: 903135889
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson: null
+onnxFiles:
+  shard0_w8a16_htpv68_ctx.onnx: 0.0
+  shard1_w8a16_htpv68_ctx.onnx: 0.0
+safetensorsSizeMb: 0.0
+approxSizeMb: 0.0
+fetchedAt: '2026-12-15T22:54:00.000Z'

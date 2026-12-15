@@ -1,0 +1,1012 @@
+_id: 6b20e78a40b4d6f02529d844
+id: twangodev/omniASR-W2V-300M-hmong-screener
+private: false
+pipeline_tag: feature-extraction
+library_name: transformers
+tags:
+- transformers
+- safetensors
+- omni_hmong_screener
+- feature-extraction
+- audio
+- pronunciation-assessment
+- custom_code
+- hmn
+- arxiv:2601.09050
+- base_model:facebook/omniASR-W2V-300M
+- base_model:finetune:facebook/omniASR-W2V-300M
+- region:us
+downloads: 0
+likes: 0
+modelId: twangodev/omniASR-W2V-300M-hmong-screener
+author: twangodev
+sha: 5f14bceacf263f26c85421ec05bf7b4f01c3bc7f
+lastModified: '2026-12-15T07:13:34.000Z'
+gated: false
+disabled: false
+model-index: null
+config:
+  architectures:
+  - OmniScreener
+  auto_map:
+    AutoConfig: modeling_omni.OmniScreenerConfig
+    AutoModel: modeling_omni.OmniScreener
+  model_type: omni_hmong_screener
+cardData:
+  library_name: transformers
+  language:
+  - hmn
+  base_model: facebook/omniASR-W2V-300M
+  tags:
+  - audio
+  - pronunciation-assessment
+transformersInfo:
+  auto_model: AutoModel
+  custom_class: modeling_omni.OmniScreener
+  pipeline_tag: feature-extraction
+siblings:
+- rfilename: .gitattributes
+- rfilename: LICENSE
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: model.safetensors
+- rfilename: modeling_omni.py
+spaces:
+- twangodev/hmong-word-test
+createdAt: '2026-12-15T07:08:58.000Z'
+safetensors:
+  parameters:
+    F32: 315804316
+  total: 315804316
+usedStorage: 1263270192
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson:
+  transformers_version: 5.22.2
+  architectures:
+  - OmniScreener
+  output_hidden_states: false
+  return_dict: true
+  dtype: float32
+  chunk_size_feed_forward: 0
+  is_encoder_decoder: false
+  problem_type: null
+  vocab_size: 28
+  hidden_size: 1024
+  num_hidden_layers: 24
+  num_attention_heads: 16
+  intermediate_size: 4096
+  hidden_act: gelu
+  hidden_dropout: 0.0
+  activation_dropout: 0.0
+  attention_dropout: 0.1
+  feat_proj_dropout: 0.0
+  feat_quantizer_dropout: 0.0
+  final_dropout: 0.1
+  layerdrop: 0.0
+  initializer_range: 0.02
+  layer_norm_eps: 1.0e-05
+  feat_extract_norm: layer
+  feat_extract_activation: gelu
+  conv_dim:
+  - 512
+  - 512
+  - 512
+  - 512
+  - 512
+  - 512
+  - 512
+  conv_stride:
+  - 5
+  - 2
+  - 2
+  - 2
+  - 2
+  - 2
+  - 2
+  conv_kernel:
+  - 10
+  - 3
+  - 3
+  - 3
+  - 3
+  - 2
+  - 2
+  conv_bias: true
+  num_conv_pos_embeddings: 128
+  num_conv_pos_embedding_groups: 16
+  do_stable_layer_norm: true
+  apply_spec_augment: true
+  mask_time_prob: 0.0
+  mask_time_length: 10
+  mask_time_min_masks: 0
+  mask_feature_prob: 0.0
+  mask_feature_length: 10
+  mask_feature_min_masks: 0
+  num_codevectors_per_group: 320
+  num_codevector_groups: 2
+  contrastive_logits_temperature: 0.1
+  num_negatives: 100
+  codevector_dim: 256
+  proj_codevector_dim: 256
+  diversity_loss_weight: 0.1
+  ctc_loss_reduction: sum
+  ctc_zero_infinity: false
+  use_weighted_layer_sum: false
+  classifier_proj_size: 256
+  tdnn_dim:
+  - 512
+  - 512
+  - 512
+  - 512
+  - 1500
+  tdnn_kernel:
+  - 5
+  - 3
+  - 3
+  - 1
+  - 1
+  tdnn_dilation:
+  - 1
+  - 2
+  - 3
+  - 1
+  - 1
+  xvector_output_dim: 512
+  pad_token_id: 0
+  bos_token_id: null
+  eos_token_id: null
+  add_adapter: false
+  adapter_kernel_size: 3
+  adapter_stride: 2
+  num_adapter_layers: 3
+  output_hidden_size: 1024
+  adapter_attn_dim: null
+  num_feat_extract_layers: 7
+  _name_or_path: ''
+  model_type: omni_hmong_screener
+  output_attentions: false
+  auto_map:
+    AutoConfig: modeling_omni.OmniScreenerConfig
+    AutoModel: modeling_omni.OmniScreener
+  ctc_vocabulary:
+  - <blank>
+  - <unk>
+  - a
+  - b
+  - c
+  - d
+  - e
+  - f
+  - g
+  - h
+  - i
+  - j
+  - k
+  - l
+  - m
+  - n
+  - o
+  - p
+  - q
+  - r
+  - s
+  - t
+  - u
+  - v
+  - w
+  - x
+  - y
+  - z
+  sampling_rate: 16000
+  screening_layer: 19
+  projection_rank: 64
+  prompts:
+  - word: av
+    list: 1
+    position: 30
+    cutoff: 0.40453192591667175
+  - word: caum
+    list: 3
+    position: 20
+    cutoff: 0.559843897819519
+  - word: ce
+    list: 1
+    position: 8
+    cutoff: 0.4945925176143646
+  - word: ces
+    list: 2
+    position: 9
+    cutoff: 0.4744645655155182
+  - word: cev
+    list: 3
+    position: 19
+    cutoff: 0.2718058228492737
+  - word: chais
+    list: 2
+    position: 20
+    cutoff: 0.4012032747268677
+  - word: chaw
+    list: 3
+    position: 50
+    cutoff: 0.3760508894920349
+  - word: cheb
+    list: 1
+    position: 32
+    cutoff: 0.4805026948451996
+  - word: chiv
+    list: 4
+    position: 10
+    cutoff: 0.559843897819519
+  - word: cia
+    list: 4
+    position: 24
+    cutoff: 0.559843897819519
+  - word: cuag
+    list: 4
+    position: 8
+    cutoff: 0.6214793920516968
+  - word: cuaj
+    list: 2
+    position: 49
+    cutoff: 0.5254815816879272
+  - word: cug
+    list: 1
+    position: 37
+    cutoff: 0.5908860564231873
+  - word: dab
+    list: 3
+    position: 4
+    cutoff: 0.5908860564231873
+  - word: daim
+    list: 3
+    position: 17
+    cutoff: 0.6214793920516968
+  - word: dais
+    list: 4
+    position: 2
+    cutoff: 0.5372961759567261
+  - word: daws
+    list: 2
+    position: 11
+    cutoff: 0.569263219833374
+  - word: dej
+    list: 1
+    position: 18
+    cutoff: 0.5856025218963623
+  - word: dhau
+    list: 4
+    position: 32
+    cutoff: 0.5269989967346191
+  - word: dhia
+    list: 1
+    position: 46
+    cutoff: 0.5445543527603149
+  - word: faus
+    list: 2
+    position: 33
+    cutoff: 0.5790420770645142
+  - word: hais
+    list: 3
+    position: 35
+    cutoff: 0.4561316967010498
+  - word: hau
+    list: 1
+    position: 2
+    cutoff: 0.5043483972549438
+  - word: haus
+    list: 2
+    position: 28
+    cutoff: 0.540435791015625
+  - word: hlawv
+    list: 4
+    position: 29
+    cutoff: 0.3127555847167969
+  - word: hli
+    list: 2
+    position: 46
+    cutoff: 0.5908860564231873
+  - word: hluas
+    list: 3
+    position: 24
+    cutoff: 0.5814477205276489
+  - word: hlub
+    list: 1
+    position: 36
+    cutoff: 0.5908860564231873
+  - word: hmoov
+    list: 4
+    position: 37
+    cutoff: 0.5684567093849182
+  - word: hnav
+    list: 4
+    position: 41
+    cutoff: 0.46285390853881836
+  - word: hnov
+    list: 3
+    position: 5
+    cutoff: 0.5908860564231873
+  - word: hnub
+    list: 1
+    position: 33
+    cutoff: 0.6028723120689392
+  - word: hnyuv
+    list: 1
+    position: 49
+    cutoff: 0.5908860564231873
+  - word: hu
+    list: 4
+    position: 48
+    cutoff: 0.5549150705337524
+  - word: hub
+    list: 3
+    position: 22
+    cutoff: 0.5092262029647827
+  - word: huv
+    list: 2
+    position: 27
+    cutoff: 0.5400000214576721
+  - word: ib
+    list: 2
+    position: 16
+    cutoff: 0.5703980922698975
+  - word: kab
+    list: 3
+    position: 10
+    cutoff: 0.6214793920516968
+  - word: kaj
+    list: 4
+    position: 50
+    cutoff: 0.6214793920516968
+  - word: kaus
+    list: 2
+    position: 31
+    cutoff: 0.5908860564231873
+  - word: kawg
+    list: 1
+    position: 3
+    cutoff: 0.5908860564231873
+  - word: kev
+    list: 2
+    position: 13
+    cutoff: 0.30093592405319214
+  - word: khawb
+    list: 2
+    position: 10
+    cutoff: 0.5109649300575256
+  - word: kho
+    list: 3
+    position: 23
+    cutoff: 0.5908860564231873
+  - word: khwv
+    list: 4
+    position: 27
+    cutoff: 0.38093000650405884
+  - word: kib
+    list: 1
+    position: 42
+    cutoff: 0.37599220871925354
+  - word: kub
+    list: 4
+    position: 42
+    cutoff: 0.5908860564231873
+  - word: kuv
+    list: 3
+    position: 30
+    cutoff: 0.5908860564231873
+  - word: laus
+    list: 4
+    position: 26
+    cutoff: 0.48470255732536316
+  - word: lawv
+    list: 2
+    position: 48
+    cutoff: 0.47855252027511597
+  - word: liab
+    list: 1
+    position: 19
+    cutoff: 0.5908860564231873
+  - word: lig
+    list: 3
+    position: 7
+    cutoff: 0.6214793920516968
+  - word: lim
+    list: 1
+    position: 24
+    cutoff: 0.6214793920516968
+  - word: loj
+    list: 3
+    position: 45
+    cutoff: 0.6448923349380493
+  - word: los
+    list: 2
+    position: 19
+    cutoff: 0.5879800915718079
+  - word: lov
+    list: 1
+    position: 43
+    cutoff: 0.6177972555160522
+  - word: luag
+    list: 3
+    position: 9
+    cutoff: 0.5908860564231873
+  - word: lub
+    list: 4
+    position: 14
+    cutoff: 0.6394754648208618
+  - word: luj
+    list: 4
+    position: 17
+    cutoff: 0.6394754648208618
+  - word: lus
+    list: 3
+    position: 36
+    cutoff: 0.5344729423522949
+  - word: lwj
+    list: 2
+    position: 35
+    cutoff: 0.5908860564231873
+  - word: me
+    list: 4
+    position: 40
+    cutoff: 0.5621228814125061
+  - word: mis
+    list: 1
+    position: 10
+    cutoff: 0.5908860564231873
+  - word: mloog
+    list: 2
+    position: 29
+    cutoff: 0.5908860564231873
+  - word: mos
+    list: 3
+    position: 47
+    cutoff: 0.6051696538925171
+  - word: mov
+    list: 2
+    position: 30
+    cutoff: 0.6214793920516968
+  - word: muab
+    list: 1
+    position: 50
+    cutoff: 0.6448923349380493
+  - word: muag
+    list: 4
+    position: 5
+    cutoff: 0.6448923349380493
+  - word: muaj
+    list: 2
+    position: 23
+    cutoff: 0.6448923349380493
+  - word: mus
+    list: 3
+    position: 43
+    cutoff: 0.5348097681999207
+  - word: nab
+    list: 3
+    position: 29
+    cutoff: 0.5613121390342712
+  - word: nag
+    list: 1
+    position: 1
+    cutoff: 0.6448923349380493
+  - word: nas
+    list: 4
+    position: 45
+    cutoff: 0.614655613899231
+  - word: ncauj
+    list: 3
+    position: 12
+    cutoff: 0.5908860564231873
+  - word: ncaws
+    list: 1
+    position: 41
+    cutoff: 0.45212045311927795
+  - word: nce
+    list: 4
+    position: 44
+    cutoff: 0.5808837413787842
+  - word: nco
+    list: 2
+    position: 41
+    cutoff: 0.5908860564231873
+  - word: neb
+    list: 4
+    position: 19
+    cutoff: 0.5908860564231873
+  - word: neeg
+    list: 3
+    position: 11
+    cutoff: 0.6214793920516968
+  - word: nees
+    list: 1
+    position: 23
+    cutoff: 0.5961980819702148
+  - word: niam
+    list: 3
+    position: 8
+    cutoff: 0.5908860564231873
+  - word: nkaum
+    list: 3
+    position: 18
+    cutoff: 0.5487806797027588
+  - word: nkees
+    list: 2
+    position: 40
+    cutoff: 0.5908860564231873
+  - word: 'no'
+    list: 3
+    position: 3
+    cutoff: 0.5101748108863831
+  - word: noj
+    list: 4
+    position: 22
+    cutoff: 0.6617008447647095
+  - word: nom
+    list: 2
+    position: 22
+    cutoff: 0.5770799517631531
+  - word: nov
+    list: 1
+    position: 4
+    cutoff: 0.6320365071296692
+  - word: npe
+    list: 2
+    position: 42
+    cutoff: 0.5808837413787842
+  - word: nplaum
+    list: 2
+    position: 26
+    cutoff: 0.5808837413787842
+  - word: nplawm
+    list: 4
+    position: 13
+    cutoff: 0.5808837413787842
+  - word: nplej
+    list: 3
+    position: 33
+    cutoff: 0.5908860564231873
+  - word: nplhaib
+    list: 1
+    position: 44
+    cutoff: 0.5808837413787842
+  - word: npog
+    list: 4
+    position: 1
+    cutoff: 0.5808837413787842
+  - word: npua
+    list: 1
+    position: 22
+    cutoff: 0.5908860564231873
+  - word: nqa
+    list: 4
+    position: 49
+    cutoff: 0.5808837413787842
+  - word: nqhis
+    list: 2
+    position: 24
+    cutoff: 0.5665737986564636
+  - word: nqis
+    list: 3
+    position: 21
+    cutoff: 0.37728914618492126
+  - word: nres
+    list: 1
+    position: 38
+    cutoff: 0.5808837413787842
+  - word: nrhiav
+    list: 1
+    position: 6
+    cutoff: 0.4713245928287506
+  - word: nroj
+    list: 4
+    position: 23
+    cutoff: 0.6214793920516968
+  - word: nrov
+    list: 2
+    position: 12
+    cutoff: 0.6214793920516968
+  - word: nruas
+    list: 3
+    position: 41
+    cutoff: 0.52198725938797
+  - word: ntaus
+    list: 4
+    position: 39
+    cutoff: 0.559843897819519
+  - word: nthab
+    list: 4
+    position: 4
+    cutoff: 0.5908860564231873
+  - word: nthe
+    list: 1
+    position: 25
+    cutoff: 0.5703980922698975
+  - word: ntiav
+    list: 3
+    position: 31
+    cutoff: 0.4121331572532654
+  - word: ntsaum
+    list: 1
+    position: 31
+    cutoff: 0.5536438226699829
+  - word: ntsib
+    list: 4
+    position: 33
+    cutoff: 0.5908860564231873
+  - word: ntsuab
+    list: 3
+    position: 13
+    cutoff: 0.5908860564231873
+  - word: ntuas
+    list: 1
+    position: 14
+    cutoff: 0.5185905694961548
+  - word: ntuj
+    list: 2
+    position: 3
+    cutoff: 0.559843897819519
+  - word: ntxawm
+    list: 3
+    position: 25
+    cutoff: 0.5908860564231873
+  - word: ntxhais
+    list: 2
+    position: 45
+    cutoff: 0.5808837413787842
+  - word: ntxhi
+    list: 1
+    position: 29
+    cutoff: 0.5908860564231873
+  - word: ntxias
+    list: 4
+    position: 15
+    cutoff: 0.5862544178962708
+  - word: ntxov
+    list: 1
+    position: 47
+    cutoff: 0.5908860564231873
+  - word: nug
+    list: 2
+    position: 2
+    cutoff: 0.6119756698608398
+  - word: nus
+    list: 2
+    position: 36
+    cutoff: 0.5351661443710327
+  - word: nyiaj
+    list: 1
+    position: 28
+    cutoff: 0.6233155131340027
+  - word: nyiam
+    list: 3
+    position: 26
+    cutoff: 0.6448923349380493
+  - word: nyias
+    list: 2
+    position: 4
+    cutoff: 0.6250082850456238
+  - word: nyob
+    list: 4
+    position: 34
+    cutoff: 0.5908860564231873
+  - word: nyuj
+    list: 2
+    position: 32
+    cutoff: 0.5908860564231873
+  - word: os
+    list: 4
+    position: 9
+    cutoff: 0.5908860564231873
+  - word: paj
+    list: 3
+    position: 48
+    cutoff: 0.5908860564231873
+  - word: phom
+    list: 1
+    position: 40
+    cutoff: 0.5908860564231873
+  - word: pib
+    list: 3
+    position: 46
+    cutoff: 0.5908860564231873
+  - word: plab
+    list: 2
+    position: 21
+    cutoff: 0.5908860564231873
+  - word: pluag
+    list: 4
+    position: 36
+    cutoff: 0.5908860564231873
+  - word: pom
+    list: 4
+    position: 11
+    cutoff: 0.5908860564231873
+  - word: puas
+    list: 1
+    position: 16
+    cutoff: 0.47603335976600647
+  - word: pw
+    list: 2
+    position: 18
+    cutoff: 0.427677184343338
+  - word: qa
+    list: 2
+    position: 6
+    cutoff: 0.5908860564231873
+  - word: qe
+    list: 3
+    position: 27
+    cutoff: 0.5808837413787842
+  - word: qhib
+    list: 3
+    position: 38
+    cutoff: 0.4449602961540222
+  - word: qw
+    list: 1
+    position: 15
+    cutoff: 0.5548373460769653
+  - word: rawg
+    list: 2
+    position: 1
+    cutoff: 0.5908860564231873
+  - word: ris
+    list: 4
+    position: 3
+    cutoff: 0.5584731698036194
+  - word: roj
+    list: 3
+    position: 14
+    cutoff: 0.5908860564231873
+  - word: rooj
+    list: 1
+    position: 34
+    cutoff: 0.5908860564231873
+  - word: siab
+    list: 2
+    position: 44
+    cutoff: 0.5908860564231873
+  - word: so
+    list: 1
+    position: 39
+    cutoff: 0.5908860564231873
+  - word: su
+    list: 4
+    position: 21
+    cutoff: 0.5218167304992676
+  - word: tais
+    list: 3
+    position: 44
+    cutoff: 0.5908860564231873
+  - word: tawb
+    list: 1
+    position: 20
+    cutoff: 0.5207863450050354
+  - word: tawm
+    list: 4
+    position: 16
+    cutoff: 0.6295597553253174
+  - word: taws
+    list: 1
+    position: 5
+    cutoff: 0.4783727824687958
+  - word: teb
+    list: 2
+    position: 39
+    cutoff: 0.6214793920516968
+  - word: tes
+    list: 4
+    position: 7
+    cutoff: 0.5372445583343506
+  - word: thab
+    list: 3
+    position: 34
+    cutoff: 0.5908860564231873
+  - word: thawb
+    list: 4
+    position: 12
+    cutoff: 0.4968392252922058
+  - word: tho
+    list: 2
+    position: 14
+    cutoff: 0.6028723120689392
+  - word: thov
+    list: 1
+    position: 35
+    cutoff: 0.5724444389343262
+  - word: tiag
+    list: 3
+    position: 1
+    cutoff: 0.6214793920516968
+  - word: tiam
+    list: 2
+    position: 37
+    cutoff: 0.6214793920516968
+  - word: to
+    list: 4
+    position: 18
+    cutoff: 0.5709675550460815
+  - word: toj
+    list: 1
+    position: 48
+    cutoff: 0.6394754648208618
+  - word: tos
+    list: 1
+    position: 12
+    cutoff: 0.6394754648208618
+  - word: tsaus
+    list: 1
+    position: 45
+    cutoff: 0.568895697593689
+  - word: tseeb
+    list: 4
+    position: 20
+    cutoff: 0.58995121717453
+  - word: tsev
+    list: 2
+    position: 38
+    cutoff: 0.5808837413787842
+  - word: tsho
+    list: 2
+    position: 43
+    cutoff: 0.5908860564231873
+  - word: tshuab
+    list: 3
+    position: 16
+    cutoff: 0.5908860564231873
+  - word: tshwm
+    list: 1
+    position: 21
+    cutoff: 0.5908860564231873
+  - word: tsiaj
+    list: 4
+    position: 43
+    cutoff: 0.5908860564231873
+  - word: tsim
+    list: 4
+    position: 6
+    cutoff: 0.5908860564231873
+  - word: tso
+    list: 3
+    position: 39
+    cutoff: 0.5908860564231873
+  - word: tuab
+    list: 2
+    position: 7
+    cutoff: 0.6003836393356323
+  - word: tuag
+    list: 2
+    position: 5
+    cutoff: 0.6394754648208618
+  - word: tuam
+    list: 4
+    position: 46
+    cutoff: 0.6394754648208618
+  - word: tub
+    list: 3
+    position: 15
+    cutoff: 0.5908860564231873
+  - word: tw
+    list: 3
+    position: 49
+    cutoff: 0.5908860564231873
+  - word: txaus
+    list: 1
+    position: 17
+    cutoff: 0.5808837413787842
+  - word: txav
+    list: 3
+    position: 32
+    cutoff: 0.5808837413787842
+  - word: txeeb
+    list: 2
+    position: 47
+    cutoff: 0.5808837413787842
+  - word: txhais
+    list: 4
+    position: 31
+    cutoff: 0.5908860564231873
+  - word: txhaum
+    list: 1
+    position: 11
+    cutoff: 0.5908860564231873
+  - word: txhuam
+    list: 2
+    position: 8
+    cutoff: 0.5908860564231873
+  - word: txiav
+    list: 4
+    position: 25
+    cutoff: 0.5808837413787842
+  - word: vaj
+    list: 1
+    position: 13
+    cutoff: 0.5880078077316284
+  - word: vau
+    list: 3
+    position: 6
+    cutoff: 0.5424727201461792
+  - word: vauv
+    list: 4
+    position: 38
+    cutoff: 0.43983352184295654
+  - word: vim
+    list: 2
+    position: 17
+    cutoff: 0.5571001172065735
+  - word: wb
+    list: 3
+    position: 28
+    cutoff: 0.5908860564231873
+  - word: xeem
+    list: 3
+    position: 37
+    cutoff: 0.5908860564231873
+  - word: xob
+    list: 2
+    position: 50
+    cutoff: 0.5908860564231873
+  - word: xuas
+    list: 1
+    position: 7
+    cutoff: 0.5908860564231873
+  - word: xwb
+    list: 4
+    position: 30
+    cutoff: 0.5908860564231873
+  - word: xya
+    list: 2
+    position: 34
+    cutoff: 0.4813176691532135
+  - word: xyab
+    list: 1
+    position: 9
+    cutoff: 0.44965773820877075
+  - word: xyoo
+    list: 3
+    position: 42
+    cutoff: 0.5908860564231873
+  - word: xyuas
+    list: 4
+    position: 47
+    cutoff: 0.3718123435974121
+  - word: yav
+    list: 2
+    position: 25
+    cutoff: 0.5808837413787842
+  - word: yawg
+    list: 3
+    position: 2
+    cutoff: 0.5908860564231873
+  - word: yos
+    list: 4
+    position: 28
+    cutoff: 0.48579874634742737
+  - word: yug
+    list: 1
+    position: 26
+    cutoff: 0.5908860564231873
+  - word: zais
+    list: 1
+    position: 27
+    cutoff: 0.48196902871131897
+  - word: zes
+    list: 4
+    position: 35
+    cutoff: 0.4947284162044525
+  - word: ziab
+    list: 2
+    position: 15
+    cutoff: 0.5908860564231873
+  - word: zoo
+    list: 3
+    position: 40
+    cutoff: 0.5889424681663513
+  base_model_name_or_path: facebook/omniASR-W2V-300M
+  base_model_revision: e20053922d00fec2aad44fb039560e23acf43a19
+onnxFiles: {}
+safetensorsSizeMb: 1263.3
+approxSizeMb: 1263.2
+fetchedAt: '2026-12-15T22:54:00.000Z'

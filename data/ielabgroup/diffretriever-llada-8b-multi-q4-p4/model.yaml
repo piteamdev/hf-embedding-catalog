@@ -1,35 +1,42 @@
-_id: 6a332d79ce52ab7ebf40ccd6
+_id: 6a352d49db1c797ab7030cbb
 id: ielabgroup/diffretriever-llada-8b-multi-q4-p4
 private: false
 pipeline_tag: feature-extraction
-library_name: peft
+library_name: transformers
 tags:
-- peft
+- transformers
 - safetensors
+- diffretriever
+- feature-extraction
 - information-retrieval
 - dense-retrieval
 - sparse-retrieval
 - colbert
 - diffusion-language-model
-- diffretriever
 - lora
-- feature-extraction
+- custom_code
 - en
 - arxiv:2605.07210
 - base_model:GSAI-ML/LLaDA-8B-Instruct
 - base_model:adapter:GSAI-ML/LLaDA-8B-Instruct
 - license:mit
 - region:us
-downloads: 0
+downloads: 11
 likes: 1
 modelId: ielabgroup/diffretriever-llada-8b-multi-q4-p4
 author: ielabgroup
-sha: 0724865dff007258f9c1a04851ef1b22a17a0c09
-lastModified: '2026-06-17T23:28:10.000Z'
+sha: fd3e8286ae7c31504eda9be8f92e8478033929f1
+lastModified: '2026-06-19T11:51:45.000Z'
 gated: false
 disabled: false
 model-index: null
 config:
+  model_type: diffretriever
+  architectures:
+  - DiffRetrieverModel
+  auto_map:
+    AutoConfig: configuration_diffretriever.DiffRetrieverConfig
+    AutoModel: modeling_diffretriever.DiffRetrieverModel
   tokenizer_config:
     bos_token: <|startoftext|>
     cls_token: '[CLS]'
@@ -44,12 +51,9 @@ config:
 
 
     '' }}'
-  peft:
-    base_model_name_or_path: GSAI-ML/LLaDA-8B-Instruct
-    task_type: CAUSAL_LM
 cardData:
   license: mit
-  library_name: peft
+  library_name: transformers
   base_model: GSAI-ML/LLaDA-8B-Instruct
   pipeline_tag: feature-extraction
   language:
@@ -62,23 +66,46 @@ cardData:
   - diffusion-language-model
   - diffretriever
   - lora
+transformersInfo:
+  auto_model: AutoModel
+  custom_class: modeling_diffretriever.DiffRetrieverModel
+  pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
-- rfilename: adapter_config.json
-- rfilename: adapter_model.safetensors
+- rfilename: adapter/adapter_config.json
+- rfilename: adapter/adapter_model.safetensors
+- rfilename: backbone_adapters.py
 - rfilename: chat_template.jinja
+- rfilename: config.json
+- rfilename: configuration_diffretriever.py
+- rfilename: diffretriever_trainable.py
+- rfilename: modeling_diffretriever.py
 - rfilename: retriever_config.json
+- rfilename: sparse_utils.py
 - rfilename: special_tokens_map.json
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
 spaces: []
-createdAt: '2026-06-17T23:27:53.000Z'
+createdAt: '2026-06-19T11:51:37.000Z'
 usedStorage: 88126216
-downloadsAllTime: 0
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 115
 inferenceProviderMapping: {}
-configJson: null
+configJson:
+  model_type: diffretriever
+  architectures:
+  - DiffRetrieverModel
+  auto_map:
+    AutoConfig: configuration_diffretriever.DiffRetrieverConfig
+    AutoModel: modeling_diffretriever.DiffRetrieverModel
+  base_model: GSAI-ML/LLaDA-8B-Instruct
+  backbone_type: llada1
+  mode: multi
+  k_q: 4
+  k_p: 4
 onnxFiles: {}
 safetensorsSizeMb: 88.1
 approxSizeMb: 0.0
-fetchedAt: '2026-06-18T08:15:38.000Z'
+fetchedAt: '2026-12-15T22:54:00.000Z'

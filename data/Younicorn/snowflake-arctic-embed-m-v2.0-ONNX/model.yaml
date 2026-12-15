@@ -1,0 +1,285 @@
+_id: 6b1cc2d06da7b943e5f5bbda
+id: Younicorn/snowflake-arctic-embed-m-v2.0-ONNX
+private: false
+pipeline_tag: sentence-similarity
+library_name: onnx
+tags:
+- onnx
+- gte
+- quantized
+- 4-bit precision
+- 8-bit precision
+- q4f16
+- int16
+- q4
+- dynamic
+- feature-extraction
+- mteb
+- arctic
+- snowflake-arctic-embed
+- sentence-similarity
+- custom_code
+- af
+- ar
+- az
+- be
+- bg
+- bn
+- ca
+- ceb
+- cs
+- cy
+- da
+- de
+- el
+- en
+- es
+- et
+- eu
+- fa
+- fi
+- fr
+- gl
+- gu
+- he
+- hi
+- hr
+- ht
+- hu
+- hy
+- id
+- is
+- it
+- ja
+- jv
+- ka
+- kk
+- km
+- kn
+- ko
+- ky
+- lo
+- lt
+- lv
+- mk
+- ml
+- mn
+- mr
+- ms
+- my
+- ne
+- nl
+- pa
+- pl
+- pt
+- qu
+- ro
+- ru
+- si
+- sk
+- sl
+- so
+- sq
+- sr
+- sv
+- sw
+- ta
+- te
+- th
+- tl
+- tr
+- uk
+- ur
+- vi
+- yo
+- zh
+- base_model:Snowflake/snowflake-arctic-embed-m-v2.0
+- base_model:quantized:Snowflake/snowflake-arctic-embed-m-v2.0
+- license:apache-2.0
+- region:us
+downloads: 62
+likes: 0
+modelId: Younicorn/snowflake-arctic-embed-m-v2.0-ONNX
+author: Younicorn
+sha: faf4b26bd5175b58df97e9284694f4eb1a9362e9
+lastModified: '2026-12-15T22:31:57.000Z'
+gated: false
+disabled: false
+mask_token: <mask>
+model-index: null
+config:
+  architectures:
+  - GteModel
+  auto_map:
+    AutoConfig: configuration_hf_alibaba_nlp_gte.GteConfig
+    AutoModel: modeling_hf_alibaba_nlp_gte.GteModel
+  model_type: gte
+  tokenizer_config:
+    bos_token: <s>
+    eos_token: </s>
+    unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
+    mask_token: <mask>
+cardData:
+  license: apache-2.0
+  base_model: Snowflake/snowflake-arctic-embed-m-v2.0
+  library_name: onnx
+  pipeline_tag: sentence-similarity
+  language:
+  - af
+  - ar
+  - az
+  - be
+  - bg
+  - bn
+  - ca
+  - ceb
+  - cs
+  - cy
+  - da
+  - de
+  - el
+  - en
+  - es
+  - et
+  - eu
+  - fa
+  - fi
+  - fr
+  - gl
+  - gu
+  - he
+  - hi
+  - hr
+  - ht
+  - hu
+  - hy
+  - id
+  - is
+  - it
+  - ja
+  - jv
+  - ka
+  - kk
+  - km
+  - kn
+  - ko
+  - ky
+  - lo
+  - lt
+  - lv
+  - mk
+  - ml
+  - mn
+  - mr
+  - ms
+  - my
+  - ne
+  - nl
+  - pa
+  - pl
+  - pt
+  - qu
+  - ro
+  - ru
+  - si
+  - sk
+  - sl
+  - so
+  - sq
+  - sr
+  - sv
+  - sw
+  - ta
+  - te
+  - th
+  - tl
+  - tr
+  - uk
+  - ur
+  - vi
+  - yo
+  - zh
+  tags:
+  - onnx
+  - quantized
+  - 4-bit precision
+  - 8-bit precision
+  - q4f16
+  - int16
+  - q4
+  - dynamic
+  - feature-extraction
+  - mteb
+  - arctic
+  - snowflake-arctic-embed
+siblings:
+- rfilename: .gitattributes
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: config_sentence_transformers.json
+- rfilename: manifest.json
+- rfilename: modules.json
+- rfilename: onnx/model_fp16.onnx
+- rfilename: onnx/model_int16.onnx
+- rfilename: onnx/model_q4.onnx
+- rfilename: onnx/model_q4f16.onnx
+- rfilename: onnx/model_yd-q4xf16.onnx
+- rfilename: special_tokens_map.json
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+spaces: []
+createdAt: '2026-12-12T03:43:12.000Z'
+usedStorage: 4826747962
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 62
+inferenceProviderMapping: {}
+configJson:
+  architectures:
+  - GteModel
+  attention_probs_dropout_prob: 0.0
+  auto_map:
+    AutoConfig: configuration_hf_alibaba_nlp_gte.GteConfig
+    AutoModel: modeling_hf_alibaba_nlp_gte.GteModel
+  classifier_dropout: 0.1
+  hidden_act: gelu
+  hidden_dropout_prob: 0.1
+  hidden_size: 768
+  initializer_range: 0.02
+  intermediate_size: 3072
+  layer_norm_eps: 1.0e-12
+  layer_norm_type: layer_norm
+  logn_attention_clip1: false
+  logn_attention_scale: false
+  max_position_embeddings: 8192
+  model_type: gte
+  num_attention_heads: 12
+  num_hidden_layers: 12
+  pack_qkv: true
+  pad_token_id: 1
+  position_embedding_type: rope
+  rope_scaling: null
+  rope_theta: 160000
+  torch_dtype: float32
+  transformers_version: 4.39.3
+  type_vocab_size: 1
+  unpad_inputs: 'true'
+  use_memory_efficient_attention: 'true'
+  matryoshka_dimensions:
+  - 256
+  vocab_size: 250048
+  transformers.js_config:
+    free_dimension_overrides:
+      batch_size: 1
+onnxFiles:
+  onnx/model_fp16.onnx: 613.3
+  onnx/model_int16.onnx: 887.1
+  onnx/model_q4.onnx: 833.3
+  onnx/model_q4f16.onnx: 450.5
+  onnx/model_yd-q4xf16.onnx: 224.0
+safetensorsSizeMb: 0.0
+approxSizeMb: 0.0
+fetchedAt: '2026-12-15T22:54:00.000Z'

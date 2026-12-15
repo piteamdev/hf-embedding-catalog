@@ -1,0 +1,163 @@
+_id: 6b1cc0188764a3cd464265dd
+id: Younicorn/larger_clap_general-ONNX
+private: false
+pipeline_tag: feature-extraction
+library_name: onnx
+tags:
+- onnx
+- clap
+- quantized
+- 4-bit precision
+- 8-bit precision
+- mxfp4
+- q4f16
+- int16
+- int8
+- q8
+- dynamic
+- zero-shot-audio-classification
+- feature-extraction
+- base_model:Xenova/larger_clap_general
+- base_model:quantized:Xenova/larger_clap_general
+- license:other
+- region:us
+downloads: 55
+likes: 0
+modelId: Younicorn/larger_clap_general-ONNX
+author: Younicorn
+sha: a652d2a8de002e4267291d28cf576d079ba42502
+lastModified: '2026-12-15T22:32:03.000Z'
+gated: false
+disabled: false
+mask_token: <mask>
+model-index: null
+config:
+  architectures:
+  - ClapModel
+  model_type: clap
+  tokenizer_config:
+    bos_token: <s>
+    eos_token: </s>
+    unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
+    mask_token: <mask>
+cardData:
+  license: other
+  license_name: base-model-licence
+  license_link: https://huggingface.co/Xenova/larger_clap_general
+  base_model: Xenova/larger_clap_general
+  library_name: onnx
+  pipeline_tag: feature-extraction
+  tags:
+  - onnx
+  - quantized
+  - 4-bit precision
+  - 8-bit precision
+  - mxfp4
+  - q4f16
+  - int16
+  - int8
+  - q8
+  - dynamic
+  - clap
+  - zero-shot-audio-classification
+siblings:
+- rfilename: .gitattributes
+- rfilename: LICENSE
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: manifest.json
+- rfilename: merges.txt
+- rfilename: onnx/audio_model_fp16.onnx
+- rfilename: onnx/audio_model_int16.onnx
+- rfilename: onnx/audio_model_int8.onnx
+- rfilename: onnx/audio_model_mxfp4.onnx
+- rfilename: onnx/audio_model_q4f16.onnx
+- rfilename: onnx/audio_model_q8.onnx
+- rfilename: onnx/audio_model_yd-q4mf16.onnx
+- rfilename: onnx/audio_model_yd-q4sf16.onnx
+- rfilename: onnx/model_fp16.onnx
+- rfilename: onnx/model_int16.onnx
+- rfilename: onnx/model_int8.onnx
+- rfilename: onnx/model_mxfp4.onnx
+- rfilename: onnx/model_q4f16.onnx
+- rfilename: onnx/model_q8.onnx
+- rfilename: onnx/model_yd-q4mf16.onnx
+- rfilename: onnx/model_yd-q4sf16.onnx
+- rfilename: onnx/text_model_fp16.onnx
+- rfilename: onnx/text_model_int16.onnx
+- rfilename: onnx/text_model_int8.onnx
+- rfilename: onnx/text_model_mxfp4.onnx
+- rfilename: onnx/text_model_q4f16.onnx
+- rfilename: onnx/text_model_q8.onnx
+- rfilename: onnx/text_model_yd-q4mf16.onnx
+- rfilename: onnx/text_model_yd-q4sf16.onnx
+- rfilename: preprocessor_config.json
+- rfilename: quantize_config.json
+- rfilename: special_tokens_map.json
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+- rfilename: vocab.json
+spaces: []
+createdAt: '2026-12-12T03:31:36.000Z'
+usedStorage: 3712994552
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 55
+inferenceProviderMapping: {}
+configJson:
+  _name_or_path: laion/larger_clap_general
+  architectures:
+  - ClapModel
+  audio_config:
+    depths:
+    - 2
+    - 2
+    - 12
+    - 2
+    hidden_size: 1024
+    model_type: clap_audio_model
+    patch_embeds_hidden_size: 128
+  hidden_size: 768
+  initializer_factor: 1.0
+  logit_scale_init_value: 14.285714285714285
+  model_type: clap
+  num_hidden_layers: 16
+  projection_dim: 512
+  projection_hidden_act: relu
+  text_config:
+    model_type: clap_text_model
+  transformers_version: 4.36.0.dev0
+  transformers.js_config:
+    free_dimension_overrides:
+      batch_size: 1
+onnxFiles:
+  onnx/audio_model_fp16.onnx: 143.4
+  onnx/audio_model_int16.onnx: 78.5
+  onnx/audio_model_int8.onnx: 78.0
+  onnx/audio_model_mxfp4.onnx: 43.0
+  onnx/audio_model_q4f16.onnx: 46.2
+  onnx/audio_model_q8.onnx: 75.7
+  onnx/audio_model_yd-q4mf16.onnx: 53.4
+  onnx/audio_model_yd-q4sf16.onnx: 50.4
+  onnx/model_fp16.onnx: 394.7
+  onnx/model_int16.onnx: 322.4
+  onnx/model_int8.onnx: 322.4
+  onnx/model_mxfp4.onnx: 167.6
+  onnx/model_q4f16.onnx: 175.4
+  onnx/model_q8.onnx: 204.2
+  onnx/model_yd-q4mf16.onnx: 140.2
+  onnx/model_yd-q4sf16.onnx: 131.8
+  onnx/text_model_fp16.onnx: 251.0
+  onnx/text_model_int16.onnx: 243.8
+  onnx/text_model_int8.onnx: 243.8
+  onnx/text_model_mxfp4.onnx: 124.5
+  onnx/text_model_q4f16.onnx: 128.9
+  onnx/text_model_q8.onnx: 126.2
+  onnx/text_model_yd-q4mf16.onnx: 86.4
+  onnx/text_model_yd-q4sf16.onnx: 81.1
+safetensorsSizeMb: 0.0
+approxSizeMb: 0.0
+fetchedAt: '2026-12-15T22:54:00.000Z'

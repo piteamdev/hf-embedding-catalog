@@ -1,0 +1,79 @@
+_id: 6b21927a139c0845b525dcaf
+id: tevfikk/Bilge-embedding-1B-NanoQuant-GGUF
+private: false
+pipeline_tag: feature-extraction
+tags:
+- gguf
+- embedding
+- feature-extraction
+- sentence-similarity
+- 1-bit
+- nanoquant
+- arxiv:2602.06694
+- bitllm
+- gleann
+- turkish
+- tr
+- en
+- base_model:BILGEM-AI/Bilge-embedding-1B
+- base_model:quantized:BILGEM-AI/Bilge-embedding-1B
+- license:other
+- endpoints_compatible
+- region:us
+downloads: 0
+likes: 0
+modelId: tevfikk/Bilge-embedding-1B-NanoQuant-GGUF
+author: tevfikk
+sha: 375cc817b12f6bc857d275beb2859a68f39d391f
+lastModified: '2026-12-15T19:20:52.000Z'
+gated: false
+disabled: false
+model-index: null
+config: {}
+cardData:
+  base_model: BILGEM-AI/Bilge-embedding-1B
+  base_model_relation: quantized
+  license: other
+  license_name: bilge-community-1.0
+  license_link: https://huggingface.co/BILGEM-AI/Bilge-embedding-1B/blob/main/LICENSE
+  language:
+  - tr
+  - en
+  pipeline_tag: feature-extraction
+  tags:
+  - embedding
+  - feature-extraction
+  - sentence-similarity
+  - gguf
+  - 1-bit
+  - nanoquant
+  - arxiv:2602.06694
+  - bitllm
+  - gleann
+  - turkish
+gguf:
+  total: 71866368
+  architecture: llama
+  context_length: 2048
+  causal: false
+  bos_token: <|begin_of_text|>
+  eos_token: <|end_of_text|>
+  totalFileSize: 292516544
+siblings:
+- rfilename: .gitattributes
+- rfilename: Bilge-embedding-1B-NanoQuant-1bit.gguf
+- rfilename: README.md
+- rfilename: SHA256SUMS.txt
+spaces:
+- tevfikk/bilge-gleann-search
+createdAt: '2026-12-15T19:18:18.000Z'
+usedStorage: 292516544
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson: null
+onnxFiles: {}
+safetensorsSizeMb: 0.0
+approxSizeMb: 0.0
+fetchedAt: '2026-12-15T22:54:00.000Z'

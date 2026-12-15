@@ -1,0 +1,371 @@
+_id: 6b1ccd820118c08caeec5fe7
+id: Younicorn/jina-clip-v2-ONNX
+private: false
+pipeline_tag: feature-extraction
+library_name: onnx
+tags:
+- onnx
+- jina_clip
+- quantized
+- 4-bit precision
+- 8-bit precision
+- q8f16
+- int16
+- dynamic
+- xlm-roberta
+- eva02
+- clip
+- sentence-similarity
+- retrieval
+- multimodal
+- multi-modal
+- crossmodal
+- cross-modal
+- feature-extraction
+- custom_code
+- multilingual
+- af
+- am
+- ar
+- as
+- az
+- be
+- bg
+- bn
+- br
+- bs
+- ca
+- cs
+- cy
+- da
+- de
+- el
+- en
+- eo
+- es
+- et
+- eu
+- fa
+- fi
+- fr
+- fy
+- ga
+- gd
+- gl
+- gu
+- ha
+- he
+- hi
+- hr
+- hu
+- hy
+- id
+- is
+- it
+- ja
+- jv
+- ka
+- kk
+- km
+- kn
+- ko
+- ku
+- ky
+- la
+- lo
+- lt
+- lv
+- mg
+- mk
+- ml
+- mn
+- mr
+- ms
+- my
+- ne
+- nl
+- 'no'
+- om
+- or
+- pa
+- pl
+- ps
+- pt
+- ro
+- ru
+- sa
+- sd
+- si
+- sk
+- sl
+- so
+- sq
+- sr
+- su
+- sv
+- sw
+- ta
+- te
+- th
+- tl
+- tr
+- ug
+- uk
+- ur
+- uz
+- vi
+- xh
+- yi
+- zh
+- base_model:jinaai/jina-clip-v2
+- base_model:quantized:jinaai/jina-clip-v2
+- license:cc-by-nc-4.0
+- region:us
+downloads: 68
+likes: 0
+modelId: Younicorn/jina-clip-v2-ONNX
+author: Younicorn
+sha: 0aca5963fe1c55025bbb40aab89510c7f2b225ad
+lastModified: '2026-12-15T22:35:40.000Z'
+gated: false
+disabled: false
+mask_token: <mask>
+model-index: null
+config:
+  architectures:
+  - JinaCLIPModel
+  auto_map:
+    AutoConfig: jinaai/jina-clip-implementation--configuration_clip.JinaCLIPConfig
+    AutoModel: jinaai/jina-clip-implementation--modeling_clip.JinaCLIPModel
+  model_type: jina_clip
+  tokenizer_config:
+    bos_token: <s>
+    eos_token: </s>
+    unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
+    mask_token: <mask>
+cardData:
+  license: cc-by-nc-4.0
+  base_model: jinaai/jina-clip-v2
+  library_name: onnx
+  pipeline_tag: feature-extraction
+  language:
+  - multilingual
+  - af
+  - am
+  - ar
+  - as
+  - az
+  - be
+  - bg
+  - bn
+  - br
+  - bs
+  - ca
+  - cs
+  - cy
+  - da
+  - de
+  - el
+  - en
+  - eo
+  - es
+  - et
+  - eu
+  - fa
+  - fi
+  - fr
+  - fy
+  - ga
+  - gd
+  - gl
+  - gu
+  - ha
+  - he
+  - hi
+  - hr
+  - hu
+  - hy
+  - id
+  - is
+  - it
+  - ja
+  - jv
+  - ka
+  - kk
+  - km
+  - kn
+  - ko
+  - ku
+  - ky
+  - la
+  - lo
+  - lt
+  - lv
+  - mg
+  - mk
+  - ml
+  - mn
+  - mr
+  - ms
+  - my
+  - ne
+  - nl
+  - 'no'
+  - om
+  - or
+  - pa
+  - pl
+  - ps
+  - pt
+  - ro
+  - ru
+  - sa
+  - sd
+  - si
+  - sk
+  - sl
+  - so
+  - sq
+  - sr
+  - su
+  - sv
+  - sw
+  - ta
+  - te
+  - th
+  - tl
+  - tr
+  - ug
+  - uk
+  - ur
+  - uz
+  - vi
+  - xh
+  - yi
+  - zh
+  tags:
+  - onnx
+  - quantized
+  - 4-bit precision
+  - 8-bit precision
+  - q8f16
+  - int16
+  - dynamic
+  - jina_clip
+  - xlm-roberta
+  - eva02
+  - clip
+  - sentence-similarity
+  - retrieval
+  - multimodal
+  - multi-modal
+  - crossmodal
+  - cross-modal
+siblings:
+- rfilename: .gitattributes
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: config_sentence_transformers.json
+- rfilename: manifest.json
+- rfilename: modules.json
+- rfilename: onnx/model_fp16.onnx
+- rfilename: onnx/model_fp16.onnx_data
+- rfilename: onnx/model_int16.onnx
+- rfilename: onnx/model_int16.onnx_data
+- rfilename: onnx/model_q8f16.onnx
+- rfilename: onnx/model_yd-q4mf16.onnx
+- rfilename: onnx/model_yd-q4xf16.onnx
+- rfilename: preprocessor_config.json
+- rfilename: special_tokens_map.json
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+spaces: []
+createdAt: '2026-12-12T04:28:50.000Z'
+usedStorage: 7757231241
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 68
+inferenceProviderMapping: {}
+configJson:
+  add_projections: false
+  architectures:
+  - JinaCLIPModel
+  auto_map:
+    AutoConfig: jinaai/jina-clip-implementation--configuration_clip.JinaCLIPConfig
+    AutoModel: jinaai/jina-clip-implementation--modeling_clip.JinaCLIPModel
+  initializer_factor: 1.0
+  logit_scale_init_value: 2.6592
+  matryoshka_dimensions:
+  - 32
+  - 64
+  - 128
+  - 256
+  - 512
+  - 768
+  - 1024
+  model_type: jina_clip
+  projection_dim: 1024
+  text_config:
+    default_instruction_task: null
+    default_lora_task: retrieval.query
+    embed_dim: 1024
+    hf_model_config_kwargs:
+      load_trained_adapters: false
+      lora_adaptations:
+      - retrieval.query
+      lora_alpha: 4
+      lora_dropout_p: 0.0
+      lora_main_params_trainable: false
+      lora_rank: 4
+      task_instructions:
+        retrieval.query: 'Represent the query for retrieving evidence documents: '
+      use_flash_attn: true
+    hf_model_name_or_path: jinaai/jina-embeddings-v3
+    model_type: jina_clip_text
+    pooler_type: mean_pooler
+    proj_bias: false
+    proj_type: null
+  torch_dtype: bfloat16
+  transformers.js_config:
+    use_external_data_format:
+      model: true
+      model_fp16: true
+      model_int16: true
+    free_dimension_overrides:
+      batch_size: 1
+  truncate_dim: null
+  use_text_flash_attn: null
+  use_vision_xformers: null
+  vision_config:
+    embed_dim: 1024
+    fused_layer_norm: false
+    head_width: 64
+    image_size: 512
+    intp_freq: true
+    layers: 24
+    ls_init_value: null
+    mlp_ratio: 2.6667
+    model_type: jina_clip_vision
+    naive_swiglu: true
+    patch_dropout: 0.1
+    patch_size: 14
+    post_norm: false
+    proj_type: null
+    pt_hw_seq_len: 16
+    qkv_bias: true
+    rope_embeddings: true
+    subln: true
+    width: 1024
+    x_attention: true
+onnxFiles:
+  onnx/model_fp16.onnx: 2.1
+  onnx/model_int16.onnx: 5.2
+  onnx/model_q8f16.onnx: 1163.3
+  onnx/model_yd-q4mf16.onnx: 583.1
+  onnx/model_yd-q4xf16.onnx: 631.9
+safetensorsSizeMb: 0.0
+approxSizeMb: 0.0
+fetchedAt: '2026-12-15T22:54:00.000Z'

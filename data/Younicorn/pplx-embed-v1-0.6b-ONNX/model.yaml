@@ -1,0 +1,184 @@
+_id: 6b1cc709d5c4f52b02048249
+id: Younicorn/pplx-embed-v1-0.6b-ONNX
+private: false
+pipeline_tag: feature-extraction
+library_name: onnx
+tags:
+- onnx
+- bidirectional_pplx_qwen3
+- quantized
+- 4-bit precision
+- 8-bit precision
+- q4f16
+- int16
+- int8
+- q8
+- dynamic
+- sentence-similarity
+- mteb
+- multilingual
+- feature-extraction
+- custom_code
+- base_model:perplexity-ai/pplx-embed-v1-0.6b
+- base_model:quantized:perplexity-ai/pplx-embed-v1-0.6b
+- license:mit
+- text-embeddings-inference
+- endpoints_compatible
+- region:us
+downloads: 68
+likes: 0
+modelId: Younicorn/pplx-embed-v1-0.6b-ONNX
+author: Younicorn
+sha: 81489e07d55949956371c3c961505c734da1c941
+lastModified: '2026-12-15T22:34:47.000Z'
+gated: false
+disabled: false
+mask_token: â½Ĺ
+model-index: null
+config:
+  architectures:
+  - PPLXQwen3Model
+  auto_map:
+    AutoConfig: configuration.PPLXQwen3Config
+    AutoModel: modeling.PPLXQwen3Model
+  model_type: bidirectional_pplx_qwen3
+  tokenizer_config:
+    bos_token: null
+    eos_token: <|endoftext|>
+    unk_token: null
+    sep_token: <|endoftext|>
+    pad_token: <|endoftext|>
+    mask_token: â½Ĺ
+cardData:
+  license: mit
+  base_model: perplexity-ai/pplx-embed-v1-0.6b
+  library_name: onnx
+  pipeline_tag: feature-extraction
+  language:
+  - multilingual
+  tags:
+  - onnx
+  - quantized
+  - 4-bit precision
+  - 8-bit precision
+  - q4f16
+  - int16
+  - int8
+  - q8
+  - dynamic
+  - bidirectional_pplx_qwen3
+  - sentence-similarity
+  - mteb
+  - multilingual
+siblings:
+- rfilename: .gitattributes
+- rfilename: README.md
+- rfilename: added_tokens.json
+- rfilename: config.json
+- rfilename: manifest.json
+- rfilename: merges.txt
+- rfilename: modules.json
+- rfilename: onnx/model_fp16.onnx
+- rfilename: onnx/model_fp16.onnx_data
+- rfilename: onnx/model_int16.onnx
+- rfilename: onnx/model_int16.onnx_data
+- rfilename: onnx/model_int8.onnx
+- rfilename: onnx/model_int8.onnx_data
+- rfilename: onnx/model_q4f16.onnx
+- rfilename: onnx/model_q8.onnx
+- rfilename: onnx/model_q8.onnx_data
+- rfilename: onnx/model_yd-q4sf16.onnx
+- rfilename: special_tokens_map.json
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+- rfilename: vocab.json
+spaces: []
+createdAt: '2026-12-12T04:01:13.000Z'
+usedStorage: 5340414510
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 68
+inferenceProviderMapping: {}
+configJson:
+  architectures:
+  - PPLXQwen3Model
+  attention_bias: false
+  attention_dropout: 0.0
+  auto_map:
+    AutoConfig: configuration.PPLXQwen3Config
+    AutoModel: modeling.PPLXQwen3Model
+  bos_token_id: 151643
+  dtype: float32
+  eos_token_id: 151643
+  head_dim: 128
+  hidden_act: silu
+  hidden_size: 1024
+  initializer_range: 0.02
+  intermediate_size: 3072
+  layer_types:
+  - full_attention
+  - full_attention
+  - full_attention
+  - full_attention
+  - full_attention
+  - full_attention
+  - full_attention
+  - full_attention
+  - full_attention
+  - full_attention
+  - full_attention
+  - full_attention
+  - full_attention
+  - full_attention
+  - full_attention
+  - full_attention
+  - full_attention
+  - full_attention
+  - full_attention
+  - full_attention
+  - full_attention
+  - full_attention
+  - full_attention
+  - full_attention
+  - full_attention
+  - full_attention
+  - full_attention
+  - full_attention
+  max_position_embeddings: 32768
+  max_window_layers: 28
+  model_type: bidirectional_pplx_qwen3
+  num_attention_heads: 16
+  num_hidden_layers: 28
+  num_key_value_heads: 8
+  rms_norm_eps: 1.0e-06
+  rope_parameters:
+    rope_theta: 1000000
+    rope_type: default
+  rope_theta: 1000000
+  sliding_window: null
+  tie_word_embeddings: true
+  transformers_version: 5.0.0.dev0
+  transformers.js_config:
+    use_external_data_format:
+      model: true
+      model_fp16: true
+      model_int16: true
+      model_int8: true
+      model_q8: true
+    free_dimension_overrides:
+      batch_size: 1
+  use_cache: false
+  use_sliding_window: false
+  vocab_size: 151936
+  attn_implementation: sdpa
+  use_bidirectional_attention: true
+onnxFiles:
+  onnx/model_fp16.onnx: 0.5
+  onnx/model_int16.onnx: 2.6
+  onnx/model_int8.onnx: 2.6
+  onnx/model_q4f16.onnx: 567.9
+  onnx/model_q8.onnx: 0.7
+  onnx/model_yd-q4sf16.onnx: 381.5
+safetensorsSizeMb: 0.0
+approxSizeMb: 0.0
+fetchedAt: '2026-12-15T22:54:00.000Z'

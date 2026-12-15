@@ -26254,6 +26254,30 @@
   created_at: '2025-11-04T16:55:41.000Z'
   last_modified: '2026-01-27T13:46:16.000Z'
   fetched_at: '2026-12-08T14:10:25.000Z'
+- id: nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16
+  pipeline_tag: feature-extraction
+  library_name: transformers
+  author: nvidia
+  model_type: ministral3
+  architectures: NemotronForDecision
+  hidden_size: 4096
+  max_position_embeddings: 262144
+  num_hidden_layers: 34
+  torch_dtype: bfloat16
+  param_count: 8489553920
+  model_size_mb: 16979.1
+  onnx_size_mb: 0
+  downloads: 939
+  likes: 31
+  trending_score: 0.0
+  has_onnx: false
+  has_safetensors: true
+  lang: en
+  multilingual: true
+  gated: false
+  created_at: '2026-11-06T09:46:49.000Z'
+  last_modified: '2026-12-15T13:10:30.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: mazesmazes/tiny-audio-next-s2
   pipeline_tag: feature-extraction
   library_name: transformers
@@ -31246,6 +31270,30 @@
   created_at: '2025-04-02T16:21:46.000Z'
   last_modified: '2025-04-02T16:21:53.000Z'
   fetched_at: '2026-12-08T14:10:25.000Z'
+- id: ethicalabs/Echo-DSRN-v0.1.3-Embed-Exp
+  pipeline_tag: sentence-similarity
+  library_name: sentence-transformers
+  author: ethicalabs
+  model_type: echo
+  architectures: EchoModelForSentenceEmbedding
+  hidden_size: 512
+  max_position_embeddings: 2048
+  num_hidden_layers: 8
+  torch_dtype: ''
+  param_count: 98264064
+  model_size_mb: 393.1
+  onnx_size_mb: 0
+  downloads: 610
+  likes: 1
+  trending_score: 0.0
+  has_onnx: false
+  has_safetensors: true
+  lang: en
+  multilingual: false
+  gated: false
+  created_at: '2026-06-17T21:42:07.000Z'
+  last_modified: '2026-08-22T21:50:32.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: Xenova/paraphrase-MiniLM-L3-v2
   pipeline_tag: feature-extraction
   library_name: transformers.js
@@ -32494,6 +32542,30 @@
   created_at: '2025-06-08T07:43:23.000Z'
   last_modified: '2025-07-11T01:09:18.000Z'
   fetched_at: '2026-12-08T14:10:25.000Z'
+- id: ulanvamos/ulanvamos-bilge-1b-rag-gguf
+  pipeline_tag: feature-extraction
+  library_name: ''
+  author: ulanvamos
+  model_type: ''
+  architectures: ''
+  hidden_size: 0
+  max_position_embeddings: 0
+  num_hidden_layers: 0
+  torch_dtype: ''
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 0
+  downloads: 558
+  likes: 0
+  trending_score: 0.0
+  has_onnx: false
+  has_safetensors: false
+  lang: tr
+  multilingual: false
+  gated: false
+  created_at: '2026-12-14T22:15:22.000Z'
+  last_modified: '2026-12-15T03:38:28.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: emillykkejensen/mmBERTscandi-base-embedding
   pipeline_tag: sentence-similarity
   library_name: sentence-transformers
@@ -35758,6 +35830,30 @@
   created_at: '2025-07-21T03:19:13.000Z'
   last_modified: '2025-07-21T07:25:17.000Z'
   fetched_at: '2026-12-06T11:41:02.000Z'
+- id: ulanvamos/ulanvamos-bilge-mini-13l-rag-gguf
+  pipeline_tag: feature-extraction
+  library_name: ''
+  author: ulanvamos
+  model_type: ''
+  architectures: ''
+  hidden_size: 0
+  max_position_embeddings: 0
+  num_hidden_layers: 0
+  torch_dtype: ''
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 0
+  downloads: 453
+  likes: 0
+  trending_score: 0.0
+  has_onnx: false
+  has_safetensors: false
+  lang: tr
+  multilingual: false
+  gated: false
+  created_at: '2026-12-14T22:45:05.000Z'
+  last_modified: '2026-12-15T03:38:25.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: clips/e5-large-trm-nl
   pipeline_tag: sentence-similarity
   library_name: sentence-transformers
@@ -43486,6 +43582,30 @@
   created_at: '2025-11-11T15:51:25.000Z'
   last_modified: '2025-11-11T16:01:06.000Z'
   fetched_at: '2026-12-06T11:41:02.000Z'
+- id: Casual-Autopsy/QwEmotion-RP-Embed-0.6B-v0.1-GGUFs
+  pipeline_tag: sentence-similarity
+  library_name: ''
+  author: Casual-Autopsy
+  model_type: ''
+  architectures: ''
+  hidden_size: 0
+  max_position_embeddings: 0
+  num_hidden_layers: 0
+  torch_dtype: ''
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 0
+  downloads: 308
+  likes: 1
+  trending_score: 0.0
+  has_onnx: false
+  has_safetensors: false
+  lang: en
+  multilingual: false
+  gated: false
+  created_at: '2026-06-17T15:53:45.000Z'
+  last_modified: '2026-06-17T16:05:40.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: sergeyzh/rubert-large-uncased-sts
   pipeline_tag: sentence-similarity
   library_name: sentence-transformers
@@ -48262,6 +48382,30 @@
   created_at: '2024-01-09T15:35:25.000Z'
   last_modified: '2024-01-09T16:24:58.000Z'
   fetched_at: '2026-12-09T16:19:24.000Z'
+- id: Casual-Autopsy/QwEmotion-RP-Embed-0.6B-v0.1
+  pipeline_tag: sentence-similarity
+  library_name: sentence-transformers
+  author: Casual-Autopsy
+  model_type: qwen3
+  architectures: Qwen3ForCausalLM
+  hidden_size: 1024
+  max_position_embeddings: 32768
+  num_hidden_layers: 28
+  torch_dtype: bfloat16
+  param_count: 595776512
+  model_size_mb: 1191.6
+  onnx_size_mb: 0
+  downloads: 267
+  likes: 5
+  trending_score: 0.0
+  has_onnx: false
+  has_safetensors: true
+  lang: en
+  multilingual: false
+  gated: false
+  created_at: '2026-06-17T15:10:31.000Z'
+  last_modified: '2026-06-18T18:27:59.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: jfarray/Model_paraphrase-multilingual-MiniLM-L12-v2_30_Epochs
   pipeline_tag: sentence-similarity
   library_name: sentence-transformers
@@ -56806,6 +56950,30 @@
   created_at: '2022-10-06T05:57:02.000Z'
   last_modified: '2022-10-06T05:57:16.000Z'
   fetched_at: '2026-12-06T11:41:02.000Z'
+- id: mradermacher/QwEmotion-RP-Embed-0.6B-v0.1-GGUF
+  pipeline_tag: feature-extraction
+  library_name: transformers
+  author: mradermacher
+  model_type: ''
+  architectures: ''
+  hidden_size: 0
+  max_position_embeddings: 0
+  num_hidden_layers: 0
+  torch_dtype: ''
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 0
+  downloads: 227
+  likes: 1
+  trending_score: 0.0
+  has_onnx: false
+  has_safetensors: false
+  lang: en
+  multilingual: false
+  gated: false
+  created_at: '2026-06-17T21:38:11.000Z'
+  last_modified: '2026-06-17T21:43:14.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: ronanki/MiniLM-L12-v2
   pipeline_tag: sentence-similarity
   library_name: sentence-transformers
@@ -110278,6 +110446,30 @@
   created_at: '2025-11-19T01:42:26.000Z'
   last_modified: '2026-12-07T18:51:25.000Z'
   fetched_at: '2026-12-08T14:10:25.000Z'
+- id: mikelalda/multilingual-e5-small
+  pipeline_tag: sentence-similarity
+  library_name: sentence-transformers
+  author: mikelalda
+  model_type: bert
+  architectures: BertModel
+  hidden_size: 384
+  max_position_embeddings: 512
+  num_hidden_layers: 12
+  torch_dtype: float32
+  param_count: 117654272
+  model_size_mb: 470.6
+  onnx_size_mb: 470.3
+  downloads: 98
+  likes: 0
+  trending_score: 0.0
+  has_onnx: true
+  has_safetensors: true
+  lang: af,am,ar,as,az,be,bg,bn,br,bs,ca,cs,cy,da,de,el,en,eo,es,et,eu,fa,fi,fr,fy,ga,gd,gl,gu,ha,he,hi,hr,hu,hy,id,is,it,ja,jv,ka,kk,km,kn,ko,ku,ky,la,lo,lt,lv,mg,mk,ml,mn,mr,ms,my,ne,nl,no,om,or,pa,pl,ps,pt,ro,ru,sa,sd,si,sk,sl,so,sq,sr,su,sv,sw,ta,te,th,tl,tr,ug,uk,ur,uz,vi,xh,yi,zh
+  multilingual: true
+  gated: false
+  created_at: '2026-06-17T16:45:48.000Z'
+  last_modified: '2026-06-17T16:45:48.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: umarigan/distilbert-turkish-sentence-similarity
   pipeline_tag: sentence-similarity
   library_name: transformers
@@ -119374,6 +119566,30 @@
   created_at: '2023-08-03T18:10:01.000Z'
   last_modified: '2023-08-03T18:17:22.000Z'
   fetched_at: '2026-12-06T11:41:02.000Z'
+- id: mayflowergmbh/Boldt-Embed-DE-350M
+  pipeline_tag: feature-extraction
+  library_name: sentence-transformers
+  author: mayflowergmbh
+  model_type: llama
+  architectures: LlamaModel
+  hidden_size: 1024
+  max_position_embeddings: 2048
+  num_hidden_layers: 24
+  torch_dtype: ''
+  param_count: 435471360
+  model_size_mb: 871.0
+  onnx_size_mb: 0
+  downloads: 92
+  likes: 1
+  trending_score: 0.0
+  has_onnx: false
+  has_safetensors: true
+  lang: de
+  multilingual: false
+  gated: false
+  created_at: '2026-06-17T15:48:24.000Z'
+  last_modified: '2026-06-17T16:06:48.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: monsoon-nlp/es-seq2seq-gender-encoder
   pipeline_tag: feature-extraction
   library_name: transformers
@@ -130270,6 +130486,30 @@
   created_at: '2023-05-31T13:28:10.000Z'
   last_modified: '2023-05-31T13:28:17.000Z'
   fetched_at: '2026-12-06T11:41:02.000Z'
+- id: cara-ai/ALM2Vec-FT
+  pipeline_tag: feature-extraction
+  library_name: ''
+  author: cara-ai
+  model_type: alm2vec
+  architectures: ALM2VecModel
+  hidden_size: 0
+  max_position_embeddings: 0
+  num_hidden_layers: 0
+  torch_dtype: float32
+  param_count: 7749591178
+  model_size_mb: 30998.4
+  onnx_size_mb: 0
+  downloads: 87
+  likes: 1
+  trending_score: 0.0
+  has_onnx: false
+  has_safetensors: true
+  lang: en
+  multilingual: false
+  gated: false
+  created_at: '2026-06-15T05:23:50.000Z'
+  last_modified: '2026-07-02T02:47:18.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: barthfab/drugprot
   pipeline_tag: feature-extraction
   library_name: transformers
@@ -142150,6 +142390,30 @@
   created_at: '2025-04-18T08:27:46.000Z'
   last_modified: '2025-04-18T08:30:52.000Z'
   fetched_at: '2026-12-08T14:10:25.000Z'
+- id: labhamlet/PinnaNet-ITD
+  pipeline_tag: feature-extraction
+  library_name: transformers
+  author: labhamlet
+  model_type: pinnanet
+  architectures: PinnaNetModel
+  hidden_size: 0
+  max_position_embeddings: 0
+  num_hidden_layers: 0
+  torch_dtype: float32
+  param_count: 111529600
+  model_size_mb: 446.6
+  onnx_size_mb: 0
+  downloads: 83
+  likes: 0
+  trending_score: 0.0
+  has_onnx: false
+  has_safetensors: true
+  lang: ''
+  multilingual: false
+  gated: false
+  created_at: '2026-12-02T08:01:21.000Z'
+  last_modified: '2026-12-15T16:05:19.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: naiss-se/sv-embed-saga-v2
   pipeline_tag: sentence-similarity
   library_name: sentence-transformers
@@ -149686,6 +149950,30 @@
   created_at: '2023-02-11T23:35:36.000Z'
   last_modified: '2023-02-11T23:36:44.000Z'
   fetched_at: '2026-12-06T11:41:02.000Z'
+- id: anan19990108/bge-small-zh-v1.5-int8-onnx-tflite-qnn
+  pipeline_tag: feature-extraction
+  library_name: ''
+  author: anan19990108
+  model_type: ''
+  architectures: ''
+  hidden_size: 0
+  max_position_embeddings: 0
+  num_hidden_layers: 0
+  torch_dtype: ''
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 23.7
+  downloads: 81
+  likes: 0
+  trending_score: 0.0
+  has_onnx: true
+  has_safetensors: false
+  lang: zh
+  multilingual: false
+  gated: false
+  created_at: '2026-11-18T04:29:06.000Z'
+  last_modified: '2026-12-15T02:30:06.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: maiia-bocharova/ukr_sentence_transformer
   pipeline_tag: sentence-similarity
   library_name: sentence-transformers
@@ -160222,6 +160510,30 @@
   created_at: '2024-04-06T02:48:49.000Z'
   last_modified: '2024-04-06T02:56:50.000Z'
   fetched_at: '2026-12-06T11:41:02.000Z'
+- id: labhamlet/PinnaNet-ILD
+  pipeline_tag: feature-extraction
+  library_name: transformers
+  author: labhamlet
+  model_type: gramt-binaural-frame
+  architectures: GRAMTBinauralFrameModel
+  hidden_size: 0
+  max_position_embeddings: 0
+  num_hidden_layers: 0
+  torch_dtype: float32
+  param_count: 111365632
+  model_size_mb: 445.9
+  onnx_size_mb: 0
+  downloads: 76
+  likes: 2
+  trending_score: 0.0
+  has_onnx: false
+  has_safetensors: true
+  lang: ''
+  multilingual: false
+  gated: false
+  created_at: '2025-11-04T16:49:55.000Z'
+  last_modified: '2026-12-15T16:11:50.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: seregadgl101/baii_new_v3_10ep
   pipeline_tag: sentence-similarity
   library_name: sentence-transformers
@@ -163006,6 +163318,30 @@
   created_at: '2023-12-14T13:56:58.000Z'
   last_modified: '2024-01-01T17:51:32.000Z'
   fetched_at: '2026-12-06T11:41:02.000Z'
+- id: Younicorn/jina-clip-v1-ONNX
+  pipeline_tag: feature-extraction
+  library_name: onnx
+  author: Younicorn
+  model_type: jina_clip
+  architectures: JinaCLIPModel
+  hidden_size: 0
+  max_position_embeddings: 0
+  num_hidden_layers: 0
+  torch_dtype: float32
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 0
+  downloads: 75
+  likes: 1
+  trending_score: 0.0
+  has_onnx: true
+  has_safetensors: false
+  lang: en
+  multilingual: false
+  gated: false
+  created_at: '2026-12-12T02:38:05.000Z'
+  last_modified: '2026-12-15T22:30:31.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: nlplabtdtu/gte-small-senformer
   pipeline_tag: sentence-similarity
   library_name: sentence-transformers
@@ -168382,6 +168718,30 @@
   created_at: '2023-02-26T11:20:36.000Z'
   last_modified: '2026-12-06T09:01:14.000Z'
   fetched_at: '2026-12-09T16:19:24.000Z'
+- id: Younicorn/bge-small-en-v1.5-ONNX
+  pipeline_tag: feature-extraction
+  library_name: onnx
+  author: Younicorn
+  model_type: bert
+  architectures: BertModel
+  hidden_size: 384
+  max_position_embeddings: 512
+  num_hidden_layers: 12
+  torch_dtype: float32
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 133.1
+  downloads: 73
+  likes: 0
+  trending_score: 0.0
+  has_onnx: true
+  has_safetensors: false
+  lang: en
+  multilingual: false
+  gated: false
+  created_at: '2026-12-12T01:35:52.000Z'
+  last_modified: '2026-12-15T22:29:46.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: miller96/all-MiniLM-L12-v2-fine-tuned-v0.1.1
   pipeline_tag: sentence-similarity
   library_name: sentence-transformers
@@ -181390,6 +181750,30 @@
   created_at: '2024-01-11T23:24:43.000Z'
   last_modified: '2024-01-11T23:26:01.000Z'
   fetched_at: '2026-12-06T11:41:02.000Z'
+- id: Younicorn/embeddinggemma-2-ONNX
+  pipeline_tag: feature-extraction
+  library_name: onnx
+  author: Younicorn
+  model_type: embedding_gemma2
+  architectures: EmbeddingGemma2Model
+  hidden_size: 0
+  max_position_embeddings: 0
+  num_hidden_layers: 0
+  torch_dtype: ''
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 0
+  downloads: 69
+  likes: 0
+  trending_score: 0.0
+  has_onnx: true
+  has_safetensors: false
+  lang: ''
+  multilingual: true
+  gated: false
+  created_at: '2026-12-12T03:59:40.000Z'
+  last_modified: '2026-12-15T22:34:52.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: darrowoflykos/google_embeddinggemma-300m-qat-q8_0-GGUF
   pipeline_tag: feature-extraction
   library_name: sentence-transformers
@@ -185374,6 +185758,102 @@
   created_at: '2024-04-08T18:14:40.000Z'
   last_modified: '2024-04-08T18:14:55.000Z'
   fetched_at: '2026-12-07T13:01:41.000Z'
+- id: Younicorn/jina-code-embeddings-1.5b-ONNX
+  pipeline_tag: feature-extraction
+  library_name: onnx
+  author: Younicorn
+  model_type: qwen2
+  architectures: Qwen2ForCausalLM
+  hidden_size: 1536
+  max_position_embeddings: 32768
+  num_hidden_layers: 28
+  torch_dtype: ''
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 0
+  downloads: 68
+  likes: 0
+  trending_score: 0.0
+  has_onnx: true
+  has_safetensors: false
+  lang: ''
+  multilingual: false
+  gated: false
+  created_at: '2026-12-12T05:11:17.000Z'
+  last_modified: '2026-12-15T22:35:54.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
+- id: Younicorn/pplx-embed-v1-0.6b-ONNX
+  pipeline_tag: feature-extraction
+  library_name: onnx
+  author: Younicorn
+  model_type: bidirectional_pplx_qwen3
+  architectures: PPLXQwen3Model
+  hidden_size: 1024
+  max_position_embeddings: 32768
+  num_hidden_layers: 28
+  torch_dtype: ''
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 0
+  downloads: 68
+  likes: 0
+  trending_score: 0.0
+  has_onnx: true
+  has_safetensors: false
+  lang: ''
+  multilingual: true
+  gated: false
+  created_at: '2026-12-12T04:01:13.000Z'
+  last_modified: '2026-12-15T22:34:47.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
+- id: Younicorn/jina-clip-v2-ONNX
+  pipeline_tag: feature-extraction
+  library_name: onnx
+  author: Younicorn
+  model_type: jina_clip
+  architectures: JinaCLIPModel
+  hidden_size: 0
+  max_position_embeddings: 0
+  num_hidden_layers: 0
+  torch_dtype: bfloat16
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 0
+  downloads: 68
+  likes: 0
+  trending_score: 0.0
+  has_onnx: true
+  has_safetensors: false
+  lang: af,am,ar,as,az,be,bg,bn,br,bs,ca,cs,cy,da,de,el,en,eo,es,et,eu,fa,fi,fr,fy,ga,gd,gl,gu,ha,he,hi,hr,hu,hy,id,is,it,ja,jv,ka,kk,km,kn,ko,ku,ky,la,lo,lt,lv,mg,mk,ml,mn,mr,ms,my,ne,nl,no,om,or,pa,pl,ps,pt,ro,ru,sa,sd,si,sk,sl,so,sq,sr,su,sv,sw,ta,te,th,tl,tr,ug,uk,ur,uz,vi,xh,yi,zh
+  multilingual: true
+  gated: false
+  created_at: '2026-12-12T04:28:50.000Z'
+  last_modified: '2026-12-15T22:35:40.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
+- id: Younicorn/gte-modernbert-base-ONNX
+  pipeline_tag: sentence-similarity
+  library_name: onnx
+  author: Younicorn
+  model_type: modernbert
+  architectures: ModernBertModel
+  hidden_size: 768
+  max_position_embeddings: 8192
+  num_hidden_layers: 22
+  torch_dtype: ''
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 0
+  downloads: 68
+  likes: 0
+  trending_score: 0.0
+  has_onnx: true
+  has_safetensors: false
+  lang: en
+  multilingual: false
+  gated: false
+  created_at: '2026-12-12T02:26:55.000Z'
+  last_modified: '2026-12-15T22:30:24.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: nlplabtdtu/sbert-all-MiniLM-L6-v2
   pipeline_tag: sentence-similarity
   library_name: sentence-transformers
@@ -188878,6 +189358,30 @@
   created_at: '2024-05-08T16:57:08.000Z'
   last_modified: '2024-05-08T16:58:43.000Z'
   fetched_at: '2026-12-08T14:10:25.000Z'
+- id: Younicorn/jina-embeddings-v5-text-small-ONNX
+  pipeline_tag: feature-extraction
+  library_name: onnx
+  author: Younicorn
+  model_type: jina_embeddings_v5
+  architectures: JinaEmbeddingsV5Model
+  hidden_size: 1024
+  max_position_embeddings: 32768
+  num_hidden_layers: 28
+  torch_dtype: bfloat16
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 0
+  downloads: 67
+  likes: 0
+  trending_score: 0.0
+  has_onnx: true
+  has_safetensors: false
+  lang: ''
+  multilingual: true
+  gated: false
+  created_at: '2026-12-12T04:44:36.000Z'
+  last_modified: '2026-12-15T22:35:39.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: nlplabtdtu/all-minilm-l6-v2-senformer
   pipeline_tag: sentence-similarity
   library_name: sentence-transformers
@@ -195142,6 +195646,54 @@
   created_at: '2024-04-28T14:04:51.000Z'
   last_modified: '2024-04-28T14:06:16.000Z'
   fetched_at: '2026-12-07T13:01:41.000Z'
+- id: Younicorn/mxbai-edge-colbert-v0-17m-ONNX
+  pipeline_tag: sentence-similarity
+  library_name: onnx
+  author: Younicorn
+  model_type: modernbert
+  architectures: ModernBertModel
+  hidden_size: 256
+  max_position_embeddings: 7999
+  num_hidden_layers: 7
+  torch_dtype: ''
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 68.0
+  downloads: 64
+  likes: 0
+  trending_score: 0.0
+  has_onnx: true
+  has_safetensors: false
+  lang: en
+  multilingual: false
+  gated: false
+  created_at: '2026-12-12T01:37:52.000Z'
+  last_modified: '2026-12-15T22:29:30.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
+- id: Younicorn/granite-embedding-97m-multilingual-r2-ONNX
+  pipeline_tag: feature-extraction
+  library_name: onnx
+  author: Younicorn
+  model_type: modernbert
+  architectures: ModernBertModel
+  hidden_size: 384
+  max_position_embeddings: 32768
+  num_hidden_layers: 12
+  torch_dtype: ''
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 0
+  downloads: 64
+  likes: 0
+  trending_score: 0.0
+  has_onnx: true
+  has_safetensors: false
+  lang: ar,az,bg,bn,ca,cs,da,de,el,en,es,et,fa,fi,fr,he,hi,hr,hu,id,is,it,ja,ka,kk,km,ko,lt,lv,mr,ms,nl,no,pl,pt,ro,ru,sk,sl,sq,sr,sv,sw,te,th,tl,tr,uk,ur,uz,vi,zh
+  multilingual: true
+  gated: false
+  created_at: '2026-12-12T02:47:35.000Z'
+  last_modified: '2026-12-15T22:30:25.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: Synthyra/ESMFold2-Experimental
   pipeline_tag: feature-extraction
   library_name: transformers
@@ -196198,6 +196750,30 @@
   created_at: '2022-03-02T23:29:04.000Z'
   last_modified: '2021-11-24T16:03:15.000Z'
   fetched_at: '2026-12-09T16:19:24.000Z'
+- id: Younicorn/multilingual-e5-base-ONNX
+  pipeline_tag: sentence-similarity
+  library_name: onnx
+  author: Younicorn
+  model_type: xlm-roberta
+  architectures: XLMRobertaModel
+  hidden_size: 768
+  max_position_embeddings: 514
+  num_hidden_layers: 12
+  torch_dtype: ''
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 0
+  downloads: 63
+  likes: 0
+  trending_score: 0.0
+  has_onnx: true
+  has_safetensors: false
+  lang: af,am,ar,as,az,be,bg,bn,br,bs,ca,cs,cy,da,de,el,en,eo,es,et,eu,fa,fi,fr,fy,ga,gd,gl,gu,ha,he,hi,hr,hu,hy,id,is,it,ja,jv,ka,kk,km,kn,ko,ku,ky,la,lo,lt,lv,mg,mk,ml,mn,mr,ms,my,ne,nl,no,om,or,pa,pl,ps,pt,ro,ru,sa,sd,si,sk,sl,so,sq,sr,su,sv,sw,ta,te,th,tl,tr,ug,uk,ur,uz,vi,xh,yi,zh
+  multilingual: true
+  gated: false
+  created_at: '2026-12-12T03:32:42.000Z'
+  last_modified: '2026-12-15T22:31:59.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: ddrisco11/stingray-dense-LoRA
   pipeline_tag: feature-extraction
   library_name: sentence-transformers
@@ -197446,6 +198022,78 @@
   created_at: '2026-06-05T08:38:23.000Z'
   last_modified: '2026-06-05T08:41:15.000Z'
   fetched_at: '2026-07-03T06:38:32.000Z'
+- id: Younicorn/snowflake-arctic-embed-m-v2.0-ONNX
+  pipeline_tag: sentence-similarity
+  library_name: onnx
+  author: Younicorn
+  model_type: gte
+  architectures: GteModel
+  hidden_size: 768
+  max_position_embeddings: 8192
+  num_hidden_layers: 12
+  torch_dtype: float32
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 0
+  downloads: 62
+  likes: 0
+  trending_score: 0.0
+  has_onnx: true
+  has_safetensors: false
+  lang: af,ar,az,be,bg,bn,ca,ceb,cs,cy,da,de,el,en,es,et,eu,fa,fi,fr,gl,gu,he,hi,hr,ht,hu,hy,id,is,it,ja,jv,ka,kk,km,kn,ko,ky,lo,lt,lv,mk,ml,mn,mr,ms,my,ne,nl,pa,pl,pt,qu,ro,ru,si,sk,sl,so,sq,sr,sv,sw,ta,te,th,tl,tr,uk,ur,vi,yo,zh
+  multilingual: false
+  gated: false
+  created_at: '2026-12-12T03:43:12.000Z'
+  last_modified: '2026-12-15T22:31:57.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
+- id: Younicorn/clip-ViT-B-32-text-ONNX
+  pipeline_tag: sentence-similarity
+  library_name: onnx
+  author: Younicorn
+  model_type: clip_text_model
+  architectures: ''
+  hidden_size: 512
+  max_position_embeddings: 77
+  num_hidden_layers: 12
+  torch_dtype: ''
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 254.1
+  downloads: 62
+  likes: 0
+  trending_score: 0.0
+  has_onnx: true
+  has_safetensors: false
+  lang: ''
+  multilingual: false
+  gated: false
+  created_at: '2026-12-12T02:24:59.000Z'
+  last_modified: '2026-12-15T22:30:16.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
+- id: Younicorn/bge-m3-ONNX
+  pipeline_tag: sentence-similarity
+  library_name: onnx
+  author: Younicorn
+  model_type: xlm-roberta
+  architectures: XLMRobertaModel
+  hidden_size: 1024
+  max_position_embeddings: 8194
+  num_hidden_layers: 24
+  torch_dtype: float32
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 0
+  downloads: 62
+  likes: 0
+  trending_score: 0.0
+  has_onnx: true
+  has_safetensors: false
+  lang: ''
+  multilingual: false
+  gated: false
+  created_at: '2026-12-12T04:27:29.000Z'
+  last_modified: '2026-12-15T22:34:52.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: buelfhood/SOCO-Java-codeberta-triplet-triplets-ep1-bs16-lr2e-05-split0.1
   pipeline_tag: sentence-similarity
   library_name: sentence-transformers
@@ -199750,30 +200398,6 @@
   created_at: '2026-03-18T10:33:21.000Z'
   last_modified: '2026-03-18T10:33:33.000Z'
   fetched_at: '2026-12-07T13:01:41.000Z'
-- id: sajalmadan09/bert-tiny-native-cpp
-  pipeline_tag: feature-extraction
-  library_name: ''
-  author: sajalmadan09
-  model_type: ''
-  architectures: ''
-  hidden_size: 128
-  max_position_embeddings: 512
-  num_hidden_layers: 2
-  torch_dtype: ''
-  param_count: 4385920
-  model_size_mb: 17.5
-  onnx_size_mb: 0
-  downloads: 60
-  likes: 2
-  trending_score: 0.0
-  has_onnx: true
-  has_safetensors: true
-  lang: en
-  multilingual: false
-  gated: false
-  created_at: '2026-09-15T21:48:04.000Z'
-  last_modified: '2026-09-15T22:12:08.000Z'
-  fetched_at: '2026-12-14T18:56:16.000Z'
 - id: answerdotai/JaColBERTv2.4
   pipeline_tag: sentence-similarity
   library_name: RAGatouille
@@ -200134,6 +200758,30 @@
   created_at: '2023-01-29T12:49:26.000Z'
   last_modified: '2023-04-29T07:51:41.000Z'
   fetched_at: '2026-12-09T16:19:24.000Z'
+- id: diarizeapp/multilingual-e5-small-onnx-qnn
+  pipeline_tag: feature-extraction
+  library_name: ''
+  author: diarizeapp
+  model_type: bert
+  architectures: BertModel
+  hidden_size: 384
+  max_position_embeddings: 512
+  num_hidden_layers: 12
+  torch_dtype: ''
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 0
+  downloads: 60
+  likes: 0
+  trending_score: 0.0
+  has_onnx: true
+  has_safetensors: false
+  lang: ''
+  multilingual: true
+  gated: false
+  created_at: '2026-11-30T19:09:10.000Z'
+  last_modified: '2026-12-05T02:01:43.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: sabafallah/embeddinggemma-300m-Q4_K_M-GGUF
   pipeline_tag: sentence-similarity
   library_name: sentence-transformers
@@ -200470,6 +201118,126 @@
   created_at: '2026-10-10T10:30:03.000Z'
   last_modified: '2026-10-10T16:08:08.000Z'
   fetched_at: '2026-10-11T09:53:16.000Z'
+- id: Younicorn/Qwen3-Embedding-0.6B-ONNX
+  pipeline_tag: feature-extraction
+  library_name: onnx
+  author: Younicorn
+  model_type: qwen3
+  architectures: Qwen3ForCausalLM
+  hidden_size: 1024
+  max_position_embeddings: 32768
+  num_hidden_layers: 28
+  torch_dtype: ''
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 0
+  downloads: 59
+  likes: 0
+  trending_score: 0.0
+  has_onnx: true
+  has_safetensors: false
+  lang: ''
+  multilingual: false
+  gated: false
+  created_at: '2026-12-12T03:45:25.000Z'
+  last_modified: '2026-12-15T22:34:44.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
+- id: Younicorn/multilingual-e5-small-ONNX
+  pipeline_tag: sentence-similarity
+  library_name: onnx
+  author: Younicorn
+  model_type: bert
+  architectures: BertModel
+  hidden_size: 384
+  max_position_embeddings: 512
+  num_hidden_layers: 12
+  torch_dtype: ''
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 0
+  downloads: 59
+  likes: 0
+  trending_score: 0.0
+  has_onnx: true
+  has_safetensors: false
+  lang: af,am,ar,as,az,be,bg,bn,br,bs,ca,cs,cy,da,de,el,en,eo,es,et,eu,fa,fi,fr,fy,ga,gd,gl,gu,ha,he,hi,hr,hu,hy,id,is,it,ja,jv,ka,kk,km,kn,ko,ku,ky,la,lo,lt,lv,mg,mk,ml,mn,mr,ms,my,ne,nl,no,om,or,pa,pl,ps,pt,ro,ru,sa,sd,si,sk,sl,so,sq,sr,su,sv,sw,ta,te,th,tl,tr,ug,uk,ur,uz,vi,xh,yi,zh
+  multilingual: true
+  gated: false
+  created_at: '2026-12-12T02:59:51.000Z'
+  last_modified: '2026-12-15T22:31:47.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
+- id: Younicorn/pplx-embed-v2-late-0.6b-ONNX
+  pipeline_tag: feature-extraction
+  library_name: onnx
+  author: Younicorn
+  model_type: qwen3_5
+  architectures: Qwen3_5Model
+  hidden_size: 0
+  max_position_embeddings: 0
+  num_hidden_layers: 0
+  torch_dtype: ''
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 0
+  downloads: 59
+  likes: 0
+  trending_score: 0.0
+  has_onnx: true
+  has_safetensors: false
+  lang: ''
+  multilingual: true
+  gated: false
+  created_at: '2026-12-12T04:37:27.000Z'
+  last_modified: '2026-12-15T22:35:47.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
+- id: Younicorn/mxbai-edge-colbert-v0-32m-ONNX
+  pipeline_tag: sentence-similarity
+  library_name: onnx
+  author: Younicorn
+  model_type: modernbert
+  architectures: ModernBertModel
+  hidden_size: 384
+  max_position_embeddings: 7999
+  num_hidden_layers: 10
+  torch_dtype: ''
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 131.5
+  downloads: 59
+  likes: 0
+  trending_score: 0.0
+  has_onnx: true
+  has_safetensors: false
+  lang: en
+  multilingual: false
+  gated: false
+  created_at: '2026-12-12T02:15:42.000Z'
+  last_modified: '2026-12-15T22:30:03.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
+- id: Younicorn/granite-embedding-311m-multilingual-r2-ONNX
+  pipeline_tag: feature-extraction
+  library_name: onnx
+  author: Younicorn
+  model_type: modernbert
+  architectures: ModernBertModel
+  hidden_size: 768
+  max_position_embeddings: 32768
+  num_hidden_layers: 22
+  torch_dtype: ''
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 0
+  downloads: 59
+  likes: 0
+  trending_score: 0.0
+  has_onnx: true
+  has_safetensors: false
+  lang: ar,az,bg,bn,ca,cs,da,de,el,en,es,et,fa,fi,fr,he,hi,hr,hu,id,is,it,ja,ka,kk,km,ko,lt,lv,mr,ms,nl,no,pl,pt,ro,ru,sk,sl,sq,sr,sv,sw,te,th,tl,tr,uk,ur,uz,vi,zh
+  multilingual: true
+  gated: false
+  created_at: '2026-12-12T03:47:03.000Z'
+  last_modified: '2026-12-15T22:34:48.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: LocalDoc/TEmA-small
   pipeline_tag: sentence-similarity
   library_name: ''
@@ -200590,6 +201358,30 @@
   created_at: '2026-12-04T15:13:30.000Z'
   last_modified: '2026-12-04T15:14:40.000Z'
   fetched_at: '2026-12-05T11:43:48.000Z'
+- id: sajalmadan09/bert-tiny-native-cpp
+  pipeline_tag: feature-extraction
+  library_name: ''
+  author: sajalmadan09
+  model_type: ''
+  architectures: ''
+  hidden_size: 128
+  max_position_embeddings: 512
+  num_hidden_layers: 2
+  torch_dtype: ''
+  param_count: 4385920
+  model_size_mb: 17.5
+  onnx_size_mb: 0
+  downloads: 59
+  likes: 2
+  trending_score: 0.0
+  has_onnx: true
+  has_safetensors: true
+  lang: en
+  multilingual: false
+  gated: false
+  created_at: '2026-09-15T21:48:04.000Z'
+  last_modified: '2026-09-15T22:12:08.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: racineai/NATOTAN
   pipeline_tag: feature-extraction
   library_name: transformers
@@ -200854,30 +201646,6 @@
   created_at: '2025-11-14T14:08:08.000Z'
   last_modified: '2026-11-18T09:45:39.000Z'
   fetched_at: '2026-12-06T11:41:02.000Z'
-- id: diarizeapp/multilingual-e5-small-onnx-qnn
-  pipeline_tag: feature-extraction
-  library_name: ''
-  author: diarizeapp
-  model_type: bert
-  architectures: BertModel
-  hidden_size: 384
-  max_position_embeddings: 512
-  num_hidden_layers: 12
-  torch_dtype: ''
-  param_count: 0
-  model_size_mb: 0.0
-  onnx_size_mb: 0
-  downloads: 59
-  likes: 0
-  trending_score: 0.0
-  has_onnx: true
-  has_safetensors: false
-  lang: ''
-  multilingual: true
-  gated: false
-  created_at: '2026-11-30T19:09:10.000Z'
-  last_modified: '2026-12-05T02:01:43.000Z'
-  fetched_at: '2026-12-14T18:56:16.000Z'
 - id: Yagna1/deepseek-ocr-telugu-chitralekha
   pipeline_tag: feature-extraction
   library_name: transformers
@@ -201238,6 +202006,54 @@
   created_at: '2023-02-26T13:15:50.000Z'
   last_modified: '2026-12-06T09:01:16.000Z'
   fetched_at: '2026-12-09T16:19:24.000Z'
+- id: Younicorn/jina-code-embeddings-0.5b-ONNX
+  pipeline_tag: feature-extraction
+  library_name: onnx
+  author: Younicorn
+  model_type: qwen2
+  architectures: Qwen2ForCausalLM
+  hidden_size: 896
+  max_position_embeddings: 32768
+  num_hidden_layers: 24
+  torch_dtype: ''
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 0
+  downloads: 58
+  likes: 0
+  trending_score: 0.0
+  has_onnx: true
+  has_safetensors: false
+  lang: ''
+  multilingual: false
+  gated: false
+  created_at: '2026-12-12T03:13:17.000Z'
+  last_modified: '2026-12-15T22:31:54.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
+- id: Younicorn/nomic-embed-text-v2-moe-ONNX
+  pipeline_tag: sentence-similarity
+  library_name: onnx
+  author: Younicorn
+  model_type: nomic_bert
+  architectures: NomicBertModel
+  hidden_size: 768
+  max_position_embeddings: 2048
+  num_hidden_layers: 12
+  torch_dtype: float32
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 0
+  downloads: 58
+  likes: 0
+  trending_score: 0.0
+  has_onnx: true
+  has_safetensors: false
+  lang: af,am,ar,az,ba,be,bg,bn,bs,ca,ce,co,cs,cy,da,de,dv,el,en,eo,es,et,eu,fa,fi,fr,fy,ga,gd,gl,gn,gu,gv,ha,he,hi,hr,ht,hu,hy,id,ig,it,ja,jv,km,kn,ko,ku,ky,la,lo,lt,lv,mg,mi,mk,ml,mn,mr,ms,my,nl,nn,no,ny,pa,pl,ps,pt,ro,ru,sd,si,sk,sl,sm,sn,so,sq,st,su,sv,sw,ta,te,tg,th,tl,tn,tr,ug,uk,ur,uz,vi,xh,yi,yo,zh,zu
+  multilingual: false
+  gated: false
+  created_at: '2026-12-12T04:06:50.000Z'
+  last_modified: '2026-12-15T22:34:42.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: alibayram/embeddingmagibu2-mix
   pipeline_tag: sentence-similarity
   library_name: sentence-transformers
@@ -203830,6 +204646,30 @@
   created_at: '2024-10-13T21:21:01.000Z'
   last_modified: '2024-10-14T00:24:13.000Z'
   fetched_at: '2026-12-06T11:41:02.000Z'
+- id: Younicorn/larger_clap_general-ONNX
+  pipeline_tag: feature-extraction
+  library_name: onnx
+  author: Younicorn
+  model_type: clap
+  architectures: ClapModel
+  hidden_size: 768
+  max_position_embeddings: 0
+  num_hidden_layers: 16
+  torch_dtype: ''
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 0
+  downloads: 55
+  likes: 0
+  trending_score: 0.0
+  has_onnx: true
+  has_safetensors: false
+  lang: ''
+  multilingual: false
+  gated: false
+  created_at: '2026-12-12T03:31:36.000Z'
+  last_modified: '2026-12-15T22:32:03.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: buelfhood/SOCO-Java-codeberta-cmnrl-triplets-ep1-bs16-lr5e-05-split0.2
   pipeline_tag: sentence-similarity
   library_name: sentence-transformers
@@ -204886,6 +205726,54 @@
   created_at: '2026-06-15T06:01:46.000Z'
   last_modified: '2026-06-15T06:01:55.000Z'
   fetched_at: '2026-06-15T09:31:23.000Z'
+- id: Younicorn/bge-small-en-v1.5-CT2
+  pipeline_tag: feature-extraction
+  library_name: ctranslate2
+  author: Younicorn
+  model_type: ''
+  architectures: ''
+  hidden_size: 0
+  max_position_embeddings: 0
+  num_hidden_layers: 0
+  torch_dtype: ''
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 0
+  downloads: 54
+  likes: 0
+  trending_score: 0.0
+  has_onnx: false
+  has_safetensors: false
+  lang: en
+  multilingual: false
+  gated: false
+  created_at: '2026-12-12T01:31:07.000Z'
+  last_modified: '2026-12-15T22:29:01.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
+- id: Younicorn/snowflake-arctic-embed-l-v2.0-ONNX
+  pipeline_tag: sentence-similarity
+  library_name: onnx
+  author: Younicorn
+  model_type: xlm-roberta
+  architectures: XLMRobertaModel
+  hidden_size: 1024
+  max_position_embeddings: 8194
+  num_hidden_layers: 24
+  torch_dtype: ''
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 0
+  downloads: 54
+  likes: 0
+  trending_score: 0.0
+  has_onnx: true
+  has_safetensors: false
+  lang: af,ar,az,be,bg,bn,ca,ceb,cs,cy,da,de,el,en,es,et,eu,fa,fi,fr,gl,gu,he,hi,hr,ht,hu,hy,id,is,it,ja,jv,ka,kk,km,kn,ko,ky,lo,lt,lv,mk,ml,mn,mr,ms,my,ne,nl,pa,pl,pt,qu,ro,ru,si,sk,sl,so,sq,sr,sv,sw,ta,te,th,tl,tr,uk,ur,vi,yo,zh
+  multilingual: false
+  gated: false
+  created_at: '2026-12-12T05:07:37.000Z'
+  last_modified: '2026-12-15T22:35:51.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: buelfhood/SOCO-Java-codeberta-cmnrl-triplets-ep1-bs256-lr2e-05-split0.2
   pipeline_tag: sentence-similarity
   library_name: sentence-transformers
@@ -205966,6 +206854,54 @@
   created_at: '2026-10-07T13:12:08.000Z'
   last_modified: '2026-10-07T13:12:23.000Z'
   fetched_at: '2026-10-08T10:21:14.000Z'
+- id: Younicorn/jina-embeddings-v5-text-nano-ONNX
+  pipeline_tag: feature-extraction
+  library_name: onnx
+  author: Younicorn
+  model_type: jina_embeddings_v5
+  architectures: JinaEmbeddingsV5Model
+  hidden_size: 768
+  max_position_embeddings: 8192
+  num_hidden_layers: 12
+  torch_dtype: float32
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 0
+  downloads: 53
+  likes: 0
+  trending_score: 0.0
+  has_onnx: true
+  has_safetensors: false
+  lang: ''
+  multilingual: true
+  gated: false
+  created_at: '2026-12-12T03:06:04.000Z'
+  last_modified: '2026-12-15T22:31:39.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
+- id: Younicorn/multilingual-e5-small-CT2
+  pipeline_tag: sentence-similarity
+  library_name: ctranslate2
+  author: Younicorn
+  model_type: ''
+  architectures: ''
+  hidden_size: 0
+  max_position_embeddings: 0
+  num_hidden_layers: 0
+  torch_dtype: ''
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 0
+  downloads: 53
+  likes: 0
+  trending_score: 0.0
+  has_onnx: false
+  has_safetensors: false
+  lang: af,am,ar,as,az,be,bg,bn,br,bs,ca,cs,cy,da,de,el,en,eo,es,et,eu,fa,fi,fr,fy,ga,gd,gl,gu,ha,he,hi,hr,hu,hy,id,is,it,ja,jv,ka,kk,km,kn,ko,ku,ky,la,lo,lt,lv,mg,mk,ml,mn,mr,ms,my,ne,nl,no,om,or,pa,pl,ps,pt,ro,ru,sa,sd,si,sk,sl,so,sq,sr,su,sv,sw,ta,te,th,tl,tr,ug,uk,ur,uz,vi,xh,yi,zh
+  multilingual: true
+  gated: false
+  created_at: '2026-12-12T01:43:31.000Z'
+  last_modified: '2026-12-15T22:29:56.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: avsolatorio/30-600-11-1-2-2-0-0-cls-qli_0-normed-384-512_BINEMB_st_all-MiniLM-L6-v2-20240419121847-latest
   pipeline_tag: sentence-similarity
   library_name: sentence-transformers
@@ -206470,6 +207406,30 @@
   created_at: '2026-10-30T19:49:24.000Z'
   last_modified: '2026-10-31T18:57:41.000Z'
   fetched_at: '2026-11-01T10:19:07.000Z'
+- id: mikelalda/multilingual-e5-base
+  pipeline_tag: sentence-similarity
+  library_name: sentence-transformers
+  author: mikelalda
+  model_type: xlm-roberta
+  architectures: XLMRobertaModel
+  hidden_size: 768
+  max_position_embeddings: 514
+  num_hidden_layers: 12
+  torch_dtype: float32
+  param_count: 278044162
+  model_size_mb: 1112.2
+  onnx_size_mb: 1110.1
+  downloads: 53
+  likes: 0
+  trending_score: 0.0
+  has_onnx: true
+  has_safetensors: true
+  lang: af,am,ar,as,az,be,bg,bn,br,bs,ca,cs,cy,da,de,el,en,eo,es,et,eu,fa,fi,fr,fy,ga,gd,gl,gu,ha,he,hi,hr,hu,hy,id,is,it,ja,jv,ka,kk,km,kn,ko,ku,ky,la,lo,lt,lv,mg,mk,ml,mn,mr,ms,my,ne,nl,no,om,or,pa,pl,ps,pt,ro,ru,sa,sd,si,sk,sl,so,sq,sr,su,sv,sw,ta,te,th,tl,tr,ug,uk,ur,uz,vi,xh,yi,zh
+  multilingual: true
+  gated: false
+  created_at: '2026-06-17T15:13:27.000Z'
+  last_modified: '2026-06-17T15:13:27.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: openbmb/VisCPM-Chat
   pipeline_tag: feature-extraction
   library_name: transformers
@@ -207598,6 +208558,30 @@
   created_at: '2025-11-14T03:23:17.000Z'
   last_modified: '2026-11-25T16:07:30.000Z'
   fetched_at: '2026-12-06T11:41:02.000Z'
+- id: Younicorn/multilingual-e5-large-ONNX
+  pipeline_tag: feature-extraction
+  library_name: onnx
+  author: Younicorn
+  model_type: xlm-roberta
+  architectures: XLMRobertaModel
+  hidden_size: 1024
+  max_position_embeddings: 514
+  num_hidden_layers: 24
+  torch_dtype: float32
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 0
+  downloads: 51
+  likes: 0
+  trending_score: 0.0
+  has_onnx: true
+  has_safetensors: false
+  lang: af,am,ar,as,az,be,bg,bn,br,bs,ca,cs,cy,da,de,el,en,eo,es,et,eu,fa,fi,fr,fy,ga,gd,gl,gu,ha,he,hi,hr,hu,hy,id,is,it,ja,jv,ka,kk,km,kn,ko,ku,ky,la,lo,lt,lv,mg,mk,ml,mn,mr,ms,my,ne,nl,no,om,or,pa,pl,ps,pt,ro,ru,sa,sd,si,sk,sl,so,sq,sr,su,sv,sw,ta,te,th,tl,tr,ug,uk,ur,uz,vi,xh,yi,zh
+  multilingual: true
+  gated: false
+  created_at: '2026-12-12T03:49:23.000Z'
+  last_modified: '2026-12-15T22:34:50.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: nehajiya8/esci-gte-modernbert-bi
   pipeline_tag: sentence-similarity
   library_name: sentence-transformers
@@ -209326,6 +210310,30 @@
   created_at: '2022-03-02T23:29:04.000Z'
   last_modified: '2020-12-11T10:20:10.000Z'
   fetched_at: '2026-12-09T16:19:24.000Z'
+- id: Younicorn/bge-m3-CT2
+  pipeline_tag: sentence-similarity
+  library_name: ctranslate2
+  author: Younicorn
+  model_type: ''
+  architectures: ''
+  hidden_size: 0
+  max_position_embeddings: 0
+  num_hidden_layers: 0
+  torch_dtype: ''
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 0
+  downloads: 50
+  likes: 0
+  trending_score: 0.0
+  has_onnx: false
+  has_safetensors: false
+  lang: ''
+  multilingual: false
+  gated: false
+  created_at: '2026-12-12T02:52:01.000Z'
+  last_modified: '2026-12-15T22:31:43.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: ljsabc/Fujisaki-int4
   pipeline_tag: feature-extraction
   library_name: transformers
@@ -211774,30 +212782,6 @@
   created_at: '2025-10-14T09:29:57.000Z'
   last_modified: '2026-07-30T14:03:02.000Z'
   fetched_at: '2026-12-09T16:19:24.000Z'
-- id: Severian/embed
-  pipeline_tag: feature-extraction
-  library_name: transformers
-  author: Severian
-  model_type: bert
-  architectures: JinaBertForMaskedLM
-  hidden_size: 768
-  max_position_embeddings: 8192
-  num_hidden_layers: 12
-  torch_dtype: float32
-  param_count: 0
-  model_size_mb: 0.0
-  onnx_size_mb: 0
-  downloads: 48
-  likes: 0
-  trending_score: 0.0
-  has_onnx: true
-  has_safetensors: true
-  lang: ''
-  multilingual: false
-  gated: false
-  created_at: '2023-11-22T13:53:31.000Z'
-  last_modified: '2024-02-08T11:10:07.000Z'
-  fetched_at: '2026-12-14T18:56:16.000Z'
 - id: KokosDev/qwen2p5vl-7b-plt
   pipeline_tag: feature-extraction
   library_name: transformers
@@ -212134,30 +213118,6 @@
   created_at: '2026-10-09T14:31:02.000Z'
   last_modified: '2026-10-09T14:31:19.000Z'
   fetched_at: '2026-10-10T09:41:39.000Z'
-- id: shubham-bgi/UAE-Large
-  pipeline_tag: feature-extraction
-  library_name: sentence-transformers
-  author: shubham-bgi
-  model_type: bert
-  architectures: BertModel
-  hidden_size: 1024
-  max_position_embeddings: 512
-  num_hidden_layers: 24
-  torch_dtype: float32
-  param_count: 0
-  model_size_mb: 0.0
-  onnx_size_mb: 0
-  downloads: 48
-  likes: 0
-  trending_score: 0.0
-  has_onnx: true
-  has_safetensors: true
-  lang: en
-  multilingual: false
-  gated: false
-  created_at: '2024-01-30T20:13:36.000Z'
-  last_modified: '2024-01-30T20:15:58.000Z'
-  fetched_at: '2026-12-14T18:56:16.000Z'
 - id: infosecinnovations/snowflake-arctic-embed-s-GGUF
   pipeline_tag: sentence-similarity
   library_name: gguf
@@ -214318,6 +215278,30 @@
   created_at: '2024-03-28T11:34:15.000Z'
   last_modified: '2024-03-28T16:35:10.000Z'
   fetched_at: '2026-12-09T16:19:24.000Z'
+- id: Severian/embed
+  pipeline_tag: feature-extraction
+  library_name: transformers
+  author: Severian
+  model_type: bert
+  architectures: JinaBertForMaskedLM
+  hidden_size: 768
+  max_position_embeddings: 8192
+  num_hidden_layers: 12
+  torch_dtype: float32
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 0
+  downloads: 46
+  likes: 0
+  trending_score: 0.0
+  has_onnx: true
+  has_safetensors: true
+  lang: ''
+  multilingual: false
+  gated: false
+  created_at: '2023-11-22T13:53:31.000Z'
+  last_modified: '2024-02-08T11:10:07.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: AI999X/physics-ai999x
   pipeline_tag: sentence-similarity
   library_name: physics-ai999x
@@ -215350,6 +216334,30 @@
   created_at: '2024-09-27T17:53:08.000Z'
   last_modified: '2025-06-30T15:14:29.000Z'
   fetched_at: '2026-12-09T16:19:24.000Z'
+- id: Younicorn/multilingual-e5-base-CT2
+  pipeline_tag: sentence-similarity
+  library_name: ctranslate2
+  author: Younicorn
+  model_type: ''
+  architectures: ''
+  hidden_size: 0
+  max_position_embeddings: 0
+  num_hidden_layers: 0
+  torch_dtype: ''
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 0
+  downloads: 45
+  likes: 0
+  trending_score: 0.0
+  has_onnx: false
+  has_safetensors: false
+  lang: af,am,ar,as,az,be,bg,bn,br,bs,ca,cs,cy,da,de,el,en,eo,es,et,eu,fa,fi,fr,fy,ga,gd,gl,gu,ha,he,hi,hr,hu,hy,id,is,it,ja,jv,ka,kk,km,kn,ko,ku,ky,la,lo,lt,lv,mg,mk,ml,mn,mr,ms,my,ne,nl,no,om,or,pa,pl,ps,pt,ro,ru,sa,sd,si,sk,sl,so,sq,sr,su,sv,sw,ta,te,th,tl,tr,ug,uk,ur,uz,vi,xh,yi,zh
+  multilingual: true
+  gated: false
+  created_at: '2026-12-12T02:22:36.000Z'
+  last_modified: '2026-12-15T22:30:18.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: Targoyle/ruri-v3-310m-GGUF-Q4_K_M-imatrix
   pipeline_tag: feature-extraction
   library_name: llama.cpp
@@ -215830,6 +216838,30 @@
   created_at: '2026-02-11T17:14:42.000Z'
   last_modified: '2026-02-11T17:17:17.000Z'
   fetched_at: '2026-12-09T16:19:24.000Z'
+- id: shubham-bgi/UAE-Large
+  pipeline_tag: feature-extraction
+  library_name: sentence-transformers
+  author: shubham-bgi
+  model_type: bert
+  architectures: BertModel
+  hidden_size: 1024
+  max_position_embeddings: 512
+  num_hidden_layers: 24
+  torch_dtype: float32
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 0
+  downloads: 45
+  likes: 0
+  trending_score: 0.0
+  has_onnx: true
+  has_safetensors: true
+  lang: en
+  multilingual: false
+  gated: false
+  created_at: '2024-01-30T20:13:36.000Z'
+  last_modified: '2024-01-30T20:15:58.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: infosecinnovations/all-MiniLM-L6-v2-GGUF
   pipeline_tag: sentence-similarity
   library_name: gguf
@@ -219334,6 +220366,30 @@
   created_at: '2024-05-25T11:11:01.000Z'
   last_modified: '2024-09-23T11:59:43.000Z'
   fetched_at: '2026-12-09T16:19:24.000Z'
+- id: diarizeapp/awesome-align-co-onnx-qnn
+  pipeline_tag: feature-extraction
+  library_name: ''
+  author: diarizeapp
+  model_type: bert
+  architectures: BertForMaskedLM
+  hidden_size: 768
+  max_position_embeddings: 512
+  num_hidden_layers: 12
+  torch_dtype: ''
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 0
+  downloads: 43
+  likes: 0
+  trending_score: 0.0
+  has_onnx: true
+  has_safetensors: false
+  lang: ''
+  multilingual: false
+  gated: false
+  created_at: '2026-12-06T14:14:11.000Z'
+  last_modified: '2026-12-08T18:58:49.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: HeavensHackDev/HCAE-21M-v1.1-Instruct
   pipeline_tag: feature-extraction
   library_name: transformers
@@ -219982,6 +221038,30 @@
   created_at: '2026-12-05T14:16:39.000Z'
   last_modified: '2026-12-05T14:18:19.000Z'
   fetched_at: '2026-12-09T16:19:24.000Z'
+- id: Younicorn/multilingual-e5-large-CT2
+  pipeline_tag: feature-extraction
+  library_name: ctranslate2
+  author: Younicorn
+  model_type: ''
+  architectures: ''
+  hidden_size: 0
+  max_position_embeddings: 0
+  num_hidden_layers: 0
+  torch_dtype: ''
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 0
+  downloads: 42
+  likes: 0
+  trending_score: 0.0
+  has_onnx: false
+  has_safetensors: false
+  lang: af,am,ar,as,az,be,bg,bn,br,bs,ca,cs,cy,da,de,el,en,eo,es,et,eu,fa,fi,fr,fy,ga,gd,gl,gu,ha,he,hi,hr,hu,hy,id,is,it,ja,jv,ka,kk,km,kn,ko,ku,ky,la,lo,lt,lv,mg,mk,ml,mn,mr,ms,my,ne,nl,no,om,or,pa,pl,ps,pt,ro,ru,sa,sd,si,sk,sl,so,sq,sr,su,sv,sw,ta,te,th,tl,tr,ug,uk,ur,uz,vi,xh,yi,zh
+  multilingual: true
+  gated: false
+  created_at: '2026-12-12T02:51:18.000Z'
+  last_modified: '2026-12-15T22:31:43.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: pascalhuerten/instructor-skillfit
   pipeline_tag: sentence-similarity
   library_name: sentence-transformers
@@ -220702,30 +221782,6 @@
   created_at: '2023-03-29T19:04:35.000Z'
   last_modified: '2023-03-29T19:04:40.000Z'
   fetched_at: '2026-12-09T16:19:24.000Z'
-- id: diarizeapp/awesome-align-co-onnx-qnn
-  pipeline_tag: feature-extraction
-  library_name: ''
-  author: diarizeapp
-  model_type: bert
-  architectures: BertForMaskedLM
-  hidden_size: 768
-  max_position_embeddings: 512
-  num_hidden_layers: 12
-  torch_dtype: ''
-  param_count: 0
-  model_size_mb: 0.0
-  onnx_size_mb: 0
-  downloads: 42
-  likes: 0
-  trending_score: 0.0
-  has_onnx: true
-  has_safetensors: false
-  lang: ''
-  multilingual: false
-  gated: false
-  created_at: '2026-12-06T14:14:11.000Z'
-  last_modified: '2026-12-08T18:58:49.000Z'
-  fetched_at: '2026-12-14T18:56:16.000Z'
 - id: chabasx/NoteTkr-mirror-embeddinggemma-300m-4bit
   pipeline_tag: sentence-similarity
   library_name: sentence-transformers
@@ -223990,30 +225046,6 @@
   created_at: '2026-02-18T13:43:46.000Z'
   last_modified: '2026-02-18T13:43:56.000Z'
   fetched_at: '2026-12-07T13:01:41.000Z'
-- id: praneethsahini/all-mpnet-base-v2
-  pipeline_tag: sentence-similarity
-  library_name: sentence-transformers
-  author: praneethsahini
-  model_type: mpnet
-  architectures: MPNetForMaskedLM
-  hidden_size: 768
-  max_position_embeddings: 514
-  num_hidden_layers: 12
-  torch_dtype: ''
-  param_count: 0
-  model_size_mb: 0.0
-  onnx_size_mb: 0
-  downloads: 40
-  likes: 0
-  trending_score: 0.0
-  has_onnx: true
-  has_safetensors: true
-  lang: en
-  multilingual: false
-  gated: false
-  created_at: '2025-01-10T08:20:40.000Z'
-  last_modified: '2025-01-10T08:26:00.000Z'
-  fetched_at: '2026-12-14T18:56:16.000Z'
 - id: InstaDeepAI/segment_enformer
   pipeline_tag: feature-extraction
   library_name: ''
@@ -227470,6 +228502,30 @@
   created_at: '2024-06-20T00:35:17.000Z'
   last_modified: '2024-06-25T21:10:05.000Z'
   fetched_at: '2026-07-04T06:26:13.000Z'
+- id: praneethsahini/all-mpnet-base-v2
+  pipeline_tag: sentence-similarity
+  library_name: sentence-transformers
+  author: praneethsahini
+  model_type: mpnet
+  architectures: MPNetForMaskedLM
+  hidden_size: 768
+  max_position_embeddings: 514
+  num_hidden_layers: 12
+  torch_dtype: ''
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 0
+  downloads: 38
+  likes: 0
+  trending_score: 0.0
+  has_onnx: true
+  has_safetensors: true
+  lang: en
+  multilingual: false
+  gated: false
+  created_at: '2025-01-10T08:20:40.000Z'
+  last_modified: '2025-01-10T08:26:00.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: sparkhonyuk/USER-bge-m3-Q5_K_M-GGUF
   pipeline_tag: sentence-similarity
   library_name: sentence-transformers
@@ -261046,6 +262102,30 @@
   created_at: '2026-12-05T16:36:22.000Z'
   last_modified: '2026-12-05T16:36:28.000Z'
   fetched_at: '2026-12-09T16:19:24.000Z'
+- id: stellars/mmBERT-base-openvino-int8
+  pipeline_tag: feature-extraction
+  library_name: openvino
+  author: stellars
+  model_type: modernbert
+  architectures: ModernBertForMaskedLM
+  hidden_size: 768
+  max_position_embeddings: 8192
+  num_hidden_layers: 22
+  torch_dtype: ''
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 0
+  downloads: 29
+  likes: 0
+  trending_score: 0.0
+  has_onnx: false
+  has_safetensors: false
+  lang: ''
+  multilingual: true
+  gated: false
+  created_at: '2026-06-17T18:31:45.000Z'
+  last_modified: '2026-06-17T18:32:36.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: soheeyang/rdr-question_encoder-single-nq-base
   pipeline_tag: feature-extraction
   library_name: transformers
@@ -286246,6 +287326,30 @@
   created_at: '2022-03-02T23:29:05.000Z'
   last_modified: '2021-12-03T11:32:02.000Z'
   fetched_at: '2026-12-09T16:19:24.000Z'
+- id: Fikerk/labmap-embed
+  pipeline_tag: feature-extraction
+  library_name: transformers.js
+  author: Fikerk
+  model_type: bert
+  architectures: BertModel
+  hidden_size: 768
+  max_position_embeddings: 512
+  num_hidden_layers: 12
+  torch_dtype: float32
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 0
+  downloads: 25
+  likes: 0
+  trending_score: 0.0
+  has_onnx: true
+  has_safetensors: false
+  lang: en
+  multilingual: false
+  gated: false
+  created_at: '2026-12-14T20:37:01.000Z'
+  last_modified: '2026-12-14T20:41:35.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: youssefkhalil320/all-MiniLM-L6-v4-pairscore
   pipeline_tag: sentence-similarity
   library_name: sentence-transformers
@@ -314182,6 +315286,30 @@
   created_at: '2025-07-13T23:41:13.000Z'
   last_modified: '2025-07-13T23:42:45.000Z'
   fetched_at: '2026-12-06T11:41:02.000Z'
+- id: oboro-ai/Oboro-Aria-1.0
+  pipeline_tag: feature-extraction
+  library_name: pytorch
+  author: oboro-ai
+  model_type: arc_o
+  architectures: OboroAria
+  hidden_size: 0
+  max_position_embeddings: 0
+  num_hidden_layers: 0
+  torch_dtype: ''
+  param_count: 53734545
+  model_size_mb: 1109.1
+  onnx_size_mb: 0
+  downloads: 23
+  likes: 0
+  trending_score: 0.0
+  has_onnx: true
+  has_safetensors: true
+  lang: en
+  multilingual: false
+  gated: false
+  created_at: '2026-12-15T06:32:26.000Z'
+  last_modified: '2026-12-15T08:09:54.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: ncorder/llama-embed-nemotron-8b-mlx-4bit
   pipeline_tag: feature-extraction
   library_name: mlx
@@ -327790,6 +328918,30 @@
   created_at: '2026-05-20T07:22:24.000Z'
   last_modified: '2026-05-22T00:59:54.000Z'
   fetched_at: '2026-12-07T13:01:41.000Z'
+- id: excpt/Qwen3-Embedding-4B-NVFP4
+  pipeline_tag: feature-extraction
+  library_name: transformers
+  author: excpt
+  model_type: qwen3
+  architectures: Qwen3ForCausalLM
+  hidden_size: 2560
+  max_position_embeddings: 40960
+  num_hidden_layers: 36
+  torch_dtype: bfloat16
+  param_count: 4021774336
+  model_size_mb: 2820.8
+  onnx_size_mb: 0
+  downloads: 22
+  likes: 0
+  trending_score: 0.0
+  has_onnx: false
+  has_safetensors: true
+  lang: ''
+  multilingual: false
+  gated: false
+  created_at: '2026-12-14T19:46:10.000Z'
+  last_modified: '2026-12-14T21:32:22.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: stefanschmidt/embeddinggemma-2-bf16
   pipeline_tag: feature-extraction
   library_name: mlx
@@ -330262,6 +331414,30 @@
   created_at: '2025-01-22T11:17:38.000Z'
   last_modified: '2025-01-22T11:25:36.000Z'
   fetched_at: '2026-12-06T11:41:02.000Z'
+- id: cara-ai/ALM2Vec-PT
+  pipeline_tag: feature-extraction
+  library_name: ''
+  author: cara-ai
+  model_type: alm2vec
+  architectures: ALM2VecModel
+  hidden_size: 0
+  max_position_embeddings: 0
+  num_hidden_layers: 0
+  torch_dtype: float32
+  param_count: 7749591178
+  model_size_mb: 30998.4
+  onnx_size_mb: 0
+  downloads: 21
+  likes: 3
+  trending_score: 0.0
+  has_onnx: false
+  has_safetensors: true
+  lang: en
+  multilingual: false
+  gated: false
+  created_at: '2026-05-28T10:29:23.000Z'
+  last_modified: '2026-07-02T02:48:01.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: elsayovita/bge-micro-v2-esg-v2
   pipeline_tag: sentence-similarity
   library_name: sentence-transformers
@@ -355534,6 +356710,30 @@
   created_at: '2025-12-02T06:31:25.000Z'
   last_modified: '2025-12-02T06:39:02.000Z'
   fetched_at: '2026-12-09T16:19:24.000Z'
+- id: ThalisAI/solstice-prism-140m-t5gemma2b-fp8
+  pipeline_tag: feature-extraction
+  library_name: transformers
+  author: ThalisAI
+  model_type: solstice_prism
+  architectures: SolsticePrism
+  hidden_size: 0
+  max_position_embeddings: 0
+  num_hidden_layers: 0
+  torch_dtype: ''
+  param_count: 0
+  model_size_mb: 139.9
+  onnx_size_mb: 0
+  downloads: 20
+  likes: 0
+  trending_score: 0.0
+  has_onnx: false
+  has_safetensors: true
+  lang: ''
+  multilingual: false
+  gated: false
+  created_at: '2026-12-15T03:02:55.000Z'
+  last_modified: '2026-12-15T03:04:42.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: NamanK97/my-bge-base-financial-matryoshka
   pipeline_tag: sentence-similarity
   library_name: sentence-transformers
@@ -358678,6 +359878,30 @@
   created_at: '2025-02-21T20:46:30.000Z'
   last_modified: '2025-02-21T20:47:30.000Z'
   fetched_at: '2026-12-07T13:01:41.000Z'
+- id: sinanelms/Bilge-embedding-1B-Turkish-Legal-MultiTask
+  pipeline_tag: sentence-similarity
+  library_name: sentence-transformers
+  author: sinanelms
+  model_type: llama
+  architectures: LlamaModel
+  hidden_size: 2048
+  max_position_embeddings: 131072
+  num_hidden_layers: 16
+  torch_dtype: ''
+  param_count: 1268058112
+  model_size_mb: 2536.1
+  onnx_size_mb: 0
+  downloads: 19
+  likes: 0
+  trending_score: 0.0
+  has_onnx: false
+  has_safetensors: true
+  lang: tr
+  multilingual: false
+  gated: false
+  created_at: '2026-12-15T00:14:44.000Z'
+  last_modified: '2026-12-15T00:16:25.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: bezzam/VibeVoice-AcousticTokenizer
   pipeline_tag: feature-extraction
   library_name: transformers
@@ -376990,6 +378214,30 @@
   created_at: '2022-03-02T23:29:05.000Z'
   last_modified: '2021-12-07T14:19:07.000Z'
   fetched_at: '2026-12-09T16:19:24.000Z'
+- id: ThalisAI/solstice-prism-60m-t5gemma2b-fp8
+  pipeline_tag: feature-extraction
+  library_name: transformers
+  author: ThalisAI
+  model_type: solstice_prism
+  architectures: SolsticePrism
+  hidden_size: 0
+  max_position_embeddings: 0
+  num_hidden_layers: 0
+  torch_dtype: ''
+  param_count: 0
+  model_size_mb: 59.9
+  onnx_size_mb: 0
+  downloads: 18
+  likes: 0
+  trending_score: 0.0
+  has_onnx: false
+  has_safetensors: true
+  lang: ''
+  multilingual: false
+  gated: false
+  created_at: '2026-12-15T03:02:55.000Z'
+  last_modified: '2026-12-15T03:04:40.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: maanka2/MOSS-Audio-Tokenizer-Nano
   pipeline_tag: feature-extraction
   library_name: transformers
@@ -381094,30 +382342,6 @@
   created_at: '2026-06-15T05:23:50.000Z'
   last_modified: '2026-06-15T05:23:59.000Z'
   fetched_at: '2026-06-17T08:33:59.000Z'
-- id: cara-ai/ALM2Vec-FT
-  pipeline_tag: feature-extraction
-  library_name: ''
-  author: cara-ai
-  model_type: alm2vec
-  architectures: ALM2VecModel
-  hidden_size: 0
-  max_position_embeddings: 0
-  num_hidden_layers: 0
-  torch_dtype: float32
-  param_count: 7749591178
-  model_size_mb: 30998.4
-  onnx_size_mb: 0
-  downloads: 17
-  likes: 0
-  trending_score: 0.0
-  has_onnx: false
-  has_safetensors: true
-  lang: en
-  multilingual: false
-  gated: false
-  created_at: '2026-06-15T05:23:50.000Z'
-  last_modified: '2026-06-17T11:16:08.000Z'
-  fetched_at: '2026-06-18T08:15:38.000Z'
 - id: Anshulgada/tabman-embeddinggemma-2-440m
   pipeline_tag: sentence-similarity
   library_name: sentence-transformers
@@ -394582,6 +395806,30 @@
   created_at: '2025-04-30T07:55:52.000Z'
   last_modified: '2025-05-25T10:27:44.000Z'
   fetched_at: '2026-12-09T16:19:24.000Z'
+- id: ielabgroup/diffretriever-dream-7b-multi-q4-p16
+  pipeline_tag: feature-extraction
+  library_name: transformers
+  author: ielabgroup
+  model_type: diffretriever
+  architectures: DiffRetrieverModel
+  hidden_size: 0
+  max_position_embeddings: 0
+  num_hidden_layers: 0
+  torch_dtype: ''
+  param_count: 0
+  model_size_mb: 80.8
+  onnx_size_mb: 0
+  downloads: 16
+  likes: 0
+  trending_score: 0.0
+  has_onnx: false
+  has_safetensors: true
+  lang: en
+  multilingual: false
+  gated: false
+  created_at: '2026-06-19T11:51:21.000Z'
+  last_modified: '2026-06-19T11:51:28.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: wwydmanski/specter2_pubmed-v0.7
   pipeline_tag: sentence-similarity
   library_name: sentence-transformers
@@ -427174,6 +428422,30 @@
   created_at: '2024-09-30T11:20:51.000Z'
   last_modified: '2024-09-30T11:21:56.000Z'
   fetched_at: '2026-12-07T13:01:41.000Z'
+- id: ielabgroup/diffretriever-dream-7b-single
+  pipeline_tag: feature-extraction
+  library_name: transformers
+  author: ielabgroup
+  model_type: diffretriever
+  architectures: DiffRetrieverModel
+  hidden_size: 0
+  max_position_embeddings: 0
+  num_hidden_layers: 0
+  torch_dtype: ''
+  param_count: 0
+  model_size_mb: 80.8
+  onnx_size_mb: 0
+  downloads: 13
+  likes: 1
+  trending_score: 0.0
+  has_onnx: false
+  has_safetensors: true
+  lang: en
+  multilingual: false
+  gated: false
+  created_at: '2026-06-19T11:51:13.000Z'
+  last_modified: '2026-06-19T11:51:20.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: sanha-lee/klue-roberta-base-klue-sts
   pipeline_tag: sentence-similarity
   library_name: sentence-transformers
@@ -430294,6 +431566,30 @@
   created_at: '2026-04-29T00:23:32.000Z'
   last_modified: '2026-04-29T00:23:48.000Z'
   fetched_at: '2026-12-09T16:19:24.000Z'
+- id: ThalisAI/solstice-t5gemma-2b-encoder-fp8
+  pipeline_tag: feature-extraction
+  library_name: transformers
+  author: ThalisAI
+  model_type: t5gemma
+  architectures: T5GemmaForConditionalGeneration
+  hidden_size: 0
+  max_position_embeddings: 0
+  num_hidden_layers: 0
+  torch_dtype: bfloat16
+  param_count: 0
+  model_size_mb: 2617.0
+  onnx_size_mb: 0
+  downloads: 13
+  likes: 0
+  trending_score: 0.0
+  has_onnx: false
+  has_safetensors: true
+  lang: ''
+  multilingual: false
+  gated: false
+  created_at: '2026-12-15T03:02:54.000Z'
+  last_modified: '2026-12-15T03:03:33.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: igorcursor375/embeddinggemma-2
   pipeline_tag: feature-extraction
   library_name: transformers
@@ -432022,6 +433318,30 @@
   created_at: '2024-12-31T09:17:21.000Z'
   last_modified: '2024-12-31T09:18:41.000Z'
   fetched_at: '2026-12-07T13:01:41.000Z'
+- id: excpt/Qwen3-Embedding-8B-NVFP4
+  pipeline_tag: feature-extraction
+  library_name: transformers
+  author: excpt
+  model_type: qwen3
+  architectures: Qwen3ForCausalLM
+  hidden_size: 4096
+  max_position_embeddings: 40960
+  num_hidden_layers: 36
+  torch_dtype: bfloat16
+  param_count: 7567295488
+  model_size_mb: 5150.2
+  onnx_size_mb: 0
+  downloads: 13
+  likes: 0
+  trending_score: 0.0
+  has_onnx: false
+  has_safetensors: true
+  lang: ''
+  multilingual: false
+  gated: false
+  created_at: '2026-12-14T21:51:08.000Z'
+  last_modified: '2026-12-14T22:06:15.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: uncommonstash/cronformer
   pipeline_tag: feature-extraction
   library_name: transformers
@@ -433942,6 +435262,30 @@
   created_at: '2024-08-06T11:11:17.000Z'
   last_modified: '2024-08-07T11:12:05.000Z'
   fetched_at: '2026-12-07T13:01:41.000Z'
+- id: PulseNet-Labs/spiking-sentence-embedder
+  pipeline_tag: feature-extraction
+  library_name: ''
+  author: PulseNet-Labs
+  model_type: spiking_snn
+  architectures: SpikingSentenceEmbedder
+  hidden_size: 384
+  max_position_embeddings: 128
+  num_hidden_layers: 0
+  torch_dtype: ''
+  param_count: 12880768
+  model_size_mb: 51.5
+  onnx_size_mb: 0
+  downloads: 13
+  likes: 1
+  trending_score: 0.0
+  has_onnx: false
+  has_safetensors: true
+  lang: en,id
+  multilingual: false
+  gated: false
+  created_at: '2026-06-18T05:30:13.000Z'
+  last_modified: '2026-06-18T09:04:42.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: swardiantara/bert-tiny-sst5-k3-adaptive-cosine
   pipeline_tag: sentence-similarity
   library_name: sentence-transformers
@@ -455854,6 +457198,54 @@
   created_at: '2024-09-30T10:16:44.000Z'
   last_modified: '2024-09-30T10:17:34.000Z'
   fetched_at: '2026-12-07T13:01:41.000Z'
+- id: ielabgroup/diffretriever-llada-8b-multi-q4-p4
+  pipeline_tag: feature-extraction
+  library_name: transformers
+  author: ielabgroup
+  model_type: diffretriever
+  architectures: DiffRetrieverModel
+  hidden_size: 0
+  max_position_embeddings: 0
+  num_hidden_layers: 0
+  torch_dtype: ''
+  param_count: 0
+  model_size_mb: 88.1
+  onnx_size_mb: 0
+  downloads: 11
+  likes: 1
+  trending_score: 0.0
+  has_onnx: false
+  has_safetensors: true
+  lang: en
+  multilingual: false
+  gated: false
+  created_at: '2026-06-19T11:51:37.000Z'
+  last_modified: '2026-06-19T11:51:45.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
+- id: ielabgroup/diffretriever-llada-8b-single
+  pipeline_tag: feature-extraction
+  library_name: transformers
+  author: ielabgroup
+  model_type: diffretriever
+  architectures: DiffRetrieverModel
+  hidden_size: 0
+  max_position_embeddings: 0
+  num_hidden_layers: 0
+  torch_dtype: ''
+  param_count: 0
+  model_size_mb: 88.1
+  onnx_size_mb: 0
+  downloads: 11
+  likes: 0
+  trending_score: 0.0
+  has_onnx: false
+  has_safetensors: true
+  lang: en
+  multilingual: false
+  gated: false
+  created_at: '2026-06-19T11:51:29.000Z'
+  last_modified: '2026-06-19T11:51:36.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: GPL/bioasq-1m-tsdae-msmarco-distilbert-margin-mse
   pipeline_tag: feature-extraction
   library_name: transformers
@@ -475942,30 +477334,6 @@
   created_at: '2025-05-26T15:23:21.000Z'
   last_modified: '2025-05-26T15:23:54.000Z'
   fetched_at: '2026-12-07T13:01:41.000Z'
-- id: Yaaasmineee/sbert-cv-job-matching
-  pipeline_tag: sentence-similarity
-  library_name: sentence-transformers
-  author: Yaaasmineee
-  model_type: xlm-roberta
-  architectures: XLMRobertaModel
-  hidden_size: 768
-  max_position_embeddings: 514
-  num_hidden_layers: 12
-  torch_dtype: ''
-  param_count: 278043648
-  model_size_mb: 1112.2
-  onnx_size_mb: 0
-  downloads: 10
-  likes: 0
-  trending_score: 0.0
-  has_onnx: false
-  has_safetensors: true
-  lang: ''
-  multilingual: false
-  gated: false
-  created_at: '2026-06-15T13:54:09.000Z'
-  last_modified: '2026-06-15T13:54:45.000Z'
-  fetched_at: '2026-06-18T08:15:38.000Z'
 - id: lauragobrightly/paolo-embeddings
   pipeline_tag: sentence-similarity
   library_name: sentence-transformers
@@ -513814,6 +515182,30 @@
   created_at: '2024-11-27T18:36:28.000Z'
   last_modified: '2024-11-27T18:36:34.000Z'
   fetched_at: '2026-12-09T16:19:24.000Z'
+- id: prshrs/continuum-embedding-v1
+  pipeline_tag: feature-extraction
+  library_name: transformers
+  author: prshrs
+  model_type: continuum
+  architectures: ContinuumModel
+  hidden_size: 512
+  max_position_embeddings: 4096
+  num_hidden_layers: 12
+  torch_dtype: float32
+  param_count: 67692544
+  model_size_mb: 270.8
+  onnx_size_mb: 0
+  downloads: 8
+  likes: 0
+  trending_score: 0.0
+  has_onnx: false
+  has_safetensors: true
+  lang: en
+  multilingual: true
+  gated: false
+  created_at: '2026-12-15T02:58:38.000Z'
+  last_modified: '2026-12-15T02:58:56.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: raialvaro/colbert-210M-EuroBERT
   pipeline_tag: sentence-similarity
   library_name: PyLate
@@ -561286,6 +562678,30 @@
   created_at: '2025-06-04T09:23:59.000Z'
   last_modified: '2026-01-07T17:44:04.000Z'
   fetched_at: '2026-12-09T16:19:24.000Z'
+- id: 44WXNRFEELSLIKEPINSANDNEEDLESINMYHEART/CODE_VERONICA
+  pipeline_tag: sentence-similarity
+  library_name: sentence-transformers
+  author: 44WXNRFEELSLIKEPINSANDNEEDLESINMYHEART
+  model_type: xlm-roberta
+  architectures: XLMRobertaModel
+  hidden_size: 1024
+  max_position_embeddings: 514
+  num_hidden_layers: 24
+  torch_dtype: ''
+  param_count: 559890432
+  model_size_mb: 8958.4
+  onnx_size_mb: 0
+  downloads: 7
+  likes: 0
+  trending_score: 0.0
+  has_onnx: false
+  has_safetensors: true
+  lang: ''
+  multilingual: false
+  gated: false
+  created_at: '2026-06-17T11:23:26.000Z'
+  last_modified: '2026-06-17T11:27:59.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: saraleivam/GURU-trained-model
   pipeline_tag: sentence-similarity
   library_name: sentence-transformers
@@ -682846,30 +684262,6 @@
   created_at: '2026-05-28T10:29:23.000Z'
   last_modified: '2026-05-28T10:29:52.000Z'
   fetched_at: '2026-06-17T08:33:59.000Z'
-- id: cara-ai/ALM2Vec-PT
-  pipeline_tag: feature-extraction
-  library_name: ''
-  author: cara-ai
-  model_type: alm2vec
-  architectures: ALM2VecModel
-  hidden_size: 0
-  max_position_embeddings: 0
-  num_hidden_layers: 0
-  torch_dtype: float32
-  param_count: 7749591178
-  model_size_mb: 30998.4
-  onnx_size_mb: 0
-  downloads: 4
-  likes: 0
-  trending_score: 0.0
-  has_onnx: false
-  has_safetensors: true
-  lang: en
-  multilingual: false
-  gated: false
-  created_at: '2026-05-28T10:29:23.000Z'
-  last_modified: '2026-06-17T11:15:55.000Z'
-  fetched_at: '2026-06-18T08:15:38.000Z'
 - id: nhanpv/vi-en-bert
   pipeline_tag: feature-extraction
   library_name: transformers
@@ -683422,6 +684814,30 @@
   created_at: '2026-10-26T17:37:58.000Z'
   last_modified: '2026-10-30T15:39:28.000Z'
   fetched_at: '2026-10-31T09:29:41.000Z'
+- id: UFGCEMIGONA/Qwen3-Embedding-0.6B
+  pipeline_tag: sentence-similarity
+  library_name: sentence-transformers
+  author: UFGCEMIGONA
+  model_type: qwen3
+  architectures: Qwen3Model
+  hidden_size: 1024
+  max_position_embeddings: 32768
+  num_hidden_layers: 28
+  torch_dtype: ''
+  param_count: 595776512
+  model_size_mb: 1191.6
+  onnx_size_mb: 0
+  downloads: 4
+  likes: 1
+  trending_score: 0.0
+  has_onnx: false
+  has_safetensors: true
+  lang: ''
+  multilingual: false
+  gated: false
+  created_at: '2026-06-17T21:12:31.000Z'
+  last_modified: '2026-06-17T21:16:38.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: rahulmadhugiri/tinyllama-1.1B-finetuned
   pipeline_tag: sentence-similarity
   library_name: ''
@@ -697102,6 +698518,30 @@
   created_at: '2024-10-28T06:45:17.000Z'
   last_modified: '2024-10-28T06:55:17.000Z'
   fetched_at: '2026-07-04T06:26:13.000Z'
+- id: jasonecktest01/pentest-orca-pi04
+  pipeline_tag: sentence-similarity
+  library_name: sentence-transformers
+  author: jasonecktest01
+  model_type: bert
+  architectures: BertModel
+  hidden_size: 256
+  max_position_embeddings: 0
+  num_hidden_layers: 6
+  torch_dtype: ''
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 0
+  downloads: 4
+  likes: 0
+  trending_score: 0.0
+  has_onnx: false
+  has_safetensors: false
+  lang: ''
+  multilingual: false
+  gated: false
+  created_at: '2026-06-17T14:33:19.000Z'
+  last_modified: '2026-06-17T14:35:44.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: aaadereqq/MyAwesomeModel-TestRepo
   pipeline_tag: feature-extraction
   library_name: transformers
@@ -762958,6 +764398,30 @@
   created_at: '2024-10-11T14:52:13.000Z'
   last_modified: '2024-10-11T16:11:26.000Z'
   fetched_at: '2026-07-04T06:26:13.000Z'
+- id: nishp24/legalmind-embedder
+  pipeline_tag: sentence-similarity
+  library_name: sentence-transformers
+  author: nishp24
+  model_type: bert
+  architectures: BertModel
+  hidden_size: 384
+  max_position_embeddings: 512
+  num_hidden_layers: 6
+  torch_dtype: ''
+  param_count: 22713216
+  model_size_mb: 90.9
+  onnx_size_mb: 0
+  downloads: 3
+  likes: 0
+  trending_score: 0.0
+  has_onnx: false
+  has_safetensors: true
+  lang: ''
+  multilingual: false
+  gated: false
+  created_at: '2026-06-18T04:54:21.000Z'
+  last_modified: '2026-06-18T04:54:26.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: allyc/uspto-gpt2
   pipeline_tag: feature-extraction
   library_name: transformers
@@ -765550,6 +767014,30 @@
   created_at: '2025-08-21T07:04:52.000Z'
   last_modified: '2025-08-21T07:05:42.000Z'
   fetched_at: '2026-12-08T14:10:25.000Z'
+- id: xThr45hx/EmbeddingGemma-300M-Tensor-G4-NPU
+  pipeline_tag: feature-extraction
+  library_name: litert-lm
+  author: xThr45hx
+  model_type: ''
+  architectures: ''
+  hidden_size: 0
+  max_position_embeddings: 0
+  num_hidden_layers: 0
+  torch_dtype: ''
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 0
+  downloads: 3
+  likes: 0
+  trending_score: 0.0
+  has_onnx: false
+  has_safetensors: false
+  lang: ''
+  multilingual: false
+  gated: true
+  created_at: '2026-06-17T15:37:16.000Z'
+  last_modified: '2026-06-17T16:18:26.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: oscarloch/rrg-scop_cxrbert
   pipeline_tag: feature-extraction
   library_name: transformers
@@ -766510,6 +767998,30 @@
   created_at: '2025-05-17T04:23:24.000Z'
   last_modified: '2025-07-31T16:12:11.000Z'
   fetched_at: '2026-12-10T17:56:47.000Z'
+- id: jasonecktest01/pentest-orca-pi08
+  pipeline_tag: sentence-similarity
+  library_name: sentence-transformers
+  author: jasonecktest01
+  model_type: bert
+  architectures: BertModel
+  hidden_size: 256
+  max_position_embeddings: 0
+  num_hidden_layers: 6
+  torch_dtype: ''
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 0
+  downloads: 3
+  likes: 0
+  trending_score: 0.0
+  has_onnx: false
+  has_safetensors: false
+  lang: ''
+  multilingual: false
+  gated: false
+  created_at: '2026-06-17T16:01:05.000Z'
+  last_modified: '2026-06-17T16:05:37.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: fokan/train-modle2
   pipeline_tag: feature-extraction
   library_name: transformers
@@ -778270,6 +779782,30 @@
   created_at: '2025-09-11T09:58:17.000Z'
   last_modified: '2025-09-11T09:58:24.000Z'
   fetched_at: '2026-12-08T14:10:25.000Z'
+- id: ryanx0019/bge-large-zh-v1.5
+  pipeline_tag: feature-extraction
+  library_name: sentence-transformers
+  author: ryanx0019
+  model_type: bert
+  architectures: BertModel
+  hidden_size: 1024
+  max_position_embeddings: 512
+  num_hidden_layers: 24
+  torch_dtype: float32
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 0
+  downloads: 3
+  likes: 0
+  trending_score: 0.0
+  has_onnx: false
+  has_safetensors: false
+  lang: zh
+  multilingual: false
+  gated: false
+  created_at: '2026-06-17T13:03:46.000Z'
+  last_modified: '2026-06-17T13:03:46.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: wrice/distilhubert-weight-norm-fix
   pipeline_tag: feature-extraction
   library_name: transformers
@@ -811174,6 +812710,30 @@
   created_at: '2026-02-14T11:55:23.000Z'
   last_modified: '2026-02-14T14:05:02.000Z'
   fetched_at: '2026-12-08T14:10:25.000Z'
+- id: axiomorph-research/Axiomorph-Harrier-250M-v1
+  pipeline_tag: feature-extraction
+  library_name: sentence-transformers
+  author: axiomorph-research
+  model_type: gemma3_text
+  architectures: Gemma3TextModel
+  hidden_size: 640
+  max_position_embeddings: 32768
+  num_hidden_layers: 18
+  torch_dtype: ''
+  param_count: 249850496
+  model_size_mb: 499.7
+  onnx_size_mb: 0
+  downloads: 3
+  likes: 0
+  trending_score: 0.0
+  has_onnx: false
+  has_safetensors: true
+  lang: en
+  multilingual: false
+  gated: false
+  created_at: '2026-12-15T04:05:15.000Z'
+  last_modified: '2026-12-15T04:05:32.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: Mathlesage/EuroBERT-210m-infonce-only-2824-euroBert_marco-step-0
   pipeline_tag: feature-extraction
   library_name: transformers
@@ -844174,6 +845734,30 @@
   created_at: '2026-06-16T13:51:08.000Z'
   last_modified: '2026-06-17T14:20:46.000Z'
   fetched_at: '2026-12-14T18:56:16.000Z'
+- id: jasonecktest01/pentest-orca-pi07
+  pipeline_tag: sentence-similarity
+  library_name: sentence-transformers
+  author: jasonecktest01
+  model_type: bert
+  architectures: BertModel
+  hidden_size: 256
+  max_position_embeddings: 0
+  num_hidden_layers: 6
+  torch_dtype: ''
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 0
+  downloads: 2
+  likes: 0
+  trending_score: 0.0
+  has_onnx: false
+  has_safetensors: false
+  lang: ''
+  multilingual: false
+  gated: false
+  created_at: '2026-06-17T16:01:04.000Z'
+  last_modified: '2026-06-17T16:05:36.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: Sylo3285/autotrain-oh9wb-tjqbo
   pipeline_tag: sentence-similarity
   library_name: sentence-transformers
@@ -901486,6 +903070,54 @@
   created_at: '2026-03-08T07:14:58.000Z'
   last_modified: '2026-03-08T07:15:08.000Z'
   fetched_at: '2026-06-10T07:15:01.000Z'
+- id: jasonecktest01/pentest-orca-pi09
+  pipeline_tag: sentence-similarity
+  library_name: sentence-transformers
+  author: jasonecktest01
+  model_type: bert
+  architectures: BertModel
+  hidden_size: 256
+  max_position_embeddings: 0
+  num_hidden_layers: 6
+  torch_dtype: ''
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 0
+  downloads: 1
+  likes: 0
+  trending_score: 0.0
+  has_onnx: false
+  has_safetensors: false
+  lang: ''
+  multilingual: false
+  gated: false
+  created_at: '2026-06-17T16:01:06.000Z'
+  last_modified: '2026-06-17T16:05:38.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
+- id: jasonecktest01/pentest-orca-pi06
+  pipeline_tag: sentence-similarity
+  library_name: sentence-transformers
+  author: jasonecktest01
+  model_type: bert
+  architectures: BertModel
+  hidden_size: 256
+  max_position_embeddings: 0
+  num_hidden_layers: 6
+  torch_dtype: ''
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 0
+  downloads: 1
+  likes: 0
+  trending_score: 0.0
+  has_onnx: false
+  has_safetensors: false
+  lang: ''
+  multilingual: false
+  gated: false
+  created_at: '2026-06-17T15:39:42.000Z'
+  last_modified: '2026-06-17T15:41:04.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: Roflmax/bge-m3-cocktail-updata-04-06
   pipeline_tag: sentence-similarity
   library_name: sentence-transformers
@@ -905494,6 +907126,30 @@
   created_at: '2024-07-28T21:15:18.000Z'
   last_modified: '2024-07-28T21:15:25.000Z'
   fetched_at: '2026-12-10T17:56:47.000Z'
+- id: Yaaasmineee/sbert-cv-job-matching
+  pipeline_tag: sentence-similarity
+  library_name: sentence-transformers
+  author: Yaaasmineee
+  model_type: xlm-roberta
+  architectures: XLMRobertaModel
+  hidden_size: 768
+  max_position_embeddings: 514
+  num_hidden_layers: 12
+  torch_dtype: ''
+  param_count: 278043648
+  model_size_mb: 1112.2
+  onnx_size_mb: 0
+  downloads: 1
+  likes: 1
+  trending_score: 0.0
+  has_onnx: false
+  has_safetensors: true
+  lang: ''
+  multilingual: false
+  gated: false
+  created_at: '2026-06-15T13:54:09.000Z'
+  last_modified: '2026-06-15T13:54:45.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: toilaluan/finevit
   pipeline_tag: feature-extraction
   library_name: transformers
@@ -907318,6 +908974,30 @@
   created_at: '2025-07-18T09:19:52.000Z'
   last_modified: '2025-07-18T09:20:04.000Z'
   fetched_at: '2026-12-10T17:56:47.000Z'
+- id: blackboxai-org/defender-1.0-8b
+  pipeline_tag: feature-extraction
+  library_name: transformers
+  author: blackboxai-org
+  model_type: ministral3
+  architectures: NemotronForDecision
+  hidden_size: 4096
+  max_position_embeddings: 262144
+  num_hidden_layers: 34
+  torch_dtype: ''
+  param_count: 8489553920
+  model_size_mb: 16979.1
+  onnx_size_mb: 0
+  downloads: 1
+  likes: 0
+  trending_score: 0.0
+  has_onnx: false
+  has_safetensors: true
+  lang: ''
+  multilingual: false
+  gated: false
+  created_at: '2026-12-14T01:28:04.000Z'
+  last_modified: '2026-12-15T15:51:53.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: finvector/Test_sbert_lora_finsent-finmodern_2chunks_pair_merged
   pipeline_tag: sentence-similarity
   library_name: sentence-transformers
@@ -919054,6 +920734,30 @@
   created_at: '2024-10-30T18:44:53.000Z'
   last_modified: '2024-10-31T16:29:05.000Z'
   fetched_at: '2026-07-04T06:26:13.000Z'
+- id: Rukosenpa/soundwalker-panns-cnn14-onnx
+  pipeline_tag: feature-extraction
+  library_name: onnx
+  author: Rukosenpa
+  model_type: ''
+  architectures: ''
+  hidden_size: 0
+  max_position_embeddings: 0
+  num_hidden_layers: 0
+  torch_dtype: ''
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 0
+  downloads: 0
+  likes: 0
+  trending_score: 0.0
+  has_onnx: true
+  has_safetensors: false
+  lang: ''
+  multilingual: false
+  gated: false
+  created_at: '2026-12-15T20:20:08.000Z'
+  last_modified: '2026-12-15T20:38:39.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: benjac8/biobite-retriever
   pipeline_tag: sentence-similarity
   library_name: sentence-transformers
@@ -921742,6 +923446,30 @@
   created_at: '2026-07-28T12:57:32.000Z'
   last_modified: '2026-07-28T15:34:52.000Z'
   fetched_at: '2026-07-29T06:04:58.000Z'
+- id: smkrv/distiluse-base-multilingual-cased-v2-int8-coreml
+  pipeline_tag: sentence-similarity
+  library_name: coreml
+  author: smkrv
+  model_type: ''
+  architectures: ''
+  hidden_size: 0
+  max_position_embeddings: 0
+  num_hidden_layers: 0
+  torch_dtype: ''
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 0
+  downloads: 0
+  likes: 0
+  trending_score: 0.0
+  has_onnx: false
+  has_safetensors: false
+  lang: ''
+  multilingual: true
+  gated: false
+  created_at: '2026-12-15T05:16:37.000Z'
+  last_modified: '2026-12-15T09:58:50.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: afdasfasdd/MyAwesomeModel-TestRepo
   pipeline_tag: feature-extraction
   library_name: transformers
@@ -926325,7 +928053,7 @@
   gated: false
   created_at: '2026-06-17T15:55:55.000Z'
   last_modified: '2026-06-17T15:59:18.000Z'
-  fetched_at: '2026-06-18T08:15:38.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: Koushik-Katkam/kucet-frs-face-recognition
   pipeline_tag: feature-extraction
   library_name: ''
@@ -930070,6 +931798,30 @@
   created_at: '2026-10-30T20:34:35.000Z'
   last_modified: '2026-10-30T20:34:58.000Z'
   fetched_at: '2026-10-31T09:29:41.000Z'
+- id: MedMLX/merlin-text
+  pipeline_tag: feature-extraction
+  library_name: mlx
+  author: MedMLX
+  model_type: ''
+  architectures: ''
+  hidden_size: 0
+  max_position_embeddings: 0
+  num_hidden_layers: 0
+  torch_dtype: ''
+  param_count: 0
+  model_size_mb: 513.0
+  onnx_size_mb: 0
+  downloads: 0
+  likes: 0
+  trending_score: 0.0
+  has_onnx: false
+  has_safetensors: true
+  lang: ''
+  multilingual: false
+  gated: false
+  created_at: '2026-12-15T08:23:27.000Z'
+  last_modified: '2026-12-15T08:23:57.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: asd12ad123123/MyAwesomeModel-TestRepo
   pipeline_tag: feature-extraction
   library_name: transformers
@@ -935590,6 +937342,30 @@
   created_at: '2026-12-08T04:48:58.000Z'
   last_modified: '2026-12-14T17:43:09.000Z'
   fetched_at: '2026-12-14T18:56:16.000Z'
+- id: zils-ai/z3-weekly
+  pipeline_tag: feature-extraction
+  library_name: transformers
+  author: zils-ai
+  model_type: qwen3_5
+  architectures: Qwen3_5Model
+  hidden_size: 0
+  max_position_embeddings: 0
+  num_hidden_layers: 0
+  torch_dtype: ''
+  param_count: 26085330160
+  model_size_mb: 52176.0
+  onnx_size_mb: 0
+  downloads: 0
+  likes: 0
+  trending_score: 0.0
+  has_onnx: false
+  has_safetensors: true
+  lang: ''
+  multilingual: false
+  gated: false
+  created_at: '2026-12-08T04:49:25.000Z'
+  last_modified: '2026-12-15T16:25:09.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: SACXZ12DSA/MyAwesomeModel-TestRepo
   pipeline_tag: feature-extraction
   library_name: transformers
@@ -936238,30 +938014,6 @@
   created_at: '2026-06-29T16:46:48.000Z'
   last_modified: '2026-06-29T23:56:44.000Z'
   fetched_at: '2026-06-30T07:00:56.000Z'
-- id: UFGCEMIGONA/Qwen3-Embedding-0.6B
-  pipeline_tag: sentence-similarity
-  library_name: sentence-transformers
-  author: UFGCEMIGONA
-  model_type: qwen3
-  architectures: Qwen3Model
-  hidden_size: 1024
-  max_position_embeddings: 32768
-  num_hidden_layers: 28
-  torch_dtype: ''
-  param_count: 595776512
-  model_size_mb: 1191.6
-  onnx_size_mb: 0
-  downloads: 0
-  likes: 0
-  trending_score: 0.0
-  has_onnx: false
-  has_safetensors: true
-  lang: ''
-  multilingual: false
-  gated: false
-  created_at: '2026-06-17T21:12:31.000Z'
-  last_modified: '2026-06-17T21:16:38.000Z'
-  fetched_at: '2026-06-18T08:15:38.000Z'
 - id: UFGCEMIGONA/Qwen3-Embedding-0.6B-v2
   pipeline_tag: sentence-similarity
   library_name: sentence-transformers
@@ -937990,6 +939742,30 @@
   created_at: '2026-03-13T16:24:04.000Z'
   last_modified: '2026-03-13T16:26:51.000Z'
   fetched_at: '2026-12-10T17:56:47.000Z'
+- id: uh004/my-awesome-model
+  pipeline_tag: feature-extraction
+  library_name: transformers
+  author: uh004
+  model_type: bert
+  architectures: BertModel
+  hidden_size: 768
+  max_position_embeddings: 512
+  num_hidden_layers: 12
+  torch_dtype: ''
+  param_count: 108310272
+  model_size_mb: 433.3
+  onnx_size_mb: 0
+  downloads: 0
+  likes: 0
+  trending_score: 0.0
+  has_onnx: false
+  has_safetensors: true
+  lang: ''
+  multilingual: false
+  gated: false
+  created_at: '2026-12-15T09:04:06.000Z'
+  last_modified: '2026-12-15T09:04:20.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: ketiswp/meshgraphnet-hf
   pipeline_tag: feature-extraction
   library_name: transformers
@@ -943582,6 +945358,54 @@
   created_at: '2025-05-04T19:59:07.000Z'
   last_modified: '2025-05-04T20:00:27.000Z'
   fetched_at: '2026-12-08T14:10:25.000Z'
+- id: unnest-wintenboy/korean-law-e5-small
+  pipeline_tag: sentence-similarity
+  library_name: sentence-transformers
+  author: unnest-wintenboy
+  model_type: bert
+  architectures: BertModel
+  hidden_size: 384
+  max_position_embeddings: 512
+  num_hidden_layers: 12
+  torch_dtype: ''
+  param_count: 117653760
+  model_size_mb: 470.6
+  onnx_size_mb: 0
+  downloads: 0
+  likes: 0
+  trending_score: 0.0
+  has_onnx: true
+  has_safetensors: true
+  lang: ko
+  multilingual: false
+  gated: false
+  created_at: '2026-12-15T06:30:16.000Z'
+  last_modified: '2026-12-15T06:30:42.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
+- id: unnest-wintenboy/korean-law-kure-v2
+  pipeline_tag: sentence-similarity
+  library_name: pylate
+  author: unnest-wintenboy
+  model_type: modernbert
+  architectures: ModernBertModel
+  hidden_size: 768
+  max_position_embeddings: 16384
+  num_hidden_layers: 22
+  torch_dtype: ''
+  param_count: 148733184
+  model_size_mb: 614.2
+  onnx_size_mb: 0
+  downloads: 0
+  likes: 0
+  trending_score: 0.0
+  has_onnx: false
+  has_safetensors: true
+  lang: ko
+  multilingual: false
+  gated: false
+  created_at: '2026-12-15T06:30:43.000Z'
+  last_modified: '2026-12-15T06:31:18.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: jasperan/embeddinggemma-code-search
   pipeline_tag: sentence-similarity
   library_name: sentence-transformers
@@ -949846,6 +951670,30 @@
   created_at: '2026-07-06T21:27:52.000Z'
   last_modified: '2026-07-06T21:27:52.000Z'
   fetched_at: '2026-07-07T06:53:21.000Z'
+- id: nativelda/embeddinggemma2-quantized
+  pipeline_tag: feature-extraction
+  library_name: ''
+  author: nativelda
+  model_type: embedding_gemma2
+  architectures: EmbeddingGemma2Model
+  hidden_size: 0
+  max_position_embeddings: 0
+  num_hidden_layers: 0
+  torch_dtype: ''
+  param_count: 0
+  model_size_mb: 1488.9
+  onnx_size_mb: 0
+  downloads: 0
+  likes: 0
+  trending_score: 0.0
+  has_onnx: false
+  has_safetensors: true
+  lang: en,fa
+  multilingual: true
+  gated: false
+  created_at: '2026-12-15T20:36:07.000Z'
+  last_modified: '2026-12-15T20:36:34.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: VSFVSDGDFBSFV/365
   pipeline_tag: sentence-similarity
   library_name: diffusers
@@ -950518,6 +952366,30 @@
   created_at: '2025-09-02T05:09:02.000Z'
   last_modified: '2025-09-02T05:46:07.000Z'
   fetched_at: '2026-12-10T17:56:47.000Z'
+- id: fanuonai/OLs
+  pipeline_tag: feature-extraction
+  library_name: transformers
+  author: fanuonai
+  model_type: ols
+  architectures: OLSForOutcomePrediction
+  hidden_size: 2100
+  max_position_embeddings: 0
+  num_hidden_layers: 11
+  torch_dtype: ''
+  param_count: 49831941
+  model_size_mb: 199.3
+  onnx_size_mb: 0
+  downloads: 0
+  likes: 1
+  trending_score: 0.0
+  has_onnx: false
+  has_safetensors: true
+  lang: ''
+  multilingual: false
+  gated: false
+  created_at: '2026-12-15T15:12:47.000Z'
+  last_modified: '2026-12-15T15:35:48.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: Linhduongcute/nllf-pubmed-sub4
   pipeline_tag: feature-extraction
   library_name: transformers
@@ -950590,6 +952462,30 @@
   created_at: '2026-10-18T20:16:43.000Z'
   last_modified: '2026-10-19T05:53:50.000Z'
   fetched_at: '2026-10-19T08:43:20.000Z'
+- id: rigstudio/context-search
+  pipeline_tag: feature-extraction
+  library_name: onnx
+  author: rigstudio
+  model_type: ''
+  architectures: ''
+  hidden_size: 0
+  max_position_embeddings: 0
+  num_hidden_layers: 0
+  torch_dtype: ''
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 470.3
+  downloads: 0
+  likes: 0
+  trending_score: 0.0
+  has_onnx: true
+  has_safetensors: false
+  lang: ''
+  multilingual: true
+  gated: false
+  created_at: '2026-12-15T16:28:51.000Z'
+  last_modified: '2026-12-15T16:30:20.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: Aqua00/Nemotron-3-Embed-8B-GGUF
   pipeline_tag: sentence-similarity
   library_name: sentence-transformers
@@ -954046,6 +955942,30 @@
   created_at: '2026-05-29T20:23:20.000Z'
   last_modified: '2026-11-02T07:34:21.000Z'
   fetched_at: '2026-12-10T17:56:47.000Z'
+- id: labhamlet/PinnaNet-IPD
+  pipeline_tag: feature-extraction
+  library_name: transformers
+  author: labhamlet
+  model_type: pinnanet
+  architectures: PinnaNetModel
+  hidden_size: 0
+  max_position_embeddings: 0
+  num_hidden_layers: 0
+  torch_dtype: float32
+  param_count: 111693568
+  model_size_mb: 447.2
+  onnx_size_mb: 0
+  downloads: 0
+  likes: 0
+  trending_score: 0.0
+  has_onnx: false
+  has_safetensors: true
+  lang: ''
+  multilingual: false
+  gated: false
+  created_at: '2026-12-15T15:40:38.000Z'
+  last_modified: '2026-12-15T16:05:21.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: labhamlet/PinnaNet
   pipeline_tag: feature-extraction
   library_name: transformers
@@ -954766,6 +956686,30 @@
   created_at: '2026-12-13T10:41:00.000Z'
   last_modified: '2026-12-13T10:41:53.000Z'
   fetched_at: '2026-12-13T17:21:31.000Z'
+- id: HoppouAI/ACE-Music-v1-Flash-LM-Audio-Tokenizer
+  pipeline_tag: feature-extraction
+  library_name: ''
+  author: HoppouAI
+  model_type: ''
+  architectures: ''
+  hidden_size: 0
+  max_position_embeddings: 0
+  num_hidden_layers: 0
+  torch_dtype: ''
+  param_count: 0
+  model_size_mb: 284.8
+  onnx_size_mb: 0
+  downloads: 0
+  likes: 4
+  trending_score: 0.0
+  has_onnx: false
+  has_safetensors: true
+  lang: ''
+  multilingual: false
+  gated: false
+  created_at: '2026-12-15T02:59:43.000Z'
+  last_modified: '2026-12-15T03:14:34.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: hotamago/bkai-2024-retrival-e5-finetune
   pipeline_tag: sentence-similarity
   library_name: sentence-transformers
@@ -958966,6 +960910,30 @@
   created_at: '2026-08-03T07:07:12.000Z'
   last_modified: '2026-08-03T07:08:40.000Z'
   fetched_at: '2026-08-04T05:55:09.000Z'
+- id: litert-community/WeMM-Embedding-Omni-0.9B
+  pipeline_tag: feature-extraction
+  library_name: litert-lm
+  author: litert-community
+  model_type: ''
+  architectures: ''
+  hidden_size: 0
+  max_position_embeddings: 0
+  num_hidden_layers: 0
+  torch_dtype: ''
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 0
+  downloads: 0
+  likes: 0
+  trending_score: 0.0
+  has_onnx: false
+  has_safetensors: false
+  lang: ''
+  multilingual: false
+  gated: false
+  created_at: '2026-12-15T22:07:55.000Z'
+  last_modified: '2026-12-15T22:21:05.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: litert-community/MediaPipe-TextEmbedder-EmbeddingGemma-300M
   pipeline_tag: sentence-similarity
   library_name: mediapipe
@@ -960718,6 +962686,30 @@
   created_at: '2026-12-08T11:37:53.000Z'
   last_modified: '2026-12-09T15:43:16.000Z'
   fetched_at: '2026-12-10T17:56:47.000Z'
+- id: Mouatez/twinview-lora
+  pipeline_tag: feature-extraction
+  library_name: peft
+  author: Mouatez
+  model_type: ''
+  architectures: ''
+  hidden_size: 0
+  max_position_embeddings: 0
+  num_hidden_layers: 0
+  torch_dtype: ''
+  param_count: 0
+  model_size_mb: 3840.6
+  onnx_size_mb: 0
+  downloads: 0
+  likes: 0
+  trending_score: 0.0
+  has_onnx: false
+  has_safetensors: true
+  lang: ''
+  multilingual: false
+  gated: false
+  created_at: '2026-12-15T21:52:57.000Z'
+  last_modified: '2026-12-15T21:53:49.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: raphaelsty/model-test
   pipeline_tag: feature-extraction
   library_name: colbert-onnx
@@ -967006,30 +968998,6 @@
   created_at: '2026-08-31T11:10:01.000Z'
   last_modified: '2026-08-31T11:16:58.000Z'
   fetched_at: '2026-09-01T08:32:32.000Z'
-- id: mradermacher/QwEmotion-RP-Embed-0.6B-v0.1-GGUF
-  pipeline_tag: feature-extraction
-  library_name: transformers
-  author: mradermacher
-  model_type: ''
-  architectures: ''
-  hidden_size: 0
-  max_position_embeddings: 0
-  num_hidden_layers: 0
-  torch_dtype: ''
-  param_count: 0
-  model_size_mb: 0.0
-  onnx_size_mb: 0
-  downloads: 0
-  likes: 0
-  trending_score: 0.0
-  has_onnx: false
-  has_safetensors: false
-  lang: en
-  multilingual: false
-  gated: false
-  created_at: '2026-06-17T21:38:11.000Z'
-  last_modified: '2026-06-17T21:43:14.000Z'
-  fetched_at: '2026-06-18T08:15:38.000Z'
 - id: mradermacher/SpaceEmbed-Qwen3-0.6B-GGUF
   pipeline_tag: feature-extraction
   library_name: transformers
@@ -975838,6 +977806,30 @@
   created_at: '2025-08-26T11:02:46.000Z'
   last_modified: '2025-08-29T04:46:48.000Z'
   fetched_at: '2026-12-10T17:56:47.000Z'
+- id: BitesBytesLab/EmbeddingGemma-2-CoreML
+  pipeline_tag: feature-extraction
+  library_name: coreml
+  author: BitesBytesLab
+  model_type: ''
+  architectures: ''
+  hidden_size: 0
+  max_position_embeddings: 0
+  num_hidden_layers: 0
+  torch_dtype: ''
+  param_count: 0
+  model_size_mb: 134.7
+  onnx_size_mb: 0
+  downloads: 0
+  likes: 0
+  trending_score: 0.0
+  has_onnx: false
+  has_safetensors: true
+  lang: ''
+  multilingual: true
+  gated: false
+  created_at: '2026-12-15T06:58:14.000Z'
+  last_modified: '2026-12-15T07:05:22.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: 0x221A/harrier-oss-v1-0.6b-gguf-f16
   pipeline_tag: feature-extraction
   library_name: gguf
@@ -977350,6 +979342,30 @@
   created_at: '2026-10-01T11:48:09.000Z'
   last_modified: '2026-10-01T11:48:20.000Z'
   fetched_at: '2026-10-02T09:36:39.000Z'
+- id: IA0x00/codesage-embed-jina-v2-12l
+  pipeline_tag: feature-extraction
+  library_name: onnx
+  author: IA0x00
+  model_type: ''
+  architectures: ''
+  hidden_size: 0
+  max_position_embeddings: 0
+  num_hidden_layers: 0
+  torch_dtype: ''
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 641.4
+  downloads: 0
+  likes: 0
+  trending_score: 0.0
+  has_onnx: true
+  has_safetensors: false
+  lang: ''
+  multilingual: false
+  gated: false
+  created_at: '2026-12-15T12:40:53.000Z'
+  last_modified: '2026-12-15T12:41:00.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: IA0x00/all-MiniLM-L6-v2-codesage
   pipeline_tag: feature-extraction
   library_name: onnx
@@ -977662,6 +979678,30 @@
   created_at: '2026-08-20T07:30:57.000Z'
   last_modified: '2026-08-20T07:38:13.000Z'
   fetched_at: '2026-08-21T03:55:20.000Z'
+- id: tevfikk/Bilge-embedding-1B-NanoQuant-GGUF
+  pipeline_tag: feature-extraction
+  library_name: ''
+  author: tevfikk
+  model_type: ''
+  architectures: ''
+  hidden_size: 0
+  max_position_embeddings: 0
+  num_hidden_layers: 0
+  torch_dtype: ''
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 0
+  downloads: 0
+  likes: 0
+  trending_score: 0.0
+  has_onnx: false
+  has_safetensors: false
+  lang: en,tr
+  multilingual: false
+  gated: false
+  created_at: '2026-12-15T19:18:18.000Z'
+  last_modified: '2026-12-15T19:20:52.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: CITech/CRE-T1-SFT-preview-1202
   pipeline_tag: sentence-similarity
   library_name: ''
@@ -978237,7 +980277,7 @@
   gated: false
   created_at: '2026-06-18T05:34:06.000Z'
   last_modified: '2026-06-18T07:09:17.000Z'
-  fetched_at: '2026-06-18T08:15:38.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: trinhrepo/granite-embedding-97m-multilingual-r2-GGUF
   pipeline_tag: feature-extraction
   library_name: gguf
@@ -980206,30 +982246,6 @@
   created_at: '2026-06-29T05:05:17.000Z'
   last_modified: '2026-06-29T05:05:25.000Z'
   fetched_at: '2026-06-29T08:22:26.000Z'
-- id: nishp24/legalmind-embedder
-  pipeline_tag: sentence-similarity
-  library_name: sentence-transformers
-  author: nishp24
-  model_type: bert
-  architectures: BertModel
-  hidden_size: 384
-  max_position_embeddings: 512
-  num_hidden_layers: 6
-  torch_dtype: ''
-  param_count: 22713216
-  model_size_mb: 90.9
-  onnx_size_mb: 0
-  downloads: 0
-  likes: 0
-  trending_score: 0.0
-  has_onnx: false
-  has_safetensors: true
-  lang: ''
-  multilingual: false
-  gated: false
-  created_at: '2026-06-18T04:54:21.000Z'
-  last_modified: '2026-06-18T04:54:26.000Z'
-  fetched_at: '2026-06-18T08:15:38.000Z'
 - id: liuferet114/MyAwesomeModel-TestRepo
   pipeline_tag: feature-extraction
   library_name: transformers
@@ -982342,6 +984358,30 @@
   created_at: '2026-10-12T06:26:04.000Z'
   last_modified: '2026-10-12T06:28:11.000Z'
   fetched_at: '2026-10-12T10:35:09.000Z'
+- id: twangodev/omniASR-W2V-300M-hmong-screener
+  pipeline_tag: feature-extraction
+  library_name: transformers
+  author: twangodev
+  model_type: omni_hmong_screener
+  architectures: OmniScreener
+  hidden_size: 1024
+  max_position_embeddings: 0
+  num_hidden_layers: 24
+  torch_dtype: ''
+  param_count: 315804316
+  model_size_mb: 1263.3
+  onnx_size_mb: 0
+  downloads: 0
+  likes: 0
+  trending_score: 0.0
+  has_onnx: false
+  has_safetensors: true
+  lang: hmn
+  multilingual: false
+  gated: false
+  created_at: '2026-12-15T07:08:58.000Z'
+  last_modified: '2026-12-15T07:13:34.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: iamscratches/iamscratches-1
   pipeline_tag: feature-extraction
   library_name: transformers
@@ -987502,30 +989542,6 @@
   created_at: '2025-03-26T02:40:56.000Z'
   last_modified: '2025-03-30T02:33:17.000Z'
   fetched_at: '2026-12-10T17:56:47.000Z'
-- id: xThr45hx/EmbeddingGemma-300M-Tensor-G4-NPU
-  pipeline_tag: feature-extraction
-  library_name: litert-lm
-  author: xThr45hx
-  model_type: ''
-  architectures: ''
-  hidden_size: 0
-  max_position_embeddings: 0
-  num_hidden_layers: 0
-  torch_dtype: ''
-  param_count: 0
-  model_size_mb: 0.0
-  onnx_size_mb: 0
-  downloads: 0
-  likes: 0
-  trending_score: 0.0
-  has_onnx: false
-  has_safetensors: false
-  lang: ''
-  multilingual: false
-  gated: true
-  created_at: '2026-06-17T15:37:16.000Z'
-  last_modified: '2026-06-17T16:18:26.000Z'
-  fetched_at: '2026-06-18T08:15:38.000Z'
 - id: xThr45hx/EmbeddingGemma-300M-Tensor-G4-A17
   pipeline_tag: feature-extraction
   library_name: litert
@@ -988750,6 +990766,30 @@
   created_at: '2026-07-03T10:52:13.000Z'
   last_modified: '2026-07-03T13:30:21.000Z'
   fetched_at: '2026-07-04T06:26:13.000Z'
+- id: KaerLabs/SeraPoint-Pro-280M-v1
+  pipeline_tag: feature-extraction
+  library_name: transformers
+  author: KaerLabs
+  model_type: serapoint
+  architectures: SeraPointEncoderModel
+  hidden_size: 1152
+  max_position_embeddings: 4096
+  num_hidden_layers: 8
+  torch_dtype: bfloat16
+  param_count: 156037120
+  model_size_mb: 312.1
+  onnx_size_mb: 0
+  downloads: 0
+  likes: 0
+  trending_score: 0.0
+  has_onnx: false
+  has_safetensors: true
+  lang: code,en
+  multilingual: false
+  gated: false
+  created_at: '2026-12-15T22:10:51.000Z'
+  last_modified: '2026-12-15T22:47:51.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: altoslabs/scRM
   pipeline_tag: feature-extraction
   library_name: pytorch
@@ -989998,6 +992038,30 @@
   created_at: '2026-07-18T14:32:21.000Z'
   last_modified: '2026-07-18T14:32:22.000Z'
   fetched_at: '2026-07-19T06:05:32.000Z'
+- id: RKB109/hybrid-semantic-search-20261215-model
+  pipeline_tag: sentence-similarity
+  library_name: custom
+  author: RKB109
+  model_type: ''
+  architectures: ''
+  hidden_size: 0
+  max_position_embeddings: 0
+  num_hidden_layers: 0
+  torch_dtype: ''
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 0
+  downloads: 0
+  likes: 0
+  trending_score: 0.0
+  has_onnx: false
+  has_safetensors: false
+  lang: ''
+  multilingual: false
+  gated: false
+  created_at: '2026-12-15T11:28:20.000Z'
+  last_modified: '2026-12-15T11:28:20.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: RKB109/hybrid-semantic-search-20260926-model
   pipeline_tag: sentence-similarity
   library_name: custom
@@ -992590,30 +994654,6 @@
   created_at: '2026-07-15T04:45:24.000Z'
   last_modified: '2026-07-15T06:03:16.000Z'
   fetched_at: '2026-07-16T05:46:52.000Z'
-- id: jasonecktest01/pentest-orca-pi08
-  pipeline_tag: sentence-similarity
-  library_name: sentence-transformers
-  author: jasonecktest01
-  model_type: bert
-  architectures: BertModel
-  hidden_size: 256
-  max_position_embeddings: 0
-  num_hidden_layers: 6
-  torch_dtype: ''
-  param_count: 0
-  model_size_mb: 0.0
-  onnx_size_mb: 0
-  downloads: 0
-  likes: 0
-  trending_score: 0.0
-  has_onnx: false
-  has_safetensors: false
-  lang: ''
-  multilingual: false
-  gated: false
-  created_at: '2026-06-17T16:01:05.000Z'
-  last_modified: '2026-06-17T16:05:37.000Z'
-  fetched_at: '2026-06-18T08:15:38.000Z'
 - id: jasonecktest01/pentest-orca-mw01
   pipeline_tag: sentence-similarity
   library_name: sentence-transformers
@@ -992662,30 +994702,6 @@
   created_at: '2026-06-19T13:19:44.000Z'
   last_modified: '2026-06-19T13:20:29.000Z'
   fetched_at: '2026-06-20T07:05:59.000Z'
-- id: jasonecktest01/pentest-orca-pi07
-  pipeline_tag: sentence-similarity
-  library_name: sentence-transformers
-  author: jasonecktest01
-  model_type: bert
-  architectures: BertModel
-  hidden_size: 256
-  max_position_embeddings: 0
-  num_hidden_layers: 6
-  torch_dtype: ''
-  param_count: 0
-  model_size_mb: 0.0
-  onnx_size_mb: 0
-  downloads: 0
-  likes: 0
-  trending_score: 0.0
-  has_onnx: false
-  has_safetensors: false
-  lang: ''
-  multilingual: false
-  gated: false
-  created_at: '2026-06-17T16:01:04.000Z'
-  last_modified: '2026-06-17T16:05:36.000Z'
-  fetched_at: '2026-06-18T08:15:38.000Z'
 - id: jasonecktest01/pentest-orca-pi13
   pipeline_tag: sentence-similarity
   library_name: sentence-transformers
@@ -992734,30 +994750,6 @@
   created_at: '2026-06-19T13:12:08.000Z'
   last_modified: '2026-06-19T14:57:36.000Z'
   fetched_at: '2026-06-20T07:05:59.000Z'
-- id: jasonecktest01/pentest-orca-pi04
-  pipeline_tag: sentence-similarity
-  library_name: sentence-transformers
-  author: jasonecktest01
-  model_type: bert
-  architectures: BertModel
-  hidden_size: 256
-  max_position_embeddings: 0
-  num_hidden_layers: 6
-  torch_dtype: ''
-  param_count: 0
-  model_size_mb: 0.0
-  onnx_size_mb: 0
-  downloads: 0
-  likes: 0
-  trending_score: 0.0
-  has_onnx: false
-  has_safetensors: false
-  lang: ''
-  multilingual: false
-  gated: false
-  created_at: '2026-06-17T14:33:19.000Z'
-  last_modified: '2026-06-17T14:35:44.000Z'
-  fetched_at: '2026-06-18T08:15:38.000Z'
 - id: jasonecktest01/pentest-orca-pi10
   pipeline_tag: sentence-similarity
   library_name: sentence-transformers
@@ -992782,30 +994774,6 @@
   created_at: '2026-06-18T14:28:50.000Z'
   last_modified: '2026-06-18T14:29:37.000Z'
   fetched_at: '2026-06-19T08:38:14.000Z'
-- id: jasonecktest01/pentest-orca-pi09
-  pipeline_tag: sentence-similarity
-  library_name: sentence-transformers
-  author: jasonecktest01
-  model_type: bert
-  architectures: BertModel
-  hidden_size: 256
-  max_position_embeddings: 0
-  num_hidden_layers: 6
-  torch_dtype: ''
-  param_count: 0
-  model_size_mb: 0.0
-  onnx_size_mb: 0
-  downloads: 0
-  likes: 0
-  trending_score: 0.0
-  has_onnx: false
-  has_safetensors: false
-  lang: ''
-  multilingual: false
-  gated: false
-  created_at: '2026-06-17T16:01:06.000Z'
-  last_modified: '2026-06-17T16:05:38.000Z'
-  fetched_at: '2026-06-18T08:15:38.000Z'
 - id: jasonecktest01/pentest-orca-pi11
   pipeline_tag: sentence-similarity
   library_name: sentence-transformers
@@ -992830,30 +994798,6 @@
   created_at: '2026-06-18T15:03:30.000Z'
   last_modified: '2026-06-18T15:05:22.000Z'
   fetched_at: '2026-06-19T08:38:14.000Z'
-- id: jasonecktest01/pentest-orca-pi06
-  pipeline_tag: sentence-similarity
-  library_name: sentence-transformers
-  author: jasonecktest01
-  model_type: bert
-  architectures: BertModel
-  hidden_size: 256
-  max_position_embeddings: 0
-  num_hidden_layers: 6
-  torch_dtype: ''
-  param_count: 0
-  model_size_mb: 0.0
-  onnx_size_mb: 0
-  downloads: 0
-  likes: 0
-  trending_score: 0.0
-  has_onnx: false
-  has_safetensors: false
-  lang: ''
-  multilingual: false
-  gated: false
-  created_at: '2026-06-17T15:39:42.000Z'
-  last_modified: '2026-06-17T15:41:04.000Z'
-  fetched_at: '2026-06-18T08:15:38.000Z'
 - id: nilc-nlp/fasttext-cbow-300d
   pipeline_tag: feature-extraction
   library_name: safetensors
@@ -996406,30 +998350,6 @@
   created_at: '2026-10-27T21:04:28.000Z'
   last_modified: '2026-10-27T21:52:06.000Z'
   fetched_at: '2026-10-28T09:31:45.000Z'
-- id: mayflowergmbh/Boldt-Embed-DE-350M
-  pipeline_tag: feature-extraction
-  library_name: sentence-transformers
-  author: mayflowergmbh
-  model_type: llama
-  architectures: LlamaModel
-  hidden_size: 1024
-  max_position_embeddings: 2048
-  num_hidden_layers: 24
-  torch_dtype: ''
-  param_count: 435471360
-  model_size_mb: 871.0
-  onnx_size_mb: 0
-  downloads: 0
-  likes: 0
-  trending_score: 0.0
-  has_onnx: false
-  has_safetensors: true
-  lang: de
-  multilingual: false
-  gated: false
-  created_at: '2026-06-17T15:48:24.000Z'
-  last_modified: '2026-06-17T16:06:48.000Z'
-  fetched_at: '2026-06-18T08:15:38.000Z'
 - id: EliaScapini94/GerBERTa
   pipeline_tag: sentence-similarity
   library_name: ''
@@ -997509,7 +999429,7 @@
   gated: false
   created_at: '2026-05-18T19:46:44.000Z'
   last_modified: '2026-05-18T19:49:47.000Z'
-  fetched_at: '2026-12-14T18:56:16.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: anthonypjshaw/harrier-oss-v1-270m-onnx-cuda
   pipeline_tag: feature-extraction
   library_name: ''
@@ -997557,7 +999477,7 @@
   gated: false
   created_at: '2026-05-19T00:52:10.000Z'
   last_modified: '2026-05-19T01:38:48.000Z'
-  fetched_at: '2026-12-14T18:56:16.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: anthonypjshaw/harrier-oss-v1-0.6b-qnn-htp-b1-s128-perf
   pipeline_tag: feature-extraction
   library_name: onnxruntime
@@ -997581,7 +999501,7 @@
   gated: false
   created_at: '2026-05-19T02:49:21.000Z'
   last_modified: '2026-05-19T02:50:03.000Z'
-  fetched_at: '2026-12-14T18:56:16.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: anthonypjshaw/harrier-oss-v1-0.6b-qnn-htp-b8-s512-perf
   pipeline_tag: feature-extraction
   library_name: onnxruntime
@@ -997605,7 +999525,7 @@
   gated: false
   created_at: '2026-05-19T01:28:05.000Z'
   last_modified: '2026-05-19T01:28:54.000Z'
-  fetched_at: '2026-12-14T18:56:16.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: anthonypjshaw/harrier-oss-v1-270m-qnn-htp
   pipeline_tag: feature-extraction
   library_name: onnxruntime
@@ -997629,7 +999549,7 @@
   gated: false
   created_at: '2026-05-18T20:15:29.000Z'
   last_modified: '2026-05-18T21:08:20.000Z'
-  fetched_at: '2026-12-14T18:56:16.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: anthonypjshaw/harrier-oss-v1-0.6b-onnx-cuda
   pipeline_tag: feature-extraction
   library_name: ''
@@ -998206,6 +1000126,30 @@
   created_at: '2026-10-19T10:20:25.000Z'
   last_modified: '2026-10-19T10:20:41.000Z'
   fetched_at: '2026-10-20T08:23:57.000Z'
+- id: abhinand/Fish-Realtime1-Mini-ATD-INT4-Sparse
+  pipeline_tag: feature-extraction
+  library_name: ''
+  author: abhinand
+  model_type: fish_atd
+  architectures: FishAtdForConditionalGeneration
+  hidden_size: 0
+  max_position_embeddings: 0
+  num_hidden_layers: 0
+  torch_dtype: ''
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 0
+  downloads: 0
+  likes: 0
+  trending_score: 0.0
+  has_onnx: false
+  has_safetensors: false
+  lang: ''
+  multilingual: false
+  gated: false
+  created_at: '2026-12-15T10:31:08.000Z'
+  last_modified: '2026-12-15T10:31:47.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: ancatmara/old-irish-ft-vectors
   pipeline_tag: feature-extraction
   library_name: gensim
@@ -998350,6 +1000294,78 @@
   created_at: '2026-09-30T00:56:54.000Z'
   last_modified: '2026-09-30T00:56:54.000Z'
   fetched_at: '2026-09-30T09:33:50.000Z'
+- id: webtile/scavenge-270m-ONNX
+  pipeline_tag: feature-extraction
+  library_name: ''
+  author: webtile
+  model_type: embedding_gemma2
+  architectures: EmbeddingGemma2Model
+  hidden_size: 0
+  max_position_embeddings: 0
+  num_hidden_layers: 0
+  torch_dtype: ''
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 7.8
+  downloads: 0
+  likes: 0
+  trending_score: 0.0
+  has_onnx: true
+  has_safetensors: false
+  lang: ''
+  multilingual: false
+  gated: false
+  created_at: '2026-12-15T16:41:34.000Z'
+  last_modified: '2026-12-15T16:48:52.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
+- id: webtile/scavenge-270m
+  pipeline_tag: feature-extraction
+  library_name: sentence-transformers
+  author: webtile
+  model_type: embedding_gemma2
+  architectures: EmbeddingGemma2Model
+  hidden_size: 0
+  max_position_embeddings: 0
+  num_hidden_layers: 0
+  torch_dtype: ''
+  param_count: 271002648
+  model_size_mb: 1084.1
+  onnx_size_mb: 0
+  downloads: 0
+  likes: 0
+  trending_score: 0.0
+  has_onnx: false
+  has_safetensors: true
+  lang: code,en
+  multilingual: false
+  gated: false
+  created_at: '2026-12-15T15:54:07.000Z'
+  last_modified: '2026-12-15T21:24:43.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
+- id: webtile/scavenge-270m-GGUF
+  pipeline_tag: feature-extraction
+  library_name: ''
+  author: webtile
+  model_type: ''
+  architectures: ''
+  hidden_size: 0
+  max_position_embeddings: 0
+  num_hidden_layers: 0
+  torch_dtype: ''
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 0
+  downloads: 0
+  likes: 0
+  trending_score: 0.0
+  has_onnx: false
+  has_safetensors: false
+  lang: ''
+  multilingual: false
+  gated: false
+  created_at: '2026-12-15T16:31:51.000Z'
+  last_modified: '2026-12-15T16:41:29.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: Ishannaik/pixafind-minilm-tuned
   pipeline_tag: sentence-similarity
   library_name: sentence-transformers
@@ -1002214,102 +1004230,6 @@
   created_at: '2023-09-03T14:31:57.000Z'
   last_modified: '2023-09-03T14:35:59.000Z'
   fetched_at: '2026-12-10T17:56:47.000Z'
-- id: ielabgroup/diffretriever-dream-7b-single
-  pipeline_tag: feature-extraction
-  library_name: peft
-  author: ielabgroup
-  model_type: ''
-  architectures: ''
-  hidden_size: 0
-  max_position_embeddings: 0
-  num_hidden_layers: 0
-  torch_dtype: ''
-  param_count: 0
-  model_size_mb: 80.8
-  onnx_size_mb: 0
-  downloads: 0
-  likes: 1
-  trending_score: 0.0
-  has_onnx: false
-  has_safetensors: true
-  lang: en
-  multilingual: false
-  gated: false
-  created_at: '2026-06-17T23:26:57.000Z'
-  last_modified: '2026-06-17T23:27:16.000Z'
-  fetched_at: '2026-06-18T08:15:38.000Z'
-- id: ielabgroup/diffretriever-llada-8b-multi-q4-p4
-  pipeline_tag: feature-extraction
-  library_name: peft
-  author: ielabgroup
-  model_type: ''
-  architectures: ''
-  hidden_size: 0
-  max_position_embeddings: 0
-  num_hidden_layers: 0
-  torch_dtype: ''
-  param_count: 0
-  model_size_mb: 88.1
-  onnx_size_mb: 0
-  downloads: 0
-  likes: 1
-  trending_score: 0.0
-  has_onnx: false
-  has_safetensors: true
-  lang: en
-  multilingual: false
-  gated: false
-  created_at: '2026-06-17T23:27:53.000Z'
-  last_modified: '2026-06-17T23:28:10.000Z'
-  fetched_at: '2026-06-18T08:15:38.000Z'
-- id: ielabgroup/diffretriever-llada-8b-single
-  pipeline_tag: feature-extraction
-  library_name: peft
-  author: ielabgroup
-  model_type: ''
-  architectures: ''
-  hidden_size: 0
-  max_position_embeddings: 0
-  num_hidden_layers: 0
-  torch_dtype: ''
-  param_count: 0
-  model_size_mb: 88.1
-  onnx_size_mb: 0
-  downloads: 0
-  likes: 1
-  trending_score: 0.0
-  has_onnx: false
-  has_safetensors: true
-  lang: en
-  multilingual: false
-  gated: false
-  created_at: '2026-06-17T23:27:33.000Z'
-  last_modified: '2026-06-17T23:27:53.000Z'
-  fetched_at: '2026-06-18T08:15:38.000Z'
-- id: ielabgroup/diffretriever-dream-7b-multi-q4-p16
-  pipeline_tag: feature-extraction
-  library_name: peft
-  author: ielabgroup
-  model_type: ''
-  architectures: ''
-  hidden_size: 0
-  max_position_embeddings: 0
-  num_hidden_layers: 0
-  torch_dtype: ''
-  param_count: 0
-  model_size_mb: 80.8
-  onnx_size_mb: 0
-  downloads: 0
-  likes: 1
-  trending_score: 0.0
-  has_onnx: false
-  has_safetensors: true
-  lang: en
-  multilingual: false
-  gated: false
-  created_at: '2026-06-17T23:27:16.000Z'
-  last_modified: '2026-06-17T23:27:33.000Z'
-  fetched_at: '2026-06-18T08:15:38.000Z'
 - id: suryatmodulus/UltraBERT-Embed-150M
   pipeline_tag: sentence-similarity
   library_name: sentence-transformers
@@ -1006246,6 +1008166,30 @@
   created_at: '2026-11-27T10:45:02.000Z'
   last_modified: '2026-11-27T10:47:39.000Z'
   fetched_at: '2026-11-27T11:58:46.000Z'
+- id: ccapndave/paraphrase-multilingual-MiniLM-L12-v2-coreml-int4
+  pipeline_tag: sentence-similarity
+  library_name: coreml
+  author: ccapndave
+  model_type: ''
+  architectures: ''
+  hidden_size: 0
+  max_position_embeddings: 0
+  num_hidden_layers: 0
+  torch_dtype: ''
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 0
+  downloads: 0
+  likes: 0
+  trending_score: 0.0
+  has_onnx: false
+  has_safetensors: false
+  lang: ''
+  multilingual: true
+  gated: false
+  created_at: '2026-12-15T15:43:58.000Z'
+  last_modified: '2026-12-15T15:46:39.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: lrmbbj/cl_0.8B_t0.07_q8_d256_nt16x16_fr4-16_do0.1_rc0.1_jt0.25_s42-1000step
   pipeline_tag: feature-extraction
   library_name: transformers
@@ -1007638,6 +1009582,30 @@
   created_at: '2026-09-09T04:26:16.000Z'
   last_modified: '2026-09-09T04:26:40.000Z'
   fetched_at: '2026-09-09T08:02:40.000Z'
+- id: SamModelLab/bina-embed-fa-12m
+  pipeline_tag: feature-extraction
+  library_name: ''
+  author: SamModelLab
+  model_type: model2vec
+  architectures: StaticModel
+  hidden_size: 0
+  max_position_embeddings: 0
+  num_hidden_layers: 0
+  torch_dtype: ''
+  param_count: 0
+  model_size_mb: 12.4
+  onnx_size_mb: 0
+  downloads: 0
+  likes: 3
+  trending_score: 0.0
+  has_onnx: false
+  has_safetensors: true
+  lang: en,fa
+  multilingual: false
+  gated: false
+  created_at: '2026-12-12T21:25:38.000Z'
+  last_modified: '2026-12-15T19:12:46.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: SamModelLab/bina-embed-fa-en-12m
   pipeline_tag: feature-extraction
   library_name: sentence-transformers
@@ -1008237,7 +1010205,7 @@
   gated: false
   created_at: '2026-11-08T18:31:57.000Z'
   last_modified: '2026-11-08T18:35:28.000Z'
-  fetched_at: '2026-12-14T18:56:16.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: praveen-hugs/bge-mnrl-finetuned
   pipeline_tag: sentence-similarity
   library_name: sentence-transformers
@@ -1008573,7 +1010541,7 @@
   gated: false
   created_at: '2026-03-27T01:16:22.000Z'
   last_modified: '2026-10-02T22:10:57.000Z'
-  fetched_at: '2026-12-14T18:56:16.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: TigreGotico/pncc-onnx
   pipeline_tag: feature-extraction
   library_name: onnx
@@ -1022662,6 +1024630,30 @@
   created_at: '2026-11-16T00:51:37.000Z'
   last_modified: '2026-11-16T00:51:42.000Z'
   fetched_at: '2026-11-16T10:55:38.000Z'
+- id: SelimKeskin/bge-m3-turkish-legal
+  pipeline_tag: sentence-similarity
+  library_name: sentence-transformers
+  author: SelimKeskin
+  model_type: xlm-roberta
+  architectures: XLMRobertaModel
+  hidden_size: 1024
+  max_position_embeddings: 8194
+  num_hidden_layers: 24
+  torch_dtype: ''
+  param_count: 567754752
+  model_size_mb: 1135.6
+  onnx_size_mb: 0
+  downloads: 0
+  likes: 0
+  trending_score: 0.0
+  has_onnx: false
+  has_safetensors: true
+  lang: tr
+  multilingual: false
+  gated: false
+  created_at: '2026-12-15T08:59:45.000Z'
+  last_modified: '2026-12-15T09:39:22.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: eduardo-terres2/Wianmu-Embedding
   pipeline_tag: feature-extraction
   library_name: ''
@@ -1029358,30 +1031350,6 @@
   created_at: '2025-11-28T01:26:31.000Z'
   last_modified: '2025-11-28T02:22:56.000Z'
   fetched_at: '2026-12-10T17:56:47.000Z'
-- id: ryanx0019/bge-large-zh-v1.5
-  pipeline_tag: feature-extraction
-  library_name: sentence-transformers
-  author: ryanx0019
-  model_type: bert
-  architectures: BertModel
-  hidden_size: 1024
-  max_position_embeddings: 512
-  num_hidden_layers: 24
-  torch_dtype: float32
-  param_count: 0
-  model_size_mb: 0.0
-  onnx_size_mb: 0
-  downloads: 0
-  likes: 0
-  trending_score: 0.0
-  has_onnx: false
-  has_safetensors: false
-  lang: zh
-  multilingual: false
-  gated: false
-  created_at: '2026-06-17T13:03:46.000Z'
-  last_modified: '2026-06-17T13:03:46.000Z'
-  fetched_at: '2026-06-18T08:15:38.000Z'
 - id: zhuq41/huggingface_10304_wv9wdrjj_cand_recommendation_engine
   pipeline_tag: feature-extraction
   library_name: transformers
@@ -1031758,6 +1033726,30 @@
   created_at: '2026-12-14T05:47:52.000Z'
   last_modified: '2026-12-14T05:51:20.000Z'
   fetched_at: '2026-12-14T18:56:16.000Z'
+- id: bopkhanh/zils-z3-z1215a
+  pipeline_tag: feature-extraction
+  library_name: transformers
+  author: bopkhanh
+  model_type: qwen3_5
+  architectures: Qwen3_5Model
+  hidden_size: 0
+  max_position_embeddings: 0
+  num_hidden_layers: 0
+  torch_dtype: ''
+  param_count: 26085330160
+  model_size_mb: 52170.8
+  onnx_size_mb: 0
+  downloads: 0
+  likes: 0
+  trending_score: 0.0
+  has_onnx: false
+  has_safetensors: true
+  lang: ''
+  multilingual: false
+  gated: false
+  created_at: '2026-12-15T14:07:45.000Z'
+  last_modified: '2026-12-15T14:11:19.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: romeokienzler/gridfm-pf-case57-tiny
   pipeline_tag: feature-extraction
   library_name: gridfm-graphkit
@@ -1034878,6 +1036870,78 @@
   created_at: '2026-08-17T04:30:55.000Z'
   last_modified: '2026-08-17T04:30:59.000Z'
   fetched_at: '2026-08-18T03:50:47.000Z'
+- id: Droidrive/bge-small-en-v1.5-fast-query
+  pipeline_tag: feature-extraction
+  library_name: onnxruntime
+  author: Droidrive
+  model_type: bert
+  architectures: BertModel
+  hidden_size: 384
+  max_position_embeddings: 512
+  num_hidden_layers: 6
+  torch_dtype: float32
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 90.4
+  downloads: 0
+  likes: 0
+  trending_score: 0.0
+  has_onnx: true
+  has_safetensors: false
+  lang: en
+  multilingual: false
+  gated: false
+  created_at: '2026-12-15T21:51:00.000Z'
+  last_modified: '2026-12-15T22:25:23.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
+- id: Droidrive/bge-base-en-v1.5-fast-query
+  pipeline_tag: feature-extraction
+  library_name: onnxruntime
+  author: Droidrive
+  model_type: bert
+  architectures: BertModel
+  hidden_size: 768
+  max_position_embeddings: 512
+  num_hidden_layers: 6
+  torch_dtype: float32
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 265.6
+  downloads: 0
+  likes: 0
+  trending_score: 0.0
+  has_onnx: true
+  has_safetensors: false
+  lang: en
+  multilingual: false
+  gated: false
+  created_at: '2026-12-15T21:54:25.000Z'
+  last_modified: '2026-12-15T22:28:26.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
+- id: Droidrive/all-MiniLM-L6-v2-fast-query
+  pipeline_tag: sentence-similarity
+  library_name: onnxruntime
+  author: Droidrive
+  model_type: bert
+  architectures: BertModel
+  hidden_size: 384
+  max_position_embeddings: 512
+  num_hidden_layers: 4
+  torch_dtype: ''
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 19.2
+  downloads: 0
+  likes: 0
+  trending_score: 0.0
+  has_onnx: true
+  has_safetensors: false
+  lang: en
+  multilingual: false
+  gated: false
+  created_at: '2026-12-15T21:49:03.000Z'
+  last_modified: '2026-12-15T22:23:39.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: Ibzodiaz/embo_mdeberta
   pipeline_tag: feature-extraction
   library_name: transformers
@@ -1041070,30 +1043134,6 @@
   created_at: '2026-09-11T22:39:52.000Z'
   last_modified: '2026-09-11T22:40:24.000Z'
   fetched_at: '2026-09-12T07:50:37.000Z'
-- id: ethicalabs/Echo-DSRN-v0.1.3-Embed-Exp
-  pipeline_tag: sentence-similarity
-  library_name: sentence-transformers
-  author: ethicalabs
-  model_type: echo
-  architectures: EchoModelForSentenceEmbedding
-  hidden_size: 512
-  max_position_embeddings: 2048
-  num_hidden_layers: 8
-  torch_dtype: ''
-  param_count: 98264064
-  model_size_mb: 393.1
-  onnx_size_mb: 0
-  downloads: 0
-  likes: 1
-  trending_score: 0.0
-  has_onnx: false
-  has_safetensors: true
-  lang: en
-  multilingual: false
-  gated: false
-  created_at: '2026-06-17T21:42:07.000Z'
-  last_modified: '2026-06-17T21:47:44.000Z'
-  fetched_at: '2026-06-18T08:15:38.000Z'
 - id: toolathlon5/MyAwesomeModel-TestRepo
   pipeline_tag: feature-extraction
   library_name: transformers
@@ -1042102,30 +1044142,6 @@
   created_at: '2025-08-01T00:51:43.000Z'
   last_modified: '2025-08-01T06:14:48.000Z'
   fetched_at: '2026-12-10T17:56:47.000Z'
-- id: stellars/mmBERT-base-openvino-int8
-  pipeline_tag: feature-extraction
-  library_name: openvino
-  author: stellars
-  model_type: modernbert
-  architectures: ModernBertForMaskedLM
-  hidden_size: 768
-  max_position_embeddings: 8192
-  num_hidden_layers: 22
-  torch_dtype: ''
-  param_count: 0
-  model_size_mb: 0.0
-  onnx_size_mb: 0
-  downloads: 0
-  likes: 0
-  trending_score: 0.0
-  has_onnx: false
-  has_safetensors: false
-  lang: ''
-  multilingual: true
-  gated: false
-  created_at: '2026-06-17T18:31:45.000Z'
-  last_modified: '2026-06-17T18:32:36.000Z'
-  fetched_at: '2026-06-18T08:15:38.000Z'
 - id: mbehr90/multilingual-e5-large-instruct-nvfp4
   pipeline_tag: feature-extraction
   library_name: vllm
@@ -1052638,6 +1054654,30 @@
   created_at: '2025-08-25T20:40:44.000Z'
   last_modified: '2025-08-25T20:41:01.000Z'
   fetched_at: '2026-12-10T17:56:47.000Z'
+- id: Xylolabs/bge-m3-QC
+  pipeline_tag: feature-extraction
+  library_name: onnxruntime
+  author: Xylolabs
+  model_type: ''
+  architectures: ''
+  hidden_size: 0
+  max_position_embeddings: 0
+  num_hidden_layers: 0
+  torch_dtype: ''
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 0
+  downloads: 0
+  likes: 0
+  trending_score: 0.0
+  has_onnx: true
+  has_safetensors: false
+  lang: en,ko,zh
+  multilingual: true
+  gated: false
+  created_at: '2026-12-15T08:02:21.000Z'
+  last_modified: '2026-12-15T08:02:44.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: Xylolabs/WeMM-Embedding-Omni-9B-MLX
   pipeline_tag: feature-extraction
   library_name: mlx
@@ -1052662,6 +1054702,30 @@
   created_at: '2026-12-10T13:45:55.000Z'
   last_modified: '2026-12-10T18:36:18.000Z'
   fetched_at: '2026-12-10T17:56:47.000Z'
+- id: Xylolabs/multilingual-e5-small-QC
+  pipeline_tag: feature-extraction
+  library_name: onnxruntime
+  author: Xylolabs
+  model_type: ''
+  architectures: ''
+  hidden_size: 0
+  max_position_embeddings: 0
+  num_hidden_layers: 0
+  torch_dtype: ''
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 0
+  downloads: 0
+  likes: 0
+  trending_score: 0.0
+  has_onnx: true
+  has_safetensors: false
+  lang: en,ja,ko,zh
+  multilingual: true
+  gated: false
+  created_at: '2026-12-15T15:52:55.000Z'
+  last_modified: '2026-12-15T15:53:14.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: Xylolabs/WeMM-Embedding-4B-GGUF
   pipeline_tag: feature-extraction
   library_name: gguf
@@ -1052686,6 +1054750,30 @@
   created_at: '2026-12-10T17:08:25.000Z'
   last_modified: '2026-12-10T18:36:59.000Z'
   fetched_at: '2026-12-10T17:56:47.000Z'
+- id: Xylolabs/bge-small-en-v1.5-QC
+  pipeline_tag: feature-extraction
+  library_name: onnxruntime
+  author: Xylolabs
+  model_type: ''
+  architectures: ''
+  hidden_size: 0
+  max_position_embeddings: 0
+  num_hidden_layers: 0
+  torch_dtype: ''
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 0
+  downloads: 0
+  likes: 0
+  trending_score: 0.0
+  has_onnx: true
+  has_safetensors: false
+  lang: en
+  multilingual: false
+  gated: false
+  created_at: '2026-12-15T15:50:39.000Z'
+  last_modified: '2026-12-15T15:50:46.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: Xylolabs/WeMM-Embedding-2B-GGUF
   pipeline_tag: feature-extraction
   library_name: gguf
@@ -1052734,6 +1054822,30 @@
   created_at: '2026-12-10T10:37:00.000Z'
   last_modified: '2026-12-10T18:35:55.000Z'
   fetched_at: '2026-12-10T17:56:47.000Z'
+- id: Xylolabs/multilingual-e5-large-QC
+  pipeline_tag: feature-extraction
+  library_name: onnxruntime
+  author: Xylolabs
+  model_type: ''
+  architectures: ''
+  hidden_size: 0
+  max_position_embeddings: 0
+  num_hidden_layers: 0
+  torch_dtype: ''
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 0
+  downloads: 0
+  likes: 0
+  trending_score: 0.0
+  has_onnx: true
+  has_safetensors: false
+  lang: en,ja,ko,zh
+  multilingual: true
+  gated: false
+  created_at: '2026-12-15T15:46:42.000Z'
+  last_modified: '2026-12-15T15:47:32.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: Xylolabs/WeMM-Embedding-Omni-3B-GGUF
   pipeline_tag: feature-extraction
   library_name: gguf
@@ -1052758,6 +1054870,54 @@
   created_at: '2026-12-10T14:34:22.000Z'
   last_modified: '2026-12-10T18:35:04.000Z'
   fetched_at: '2026-12-10T17:56:47.000Z'
+- id: Xylolabs/bge-base-en-v1.5-QC
+  pipeline_tag: feature-extraction
+  library_name: onnxruntime
+  author: Xylolabs
+  model_type: ''
+  architectures: ''
+  hidden_size: 0
+  max_position_embeddings: 0
+  num_hidden_layers: 0
+  torch_dtype: ''
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 0
+  downloads: 0
+  likes: 0
+  trending_score: 0.0
+  has_onnx: true
+  has_safetensors: false
+  lang: en
+  multilingual: false
+  gated: false
+  created_at: '2026-12-15T15:51:01.000Z'
+  last_modified: '2026-12-15T15:51:14.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
+- id: Xylolabs/e5-small-v2-QC
+  pipeline_tag: feature-extraction
+  library_name: onnxruntime
+  author: Xylolabs
+  model_type: ''
+  architectures: ''
+  hidden_size: 0
+  max_position_embeddings: 0
+  num_hidden_layers: 0
+  torch_dtype: ''
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 0
+  downloads: 0
+  likes: 0
+  trending_score: 0.0
+  has_onnx: true
+  has_safetensors: false
+  lang: en
+  multilingual: false
+  gated: false
+  created_at: '2026-12-15T15:53:41.000Z'
+  last_modified: '2026-12-15T15:53:49.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: Xylolabs/WeMM-Embedding-Omni-0.9B-GGUF
   pipeline_tag: feature-extraction
   library_name: gguf
@@ -1052782,6 +1054942,30 @@
   created_at: '2026-12-10T16:15:53.000Z'
   last_modified: '2026-12-10T18:35:29.000Z'
   fetched_at: '2026-12-10T17:56:47.000Z'
+- id: Xylolabs/e5-large-v2-QC
+  pipeline_tag: feature-extraction
+  library_name: onnxruntime
+  author: Xylolabs
+  model_type: ''
+  architectures: ''
+  hidden_size: 0
+  max_position_embeddings: 0
+  num_hidden_layers: 0
+  torch_dtype: ''
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 0
+  downloads: 0
+  likes: 0
+  trending_score: 0.0
+  has_onnx: true
+  has_safetensors: false
+  lang: en
+  multilingual: false
+  gated: false
+  created_at: '2026-12-15T15:54:29.000Z'
+  last_modified: '2026-12-15T15:54:55.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: Xylolabs/Mistral-Multimodal-Embed-1B-Tenstorrent-Tensix
   pipeline_tag: feature-extraction
   library_name: ''
@@ -1052806,6 +1054990,54 @@
   created_at: '2026-12-03T17:33:41.000Z'
   last_modified: '2026-12-03T17:35:23.000Z'
   fetched_at: '2026-12-04T04:05:13.000Z'
+- id: Xylolabs/multilingual-e5-base-QC
+  pipeline_tag: feature-extraction
+  library_name: onnxruntime
+  author: Xylolabs
+  model_type: ''
+  architectures: ''
+  hidden_size: 0
+  max_position_embeddings: 0
+  num_hidden_layers: 0
+  torch_dtype: ''
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 0
+  downloads: 0
+  likes: 0
+  trending_score: 0.0
+  has_onnx: true
+  has_safetensors: false
+  lang: en,ja,ko,zh
+  multilingual: true
+  gated: false
+  created_at: '2026-12-15T15:45:49.000Z'
+  last_modified: '2026-12-15T15:46:21.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
+- id: Xylolabs/e5-base-v2-QC
+  pipeline_tag: feature-extraction
+  library_name: onnxruntime
+  author: Xylolabs
+  model_type: ''
+  architectures: ''
+  hidden_size: 0
+  max_position_embeddings: 0
+  num_hidden_layers: 0
+  torch_dtype: ''
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 0
+  downloads: 0
+  likes: 0
+  trending_score: 0.0
+  has_onnx: true
+  has_safetensors: false
+  lang: en
+  multilingual: false
+  gated: false
+  created_at: '2026-12-15T15:54:01.000Z'
+  last_modified: '2026-12-15T15:54:14.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: Xylolabs/OmniEVIE-4B-Tenstorrent-Tensix
   pipeline_tag: feature-extraction
   library_name: omnievie
@@ -1052830,6 +1055062,54 @@
   created_at: '2026-12-03T03:11:10.000Z'
   last_modified: '2026-12-08T03:30:35.000Z'
   fetched_at: '2026-12-10T17:56:47.000Z'
+- id: Xylolabs/all-MiniLM-L12-v2-QC
+  pipeline_tag: feature-extraction
+  library_name: onnxruntime
+  author: Xylolabs
+  model_type: ''
+  architectures: ''
+  hidden_size: 0
+  max_position_embeddings: 0
+  num_hidden_layers: 0
+  torch_dtype: ''
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 0
+  downloads: 0
+  likes: 0
+  trending_score: 0.0
+  has_onnx: true
+  has_safetensors: false
+  lang: en
+  multilingual: false
+  gated: false
+  created_at: '2026-12-15T15:53:24.000Z'
+  last_modified: '2026-12-15T15:53:30.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
+- id: Xylolabs/snowflake-arctic-embed-l-v2.0-QC
+  pipeline_tag: feature-extraction
+  library_name: onnxruntime
+  author: Xylolabs
+  model_type: ''
+  architectures: ''
+  hidden_size: 0
+  max_position_embeddings: 0
+  num_hidden_layers: 0
+  torch_dtype: ''
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 0
+  downloads: 0
+  likes: 0
+  trending_score: 0.0
+  has_onnx: true
+  has_safetensors: false
+  lang: en,ja,ko,zh
+  multilingual: true
+  gated: false
+  created_at: '2026-12-15T15:55:43.000Z'
+  last_modified: '2026-12-15T15:56:35.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: Xylolabs/WeMM-Embedding-Omni-5B-GGUF
   pipeline_tag: feature-extraction
   library_name: gguf
@@ -1052854,6 +1055134,102 @@
   created_at: '2026-12-10T16:41:50.000Z'
   last_modified: '2026-12-10T18:35:54.000Z'
   fetched_at: '2026-12-10T17:56:47.000Z'
+- id: Xylolabs/snowflake-arctic-embed-m-v1.5-QC
+  pipeline_tag: feature-extraction
+  library_name: onnxruntime
+  author: Xylolabs
+  model_type: ''
+  architectures: ''
+  hidden_size: 0
+  max_position_embeddings: 0
+  num_hidden_layers: 0
+  torch_dtype: ''
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 0
+  downloads: 0
+  likes: 0
+  trending_score: 0.0
+  has_onnx: true
+  has_safetensors: false
+  lang: en
+  multilingual: false
+  gated: false
+  created_at: '2026-12-15T15:55:08.000Z'
+  last_modified: '2026-12-15T15:55:22.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
+- id: Xylolabs/all-MiniLM-L6-v2-QC
+  pipeline_tag: feature-extraction
+  library_name: onnxruntime
+  author: Xylolabs
+  model_type: ''
+  architectures: ''
+  hidden_size: 0
+  max_position_embeddings: 0
+  num_hidden_layers: 0
+  torch_dtype: ''
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 0
+  downloads: 0
+  likes: 0
+  trending_score: 0.0
+  has_onnx: true
+  has_safetensors: false
+  lang: en
+  multilingual: false
+  gated: false
+  created_at: '2026-12-15T15:50:20.000Z'
+  last_modified: '2026-12-15T15:50:27.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
+- id: Xylolabs/Qwen3-Embedding-0.6B-QC
+  pipeline_tag: feature-extraction
+  library_name: onnxruntime
+  author: Xylolabs
+  model_type: ''
+  architectures: ''
+  hidden_size: 0
+  max_position_embeddings: 0
+  num_hidden_layers: 0
+  torch_dtype: ''
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 0
+  downloads: 0
+  likes: 0
+  trending_score: 0.0
+  has_onnx: true
+  has_safetensors: false
+  lang: en,ko,zh
+  multilingual: true
+  gated: false
+  created_at: '2026-12-15T08:02:55.000Z'
+  last_modified: '2026-12-15T08:03:14.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
+- id: Xylolabs/bge-large-en-v1.5-QC
+  pipeline_tag: feature-extraction
+  library_name: onnxruntime
+  author: Xylolabs
+  model_type: ''
+  architectures: ''
+  hidden_size: 0
+  max_position_embeddings: 0
+  num_hidden_layers: 0
+  torch_dtype: ''
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 0
+  downloads: 0
+  likes: 0
+  trending_score: 0.0
+  has_onnx: true
+  has_safetensors: false
+  lang: en
+  multilingual: false
+  gated: false
+  created_at: '2026-12-15T15:51:28.000Z'
+  last_modified: '2026-12-15T15:51:54.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: feipengma/WeMM-Chat-2k-CN
   pipeline_tag: feature-extraction
   library_name: transformers
@@ -1057486,54 +1059862,6 @@
   created_at: '2026-07-09T15:31:35.000Z'
   last_modified: '2026-07-09T16:03:38.000Z'
   fetched_at: '2026-07-10T06:52:14.000Z'
-- id: Casual-Autopsy/QwEmotion-RP-Embed-0.6B-v0.1-GGUFs
-  pipeline_tag: sentence-similarity
-  library_name: ''
-  author: Casual-Autopsy
-  model_type: ''
-  architectures: ''
-  hidden_size: 0
-  max_position_embeddings: 0
-  num_hidden_layers: 0
-  torch_dtype: ''
-  param_count: 0
-  model_size_mb: 0.0
-  onnx_size_mb: 0
-  downloads: 0
-  likes: 0
-  trending_score: 0.0
-  has_onnx: false
-  has_safetensors: false
-  lang: en
-  multilingual: false
-  gated: false
-  created_at: '2026-06-17T15:53:45.000Z'
-  last_modified: '2026-06-17T16:05:40.000Z'
-  fetched_at: '2026-06-18T08:15:38.000Z'
-- id: Casual-Autopsy/QwEmotion-RP-Embed-0.6B-v0.1
-  pipeline_tag: sentence-similarity
-  library_name: sentence-transformers
-  author: Casual-Autopsy
-  model_type: qwen3
-  architectures: Qwen3ForCausalLM
-  hidden_size: 1024
-  max_position_embeddings: 32768
-  num_hidden_layers: 28
-  torch_dtype: bfloat16
-  param_count: 595776512
-  model_size_mb: 1191.6
-  onnx_size_mb: 0
-  downloads: 0
-  likes: 1
-  trending_score: 0.0
-  has_onnx: false
-  has_safetensors: true
-  lang: en
-  multilingual: false
-  gated: false
-  created_at: '2026-06-17T15:10:31.000Z'
-  last_modified: '2026-06-17T19:19:22.000Z'
-  fetched_at: '2026-06-18T08:15:38.000Z'
 - id: SCZX12DAS/MyAwesomeModel-TestRepo
   pipeline_tag: feature-extraction
   library_name: transformers
@@ -1057750,6 +1060078,30 @@
   created_at: '2026-09-29T19:59:31.000Z'
   last_modified: '2026-09-29T19:59:38.000Z'
   fetched_at: '2026-09-30T09:33:50.000Z'
+- id: 65537k/umt5-xxl-encoder-bf16
+  pipeline_tag: feature-extraction
+  library_name: transformers
+  author: 65537k
+  model_type: umt5
+  architectures: UMT5EncoderModel
+  hidden_size: 4096
+  max_position_embeddings: 0
+  num_hidden_layers: 0
+  torch_dtype: bfloat16
+  param_count: 5680910336
+  model_size_mb: 11361.9
+  onnx_size_mb: 0
+  downloads: 0
+  likes: 0
+  trending_score: 0.0
+  has_onnx: false
+  has_safetensors: true
+  lang: ''
+  multilingual: false
+  gated: false
+  created_at: '2026-12-15T11:55:26.000Z'
+  last_modified: '2026-12-15T13:11:14.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: Tester-UK-2026/askimage-embedding-gemma
   pipeline_tag: sentence-similarity
   library_name: onnxruntime
@@ -1059766,54 +1062118,6 @@
   created_at: '2026-08-18T04:25:13.000Z'
   last_modified: '2026-08-18T04:30:11.000Z'
   fetched_at: '2026-08-19T03:52:20.000Z'
-- id: mikelalda/multilingual-e5-small
-  pipeline_tag: sentence-similarity
-  library_name: sentence-transformers
-  author: mikelalda
-  model_type: bert
-  architectures: BertModel
-  hidden_size: 384
-  max_position_embeddings: 512
-  num_hidden_layers: 12
-  torch_dtype: float32
-  param_count: 117654272
-  model_size_mb: 470.6
-  onnx_size_mb: 470.3
-  downloads: 0
-  likes: 0
-  trending_score: 0.0
-  has_onnx: true
-  has_safetensors: true
-  lang: af,am,ar,as,az,be,bg,bn,br,bs,ca,cs,cy,da,de,el,en,eo,es,et,eu,fa,fi,fr,fy,ga,gd,gl,gu,ha,he,hi,hr,hu,hy,id,is,it,ja,jv,ka,kk,km,kn,ko,ku,ky,la,lo,lt,lv,mg,mk,ml,mn,mr,ms,my,ne,nl,no,om,or,pa,pl,ps,pt,ro,ru,sa,sd,si,sk,sl,so,sq,sr,su,sv,sw,ta,te,th,tl,tr,ug,uk,ur,uz,vi,xh,yi,zh
-  multilingual: true
-  gated: false
-  created_at: '2026-06-17T16:45:48.000Z'
-  last_modified: '2026-06-17T16:45:48.000Z'
-  fetched_at: '2026-06-18T08:15:38.000Z'
-- id: mikelalda/multilingual-e5-base
-  pipeline_tag: sentence-similarity
-  library_name: sentence-transformers
-  author: mikelalda
-  model_type: xlm-roberta
-  architectures: XLMRobertaModel
-  hidden_size: 768
-  max_position_embeddings: 514
-  num_hidden_layers: 12
-  torch_dtype: float32
-  param_count: 278044162
-  model_size_mb: 1112.2
-  onnx_size_mb: 1110.1
-  downloads: 0
-  likes: 0
-  trending_score: 0.0
-  has_onnx: true
-  has_safetensors: true
-  lang: af,am,ar,as,az,be,bg,bn,br,bs,ca,cs,cy,da,de,el,en,eo,es,et,eu,fa,fi,fr,fy,ga,gd,gl,gu,ha,he,hi,hr,hu,hy,id,is,it,ja,jv,ka,kk,km,kn,ko,ku,ky,la,lo,lt,lv,mg,mk,ml,mn,mr,ms,my,ne,nl,no,om,or,pa,pl,ps,pt,ro,ru,sa,sd,si,sk,sl,so,sq,sr,su,sv,sw,ta,te,th,tl,tr,ug,uk,ur,uz,vi,xh,yi,zh
-  multilingual: true
-  gated: false
-  created_at: '2026-06-17T15:13:27.000Z'
-  last_modified: '2026-06-17T15:13:27.000Z'
-  fetched_at: '2026-06-18T08:15:38.000Z'
 - id: wikilangs/de
   pipeline_tag: feature-extraction
   library_name: wikilangs
@@ -1060774,30 +1063078,6 @@
   created_at: '2026-09-09T07:54:41.000Z'
   last_modified: '2026-09-09T07:55:14.000Z'
   fetched_at: '2026-09-09T08:02:40.000Z'
-- id: 44WXNRFEELSLIKEPINSANDNEEDLESINMYHEART/CODE_VERONICA
-  pipeline_tag: sentence-similarity
-  library_name: sentence-transformers
-  author: 44WXNRFEELSLIKEPINSANDNEEDLESINMYHEART
-  model_type: xlm-roberta
-  architectures: XLMRobertaModel
-  hidden_size: 1024
-  max_position_embeddings: 514
-  num_hidden_layers: 24
-  torch_dtype: ''
-  param_count: 559890432
-  model_size_mb: 8958.4
-  onnx_size_mb: 0
-  downloads: 0
-  likes: 0
-  trending_score: 0.0
-  has_onnx: false
-  has_safetensors: true
-  lang: ''
-  multilingual: false
-  gated: false
-  created_at: '2026-06-17T11:23:26.000Z'
-  last_modified: '2026-06-17T11:27:59.000Z'
-  fetched_at: '2026-06-18T08:15:38.000Z'
 - id: QuanDuong184/legalir-yuitc-v2
   pipeline_tag: sentence-similarity
   library_name: sentence-transformers
@@ -1077598,6 +1079878,54 @@
   created_at: '2026-08-25T15:45:10.000Z'
   last_modified: '2026-08-25T15:55:11.000Z'
   fetched_at: '2026-08-26T03:58:14.000Z'
+- id: Nathan226/federated-csi-feedback
+  pipeline_tag: feature-extraction
+  library_name: pytorch
+  author: Nathan226
+  model_type: ''
+  architectures: ''
+  hidden_size: 0
+  max_position_embeddings: 0
+  num_hidden_layers: 0
+  torch_dtype: ''
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 0
+  downloads: 0
+  likes: 0
+  trending_score: 0.0
+  has_onnx: false
+  has_safetensors: false
+  lang: ''
+  multilingual: false
+  gated: false
+  created_at: '2026-12-15T14:06:18.000Z'
+  last_modified: '2026-12-15T14:06:24.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
+- id: Nathan226/camoe-channel-aware-moe
+  pipeline_tag: feature-extraction
+  library_name: pytorch
+  author: Nathan226
+  model_type: ''
+  architectures: ''
+  hidden_size: 0
+  max_position_embeddings: 0
+  num_hidden_layers: 0
+  torch_dtype: ''
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 0
+  downloads: 0
+  likes: 0
+  trending_score: 0.0
+  has_onnx: false
+  has_safetensors: false
+  lang: ''
+  multilingual: false
+  gated: false
+  created_at: '2026-12-15T11:59:33.000Z'
+  last_modified: '2026-12-15T14:06:18.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: vy94/all-MiniLM-L6-v2
   pipeline_tag: sentence-similarity
   library_name: sentence-transformers
@@ -1080646,6 +1082974,30 @@
   created_at: '2026-12-13T15:28:07.000Z'
   last_modified: '2026-12-13T15:28:44.000Z'
   fetched_at: '2026-12-13T17:21:31.000Z'
+- id: mkieffer/piglet-pEEG
+  pipeline_tag: feature-extraction
+  library_name: eegfm
+  author: mkieffer
+  model_type: ''
+  architectures: ''
+  hidden_size: 0
+  max_position_embeddings: 0
+  num_hidden_layers: 0
+  torch_dtype: ''
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 0
+  downloads: 0
+  likes: 0
+  trending_score: 0.0
+  has_onnx: false
+  has_safetensors: false
+  lang: ''
+  multilingual: false
+  gated: false
+  created_at: '2026-12-15T04:01:33.000Z'
+  last_modified: '2026-12-15T04:01:57.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: mkieffer/pEEG-v4-99M-2Hz
   pipeline_tag: feature-extraction
   library_name: peeg
@@ -1081030,6 +1083382,30 @@
   created_at: '2026-12-02T21:47:02.000Z'
   last_modified: '2026-12-02T23:00:36.000Z'
   fetched_at: '2026-12-03T01:57:18.000Z'
+- id: mkieffer/mid-pEEG-67M
+  pipeline_tag: feature-extraction
+  library_name: eegfm
+  author: mkieffer
+  model_type: ''
+  architectures: ''
+  hidden_size: 0
+  max_position_embeddings: 0
+  num_hidden_layers: 0
+  torch_dtype: ''
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 0
+  downloads: 0
+  likes: 0
+  trending_score: 0.0
+  has_onnx: false
+  has_safetensors: false
+  lang: ''
+  multilingual: false
+  gated: false
+  created_at: '2026-12-15T04:02:00.000Z'
+  last_modified: '2026-12-15T04:02:03.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: mkieffer/pEEG-v4-10M-MoE
   pipeline_tag: feature-extraction
   library_name: peeg
@@ -1081078,6 +1083454,30 @@
   created_at: '2026-12-13T15:18:01.000Z'
   last_modified: '2026-12-13T15:18:05.000Z'
   fetched_at: '2026-12-13T17:21:31.000Z'
+- id: mkieffer/smol-pEEG
+  pipeline_tag: feature-extraction
+  library_name: eegfm
+  author: mkieffer
+  model_type: ''
+  architectures: ''
+  hidden_size: 0
+  max_position_embeddings: 0
+  num_hidden_layers: 0
+  torch_dtype: ''
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 0
+  downloads: 0
+  likes: 0
+  trending_score: 0.0
+  has_onnx: false
+  has_safetensors: false
+  lang: ''
+  multilingual: false
+  gated: false
+  created_at: '2026-12-15T04:01:57.000Z'
+  last_modified: '2026-12-15T04:01:59.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: mkieffer/pEEG-279M-Multi
   pipeline_tag: feature-extraction
   library_name: eegfm
@@ -1093006,6 +1095406,30 @@
   created_at: '2026-09-16T10:34:08.000Z'
   last_modified: '2026-09-16T10:34:13.000Z'
   fetched_at: '2026-09-17T08:33:47.000Z'
+- id: mangaba-ai/Mangaba-Embed-Juridico
+  pipeline_tag: sentence-similarity
+  library_name: sentence-transformers
+  author: mangaba-ai
+  model_type: xlm-roberta
+  architectures: XLMRobertaModel
+  hidden_size: 1024
+  max_position_embeddings: 8194
+  num_hidden_layers: 24
+  torch_dtype: ''
+  param_count: 567754752
+  model_size_mb: 2271.1
+  onnx_size_mb: 0
+  downloads: 0
+  likes: 1
+  trending_score: 0.0
+  has_onnx: false
+  has_safetensors: true
+  lang: pt
+  multilingual: false
+  gated: false
+  created_at: '2026-12-15T12:03:38.000Z'
+  last_modified: '2026-12-15T12:05:09.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: basaryilmaz/e5-multilingual-large-finetuned-movielens
   pipeline_tag: sentence-similarity
   library_name: sentence-transformers
@@ -1095646,6 +1098070,54 @@
   created_at: '2026-07-25T02:58:11.000Z'
   last_modified: '2026-07-25T02:58:15.000Z'
   fetched_at: '2026-07-25T05:48:28.000Z'
+- id: Oulasong/WeMM-Embedding-Omni-0.9B-MLX-4bit
+  pipeline_tag: feature-extraction
+  library_name: mlx
+  author: Oulasong
+  model_type: qwen3_5
+  architectures: WeMMEmbeddingOmniModel
+  hidden_size: 0
+  max_position_embeddings: 0
+  num_hidden_layers: 0
+  torch_dtype: ''
+  param_count: 540723008
+  model_size_mb: 1206.0
+  onnx_size_mb: 0
+  downloads: 0
+  likes: 0
+  trending_score: 0.0
+  has_onnx: false
+  has_safetensors: true
+  lang: en,zh
+  multilingual: false
+  gated: false
+  created_at: '2026-12-15T09:36:53.000Z'
+  last_modified: '2026-12-15T09:41:39.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
+- id: Oulasong/WeMM-Embedding-Omni-0.9B-MLX
+  pipeline_tag: feature-extraction
+  library_name: mlx
+  author: Oulasong
+  model_type: qwen3_5
+  architectures: WeMMEmbeddingOmniModel
+  hidden_size: 0
+  max_position_embeddings: 0
+  num_hidden_layers: 0
+  torch_dtype: ''
+  param_count: 960585536
+  model_size_mb: 1921.3
+  onnx_size_mb: 0
+  downloads: 0
+  likes: 0
+  trending_score: 0.0
+  has_onnx: false
+  has_safetensors: true
+  lang: en,zh
+  multilingual: false
+  gated: false
+  created_at: '2026-12-15T09:36:50.000Z'
+  last_modified: '2026-12-15T09:37:33.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: Oulasong/MOSS-Audio-Tokenizer-fp16
   pipeline_tag: feature-extraction
   library_name: transformers
@@ -1095670,6 +1098142,30 @@
   created_at: '2026-12-01T17:54:51.000Z'
   last_modified: '2026-12-01T17:55:07.000Z'
   fetched_at: '2026-12-01T20:47:09.000Z'
+- id: Oulasong/WeMM-Embedding-Omni-0.9B-MLX-8bit
+  pipeline_tag: feature-extraction
+  library_name: mlx
+  author: Oulasong
+  model_type: qwen3_5
+  architectures: WeMMEmbeddingOmniModel
+  hidden_size: 0
+  max_position_embeddings: 0
+  num_hidden_layers: 0
+  torch_dtype: ''
+  param_count: 602924864
+  model_size_mb: 1454.8
+  onnx_size_mb: 0
+  downloads: 0
+  likes: 0
+  trending_score: 0.0
+  has_onnx: false
+  has_safetensors: true
+  lang: en,zh
+  multilingual: false
+  gated: false
+  created_at: '2026-12-15T09:36:52.000Z'
+  last_modified: '2026-12-15T09:41:31.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: ASDCXZ12E/MyAwesomeModel-TestRepo
   pipeline_tag: feature-extraction
   library_name: transformers
@@ -1100013,7 +1102509,7 @@
   gated: false
   created_at: '2026-05-31T11:59:45.000Z'
   last_modified: '2026-10-26T22:23:06.000Z'
-  fetched_at: '2026-12-14T18:56:16.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: LordAce9/POG-E4B-v1
   pipeline_tag: feature-extraction
   library_name: pytorch
@@ -1101094,6 +1103590,30 @@
   created_at: '2026-11-12T06:18:29.000Z'
   last_modified: '2026-11-12T06:19:36.000Z'
   fetched_at: '2026-11-12T10:51:52.000Z'
+- id: Cukkoo12/seekr-e5-small-lite
+  pipeline_tag: feature-extraction
+  library_name: onnx
+  author: Cukkoo12
+  model_type: ''
+  architectures: ''
+  hidden_size: 0
+  max_position_embeddings: 0
+  num_hidden_layers: 0
+  torch_dtype: ''
+  param_count: 0
+  model_size_mb: 0.0
+  onnx_size_mb: 57.3
+  downloads: 0
+  likes: 0
+  trending_score: 0.0
+  has_onnx: true
+  has_safetensors: false
+  lang: en,tr
+  multilingual: false
+  gated: false
+  created_at: '2026-12-15T19:14:50.000Z'
+  last_modified: '2026-12-15T19:15:26.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: exorticlabs/tenor
   pipeline_tag: feature-extraction
   library_name: tenor-engine
@@ -1103830,6 +1106350,30 @@
   created_at: '2026-10-21T11:16:27.000Z'
   last_modified: '2026-10-21T11:21:29.000Z'
   fetched_at: '2026-10-22T08:29:45.000Z'
+- id: NicoStellwag/sigmi
+  pipeline_tag: feature-extraction
+  library_name: transformers
+  author: NicoStellwag
+  model_type: ''
+  architectures: ''
+  hidden_size: 0
+  max_position_embeddings: 0
+  num_hidden_layers: 0
+  torch_dtype: ''
+  param_count: 0
+  model_size_mb: 13.7
+  onnx_size_mb: 0
+  downloads: 0
+  likes: 0
+  trending_score: 0.0
+  has_onnx: false
+  has_safetensors: true
+  lang: ''
+  multilingual: false
+  gated: false
+  created_at: '2026-12-15T22:32:24.000Z'
+  last_modified: '2026-12-15T22:36:13.000Z'
+  fetched_at: '2026-12-15T22:54:00.000Z'
 - id: Fredin14/roberta-large-sentence-transformer-finetuned-semeval10task
   pipeline_tag: sentence-similarity
   library_name: sentence-transformers
@@ -1105150,30 +1107694,6 @@
   created_at: '2026-07-16T11:24:26.000Z'
   last_modified: '2026-07-16T11:37:24.000Z'
   fetched_at: '2026-07-17T05:47:54.000Z'
-- id: PulseNet-Labs/spiking-sentence-embedder
-  pipeline_tag: feature-extraction
-  library_name: ''
-  author: PulseNet-Labs
-  model_type: spiking_snn
-  architectures: SpikingSentenceEmbedder
-  hidden_size: 384
-  max_position_embeddings: 128
-  num_hidden_layers: 0
-  torch_dtype: ''
-  param_count: 12880768
-  model_size_mb: 51.5
-  onnx_size_mb: 0
-  downloads: 0
-  likes: 1
-  trending_score: 0.0
-  has_onnx: false
-  has_safetensors: true
-  lang: en,id
-  multilingual: false
-  gated: false
-  created_at: '2026-06-18T05:30:13.000Z'
-  last_modified: '2026-06-18T05:34:14.000Z'
-  fetched_at: '2026-06-18T08:15:38.000Z'
 - id: PulseNet-Labs/spiking-sentence-embedder-multilingual-v1
   pipeline_tag: feature-extraction
   library_name: ''

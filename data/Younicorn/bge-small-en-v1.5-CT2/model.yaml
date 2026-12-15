@@ -1,0 +1,80 @@
+_id: 6b1ca3db5124cfa87507772e
+id: Younicorn/bge-small-en-v1.5-CT2
+private: false
+pipeline_tag: feature-extraction
+library_name: ctranslate2
+tags:
+- ctranslate2
+- quantized
+- 8-bit precision
+- int8
+- bert
+- sentence-similarity
+- mteb
+- feature-extraction
+- en
+- base_model:BAAI/bge-small-en-v1.5
+- base_model:finetune:BAAI/bge-small-en-v1.5
+- license:mit
+- region:us
+downloads: 54
+likes: 0
+modelId: Younicorn/bge-small-en-v1.5-CT2
+author: Younicorn
+sha: a9111ff6a1abd11ee300073f8660bc5c3d67a621
+lastModified: '2026-12-15T22:29:01.000Z'
+gated: false
+disabled: false
+model-index: null
+config: {}
+cardData:
+  license: mit
+  base_model: BAAI/bge-small-en-v1.5
+  library_name: ctranslate2
+  pipeline_tag: feature-extraction
+  language:
+  - en
+  tags:
+  - ctranslate2
+  - quantized
+  - 8-bit precision
+  - int8
+  - bert
+  - sentence-similarity
+  - mteb
+siblings:
+- rfilename: .gitattributes
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: float16/config.json
+- rfilename: float16/model.bin
+- rfilename: float16/special_tokens_map.json
+- rfilename: float16/tokenizer.json
+- rfilename: float16/tokenizer_config.json
+- rfilename: float16/vocab.txt
+- rfilename: float16/vocabulary.json
+- rfilename: int8_float16/config.json
+- rfilename: int8_float16/model.bin
+- rfilename: int8_float16/special_tokens_map.json
+- rfilename: int8_float16/tokenizer.json
+- rfilename: int8_float16/tokenizer_config.json
+- rfilename: int8_float16/vocab.txt
+- rfilename: int8_float16/vocabulary.json
+- rfilename: manifest.json
+spaces: []
+createdAt: '2026-12-12T01:31:07.000Z'
+usedStorage: 100646984
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 54
+inferenceProviderMapping: {}
+configJson:
+  library_name: ctranslate2
+  base_model: BAAI/bge-small-en-v1.5
+  stored:
+  - float16
+  - int8_float16
+onnxFiles: {}
+safetensorsSizeMb: 0.0
+approxSizeMb: 0.0
+fetchedAt: '2026-12-15T22:54:00.000Z'

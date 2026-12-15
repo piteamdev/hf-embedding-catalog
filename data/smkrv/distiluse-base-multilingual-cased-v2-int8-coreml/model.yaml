@@ -1,0 +1,113 @@
+_id: 6b20cd3596a09ce3b5e2f396
+id: smkrv/distiluse-base-multilingual-cased-v2-int8-coreml
+private: false
+pipeline_tag: sentence-similarity
+library_name: coreml
+tags:
+- coreml
+- sentence-similarity
+- embeddings
+- multilingual
+- int8
+- arxiv:2004.09813
+- base_model:sentence-transformers/distiluse-base-multilingual-cased-v2
+- base_model:quantized:sentence-transformers/distiluse-base-multilingual-cased-v2
+- license:apache-2.0
+- region:us
+downloads: 0
+likes: 0
+modelId: smkrv/distiluse-base-multilingual-cased-v2-int8-coreml
+author: smkrv
+sha: 9894193c51d69457c7aed4f4232a73f50bcd380e
+lastModified: '2026-12-15T09:58:50.000Z'
+gated: false
+disabled: false
+model-index: null
+config: {}
+cardData:
+  license: apache-2.0
+  base_model: sentence-transformers/distiluse-base-multilingual-cased-v2
+  base_model_relation: quantized
+  library_name: coreml
+  pipeline_tag: sentence-similarity
+  language:
+  - multilingual
+  tags:
+  - coreml
+  - sentence-similarity
+  - embeddings
+  - multilingual
+  - int8
+siblings:
+- rfilename: .gitattributes
+- rfilename: DistilUSEMultilingual.mlmodelc/analytics/coremldata.bin
+- rfilename: DistilUSEMultilingual.mlmodelc/coremldata.bin
+- rfilename: DistilUSEMultilingual.mlmodelc/metadata.json
+- rfilename: DistilUSEMultilingual.mlmodelc/model.mil
+- rfilename: DistilUSEMultilingual.mlmodelc/weights/weight.bin
+- rfilename: LICENSE
+- rfilename: NOTICE
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: vocab.txt
+spaces: []
+createdAt: '2026-12-15T05:16:37.000Z'
+usedStorage: 135331625
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson:
+  upstream_repo: sentence-transformers/distiluse-base-multilingual-cased-v2
+  upstream_revision: bfe45d0732ca50787611c0fe107ba278c7f3f889
+  license: apache-2.0
+  model_file: DistilUSEMultilingual.mlmodelc
+  architecture: DistilBERT (6 layers, 768-d) + masked mean pooling + Linear 768->512 + Tanh + L2 normalization
+  seq_len: 128
+  embedding_dim: 512
+  vocab_size: 119547
+  do_lower_case: false
+  strip_accents: false
+  tokenize_chinese_chars: true
+  special_token_ids:
+    pad: 0
+    unk: 100
+    cls: 101
+    sep: 102
+    mask: 103
+  input_names:
+  - input_ids
+  - attention_mask
+  output_name: embedding
+  inputs:
+  - name: input_ids
+    dtype: int32
+    shape:
+    - 1
+    - 128
+  - name: attention_mask
+    dtype: int32
+    shape:
+    - 1
+    - 128
+  output:
+    name: embedding
+    dtype: float16
+    shape:
+    - 1
+    - 512
+  output_l2_normalized: true
+  quantization: int8_linear_plus_lut8
+  quantization_detail:
+    linear_weights: int8, linear_symmetric, per output channel
+    embedding_table: 8-bit k-means lookup table over rows normalized by max |w|, times an fp16 per-row scale
+    other_weights: float16
+    compute_precision: float16
+  minimum_deployment_target:
+    ios: '17.0'
+    macos: '14.0'
+  coremltools_version: '9.0'
+onnxFiles: {}
+safetensorsSizeMb: 0.0
+approxSizeMb: 0.0
+fetchedAt: '2026-12-15T22:54:00.000Z'

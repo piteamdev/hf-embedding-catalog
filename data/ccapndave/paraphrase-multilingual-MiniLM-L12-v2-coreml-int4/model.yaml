@@ -1,0 +1,67 @@
+_id: 6b21603e7c8233c10db08764
+id: ccapndave/paraphrase-multilingual-MiniLM-L12-v2-coreml-int4
+private: false
+pipeline_tag: sentence-similarity
+library_name: coreml
+tags:
+- coreml
+- int4
+- multilingual
+- sentence-embeddings
+- ios
+- macos
+- sentence-similarity
+- base_model:sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2
+- base_model:quantized:sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2
+- license:apache-2.0
+- region:us
+downloads: 0
+likes: 0
+modelId: ccapndave/paraphrase-multilingual-MiniLM-L12-v2-coreml-int4
+author: ccapndave
+sha: e9e8662c551c1ffd50addb7129233439db09f9cd
+lastModified: '2026-12-15T15:46:39.000Z'
+gated: false
+disabled: false
+widgetData:
+- source_sentence: That is a happy person
+  sentences:
+  - That is a happy dog
+  - That is a very happy person
+  - Today is a sunny day
+model-index: null
+config: {}
+cardData:
+  license: apache-2.0
+  base_model: sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2
+  base_model_relation: quantized
+  library_name: coreml
+  pipeline_tag: sentence-similarity
+  tags:
+  - coreml
+  - int4
+  - multilingual
+  - sentence-embeddings
+  - ios
+  - macos
+siblings:
+- rfilename: .gitattributes
+- rfilename: LICENSE
+- rfilename: MeaningEncoder.mlmodelc.zip
+- rfilename: MeaningEncoder.mlpackage.zip
+- rfilename: README.md
+- rfilename: SHA256SUMS
+- rfilename: convert.py
+- rfilename: tokenizer.json
+spaces: []
+createdAt: '2026-12-15T15:43:58.000Z'
+usedStorage: 119210458
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson: null
+onnxFiles: {}
+safetensorsSizeMb: 0.0
+approxSizeMb: 0.0
+fetchedAt: '2026-12-15T22:54:00.000Z'

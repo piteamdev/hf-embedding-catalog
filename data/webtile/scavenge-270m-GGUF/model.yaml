@@ -1,0 +1,71 @@
+_id: 6b216b773c143dbe89a94f1b
+id: webtile/scavenge-270m-GGUF
+private: false
+pipeline_tag: feature-extraction
+tags:
+- gguf
+- quantized
+- embedding
+- code
+- code-retrieval
+- matryoshka
+- feature-extraction
+- base_model:webtile/scavenge-270m
+- base_model:quantized:webtile/scavenge-270m
+- license:apache-2.0
+- endpoints_compatible
+- region:us
+downloads: 0
+likes: 0
+modelId: webtile/scavenge-270m-GGUF
+author: webtile
+sha: c5f5413cc74900c7c76b0552c9bbe46f5c6a6eb6
+lastModified: '2026-12-15T16:41:29.000Z'
+gated: false
+disabled: false
+model-index: null
+config: {}
+cardData:
+  license: apache-2.0
+  pipeline_tag: feature-extraction
+  tags:
+  - gguf
+  - quantized
+  - embedding
+  - code
+  - code-retrieval
+  - matryoshka
+  base_model:
+  - webtile/scavenge-270m
+  base_model_relation: quantized
+gguf:
+  total: 271002648
+  architecture: gemma-embedding2
+  context_length: 262144
+  causal: false
+  bos_token: <bos>
+  eos_token: <eos>
+  pooling_type: 1
+  totalFileSize: 557952000
+siblings:
+- rfilename: .gitattributes
+- rfilename: LICENSE
+- rfilename: NOTICE
+- rfilename: README.md
+- rfilename: scavenge-270m-BF16.gguf
+- rfilename: scavenge-270m-Q4_K_M.gguf
+- rfilename: scavenge-270m-Q5_K_M.gguf
+- rfilename: scavenge-270m-Q6_K.gguf
+- rfilename: scavenge-270m-Q8_0.gguf
+spaces: []
+createdAt: '2026-12-15T16:31:51.000Z'
+usedStorage: 1508032512
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson: null
+onnxFiles: {}
+safetensorsSizeMb: 0.0
+approxSizeMb: 0.0
+fetchedAt: '2026-12-15T22:54:00.000Z'

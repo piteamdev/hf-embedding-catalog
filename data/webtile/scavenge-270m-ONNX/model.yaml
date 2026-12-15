@@ -1,0 +1,170 @@
+_id: 6b216dbe7bf205c6a2c949b1
+id: webtile/scavenge-270m-ONNX
+private: false
+pipeline_tag: feature-extraction
+tags:
+- onnx
+- embedding_gemma2
+- quantized
+- embedding
+- code
+- code-retrieval
+- matryoshka
+- feature-extraction
+- base_model:webtile/scavenge-270m
+- base_model:quantized:webtile/scavenge-270m
+- license:apache-2.0
+- region:us
+downloads: 0
+likes: 0
+modelId: webtile/scavenge-270m-ONNX
+author: webtile
+sha: 9e54c0eb0eeb6208734d131bee6aa219ecd1b699
+lastModified: '2026-12-15T16:48:52.000Z'
+gated: false
+disabled: false
+mask_token: <mask>
+model-index: null
+config:
+  architectures:
+  - EmbeddingGemma2Model
+  model_type: embedding_gemma2
+  tokenizer_config:
+    bos_token: <bos>
+    eos_token: <eos>
+    unk_token: <unk>
+    pad_token: <pad>
+    mask_token: <mask>
+cardData:
+  license: apache-2.0
+  pipeline_tag: feature-extraction
+  tags:
+  - onnx
+  - quantized
+  - embedding
+  - code
+  - code-retrieval
+  - matryoshka
+  base_model:
+  - webtile/scavenge-270m
+  base_model_relation: quantized
+siblings:
+- rfilename: .gitattributes
+- rfilename: 1_Pooling/config.json
+- rfilename: 2_Normalize/config.json
+- rfilename: LICENSE
+- rfilename: NOTICE
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: config_sentence_transformers.json
+- rfilename: modules.json
+- rfilename: onnx/model.onnx
+- rfilename: onnx/model.onnx.data
+- rfilename: onnx/model_q4.onnx
+- rfilename: onnx/model_q4.onnx.data
+- rfilename: onnx/model_q8.onnx
+- rfilename: onnx/model_q8.onnx.data
+- rfilename: processor_config.json
+- rfilename: sentence_bert_config.json
+- rfilename: tokenizer.json
+- rfilename: tokenizer.model
+- rfilename: tokenizer_config.json
+spaces: []
+createdAt: '2026-12-15T16:41:34.000Z'
+usedStorage: 1550885152
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson:
+  architectures:
+  - EmbeddingGemma2Model
+  audio_config: null
+  audio_token_id: 258881
+  boa_token_id: 256000
+  boi_token_id: 255999
+  dtype: float32
+  eoa_token_index: 258883
+  eoi_token_id: 258882
+  image_token_id: 258880
+  initializer_range: 0.02
+  model_type: embedding_gemma2
+  text_config:
+    attention_bias: false
+    attention_dropout: 0.0
+    bos_token_id: 2
+    dtype: float32
+    embedding_dim: 768
+    eos_token_id: 1
+    head_dim: 256
+    hidden_activation: gelu_pytorch_tanh
+    hidden_size: 512
+    hidden_size_per_layer_input: 512
+    initializer_range: 0.02
+    intermediate_size: 2048
+    layer_types:
+    - sliding_attention
+    - sliding_attention
+    - sliding_attention
+    - sliding_attention
+    - sliding_attention
+    - full_attention
+    - sliding_attention
+    - sliding_attention
+    - sliding_attention
+    - sliding_attention
+    - sliding_attention
+    - full_attention
+    - sliding_attention
+    - sliding_attention
+    - sliding_attention
+    - sliding_attention
+    - sliding_attention
+    - full_attention
+    - sliding_attention
+    - sliding_attention
+    - sliding_attention
+    - sliding_attention
+    - sliding_attention
+    - full_attention
+    max_position_embeddings: 262144
+    model_type: embedding_gemma2_text
+    num_attention_heads: 4
+    num_hidden_layers: 24
+    num_key_value_heads: 2
+    pad_token_id: 0
+    per_layer_config:
+      '05':
+        head_dim: 512
+        num_key_value_heads: 1
+      '11':
+        head_dim: 512
+        num_key_value_heads: 1
+      '17':
+        head_dim: 512
+        num_key_value_heads: 1
+      '23':
+        head_dim: 512
+        num_key_value_heads: 1
+    rms_norm_eps: 1.0e-06
+    rope_parameters:
+      full_attention:
+        rope_theta: 1000000.0
+        rope_type: default
+      sliding_attention:
+        rope_theta: 10000.0
+        rope_type: default
+    sliding_window: 512
+    vocab_size: 262144
+  transformers_version: 5.27.0
+  use_cache: false
+  video_token_id: 258884
+  vision_config: null
+  vision_soft_tokens_per_image: 280
+onnxFiles:
+  onnx/model.onnx: 7.8
+  onnx/model_q4.onnx: 7.3
+  onnx/model_q8.onnx: 7.3
+safetensorsSizeMb: 0.0
+approxSizeMb: 0.0
+fetchedAt: '2026-12-15T22:54:00.000Z'

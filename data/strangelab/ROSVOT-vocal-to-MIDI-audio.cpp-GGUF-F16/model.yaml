@@ -1,0 +1,253 @@
+_id: 6b21d82a28879ef66c86c57b
+id: strangelab/ROSVOT-vocal-to-MIDI-audio.cpp-GGUF-F16
+private: false
+pipeline_tag: feature-extraction
+library_name: audio.cpp
+tags:
+- audio.cpp
+- gguf
+- audio
+- rosvot
+- singing-voice-transcription
+- music-transcription
+- vocal-to-midi
+- midi
+- pitch-extraction
+- mixed-precision
+- feature-extraction
+- base_model:Soul-AILab/SoulX-Singer-Preprocess
+- base_model:quantized:Soul-AILab/SoulX-Singer-Preprocess
+- license:apache-2.0
+- model-index
+- region:us
+downloads: 304
+likes: 0
+modelId: strangelab/ROSVOT-vocal-to-MIDI-audio.cpp-GGUF-F16
+author: strangelab
+sha: bf0e3f1d2cca5209ba3450133892eb129a32c061
+lastModified: '2026-12-16T01:30:15.000Z'
+gated: false
+disabled: false
+model-index:
+- name: ROSVOT-vocal-to-MIDI-audio.cpp-GGUF-F16
+  results:
+  - task:
+      type: feature-extraction
+    dataset:
+      type: vocadito
+      name: vocadito (Zenodo 5578807), 37 solo recordings from 28 singers. Two musicians scored separately. M4 CPU. Automatic
+        word boundaries. Excludes S1. No backing tracks.
+    metrics:
+    - type: download_bytes
+      name: This ROSVOT mixed F16 download (bytes)
+      value: 274941696
+      verified: false
+    - type: original_bytes
+      name: Original ROSVOT F32 comparison (bytes)
+      value: 456486848
+      verified: false
+    - type: saving_pct
+      name: Download reduction against ROSVOT F32 (%)
+      value: 39.770073
+      verified: false
+    - type: clips
+      name: Solo vocal clips
+      value: 37
+      verified: false
+    - type: singers
+      name: Singers
+      value: 28
+      verified: false
+    - type: pitches
+      name: MIDI pitches preserved vs F32
+      value: 1886
+      verified: false
+    - type: pitch_clips
+      name: Clips with the same pitches and word indices as F32
+      value: 37
+      verified: false
+    - type: event_clips
+      name: Clips with identical JSON notes vs F32
+      value: 35
+      verified: false
+    - type: moved
+      name: Boundaries that moved vs F32
+      value: 2
+      verified: false
+    - type: max_ms
+      name: Largest boundary change vs F32 (ms)
+      value: 21.333333
+      verified: false
+    - type: export_onset_f1
+      name: This ROSVOT mixed F16 MIDI start and pitch F1 (%)
+      value: 25.940209
+      verified: false
+    - type: export_offset_f1
+      name: This ROSVOT mixed F16 MIDI start, pitch and end F1 (%)
+      value: 19.47609
+      verified: false
+    - type: json_onset_f1
+      name: This ROSVOT mixed F16 JSON start and pitch F1 (%)
+      value: 25.971487
+      verified: false
+    - type: json_offset_f1
+      name: This ROSVOT mixed F16 JSON start, pitch and end F1 (%)
+      value: 19.475941
+      verified: false
+    - type: stock_onset_f1
+      name: Original ROSVOT F32 JSON comparison start and pitch F1 (%)
+      value: 25.971487
+      verified: false
+    - type: stock_offset_f1
+      name: Original ROSVOT F32 JSON comparison start, pitch and end F1 (%)
+      value: 19.475941
+      verified: false
+    - type: small_onset_f1
+      name: GAME small rounded ONNX comparison start and pitch F1 (%)
+      value: 64.0527
+      verified: false
+    - type: small_offset_f1
+      name: GAME small rounded ONNX comparison start, pitch and end F1 (%)
+      value: 32.084531
+      verified: false
+    - type: medium_onset_f1
+      name: GAME medium rounded ONNX comparison start and pitch F1 (%)
+      value: 63.549758
+      verified: false
+    - type: medium_offset_f1
+      name: GAME medium rounded ONNX comparison start, pitch and end F1 (%)
+      value: 33.134215
+      verified: false
+config: {}
+cardData:
+  license: apache-2.0
+  library_name: audio.cpp
+  pipeline_tag: feature-extraction
+  base_model: Soul-AILab/SoulX-Singer-Preprocess
+  base_model_relation: quantized
+  model_name: Turn a solo vocal into MIDI with ROSVOT for audio.cpp
+  tags:
+  - audio
+  - gguf
+  - audio.cpp
+  - rosvot
+  - singing-voice-transcription
+  - music-transcription
+  - vocal-to-midi
+  - midi
+  - pitch-extraction
+  - mixed-precision
+  model-index:
+  - name: ROSVOT-vocal-to-MIDI-audio.cpp-GGUF-F16
+    results:
+    - task:
+        type: feature-extraction
+      dataset:
+        type: vocadito
+        name: vocadito (Zenodo 5578807), 37 solo recordings from 28 singers. Two musicians scored separately. M4 CPU. Automatic
+          word boundaries. Excludes S1. No backing tracks.
+      metrics:
+      - type: download_bytes
+        name: This ROSVOT mixed F16 download (bytes)
+        value: 274941696
+        verified: false
+      - type: original_bytes
+        name: Original ROSVOT F32 comparison (bytes)
+        value: 456486848
+        verified: false
+      - type: saving_pct
+        name: Download reduction against ROSVOT F32 (%)
+        value: 39.770073
+        verified: false
+      - type: clips
+        name: Solo vocal clips
+        value: 37
+        verified: false
+      - type: singers
+        name: Singers
+        value: 28
+        verified: false
+      - type: pitches
+        name: MIDI pitches preserved vs F32
+        value: 1886
+        verified: false
+      - type: pitch_clips
+        name: Clips with the same pitches and word indices as F32
+        value: 37
+        verified: false
+      - type: event_clips
+        name: Clips with identical JSON notes vs F32
+        value: 35
+        verified: false
+      - type: moved
+        name: Boundaries that moved vs F32
+        value: 2
+        verified: false
+      - type: max_ms
+        name: Largest boundary change vs F32 (ms)
+        value: 21.333333
+        verified: false
+      - type: export_onset_f1
+        name: This ROSVOT mixed F16 MIDI start and pitch F1 (%)
+        value: 25.940209
+        verified: false
+      - type: export_offset_f1
+        name: This ROSVOT mixed F16 MIDI start, pitch and end F1 (%)
+        value: 19.47609
+        verified: false
+      - type: json_onset_f1
+        name: This ROSVOT mixed F16 JSON start and pitch F1 (%)
+        value: 25.971487
+        verified: false
+      - type: json_offset_f1
+        name: This ROSVOT mixed F16 JSON start, pitch and end F1 (%)
+        value: 19.475941
+        verified: false
+      - type: stock_onset_f1
+        name: Original ROSVOT F32 JSON comparison start and pitch F1 (%)
+        value: 25.971487
+        verified: false
+      - type: stock_offset_f1
+        name: Original ROSVOT F32 JSON comparison start, pitch and end F1 (%)
+        value: 19.475941
+        verified: false
+      - type: small_onset_f1
+        name: GAME small rounded ONNX comparison start and pitch F1 (%)
+        value: 64.0527
+        verified: false
+      - type: small_offset_f1
+        name: GAME small rounded ONNX comparison start, pitch and end F1 (%)
+        value: 32.084531
+        verified: false
+      - type: medium_onset_f1
+        name: GAME medium rounded ONNX comparison start and pitch F1 (%)
+        value: 63.549758
+        verified: false
+      - type: medium_offset_f1
+        name: GAME medium rounded ONNX comparison start, pitch and end F1 (%)
+        value: 33.134215
+        verified: false
+gguf:
+  total: 114073663
+  architecture: audiocpp
+  totalFileSize: 274941696
+siblings:
+- rfilename: .gitattributes
+- rfilename: LICENSE
+- rfilename: LICENSE.rosvot
+- rfilename: NOTICE
+- rfilename: README.md
+- rfilename: benchmark.json
+- rfilename: rosvot-vocal-to-midi-f16-mixed.gguf
+spaces: []
+createdAt: '2026-12-16T00:15:38.000Z'
+usedStorage: 274941696
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 304
+inferenceProviderMapping: {}
+configJson: null
+onnxFiles: {}
+safetensorsSizeMb: 0.0
+approxSizeMb: 0.0
+fetchedAt: '2026-12-16T14:10:06.000Z'

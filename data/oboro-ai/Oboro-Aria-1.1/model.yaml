@@ -1,0 +1,451 @@
+_id: 6b2215cc579e18c8dbd4f806
+id: oboro-ai/Oboro-Aria-1.1
+private: false
+pipeline_tag: feature-extraction
+library_name: pytorch
+tags:
+- pytorch
+- onnx
+- safetensors
+- gguf
+- arc_o
+- oboro
+- oboro-ai
+- oboro-loom
+- oboro-aria
+- oboro-aria-1.1
+- arc-o
+- sbs-music-training
+- torchscript
+- fp32
+- fp16
+- bf16
+- int8
+- audio
+- music
+- music-information-retrieval
+- audio-embeddings
+- music-similarity
+- music-search
+- query-by-example
+- audio-to-audio-retrieval
+- text-to-music-retrieval
+- contrastive-learning
+- knowledge-distillation
+- feature-extraction
+- en
+- ru
+- dataset:oboro-ai/SBS-Music-Training
+- dataset:disco-eth/jamendo-fma-captions
+- dataset:dadinghh2/HumTrans
+- dataset:oboro-ai/SBS-Music-Benchmark
+- base_model:oboro-ai/Oboro-Aria-1.0
+- base_model:quantized:oboro-ai/Oboro-Aria-1.0
+- license:cc-by-nc-4.0
+- eval-results
+- region:us
+downloads: 675
+likes: 0
+modelId: oboro-ai/Oboro-Aria-1.1
+author: oboro-ai
+sha: 5512da57fa5d62773c0670a1807d1decff8aea7c
+lastModified: '2026-12-16T04:54:49.000Z'
+gated: false
+disabled: false
+mask_token: '[MASK]'
+model-index: null
+config:
+  architectures:
+  - OboroAria
+  model_type: arc_o
+  tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
+    cls_token: '[CLS]'
+    mask_token: '[MASK]'
+cardData:
+  license: cc-by-nc-4.0
+  model_name: Oboro Aria 1.1
+  author: Oboro
+  library_name: pytorch
+  pipeline_tag: feature-extraction
+  inference: false
+  thumbnail: https://huggingface.co/oboro-ai/Oboro-Aria-1.1/resolve/main/assets/oboro-aria-1.1.png
+  language:
+  - en
+  - ru
+  datasets:
+  - oboro-ai/SBS-Music-Training
+  - disco-eth/jamendo-fma-captions
+  - dadinghh2/HumTrans
+  - oboro-ai/SBS-Music-Benchmark
+  tags:
+  - oboro
+  - oboro-ai
+  - oboro-loom
+  - oboro-aria
+  - oboro-aria-1.1
+  - arc-o
+  - sbs-music-training
+  - pytorch
+  - safetensors
+  - gguf
+  - onnx
+  - torchscript
+  - fp32
+  - fp16
+  - bf16
+  - int8
+  - audio
+  - music
+  - music-information-retrieval
+  - audio-embeddings
+  - music-similarity
+  - music-search
+  - query-by-example
+  - audio-to-audio-retrieval
+  - text-to-music-retrieval
+  - contrastive-learning
+  - knowledge-distillation
+  base_model: oboro-ai/Oboro-Aria-1.0
+gguf:
+  total: 66053539
+  architecture: arc_o
+  context_length: 128
+  totalFileSize: 133307360
+siblings:
+- rfilename: .eval_results/sbs-music-benchmark.yaml
+- rfilename: .gitattributes
+- rfilename: BENCHMARKS.md
+- rfilename: ENCODER.md
+- rfilename: EVALUATION.md
+- rfilename: FORMATS.md
+- rfilename: LICENSE
+- rfilename: NOTICE
+- rfilename: Oboro-Aria-1.1-runtime.zip
+- rfilename: README.md
+- rfilename: SHA256SUMS
+- rfilename: SOURCES.md
+- rfilename: USAGE.md
+- rfilename: arc_o/__init__.py
+- rfilename: arc_o/band_routes.py
+- rfilename: arc_o/model.py
+- rfilename: arc_o/modes.py
+- rfilename: arc_o/offline.py
+- rfilename: arc_o/return_path.py
+- rfilename: arc_o/russian.py
+- rfilename: arc_o/storage.py
+- rfilename: arc_o/student.py
+- rfilename: assets/arc-o-dark.png
+- rfilename: assets/arc-o-light.png
+- rfilename: assets/badge-audio.png
+- rfilename: assets/badge-encoder.png
+- rfilename: assets/badge-license.png
+- rfilename: assets/badge-oboro.png
+- rfilename: assets/oboro-aria-1.1.png
+- rfilename: assets/oboro-aria-index-dark.png
+- rfilename: assets/oboro-aria-index-light.png
+- rfilename: assets/oboro-aria-search-dark.png
+- rfilename: assets/oboro-aria-search-light.png
+- rfilename: assets/tables/best.png
+- rfilename: assets/tables/gain.png
+- rfilename: assets/tables/head-audio.png
+- rfilename: assets/tables/head-caption.png
+- rfilename: assets/tables/head-change.png
+- rfilename: assets/tables/head-edition.png
+- rfilename: assets/tables/head-export.png
+- rfilename: assets/tables/head-gguf.png
+- rfilename: assets/tables/head-index.png
+- rfilename: assets/tables/head-model.png
+- rfilename: assets/tables/head-music.png
+- rfilename: assets/tables/head-native.png
+- rfilename: assets/tables/head-quality.png
+- rfilename: assets/tables/head-ranking.png
+- rfilename: assets/tables/head-russian.png
+- rfilename: assets/tables/head-search.png
+- rfilename: assets/tables/head-storage.png
+- rfilename: assets/tables/head-tags.png
+- rfilename: assets/tables/head-task.png
+- rfilename: beat.py
+- rfilename: comparison.json
+- rfilename: config.json
+- rfilename: export-results.json
+- rfilename: expressive.py
+- rfilename: format-checks.json
+- rfilename: gguf/full/Oboro-Aria-1.1-Full-BF16.gguf
+- rfilename: gguf/full/Oboro-Aria-1.1-Full-F16.gguf
+- rfilename: gguf/full/Oboro-Aria-1.1-Full-F32.gguf
+- rfilename: gguf/full/Oboro-Aria-1.1-Full-Q2_K.gguf
+- rfilename: gguf/full/Oboro-Aria-1.1-Full-Q3_K.gguf
+- rfilename: gguf/full/Oboro-Aria-1.1-Full-Q4_0.gguf
+- rfilename: gguf/full/Oboro-Aria-1.1-Full-Q4_1.gguf
+- rfilename: gguf/full/Oboro-Aria-1.1-Full-Q4_K.gguf
+- rfilename: gguf/full/Oboro-Aria-1.1-Full-Q5_0.gguf
+- rfilename: gguf/full/Oboro-Aria-1.1-Full-Q5_1.gguf
+- rfilename: gguf/full/Oboro-Aria-1.1-Full-Q5_K.gguf
+- rfilename: gguf/full/Oboro-Aria-1.1-Full-Q6_K.gguf
+- rfilename: gguf/full/Oboro-Aria-1.1-Full-Q8_0.gguf
+- rfilename: gguf/lite/Oboro-Aria-1.1-Lite-BF16.gguf
+- rfilename: gguf/lite/Oboro-Aria-1.1-Lite-F16.gguf
+- rfilename: gguf/lite/Oboro-Aria-1.1-Lite-F32.gguf
+- rfilename: gguf/lite/Oboro-Aria-1.1-Lite-Q2_K.gguf
+- rfilename: gguf/lite/Oboro-Aria-1.1-Lite-Q3_K.gguf
+- rfilename: gguf/lite/Oboro-Aria-1.1-Lite-Q4_0.gguf
+- rfilename: gguf/lite/Oboro-Aria-1.1-Lite-Q4_1.gguf
+- rfilename: gguf/lite/Oboro-Aria-1.1-Lite-Q4_K.gguf
+- rfilename: gguf/lite/Oboro-Aria-1.1-Lite-Q5_0.gguf
+- rfilename: gguf/lite/Oboro-Aria-1.1-Lite-Q5_1.gguf
+- rfilename: gguf/lite/Oboro-Aria-1.1-Lite-Q5_K.gguf
+- rfilename: gguf/lite/Oboro-Aria-1.1-Lite-Q6_K.gguf
+- rfilename: gguf/lite/Oboro-Aria-1.1-Lite-Q8_0.gguf
+- rfilename: licenses/Apache-2.0.txt
+- rfilename: licenses/CC-BY-NC-4.0.txt
+- rfilename: licenses/Microsoft-MiniLM-MIT.txt
+- rfilename: lite/config.json
+- rfilename: lite/model.safetensors
+- rfilename: lite/pytorch_model.bin
+- rfilename: lite/safetensors/Oboro-Aria-1.1-Lite-BF16.safetensors
+- rfilename: lite/safetensors/Oboro-Aria-1.1-Lite-F16.safetensors
+- rfilename: lite/safetensors/Oboro-Aria-1.1-Lite-F32.safetensors
+- rfilename: lite/safetensors/Oboro-Aria-1.1-Lite-INT8.safetensors
+- rfilename: model.safetensors
+- rfilename: oboro_aria.py
+- rfilename: onnx/README.md
+- rfilename: onnx/audio-lite.onnx
+- rfilename: onnx/audio.onnx
+- rfilename: onnx/demo.py
+- rfilename: onnx/modes.onnx
+- rfilename: onnx/parity.json
+- rfilename: onnx/requirements.txt
+- rfilename: onnx/ru_tokens.py
+- rfilename: onnx/russian.onnx
+- rfilename: onnx/text.onnx
+- rfilename: passage.py
+- rfilename: preprocessor_config.json
+- rfilename: pytorch_model.bin
+- rfilename: reports/credits.json
+- rfilename: reports/full-timing.json
+- rfilename: reports/lite-timing.json
+- rfilename: reports/models.json
+- rfilename: requirements.txt
+- rfilename: route_index.py
+- rfilename: safetensors/Oboro-Aria-1.1-Full-BF16.safetensors
+- rfilename: safetensors/Oboro-Aria-1.1-Full-F16.safetensors
+- rfilename: safetensors/Oboro-Aria-1.1-Full-F32.safetensors
+- rfilename: safetensors/Oboro-Aria-1.1-Full-INT8.safetensors
+- rfilename: sha256.json
+- rfilename: song.py
+- rfilename: tempo.py
+- rfilename: tempo_net.py
+- rfilename: test-results.json
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+- rfilename: tools/check_runtime.py
+- rfilename: tools/measure.py
+- rfilename: tools/predict_sbs.py
+- rfilename: torchscript/Oboro-Aria-1.1-Full.pt
+- rfilename: torchscript/Oboro-Aria-1.1-Lite.pt
+- rfilename: torchscript/README.md
+- rfilename: torchscript/parity.json
+- rfilename: torchscript/ru_tokens.py
+- rfilename: voice.npz
+- rfilename: voice.py
+- rfilename: voice_aux.py
+- rfilename: voice_cosine.safetensors
+spaces: []
+createdAt: '2026-12-16T04:38:36.000Z'
+safetensors:
+  parameters:
+    F32: 11616009
+    F16: 54437516
+  total: 66053525
+usedStorage: 4440572158
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 675
+inferenceProviderMapping: {}
+configJson:
+  model_type: arc_o
+  architectures:
+  - OboroAria
+  model_name: Oboro Aria 1.1
+  author: Oboro
+  organization: Oboro AI
+  creator: oboro-ai
+  version: 1.1.0
+  architecture: arc_o
+  architecture_name: Audio Route Comparison - Oboro (ARC-O)
+  architecture_short: ARC-O
+  edition: Full
+  language:
+  - en
+  - ru
+  license: cc-by-nc-4.0
+  dataset: oboro-ai/SBS-Music-Training
+  parameters: 66048107
+  tensor_count: 605
+  embedding_dim: 512
+  sampling_rate: 48000
+  window_seconds: 10
+  max_tokens: 128
+  modes:
+  - global
+  - drum_rhythm
+  - drum_timbre
+  - genre
+  - instrument
+  - kick_pattern
+  - kick_timbre
+  - melody
+  - mood_arousal
+  - mood_valence
+  - overall
+  - perceived_tempo
+  - vocals
+  audio_config:
+    lags:
+    - 1
+    - 3
+    - 7
+    - 17
+    bands: 8
+    width: 128
+    route: 24
+    encoder_extension: BandReturn-detail
+    dim: 512
+    semantic_dim: 512
+    caption_encoder: BandRoutes-student
+    caption_dim: 512
+    fork_after: 2
+    window_s: 10
+  text_config:
+    add_cross_attention: false
+    architectures:
+    - BertModel
+    attention_probs_dropout_prob: 0.1
+    bad_words_ids: null
+    begin_suppress_tokens: null
+    bos_token_id: null
+    chunk_size_feed_forward: 0
+    classifier_dropout: null
+    cross_attention_hidden_size: null
+    decoder_start_token_id: null
+    diversity_penalty: 0.0
+    do_sample: false
+    dtype: float32
+    early_stopping: false
+    encoder_no_repeat_ngram_size: 0
+    eos_token_id: null
+    exponential_decay_length_penalty: null
+    finetuning_task: null
+    forced_bos_token_id: null
+    forced_eos_token_id: null
+    gradient_checkpointing: false
+    hidden_act: gelu
+    hidden_dropout_prob: 0.1
+    hidden_size: 384
+    id2label:
+      '0': LABEL_0
+      '1': LABEL_1
+    initializer_range: 0.02
+    intermediate_size: 1536
+    is_decoder: false
+    is_encoder_decoder: false
+    label2id:
+      LABEL_0: 0
+      LABEL_1: 1
+    layer_norm_eps: 1.0e-12
+    length_penalty: 1.0
+    max_length: 20
+    max_position_embeddings: 512
+    min_length: 0
+    model_type: bert
+    no_repeat_ngram_size: 0
+    num_attention_heads: 12
+    num_beam_groups: 1
+    num_beams: 1
+    num_hidden_layers: 6
+    num_return_sequences: 1
+    output_attentions: false
+    output_hidden_states: false
+    output_scores: false
+    pad_token_id: 0
+    position_embedding_type: absolute
+    prefix: null
+    problem_type: null
+    pruned_heads: {}
+    remove_invalid_values: false
+    repetition_penalty: 1.0
+    return_dict: true
+    return_dict_in_generate: false
+    sep_token_id: null
+    suppress_tokens: null
+    task_specific_params: null
+    temperature: 1.0
+    tf_legacy_loss: false
+    tie_encoder_decoder: false
+    tie_word_embeddings: true
+    tokenizer_class: null
+    top_k: 50
+    top_p: 1.0
+    torchscript: false
+    transformers_version: 4.57.6
+    type_vocab_size: 2
+    typical_p: 1.0
+    use_bfloat16: false
+    use_cache: true
+    vocab_size: 30522
+  text_initialization: sentence-transformers/all-MiniLM-L6-v2
+  description_share: 0.5
+  tags:
+  - oboro
+  - oboro-ai
+  - oboro-loom
+  - oboro-aria
+  - oboro-aria-1.1
+  - arc-o
+  - sbs-music-training
+  - pytorch
+  - safetensors
+  - gguf
+  - onnx
+  - torchscript
+  - fp32
+  - fp16
+  - bf16
+  - int8
+  - audio
+  - music
+  - music-information-retrieval
+  - audio-embeddings
+  - music-similarity
+  - music-search
+  - query-by-example
+  - audio-to-audio-retrieval
+  - text-to-music-retrieval
+  - contrastive-learning
+  - knowledge-distillation
+  base_model: oboro-ai/Oboro-Aria-1.0
+  natural_auto: false
+  auxiliary_modes:
+  - melody_voice
+  - melody_song
+  runtime: Oboro Aria 1.1
+  automatic_russian: true
+  ru_vocabulary_size: 18013
+  ru_vocabulary_sha256: cbaf880ce02ad1d7ef0dafbf4451e604cdd62801766ad55ca1f86380948f3ef0
+  repo_id: oboro-ai/Oboro-Aria-1.1
+  source_sha256: 9897431aae7b4219f85c9105311f667130659c9b5067c2bf59e76823681fcb16
+  base_model_revision: 65acedf46ed042ba55cc161f7c1022d37a9959ca
+  tempo_hypotheses: 17
+  passage_width: 10106
+onnxFiles:
+  onnx/audio-lite.onnx: 69.4
+  onnx/audio.onnx: 111.9
+  onnx/modes.onnx: 6.9
+  onnx/russian.onnx: 47.3
+  onnx/text.onnx: 98.8
+safetensorsSizeMb: 1386.8
+approxSizeMb: 155.3
+fetchedAt: '2026-12-16T14:10:06.000Z'

@@ -32,12 +32,12 @@ tags:
 - endpoints_compatible
 - region:us
 - conversational
-downloads: 1
-likes: 15
+downloads: 1412
+likes: 32
 modelId: LiquidAI/LFM2.5-ColBERT-350M-GGUF
 author: LiquidAI
-sha: ea4ee4e007afcbc0b0b2470faf640565442d0bb3
-lastModified: '2026-06-18T14:10:19.000Z'
+sha: bc240003aba07253e261a8aaf0d2c9683318a967
+lastModified: '2026-06-22T17:56:58.000Z'
 gated: false
 disabled: false
 widgetData:
@@ -81,7 +81,7 @@ cardData:
   - LiquidAI/LFM2.5-ColBERT-350M
 gguf:
   total: 353453824
-  architecture: lfm2-bidir
+  architecture: lfm2
   context_length: 128000
   causal: false
   chat_template: '{{- bos_token -}}{%- set system_prompt = "" -%}{%- set ns = namespace(system_prompt="") -%}{%- if messages[0]["role"]
@@ -106,7 +106,7 @@ gguf:
     " -}}{%- endif -%}'
   bos_token: <|startoftext|>
   eos_token: <|im_end|>
-  totalFileSize: 709398944
+  totalFileSize: 709399008
 siblings:
 - rfilename: .gitattributes
 - rfilename: LFM2.5-ColBERT-350M-BF16.gguf
@@ -121,11 +121,13 @@ siblings:
 - rfilename: colbert-rerank.py
 spaces: []
 createdAt: '2026-06-16T19:08:43.000Z'
-usedStorage: 2795706464
-downloadsAllTime: 1
+usedStorage: 5591413376
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 9461
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-19T08:38:14.000Z'
+fetchedAt: '2026-12-16T14:10:06.000Z'

@@ -1,0 +1,142 @@
+_id: 6b227ebfa4510827b7e15fdb
+id: ArunKr/indic-speak-distill-lite
+private: false
+pipeline_tag: feature-extraction
+tags:
+- safetensors
+- xlm-roberta
+- feature-extraction
+- distillation
+- multilingual
+- as
+- bn
+- en
+- gu
+- hi
+- kn
+- ml
+- mr
+- or
+- pa
+- ta
+- te
+- ur
+- license:apache-2.0
+- region:us
+downloads: 0
+likes: 0
+modelId: ArunKr/indic-speak-distill-lite
+author: ArunKr
+sha: 1c79f6ba2548a0d9ac1ef5ea6c6759c21883b505
+lastModified: '2026-12-16T12:43:43.000Z'
+gated: false
+disabled: false
+mask_token: <mask>
+model-index: null
+config:
+  architectures:
+  - XLMRobertaModel
+  model_type: xlm-roberta
+  tokenizer_config:
+    bos_token: <s>
+    eos_token: </s>
+    unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
+    mask_token: <mask>
+cardData:
+  language:
+  - multilingual
+  - as
+  - bn
+  - en
+  - gu
+  - hi
+  - kn
+  - ml
+  - mr
+  - or
+  - pa
+  - ta
+  - te
+  - ur
+  tags:
+  - feature-extraction
+  - distillation
+  - xlm-roberta
+  pipeline_tag: feature-extraction
+  license: apache-2.0
+siblings:
+- rfilename: .gitattributes
+- rfilename: README.md
+- rfilename: acoustic_adapter.pt
+- rfilename: comparative_audio/text1_ml_indicspeak_lite.wav
+- rfilename: comparative_audio/text1_ml_teacher.wav
+- rfilename: comparative_audio/text2_bn_indicspeak_lite.wav
+- rfilename: comparative_audio/text2_bn_teacher.wav
+- rfilename: comparative_audio/text3_ml_indicspeak_lite.wav
+- rfilename: comparative_audio/text3_ml_teacher.wav
+- rfilename: config.json
+- rfilename: model.safetensors
+- rfilename: real_tts_baseline/hindi_baseline_1.wav
+- rfilename: real_tts_baseline/hindi_student_adapter_synthesized.wav
+- rfilename: real_tts_baseline/hindi_student_modulated.wav
+- rfilename: summary_report/accuracy_comparison.png
+- rfilename: summary_report/adapter_spectrogram_comparison.png
+- rfilename: summary_report/alignment_metrics.json
+- rfilename: summary_report/audio_alignment_metrics.json
+- rfilename: summary_report/audio_benchmark_comparison.png
+- rfilename: summary_report/distillation_training.log
+- rfilename: summary_report/latency_comparison.png
+- rfilename: summary_report/metrics_summary.json
+- rfilename: summary_report/performance_report.md
+- rfilename: summary_report/real_tts_comparison_metrics.json
+- rfilename: summary_report/real_tts_spectrogram_comparison.png
+- rfilename: summary_report/representation_alignment_comparison.png
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+spaces: []
+createdAt: '2026-12-16T12:06:23.000Z'
+safetensors:
+  parameters:
+    F32: 221340672
+  total: 221340672
+usedStorage: 915638461
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson:
+  add_cross_attention: false
+  architectures:
+  - XLMRobertaModel
+  attention_probs_dropout_prob: 0.1
+  bos_token_id: 0
+  classifier_dropout: null
+  dtype: float32
+  eos_token_id: 2
+  hidden_act: gelu
+  hidden_dropout_prob: 0.1
+  hidden_size: 768
+  initializer_range: 0.02
+  intermediate_size: 3072
+  is_decoder: false
+  layer_norm_eps: 1.0e-05
+  max_position_embeddings: 514
+  model_type: xlm-roberta
+  num_attention_heads: 12
+  num_hidden_layers: 4
+  output_past: true
+  pad_token_id: 1
+  position_embedding_type: absolute
+  tie_word_embeddings: true
+  transformers_version: 5.24.1
+  type_vocab_size: 1
+  use_cache: true
+  vocab_size: 250002
+  _name_or_path: IndicSpeak-Lite-4L
+onnxFiles: {}
+safetensorsSizeMb: 885.4
+approxSizeMb: 885.4
+fetchedAt: '2026-12-16T14:10:06.000Z'

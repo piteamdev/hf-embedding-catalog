@@ -1,0 +1,77 @@
+_id: 6b224563d9e599918fa510ab
+id: Xylolabs/paraphrase-multilingual-mpnet-base-v2-QC
+private: false
+pipeline_tag: feature-extraction
+library_name: onnxruntime
+tags:
+- onnxruntime
+- onnx
+- qualcomm
+- hexagon
+- qnn
+- onnxruntime-qnn
+- feature-extraction
+- en
+- ko
+- zh
+- ja
+- multilingual
+- base_model:sentence-transformers/paraphrase-multilingual-mpnet-base-v2
+- base_model:quantized:sentence-transformers/paraphrase-multilingual-mpnet-base-v2
+- license:apache-2.0
+- region:us
+downloads: 0
+likes: 0
+modelId: Xylolabs/paraphrase-multilingual-mpnet-base-v2-QC
+author: Xylolabs
+sha: 0bec2f74bc19f05675a79ed26c180b65414b1832
+lastModified: '2026-12-16T08:02:31.000Z'
+gated: false
+disabled: false
+model-index: null
+config: {}
+cardData:
+  license: apache-2.0
+  base_model:
+  - sentence-transformers/paraphrase-multilingual-mpnet-base-v2
+  base_model_relation: quantized
+  library_name: onnxruntime
+  pipeline_tag: feature-extraction
+  language:
+  - en
+  - ko
+  - zh
+  - ja
+  - multilingual
+  tags:
+  - qualcomm
+  - hexagon
+  - qnn
+  - onnxruntime-qnn
+siblings:
+- rfilename: .gitattributes
+- rfilename: BENCHMARKS.md
+- rfilename: LICENSE
+- rfilename: MANIFEST
+- rfilename: NOTICE
+- rfilename: README.md
+- rfilename: embed_aux.npz
+- rfilename: manifest.json
+- rfilename: run_mpnet_qc.py
+- rfilename: shard0_w8a16_htpv68_ctx.onnx
+- rfilename: shard0_w8a16_htpv68_ctx_qnn.bin
+- rfilename: tokenizer.json
+- rfilename: word_embeddings.fp16.npy
+spaces: []
+createdAt: '2026-12-16T08:01:39.000Z'
+usedStorage: 528501726
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson: null
+onnxFiles:
+  shard0_w8a16_htpv68_ctx.onnx: 0.0
+safetensorsSizeMb: 0.0
+approxSizeMb: 0.0
+fetchedAt: '2026-12-16T14:10:06.000Z'

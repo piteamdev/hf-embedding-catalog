@@ -1,0 +1,51 @@
+_id: 6b22637e84d53e9f1e464b07
+id: Dineshsoudagar/embeddinggemma-300m-litert
+private: false
+pipeline_tag: sentence-similarity
+library_name: litert
+tags:
+- litert
+- tflite
+- sentence-similarity
+- base_model:litert-community/embeddinggemma-300m
+- base_model:finetune:litert-community/embeddinggemma-300m
+- license:gemma
+- region:us
+downloads: 0
+likes: 0
+modelId: Dineshsoudagar/embeddinggemma-300m-litert
+author: Dineshsoudagar
+sha: 84fd2346fac8447cfd58739ab211c8440b048cac
+lastModified: '2026-12-16T10:10:29.000Z'
+gated: false
+disabled: false
+widgetData:
+- source_sentence: That is a happy person
+  sentences:
+  - That is a happy dog
+  - That is a very happy person
+  - Today is a sunny day
+model-index: null
+config: {}
+cardData:
+  license: gemma
+  base_model: litert-community/embeddinggemma-300m
+  library_name: litert
+  pipeline_tag: sentence-similarity
+siblings:
+- rfilename: .gitattributes
+- rfilename: README.md
+- rfilename: embeddinggemma-300M_seq512_mixed-precision.tflite
+- rfilename: sentencepiece.model
+spaces: []
+createdAt: '2026-12-16T10:10:06.000Z'
+usedStorage: 183815791
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson: null
+onnxFiles: {}
+safetensorsSizeMb: 0.0
+approxSizeMb: 0.0
+fetchedAt: '2026-12-16T14:10:06.000Z'

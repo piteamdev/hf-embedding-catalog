@@ -23,12 +23,11 @@ tags:
 - license:apache-2.0
 - endpoints_compatible
 - region:us
-- conversational
-downloads: 0
+downloads: 160
 likes: 0
 modelId: mradermacher/MoAI-Embedding-4B-GGUF
 author: mradermacher
-sha: c45fc82657f6a7c1663b3bec03b8aac9c705f770
+sha: dbbaf37b5368a906fb92723f9a76869684f153cc
 lastModified: '2026-06-19T00:00:08.000Z'
 gated: false
 disabled: false
@@ -86,6 +85,7 @@ gguf:
     \ %}\n    {{- '<|im_start|>assistant\\n' }}\n{%- endif %}\n"
   bos_token: <|endoftext|>
   eos_token: <|endoftext|>
+  pooling_type: 3
   totalFileSize: 8049890944
 siblings:
 - rfilename: .gitattributes
@@ -104,11 +104,13 @@ siblings:
 - rfilename: README.md
 spaces: []
 createdAt: '2026-06-18T23:34:46.000Z'
-usedStorage: 0
-downloadsAllTime: 0
+usedStorage: 36382087328
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 1859
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-19T08:38:14.000Z'
+fetchedAt: '2026-12-16T14:10:06.000Z'

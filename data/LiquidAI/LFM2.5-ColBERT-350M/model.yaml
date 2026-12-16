@@ -12,6 +12,7 @@ tags:
 - edge
 - ColBERT
 - sentence-transformers
+- multi-vector
 - sentence-similarity
 - feature-extraction
 - custom_code
@@ -31,12 +32,12 @@ tags:
 - base_model:finetune:LiquidAI/LFM2.5-350M-Base
 - license:other
 - region:us
-downloads: 103
-likes: 53
+downloads: 16752
+likes: 125
 modelId: LiquidAI/LFM2.5-ColBERT-350M
 author: LiquidAI
-sha: d6d91b3d9468d373abdec3679538017d16c75d0f
-lastModified: '2026-06-18T15:44:57.000Z'
+sha: 9772bdf797255d8693b83e84aa98e9b2d36dd0be
+lastModified: '2026-08-17T16:32:46.000Z'
 gated: false
 disabled: false
 widgetData:
@@ -98,6 +99,7 @@ cardData:
   - ColBERT
   - PyLate
   - sentence-transformers
+  - multi-vector
   - sentence-similarity
   - feature-extraction
   pipeline_tag: sentence-similarity
@@ -123,14 +125,19 @@ siblings:
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
 spaces:
+- MTEB-BR/leaderboard
 - LiquidAI/colbert-tool-selection
+- hakari-bench/leaderboard
+- developerjeremylive/colbert-tool-selection-etheroi
 createdAt: '2026-05-20T13:09:50.000Z'
 safetensors:
   parameters:
     BF16: 353322752
   total: 353322752
 usedStorage: 3534585296
-downloadsAllTime: 103
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 97433
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -195,4 +202,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 706.9
 approxSizeMb: 706.6
-fetchedAt: '2026-06-19T08:38:14.000Z'
+fetchedAt: '2026-12-16T14:10:06.000Z'

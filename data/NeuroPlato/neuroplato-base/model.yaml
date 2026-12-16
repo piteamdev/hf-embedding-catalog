@@ -1,0 +1,574 @@
+_id: 6b2244bfb5da0b60e4f394bb
+id: NeuroPlato/neuroplato-base
+private: false
+pipeline_tag: feature-extraction
+library_name: neuroplato
+tags:
+- neuroplato
+- safetensors
+- neuroscience
+- brain-decoding
+- brain-encoding
+- foundation-model
+- multimodal
+- eeg
+- meg
+- fmri
+- electrophysiology
+- macaque
+- things
+- feature-extraction
+- arxiv:2612.24909
+- arxiv:2206.08666
+- arxiv:2405.18765
+- arxiv:2412.07236
+- arxiv:2310.16046
+- arxiv:2403.11207
+- arxiv:2310.19812
+- arxiv:2305.05665
+- arxiv:2405.07987
+- arxiv:2103.00020
+- arxiv:2304.07193
+- arxiv:2508.10104
+- arxiv:2506.09985
+- arxiv:2511.21631
+- arxiv:2307.01952
+- arxiv:2308.06721
+- license:apache-2.0
+- region:us
+downloads: 1
+likes: 2
+modelId: NeuroPlato/neuroplato-base
+author: NeuroPlato
+sha: e6eef56ad4ddc7d7afd17b609392ce6237728ef5
+lastModified: '2026-12-16T08:52:04.000Z'
+gated: false
+disabled: false
+model-index: null
+config: {}
+cardData:
+  license: apache-2.0
+  library_name: neuroplato
+  pipeline_tag: feature-extraction
+  tags:
+  - neuroscience
+  - brain-decoding
+  - brain-encoding
+  - foundation-model
+  - multimodal
+  - eeg
+  - meg
+  - fmri
+  - electrophysiology
+  - macaque
+  - things
+siblings:
+- rfilename: .gitattributes
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: examples/index.json
+- rfilename: examples/pictures/LICENSE.txt
+- rfilename: examples/pictures/aircraft_carrier.jpg
+- rfilename: examples/pictures/alligator.jpg
+- rfilename: examples/pictures/altar.jpg
+- rfilename: examples/pictures/aluminum_foil.jpg
+- rfilename: examples/pictures/antelope.jpg
+- rfilename: examples/pictures/ashtray.jpg
+- rfilename: examples/pictures/avocado.jpg
+- rfilename: examples/pictures/axe.jpg
+- rfilename: examples/pictures/baby.jpg
+- rfilename: examples/pictures/backscratcher.jpg
+- rfilename: examples/pictures/bag.jpg
+- rfilename: examples/pictures/bagel.jpg
+- rfilename: examples/pictures/balance_beam.jpg
+- rfilename: examples/pictures/ball.jpg
+- rfilename: examples/pictures/balloon.jpg
+- rfilename: examples/pictures/bamboo.jpg
+- rfilename: examples/pictures/banana.jpg
+- rfilename: examples/pictures/baseball_bat.jpg
+- rfilename: examples/pictures/basil.jpg
+- rfilename: examples/pictures/basketball.jpg
+- rfilename: examples/pictures/bassinet.jpg
+- rfilename: examples/pictures/bassoon.jpg
+- rfilename: examples/pictures/baton4.jpg
+- rfilename: examples/pictures/batter.jpg
+- rfilename: examples/pictures/battery.jpg
+- rfilename: examples/pictures/beachball.jpg
+- rfilename: examples/pictures/bean.jpg
+- rfilename: examples/pictures/bear.jpg
+- rfilename: examples/pictures/beaver.jpg
+- rfilename: examples/pictures/bed.jpg
+- rfilename: examples/pictures/bee.jpg
+- rfilename: examples/pictures/beer.jpg
+- rfilename: examples/pictures/bell.jpg
+- rfilename: examples/pictures/bench.jpg
+- rfilename: examples/pictures/bike.jpg
+- rfilename: examples/pictures/birthday_cake.jpg
+- rfilename: examples/pictures/blind.jpg
+- rfilename: examples/pictures/blowtorch.jpg
+- rfilename: examples/pictures/boa.jpg
+- rfilename: examples/pictures/boat.jpg
+- rfilename: examples/pictures/bobsled.jpg
+- rfilename: examples/pictures/bok_choy.jpg
+- rfilename: examples/pictures/bonnet.jpg
+- rfilename: examples/pictures/bottle_opener.jpg
+- rfilename: examples/pictures/boxer_shorts.jpg
+- rfilename: examples/pictures/brace.jpg
+- rfilename: examples/pictures/bread.jpg
+- rfilename: examples/pictures/breadbox.jpg
+- rfilename: examples/pictures/broccoli.jpg
+- rfilename: examples/pictures/brownie.jpg
+- rfilename: examples/pictures/bug.jpg
+- rfilename: examples/pictures/buggy.jpg
+- rfilename: examples/pictures/bulldozer.jpg
+- rfilename: examples/pictures/bullet.jpg
+- rfilename: examples/pictures/bun.jpg
+- rfilename: examples/pictures/bush.jpg
+- rfilename: examples/pictures/butterfly.jpg
+- rfilename: examples/pictures/calamari.jpg
+- rfilename: examples/pictures/camel.jpg
+- rfilename: examples/pictures/candelabra.jpg
+- rfilename: examples/pictures/candlestick.jpg
+- rfilename: examples/pictures/canoe.jpg
+- rfilename: examples/pictures/cardigan.jpg
+- rfilename: examples/pictures/cart.jpg
+- rfilename: examples/pictures/cashew.jpg
+- rfilename: examples/pictures/cat.jpg
+- rfilename: examples/pictures/caterpillar.jpg
+- rfilename: examples/pictures/cd_player.jpg
+- rfilename: examples/pictures/chain.jpg
+- rfilename: examples/pictures/chaps.jpg
+- rfilename: examples/pictures/cheese.jpg
+- rfilename: examples/pictures/cheetah.jpg
+- rfilename: examples/pictures/chest1.jpg
+- rfilename: examples/pictures/chest2.jpg
+- rfilename: examples/pictures/chime.jpg
+- rfilename: examples/pictures/chipmunk.jpg
+- rfilename: examples/pictures/chopsticks.jpg
+- rfilename: examples/pictures/cleat.jpg
+- rfilename: examples/pictures/cleaver.jpg
+- rfilename: examples/pictures/clipboard.jpg
+- rfilename: examples/pictures/closet.jpg
+- rfilename: examples/pictures/coat.jpg
+- rfilename: examples/pictures/coat_rack.jpg
+- rfilename: examples/pictures/cobra.jpg
+- rfilename: examples/pictures/coconut.jpg
+- rfilename: examples/pictures/coffee_bean.jpg
+- rfilename: examples/pictures/coffeemaker.jpg
+- rfilename: examples/pictures/computer_screen.jpg
+- rfilename: examples/pictures/cookie.jpg
+- rfilename: examples/pictures/cordon_bleu.jpg
+- rfilename: examples/pictures/cotton_candy.jpg
+- rfilename: examples/pictures/couch.jpg
+- rfilename: examples/pictures/coverall.jpg
+- rfilename: examples/pictures/cow.jpg
+- rfilename: examples/pictures/crab.jpg
+- rfilename: examples/pictures/crank.jpg
+- rfilename: examples/pictures/crayon.jpg
+- rfilename: examples/pictures/creme_brulee.jpg
+- rfilename: examples/pictures/crepe.jpg
+- rfilename: examples/pictures/crib.jpg
+- rfilename: examples/pictures/croissant.jpg
+- rfilename: examples/pictures/crow.jpg
+- rfilename: examples/pictures/cruise_ship.jpg
+- rfilename: examples/pictures/crumb.jpg
+- rfilename: examples/pictures/cucumber.jpg
+- rfilename: examples/pictures/cufflink.jpg
+- rfilename: examples/pictures/cupcake.jpg
+- rfilename: examples/pictures/cymbal.jpg
+- rfilename: examples/pictures/dagger.jpg
+- rfilename: examples/pictures/dalmatian.jpg
+- rfilename: examples/pictures/defibrillator.jpg
+- rfilename: examples/pictures/dessert.jpg
+- rfilename: examples/pictures/dish.jpg
+- rfilename: examples/pictures/dolly.jpg
+- rfilename: examples/pictures/donut.jpg
+- rfilename: examples/pictures/dough.jpg
+- rfilename: examples/pictures/dragonfly.jpg
+- rfilename: examples/pictures/drain.jpg
+- rfilename: examples/pictures/drawer.jpg
+- rfilename: examples/pictures/dreidel.jpg
+- rfilename: examples/pictures/dress.jpg
+- rfilename: examples/pictures/dresser.jpg
+- rfilename: examples/pictures/drum.jpg
+- rfilename: examples/pictures/duffel_bag.jpg
+- rfilename: examples/pictures/eagle.jpg
+- rfilename: examples/pictures/earring.jpg
+- rfilename: examples/pictures/easel.jpg
+- rfilename: examples/pictures/eel.jpg
+- rfilename: examples/pictures/egg.jpg
+- rfilename: examples/pictures/eggbeater.jpg
+- rfilename: examples/pictures/elephant.jpg
+- rfilename: examples/pictures/espresso.jpg
+- rfilename: examples/pictures/extinguisher.jpg
+- rfilename: examples/pictures/face_mask.jpg
+- rfilename: examples/pictures/ferris_wheel.jpg
+- rfilename: examples/pictures/ferry.jpg
+- rfilename: examples/pictures/fish.jpg
+- rfilename: examples/pictures/flamingo.jpg
+- rfilename: examples/pictures/floss.jpg
+- rfilename: examples/pictures/flower.jpg
+- rfilename: examples/pictures/folder.jpg
+- rfilename: examples/pictures/football_helmet.jpg
+- rfilename: examples/pictures/footprint.jpg
+- rfilename: examples/pictures/fork.jpg
+- rfilename: examples/pictures/freezer.jpg
+- rfilename: examples/pictures/french_horn.jpg
+- rfilename: examples/pictures/fruit.jpg
+- rfilename: examples/pictures/fudge.jpg
+- rfilename: examples/pictures/garlic.jpg
+- rfilename: examples/pictures/gel.jpg
+- rfilename: examples/pictures/glove.jpg
+- rfilename: examples/pictures/golf_cart.jpg
+- rfilename: examples/pictures/gondola.jpg
+- rfilename: examples/pictures/goose.jpg
+- rfilename: examples/pictures/gopher.jpg
+- rfilename: examples/pictures/gorilla.jpg
+- rfilename: examples/pictures/graffiti.jpg
+- rfilename: examples/pictures/grape.jpg
+- rfilename: examples/pictures/grasshopper.jpg
+- rfilename: examples/pictures/grate.jpg
+- rfilename: examples/pictures/grenade.jpg
+- rfilename: examples/pictures/guacamole.jpg
+- rfilename: examples/pictures/guardrail.jpg
+- rfilename: examples/pictures/hairbrush.jpg
+- rfilename: examples/pictures/hamburger.jpg
+- rfilename: examples/pictures/hammer.jpg
+- rfilename: examples/pictures/handbrake.jpg
+- rfilename: examples/pictures/hay.jpg
+- rfilename: examples/pictures/headlamp.jpg
+- rfilename: examples/pictures/headphones.jpg
+- rfilename: examples/pictures/headscarf.jpg
+- rfilename: examples/pictures/hedgehog.jpg
+- rfilename: examples/pictures/helicopter.jpg
+- rfilename: examples/pictures/highchair.jpg
+- rfilename: examples/pictures/hippopotamus.jpg
+- rfilename: examples/pictures/hoodie.jpg
+- rfilename: examples/pictures/horse.jpg
+- rfilename: examples/pictures/horseshoe.jpg
+- rfilename: examples/pictures/hovercraft.jpg
+- rfilename: examples/pictures/hula_hoop.jpg
+- rfilename: examples/pictures/hummingbird.jpg
+- rfilename: examples/pictures/ice_cube.jpg
+- rfilename: examples/pictures/ice_pack.jpg
+- rfilename: examples/pictures/iguana.jpg
+- rfilename: examples/pictures/iron.jpg
+- rfilename: examples/pictures/jam.jpg
+- rfilename: examples/pictures/jar.jpg
+- rfilename: examples/pictures/jeep.jpg
+- rfilename: examples/pictures/jelly_bean.jpg
+- rfilename: examples/pictures/joystick.jpg
+- rfilename: examples/pictures/jukebox.jpg
+- rfilename: examples/pictures/kazoo.jpg
+- rfilename: examples/pictures/kettle.jpg
+- rfilename: examples/pictures/key.jpg
+- rfilename: examples/pictures/kimono.jpg
+- rfilename: examples/pictures/kneepad.jpg
+- rfilename: examples/pictures/knife.jpg
+- rfilename: examples/pictures/ladder.jpg
+- rfilename: examples/pictures/ladle.jpg
+- rfilename: examples/pictures/lamb.jpg
+- rfilename: examples/pictures/lampshade.jpg
+- rfilename: examples/pictures/lasagna.jpg
+- rfilename: examples/pictures/laundry_basket.jpg
+- rfilename: examples/pictures/lawnmower.jpg
+- rfilename: examples/pictures/lemonade.jpg
+- rfilename: examples/pictures/lettuce.jpg
+- rfilename: examples/pictures/lightning_bug.jpg
+- rfilename: examples/pictures/limousine.jpg
+- rfilename: examples/pictures/lion.jpg
+- rfilename: examples/pictures/mailbox.jpg
+- rfilename: examples/pictures/manatee.jpg
+- rfilename: examples/pictures/mango.jpg
+- rfilename: examples/pictures/manhole.jpg
+- rfilename: examples/pictures/marijuana.jpg
+- rfilename: examples/pictures/marshmallow.jpg
+- rfilename: examples/pictures/meat.jpg
+- rfilename: examples/pictures/meatball.jpg
+- rfilename: examples/pictures/meatloaf.jpg
+- rfilename: examples/pictures/metal_detector.jpg
+- rfilename: examples/pictures/microscope.jpg
+- rfilename: examples/pictures/milkshake.jpg
+- rfilename: examples/pictures/minivan.jpg
+- rfilename: examples/pictures/modem.jpg
+- rfilename: examples/pictures/monkey.jpg
+- rfilename: examples/pictures/mosquito.jpg
+- rfilename: examples/pictures/mosquito_net.jpg
+- rfilename: examples/pictures/mousetrap.jpg
+- rfilename: examples/pictures/muff.jpg
+- rfilename: examples/pictures/music_box.jpg
+- rfilename: examples/pictures/mussel.jpg
+- rfilename: examples/pictures/nest.jpg
+- rfilename: examples/pictures/nightstand.jpg
+- rfilename: examples/pictures/nose.jpg
+- rfilename: examples/pictures/oatmeal.jpg
+- rfilename: examples/pictures/okra.jpg
+- rfilename: examples/pictures/omelet.jpg
+- rfilename: examples/pictures/onion.jpg
+- rfilename: examples/pictures/orange.jpg
+- rfilename: examples/pictures/orchid.jpg
+- rfilename: examples/pictures/ostrich.jpg
+- rfilename: examples/pictures/pacifier.jpg
+- rfilename: examples/pictures/padlock.jpg
+- rfilename: examples/pictures/pajamas.jpg
+- rfilename: examples/pictures/pan.jpg
+- rfilename: examples/pictures/panda.jpg
+- rfilename: examples/pictures/panther.jpg
+- rfilename: examples/pictures/paperweight.jpg
+- rfilename: examples/pictures/peach.jpg
+- rfilename: examples/pictures/pear.jpg
+- rfilename: examples/pictures/penguin.jpg
+- rfilename: examples/pictures/pepper1.jpg
+- rfilename: examples/pictures/pheasant.jpg
+- rfilename: examples/pictures/piano.jpg
+- rfilename: examples/pictures/pickax.jpg
+- rfilename: examples/pictures/pie.jpg
+- rfilename: examples/pictures/pigeon.jpg
+- rfilename: examples/pictures/piglet.jpg
+- rfilename: examples/pictures/platypus.jpg
+- rfilename: examples/pictures/pocket.jpg
+- rfilename: examples/pictures/pocketknife.jpg
+- rfilename: examples/pictures/polaroid.jpg
+- rfilename: examples/pictures/popcorn.jpg
+- rfilename: examples/pictures/popsicle.jpg
+- rfilename: examples/pictures/possum.jpg
+- rfilename: examples/pictures/pot.jpg
+- rfilename: examples/pictures/pothole.jpg
+- rfilename: examples/pictures/pretzel.jpg
+- rfilename: examples/pictures/pug.jpg
+- rfilename: examples/pictures/pumpkin.jpg
+- rfilename: examples/pictures/punch2.jpg
+- rfilename: examples/pictures/purse.jpg
+- rfilename: examples/pictures/quill.jpg
+- rfilename: examples/pictures/rabbit.jpg
+- rfilename: examples/pictures/radish.jpg
+- rfilename: examples/pictures/raspberry.jpg
+- rfilename: examples/pictures/recorder.jpg
+- rfilename: examples/pictures/rhinoceros.jpg
+- rfilename: examples/pictures/ribbon.jpg
+- rfilename: examples/pictures/road_sign.jpg
+- rfilename: examples/pictures/robot.jpg
+- rfilename: examples/pictures/rooster.jpg
+- rfilename: examples/pictures/rug.jpg
+- rfilename: examples/pictures/sailboat.jpg
+- rfilename: examples/pictures/sandal.jpg
+- rfilename: examples/pictures/sandpaper.jpg
+- rfilename: examples/pictures/sausage.jpg
+- rfilename: examples/pictures/scallion.jpg
+- rfilename: examples/pictures/scallop.jpg
+- rfilename: examples/pictures/scooter.jpg
+- rfilename: examples/pictures/screwdriver.jpg
+- rfilename: examples/pictures/seagull.jpg
+- rfilename: examples/pictures/seaweed.jpg
+- rfilename: examples/pictures/seed.jpg
+- rfilename: examples/pictures/seesaw.jpg
+- rfilename: examples/pictures/sewing_kit.jpg
+- rfilename: examples/pictures/shell2.jpg
+- rfilename: examples/pictures/shoe.jpg
+- rfilename: examples/pictures/shredder.jpg
+- rfilename: examples/pictures/sim_card.jpg
+- rfilename: examples/pictures/sink.jpg
+- rfilename: examples/pictures/skateboard.jpg
+- rfilename: examples/pictures/sled.jpg
+- rfilename: examples/pictures/sleeping_bag.jpg
+- rfilename: examples/pictures/slide.jpg
+- rfilename: examples/pictures/slingshot.jpg
+- rfilename: examples/pictures/snowshoe.jpg
+- rfilename: examples/pictures/spatula.jpg
+- rfilename: examples/pictures/speaker.jpg
+- rfilename: examples/pictures/spoon.jpg
+- rfilename: examples/pictures/stalagmite.jpg
+- rfilename: examples/pictures/starfish.jpg
+- rfilename: examples/pictures/station_wagon.jpg
+- rfilename: examples/pictures/stethoscope.jpg
+- rfilename: examples/pictures/stiletto.jpg
+- rfilename: examples/pictures/stopwatch.jpg
+- rfilename: examples/pictures/strainer.jpg
+- rfilename: examples/pictures/strawberry.jpg
+- rfilename: examples/pictures/streetlight.jpg
+- rfilename: examples/pictures/submarine.jpg
+- rfilename: examples/pictures/suit.jpg
+- rfilename: examples/pictures/sundae.jpg
+- rfilename: examples/pictures/sundial.jpg
+- rfilename: examples/pictures/suspenders.jpg
+- rfilename: examples/pictures/sword.jpg
+- rfilename: examples/pictures/t-shirt.jpg
+- rfilename: examples/pictures/table.jpg
+- rfilename: examples/pictures/taco.jpg
+- rfilename: examples/pictures/taillight.jpg
+- rfilename: examples/pictures/tamale.jpg
+- rfilename: examples/pictures/tape_recorder.jpg
+- rfilename: examples/pictures/tattoo.jpg
+- rfilename: examples/pictures/telescope.jpg
+- rfilename: examples/pictures/television.jpg
+- rfilename: examples/pictures/tent.jpg
+- rfilename: examples/pictures/thermostat.jpg
+- rfilename: examples/pictures/thumbtack.jpg
+- rfilename: examples/pictures/tiara.jpg
+- rfilename: examples/pictures/tick.jpg
+- rfilename: examples/pictures/tiramisu.jpg
+- rfilename: examples/pictures/tomato.jpg
+- rfilename: examples/pictures/tomato_sauce.jpg
+- rfilename: examples/pictures/tongs.jpg
+- rfilename: examples/pictures/tool.jpg
+- rfilename: examples/pictures/toothpick.jpg
+- rfilename: examples/pictures/top_hat.jpg
+- rfilename: examples/pictures/treadmill.jpg
+- rfilename: examples/pictures/trowel.jpg
+- rfilename: examples/pictures/tube_top.jpg
+- rfilename: examples/pictures/turkey.jpg
+- rfilename: examples/pictures/turtle.jpg
+- rfilename: examples/pictures/tuxedo.jpg
+- rfilename: examples/pictures/typewriter.jpg
+- rfilename: examples/pictures/umbrella.jpg
+- rfilename: examples/pictures/unicycle.jpg
+- rfilename: examples/pictures/uniform.jpg
+- rfilename: examples/pictures/urinal.jpg
+- rfilename: examples/pictures/vase.jpg
+- rfilename: examples/pictures/velcro.jpg
+- rfilename: examples/pictures/vise.jpg
+- rfilename: examples/pictures/volleyball.jpg
+- rfilename: examples/pictures/waffle_iron.jpg
+- rfilename: examples/pictures/wallpaper.jpg
+- rfilename: examples/pictures/walnut.jpg
+- rfilename: examples/pictures/wasp.jpg
+- rfilename: examples/pictures/watch.jpg
+- rfilename: examples/pictures/wheat.jpg
+- rfilename: examples/pictures/wheelchair.jpg
+- rfilename: examples/pictures/whip.jpg
+- rfilename: examples/pictures/wig.jpg
+- rfilename: examples/pictures/windshield.jpg
+- rfilename: examples/pictures/wine.jpg
+- rfilename: examples/pictures/wok.jpg
+- rfilename: examples/things-eeg2/sub-01.npz
+- rfilename: examples/things-fmri/sub-01.npz
+- rfilename: examples/things-fmri/sub-02.npz
+- rfilename: examples/things-meg/sub-01.npz
+- rfilename: examples/things-meg/sub-02.npz
+- rfilename: examples/tvsd-lfp/monkey-F.npz
+- rfilename: examples/tvsd-lfp/monkey-N.npz
+- rfilename: examples/tvsd-mua/monkey-F.npz
+- rfilename: examples/tvsd-mua/monkey-N.npz
+- rfilename: model.safetensors
+- rfilename: reference/index.json
+- rfilename: reference/things-eeg2/sub-01.npz
+- rfilename: reference/things-fmri/sub-01.npz
+- rfilename: reference/things-fmri/sub-02.npz
+- rfilename: reference/things-meg/sub-01.npz
+- rfilename: reference/things-meg/sub-02.npz
+- rfilename: reference/tvsd-lfp/monkey-F.npz
+- rfilename: reference/tvsd-lfp/monkey-N.npz
+- rfilename: reference/tvsd-mua/monkey-F.npz
+- rfilename: reference/tvsd-mua/monkey-N.npz
+- rfilename: sources/index.json
+- rfilename: sources/things-eeg2/sub-01.npz
+- rfilename: sources/things-eeg2/sub-02.npz
+- rfilename: sources/things-eeg2/sub-03.npz
+- rfilename: sources/things-eeg2/sub-04.npz
+- rfilename: sources/things-eeg2/sub-05.npz
+- rfilename: sources/things-eeg2/sub-06.npz
+- rfilename: sources/things-eeg2/sub-07.npz
+- rfilename: sources/things-eeg2/sub-08.npz
+- rfilename: sources/things-eeg2/sub-09.npz
+- rfilename: sources/things-eeg2/sub-10.npz
+- rfilename: sources/things-fmri/sub-01.npz
+- rfilename: sources/things-fmri/sub-02.npz
+- rfilename: sources/things-fmri/sub-03.npz
+- rfilename: sources/things-meg/sub-01.npz
+- rfilename: sources/things-meg/sub-02.npz
+- rfilename: sources/things-meg/sub-03.npz
+- rfilename: sources/things-meg/sub-04.npz
+- rfilename: sources/tvsd-lfp/monkey-F.npz
+- rfilename: sources/tvsd-lfp/monkey-N.npz
+- rfilename: sources/tvsd-mua/monkey-F.npz
+- rfilename: sources/tvsd-mua/monkey-N.npz
+spaces: []
+createdAt: '2026-12-16T07:58:55.000Z'
+safetensors:
+  parameters:
+    F32: 91700600
+  total: 91700600
+usedStorage: 1002280108
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 1
+inferenceProviderMapping: {}
+configJson:
+  model: neuroplato-base
+  version: 0.1.0
+  embedding_dim: 1024
+  tokenizer:
+    patches: 10
+    sources: 64
+    readout_queries: 4
+    dim: 256
+    patch_dim: 128
+    sensor_dim: 128
+    heads: 8
+    layers: 8
+    patch_len:
+      eeg: 25
+      meg: 20
+      mua: 20
+      lfp: 15
+    sampling_rate:
+      eeg: 250.0
+      meg: 200.0
+      mua: 1000.0
+      lfp: 500.0
+    input_reference:
+      eeg: 0.7
+    sensor_kinds: 5
+    sensor_erp: 12
+    sensor_tune: 340
+    voxel_fingerprint: 270
+    fmri_patches: 256
+  readout:
+    rank: 8
+  subject_path:
+    dim: 1024
+  image_tower:
+    layers:
+    - 8
+    - 11
+    - 16
+    - 24
+    groups:
+    - alljoined
+    - avs-meg
+    - bold5000
+    - cneuromod-things
+    - csd
+    - things-eeg2
+    - things-eeg1
+    - things-eeg2-raw
+    - things-fmri
+    - laion-fmri
+    - tvsd-lfp
+    - things-meg
+    - tvsd-mua
+    - nsd
+    heads: 8
+    encoder: OpenCLIP ViT-H/14 (laion2B-s32B-b79K), image encoder of h94/IP-Adapter
+    feature_dim: 1280
+  generation_head:
+    dim: 512
+    rank: 128
+    depth: 3
+    samples:
+      eeg: 25
+      meg: 20
+      mua: 20
+      lfp: 15
+      fmri: 1
+    score_bin:
+      eeg: 5
+      meg: 4
+      mua: 10
+      lfp: 5
+      fmri: 1
+  parameters: 91698776
+onnxFiles: {}
+safetensorsSizeMb: 366.9
+approxSizeMb: 366.8
+fetchedAt: '2026-12-16T14:10:06.000Z'

@@ -20,12 +20,12 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 0
+downloads: 31
 likes: 0
 modelId: mavis-ai/Multilingual-e5-large-Q5
 author: mavis-ai
-sha: e55e4f6122a9ff83e6aecd56b09b8814aa440b86
-lastModified: '2026-06-18T17:34:25.000Z'
+sha: 58587a3b8b07659d79b3d0431c8ea8df6d328ba6
+lastModified: '2026-12-12T04:28:26.000Z'
 gated: false
 disabled: false
 mask_token: <mask>
@@ -36,12 +36,12 @@ config:
   model_type: xlm-roberta
   tokenizer_config:
     bos_token: <s>
-    cls_token: <s>
     eos_token: </s>
-    mask_token: <mask>
-    pad_token: <pad>
-    sep_token: </s>
     unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
+    mask_token: <mask>
 cardData:
   library_name: mlx
   license: mit
@@ -70,8 +70,10 @@ siblings:
 - rfilename: weights.00.safetensors
 spaces: []
 createdAt: '2026-06-18T17:33:13.000Z'
-usedStorage: 0
-downloadsAllTime: 0
+usedStorage: 402513196
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 189
 inferenceProviderMapping: {}
 configJson:
   return_dict: true
@@ -161,4 +163,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 385.4
 approxSizeMb: 0.0
-fetchedAt: '2026-06-19T08:38:14.000Z'
+fetchedAt: '2026-12-16T14:10:06.000Z'

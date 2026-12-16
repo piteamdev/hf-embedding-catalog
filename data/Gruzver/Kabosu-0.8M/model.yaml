@@ -1,0 +1,66 @@
+_id: 6b2283ed9fb6a19c3e8ad94c
+id: Gruzver/Kabosu-0.8M
+private: false
+pipeline_tag: feature-extraction
+tags:
+- safetensors
+- time-series
+- physical-systems
+- feature-extraction
+- license:apache-2.0
+- region:us
+downloads: 0
+likes: 0
+modelId: Gruzver/Kabosu-0.8M
+author: Gruzver
+sha: 5f9362ece56c8377bd20d69d929a936000288b83
+lastModified: '2026-12-16T14:04:57.000Z'
+gated: false
+disabled: false
+model-index: null
+config: {}
+cardData:
+  license: apache-2.0
+  pipeline_tag: feature-extraction
+  tags:
+  - time-series
+  - physical-systems
+siblings:
+- rfilename: .gitattributes
+- rfilename: README.md
+- rfilename: SHA256SUMS
+- rfilename: config.json
+- rfilename: kabosu-banner.jpg
+- rfilename: model.safetensors
+spaces:
+- Gruzver/PhysFM
+createdAt: '2026-12-16T12:28:29.000Z'
+safetensors:
+  parameters:
+    F32: 813680
+  total: 813680
+usedStorage: 3477489
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson:
+  network:
+    width: 128
+    depth: 4
+    heads: 2
+    conv: 32
+  hydra:
+    groups: 2
+    kernels: 4
+    dilations:
+    - 1
+    - 2
+    - 4
+    - 8
+  trained_parameters: 813536
+  fixed_hydra_weights: 144
+onnxFiles: {}
+safetensorsSizeMb: 3.3
+approxSizeMb: 3.3
+fetchedAt: '2026-12-16T14:10:06.000Z'

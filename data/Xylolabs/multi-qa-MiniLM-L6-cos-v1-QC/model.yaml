@@ -1,0 +1,69 @@
+_id: 6b22453728879ef66c94775a
+id: Xylolabs/multi-qa-MiniLM-L6-cos-v1-QC
+private: false
+pipeline_tag: feature-extraction
+library_name: onnxruntime
+tags:
+- onnxruntime
+- onnx
+- qualcomm
+- hexagon
+- qnn
+- onnxruntime-qnn
+- feature-extraction
+- en
+- base_model:sentence-transformers/multi-qa-MiniLM-L6-cos-v1
+- base_model:quantized:sentence-transformers/multi-qa-MiniLM-L6-cos-v1
+- license:apache-2.0
+- region:us
+downloads: 0
+likes: 0
+modelId: Xylolabs/multi-qa-MiniLM-L6-cos-v1-QC
+author: Xylolabs
+sha: 8441f609f6b41495017fba9790ae54263e80c41f
+lastModified: '2026-12-16T08:01:02.000Z'
+gated: false
+disabled: false
+model-index: null
+config: {}
+cardData:
+  license: apache-2.0
+  base_model:
+  - sentence-transformers/multi-qa-MiniLM-L6-cos-v1
+  base_model_relation: quantized
+  library_name: onnxruntime
+  pipeline_tag: feature-extraction
+  language:
+  - en
+  tags:
+  - qualcomm
+  - hexagon
+  - qnn
+  - onnxruntime-qnn
+siblings:
+- rfilename: .gitattributes
+- rfilename: BENCHMARKS.md
+- rfilename: LICENSE
+- rfilename: MANIFEST
+- rfilename: NOTICE
+- rfilename: README.md
+- rfilename: embed_aux.npz
+- rfilename: manifest.json
+- rfilename: run_minilm_qc.py
+- rfilename: shard0_w8a16_htpv68_ctx.onnx
+- rfilename: shard0_w8a16_htpv68_ctx_qnn.bin
+- rfilename: tokenizer.json
+- rfilename: word_embeddings.fp16.npy
+spaces: []
+createdAt: '2026-12-16T08:00:55.000Z'
+usedStorage: 44363278
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson: null
+onnxFiles:
+  shard0_w8a16_htpv68_ctx.onnx: 0.0
+safetensorsSizeMb: 0.0
+approxSizeMb: 0.0
+fetchedAt: '2026-12-16T14:10:06.000Z'

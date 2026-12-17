@@ -1,0 +1,341 @@
+_id: 6af7a1c1eef00787bc75da66
+id: kindlingai/embeddinggemma-2-exlr8-mixed-k
+private: false
+pipeline_tag: feature-extraction
+tags:
+- embedding_gemma2
+- exlr8
+- kindlingai
+- tessera
+- feature-extraction
+- base_model:google/embeddinggemma-2
+- base_model:quantized:google/embeddinggemma-2
+- region:us
+downloads: 109
+likes: 0
+modelId: kindlingai/embeddinggemma-2-exlr8-mixed-k
+author: kindlingai
+sha: ac98b5925dec74a5ab2f036feb7718d99f56f78f
+lastModified: '2026-12-17T07:39:12.000Z'
+gated: false
+disabled: false
+mask_token: <mask>
+model-index: null
+config:
+  architectures:
+  - EmbeddingGemma2Model
+  model_type: embedding_gemma2
+  tokenizer_config:
+    bos_token: <bos>
+    eos_token: <eos>
+    unk_token: <unk>
+    pad_token: <pad>
+    mask_token: <mask>
+  chat_template_jinja: '{%- for msg in messages if msg.get(''role'') == ''system'' -%}{%- if msg.get(''content'') is string
+    -%}{{ msg[''content''] }}{%- else -%}{%- for item in msg[''content''] if item.get(''type'') == ''text'' -%}{{ item[''text'']
+    }}{%- endfor -%}{%- endif -%}{%- endfor -%}{%- for msg in messages if msg.get(''role'') != ''system'' -%}{%- if msg.get(''content'')
+    is string -%}{{ msg[''content''] }}{%- else -%}{%- set existing_text = msg[''content''] | selectattr(''type'', ''equalto'',
+    ''text'') | map(attribute=''text'') | join -%}{%- set has_manual_placeholders = (''<|image|>'' in existing_text) or (''<|video|>''
+    in existing_text) or (''<|audio|>'' in existing_text) -%}{%- for item in msg[''content''] -%}{%- if item.get(''type'')
+    == ''text'' -%}{{ item[''text''] }}{%- elif not has_manual_placeholders and item.get(''type'') == ''image'' -%}<|image|>{%-
+    elif not has_manual_placeholders and item.get(''type'') == ''video'' -%}<|video|>{%- elif not has_manual_placeholders
+    and item.get(''type'') == ''audio'' -%}<|audio|>{%- endif -%}{%- endfor -%}{%- endif -%}{%- endfor -%}'
+cardData:
+  base_model: google/embeddinggemma-2
+  base_model_relation: quantized
+  tags:
+  - exlr8
+  - kindlingai
+  - tessera
+  - feature-extraction
+siblings:
+- rfilename: .gitattributes
+- rfilename: 1_Pooling/config.json
+- rfilename: 2_Normalize/config.json
+- rfilename: README.md
+- rfilename: chat_template.jinja
+- rfilename: config.json
+- rfilename: config_sentence_transformers.json
+- rfilename: exlr8-dense-audio-000.safetensors
+- rfilename: exlr8-dense-audio-001.safetensors
+- rfilename: exlr8-dense-audio-002.safetensors
+- rfilename: exlr8-dense-audio-003.safetensors
+- rfilename: exlr8-dense-audio-004.safetensors
+- rfilename: exlr8-dense-audio-005.safetensors
+- rfilename: exlr8-dense-audio-006.safetensors
+- rfilename: exlr8-dense-audio-007.safetensors
+- rfilename: exlr8-dense-audio-008.safetensors
+- rfilename: exlr8-dense-audio-009.safetensors
+- rfilename: exlr8-dense-audio-010.safetensors
+- rfilename: exlr8-dense-audio-011.safetensors
+- rfilename: exlr8-dense-global-000.safetensors
+- rfilename: exlr8-dense-text-000.safetensors
+- rfilename: exlr8-dense-text-001.safetensors
+- rfilename: exlr8-dense-text-002.safetensors
+- rfilename: exlr8-dense-text-003.safetensors
+- rfilename: exlr8-dense-text-004.safetensors
+- rfilename: exlr8-dense-text-005.safetensors
+- rfilename: exlr8-dense-text-006.safetensors
+- rfilename: exlr8-dense-text-007.safetensors
+- rfilename: exlr8-dense-text-008.safetensors
+- rfilename: exlr8-dense-text-009.safetensors
+- rfilename: exlr8-dense-text-010.safetensors
+- rfilename: exlr8-dense-text-011.safetensors
+- rfilename: exlr8-dense-text-012.safetensors
+- rfilename: exlr8-dense-text-013.safetensors
+- rfilename: exlr8-dense-text-014.safetensors
+- rfilename: exlr8-dense-text-015.safetensors
+- rfilename: exlr8-dense-text-016.safetensors
+- rfilename: exlr8-dense-text-017.safetensors
+- rfilename: exlr8-dense-text-018.safetensors
+- rfilename: exlr8-dense-text-019.safetensors
+- rfilename: exlr8-dense-text-020.safetensors
+- rfilename: exlr8-dense-text-021.safetensors
+- rfilename: exlr8-dense-text-022.safetensors
+- rfilename: exlr8-dense-text-023.safetensors
+- rfilename: exlr8-dense-vision-000.safetensors
+- rfilename: exlr8-dense-vision-001.safetensors
+- rfilename: exlr8-dense-vision-002.safetensors
+- rfilename: exlr8-dense-vision-003.safetensors
+- rfilename: exlr8-dense-vision-004.safetensors
+- rfilename: exlr8-dense-vision-005.safetensors
+- rfilename: exlr8-dense-vision-006.safetensors
+- rfilename: exlr8-dense-vision-007.safetensors
+- rfilename: exlr8-dense-vision-008.safetensors
+- rfilename: exlr8-dense-vision-009.safetensors
+- rfilename: exlr8-dense-vision-010.safetensors
+- rfilename: exlr8-dense-vision-011.safetensors
+- rfilename: exlr8-dense-vision-012.safetensors
+- rfilename: exlr8-dense-vision-013.safetensors
+- rfilename: exlr8-dense-vision-014.safetensors
+- rfilename: exlr8-dense-vision-015.safetensors
+- rfilename: exlr8-vocab.safetensors
+- rfilename: hashes/exlr8-dense-audio-000.sha256
+- rfilename: hashes/exlr8-dense-audio-001.sha256
+- rfilename: hashes/exlr8-dense-audio-002.sha256
+- rfilename: hashes/exlr8-dense-audio-003.sha256
+- rfilename: hashes/exlr8-dense-audio-004.sha256
+- rfilename: hashes/exlr8-dense-audio-005.sha256
+- rfilename: hashes/exlr8-dense-audio-006.sha256
+- rfilename: hashes/exlr8-dense-audio-007.sha256
+- rfilename: hashes/exlr8-dense-audio-008.sha256
+- rfilename: hashes/exlr8-dense-audio-009.sha256
+- rfilename: hashes/exlr8-dense-audio-010.sha256
+- rfilename: hashes/exlr8-dense-audio-011.sha256
+- rfilename: hashes/exlr8-dense-global-000.sha256
+- rfilename: hashes/exlr8-dense-text-000.sha256
+- rfilename: hashes/exlr8-dense-text-001.sha256
+- rfilename: hashes/exlr8-dense-text-002.sha256
+- rfilename: hashes/exlr8-dense-text-003.sha256
+- rfilename: hashes/exlr8-dense-text-004.sha256
+- rfilename: hashes/exlr8-dense-text-005.sha256
+- rfilename: hashes/exlr8-dense-text-006.sha256
+- rfilename: hashes/exlr8-dense-text-007.sha256
+- rfilename: hashes/exlr8-dense-text-008.sha256
+- rfilename: hashes/exlr8-dense-text-009.sha256
+- rfilename: hashes/exlr8-dense-text-010.sha256
+- rfilename: hashes/exlr8-dense-text-011.sha256
+- rfilename: hashes/exlr8-dense-text-012.sha256
+- rfilename: hashes/exlr8-dense-text-013.sha256
+- rfilename: hashes/exlr8-dense-text-014.sha256
+- rfilename: hashes/exlr8-dense-text-015.sha256
+- rfilename: hashes/exlr8-dense-text-016.sha256
+- rfilename: hashes/exlr8-dense-text-017.sha256
+- rfilename: hashes/exlr8-dense-text-018.sha256
+- rfilename: hashes/exlr8-dense-text-019.sha256
+- rfilename: hashes/exlr8-dense-text-020.sha256
+- rfilename: hashes/exlr8-dense-text-021.sha256
+- rfilename: hashes/exlr8-dense-text-022.sha256
+- rfilename: hashes/exlr8-dense-text-023.sha256
+- rfilename: hashes/exlr8-dense-vision-000.sha256
+- rfilename: hashes/exlr8-dense-vision-001.sha256
+- rfilename: hashes/exlr8-dense-vision-002.sha256
+- rfilename: hashes/exlr8-dense-vision-003.sha256
+- rfilename: hashes/exlr8-dense-vision-004.sha256
+- rfilename: hashes/exlr8-dense-vision-005.sha256
+- rfilename: hashes/exlr8-dense-vision-006.sha256
+- rfilename: hashes/exlr8-dense-vision-007.sha256
+- rfilename: hashes/exlr8-dense-vision-008.sha256
+- rfilename: hashes/exlr8-dense-vision-009.sha256
+- rfilename: hashes/exlr8-dense-vision-010.sha256
+- rfilename: hashes/exlr8-dense-vision-011.sha256
+- rfilename: hashes/exlr8-dense-vision-012.sha256
+- rfilename: hashes/exlr8-dense-vision-013.sha256
+- rfilename: hashes/exlr8-dense-vision-014.sha256
+- rfilename: hashes/exlr8-dense-vision-015.sha256
+- rfilename: hashes/exlr8-vocab.sha256
+- rfilename: modules.json
+- rfilename: preprocessor_config.json
+- rfilename: processor_config.json
+- rfilename: sentence_bert_config.json
+- rfilename: tokenizer.json
+- rfilename: tokenizer.model
+- rfilename: tokenizer_config.json
+spaces: []
+createdAt: '2026-11-13T23:48:17.000Z'
+usedStorage: 2664615659
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 142
+inferenceProviderMapping: {}
+configJson:
+  architectures:
+  - EmbeddingGemma2Model
+  audio_config:
+    _name_or_path: ''
+    architectures: null
+    attention_chunk_size: 12
+    attention_context_left: 13
+    attention_context_right: 0
+    attention_invalid_logits_value: -1000000000.0
+    attention_logit_cap: 50.0
+    chunk_size_feed_forward: 0
+    conv_kernel_size: 5
+    dtype: bfloat16
+    gradient_clipping: 10000000000.0
+    hidden_act: silu
+    hidden_size: 1024
+    id2label:
+      '0': LABEL_0
+      '1': LABEL_1
+    initializer_range: 0.02
+    is_encoder_decoder: false
+    label2id:
+      LABEL_0: 0
+      LABEL_1: 1
+    model_type: gemma4_audio
+    num_attention_heads: 8
+    num_hidden_layers: 12
+    output_attentions: false
+    output_hidden_states: false
+    output_proj_dims: 1536
+    problem_type: null
+    residual_weight: 0.5
+    return_dict: true
+    rms_norm_eps: 1.0e-06
+    subsampling_conv_channels:
+    - 128
+    - 32
+    use_clipped_linears: true
+  audio_token_id: 258881
+  boa_token_id: 256000
+  boi_token_id: 255999
+  dtype: bfloat16
+  eoa_token_index: 258883
+  eoi_token_id: 258882
+  image_token_id: 258880
+  initializer_range: 0.02
+  model_type: embedding_gemma2
+  text_config:
+    attention_bias: false
+    attention_dropout: 0.0
+    bos_token_id: 2
+    dtype: bfloat16
+    embedding_dim: 768
+    eos_token_id: 1
+    head_dim: 256
+    hidden_activation: gelu_pytorch_tanh
+    hidden_size: 512
+    hidden_size_per_layer_input: 512
+    initializer_range: 0.02
+    intermediate_size: 2048
+    layer_types:
+    - sliding_attention
+    - sliding_attention
+    - sliding_attention
+    - sliding_attention
+    - sliding_attention
+    - full_attention
+    - sliding_attention
+    - sliding_attention
+    - sliding_attention
+    - sliding_attention
+    - sliding_attention
+    - full_attention
+    - sliding_attention
+    - sliding_attention
+    - sliding_attention
+    - sliding_attention
+    - sliding_attention
+    - full_attention
+    - sliding_attention
+    - sliding_attention
+    - sliding_attention
+    - sliding_attention
+    - sliding_attention
+    - full_attention
+    max_position_embeddings: 262144
+    model_type: embedding_gemma2_text
+    num_attention_heads: 4
+    num_hidden_layers: 24
+    num_key_value_heads: 2
+    pad_token_id: 0
+    per_layer_config:
+      '05':
+        head_dim: 512
+        num_key_value_heads: 1
+      '11':
+        head_dim: 512
+        num_key_value_heads: 1
+      '17':
+        head_dim: 512
+        num_key_value_heads: 1
+      '23':
+        head_dim: 512
+        num_key_value_heads: 1
+    rms_norm_eps: 1.0e-06
+    rope_parameters:
+      full_attention:
+        rope_theta: 1000000.0
+        rope_type: default
+      sliding_attention:
+        rope_theta: 10000.0
+        rope_type: default
+    sliding_window: 512
+    vocab_size: 262144
+  transformers_version: 5.18.0.dev0
+  video_token_id: 258884
+  vision_config:
+    _name_or_path: ''
+    architectures: null
+    attention_bias: false
+    attention_dropout: 0.0
+    chunk_size_feed_forward: 0
+    default_output_length: 280
+    dtype: bfloat16
+    global_head_dim: 64
+    head_dim: 64
+    hidden_activation: gelu_pytorch_tanh
+    hidden_size: 768
+    id2label:
+      '0': LABEL_0
+      '1': LABEL_1
+    initializer_range: 0.02
+    intermediate_size: 3072
+    is_encoder_decoder: false
+    label2id:
+      LABEL_0: 0
+      LABEL_1: 1
+    max_position_embeddings: 131072
+    model_type: gemma4_vision
+    num_attention_heads: 12
+    num_hidden_layers: 16
+    num_key_value_heads: 12
+    output_attentions: false
+    output_hidden_states: false
+    patch_size: 16
+    pooling_kernel_size: 3
+    position_embedding_size: 10240
+    problem_type: null
+    return_dict: true
+    rms_norm_eps: 1.0e-06
+    rope_parameters:
+      rope_theta: 100.0
+      rope_type: axial
+    standardize: false
+    use_clipped_linears: false
+  vision_soft_tokens_per_image: 280
+onnxFiles: {}
+safetensorsSizeMb: 648.1
+approxSizeMb: 0.0
+fetchedAt: '2026-12-17T09:33:32.000Z'

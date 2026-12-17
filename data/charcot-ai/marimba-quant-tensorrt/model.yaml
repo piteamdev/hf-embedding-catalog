@@ -1,0 +1,95 @@
+_id: 6b048e7cb955421325cfcfa2
+id: charcot-ai/marimba-quant-tensorrt
+private: false
+pipeline_tag: feature-extraction
+library_name: marimba
+tags:
+- marimba
+- onnx
+- audio
+- speech
+- quantization
+- tensorrt
+- feature-extraction
+- base_model:charcot-ai/marimba
+- base_model:quantized:charcot-ai/marimba
+- license:apache-2.0
+- region:us
+downloads: 0
+likes: 0
+modelId: charcot-ai/marimba-quant-tensorrt
+author: charcot-ai
+sha: ff5e85d1e0f4e62a9af3ac321c810491e819215e
+lastModified: '2026-12-16T18:11:25.000Z'
+gated: false
+disabled: false
+model-index: null
+config: {}
+cardData:
+  license: apache-2.0
+  base_model: charcot-ai/marimba
+  base_model_relation: quantized
+  library_name: marimba
+  pipeline_tag: feature-extraction
+  tags:
+  - audio
+  - speech
+  - quantization
+  - tensorrt
+  - onnx
+siblings:
+- rfilename: .gitattributes
+- rfilename: README.md
+- rfilename: engines/l4-trt10.12.0.36/trt-fp16-strong-2p/part_a.engine
+- rfilename: engines/l4-trt10.12.0.36/trt-fp16-strong-2p/part_b.engine
+- rfilename: engines/l4-trt10.12.0.36/trt-fp16-strong/part_a.engine
+- rfilename: engines/l4-trt10.12.0.36/trt-fp16-strong/part_b.engine
+- rfilename: engines/l4-trt10.12.0.36/trt-fp16/part_a.engine
+- rfilename: engines/l4-trt10.12.0.36/trt-fp16/part_b.engine
+- rfilename: engines/l4-trt10.12.0.36/trt-fp32/part_a.engine
+- rfilename: engines/l4-trt10.12.0.36/trt-fp32/part_b.engine
+- rfilename: engines/l4-trt10.12.0.36/trt-int8-a/part_a.engine
+- rfilename: engines/l4-trt10.12.0.36/trt-int8-a/part_b.engine
+- rfilename: engines/l4-trt10.12.0.36/trt-int8-conv/part_a.engine
+- rfilename: engines/l4-trt10.12.0.36/trt-int8-conv/part_b.engine
+- rfilename: engines/l4-trt10.12.0.36/trt-int8/part_a.engine
+- rfilename: engines/l4-trt10.12.0.36/trt-int8/part_b.engine
+- rfilename: engines/l4-trt10.16.1.11/trt-fp16-strong/part_a.engine
+- rfilename: engines/l4-trt10.16.1.11/trt-fp16-strong/part_b.engine
+- rfilename: engines/l4-trt10.16.1.11/trt-fp16/part_a.engine
+- rfilename: engines/l4-trt10.16.1.11/trt-fp16/part_b.engine
+- rfilename: marimba_trt.py
+- rfilename: onnx/fp16/part_a.onnx
+- rfilename: onnx/fp16/part_b.onnx
+- rfilename: onnx/fp32/part_a.onnx
+- rfilename: onnx/fp32/part_b.onnx
+- rfilename: onnx/int8-qdq-conv/part_a.qdq.onnx
+- rfilename: onnx/int8-qdq-conv/part_b.onnx
+- rfilename: onnx/int8-qdq-layers-1-12/part_a.qdq.onnx
+- rfilename: onnx/int8-qdq-layers-1-12/part_b.onnx
+- rfilename: onnx/int8-qdq/part_a.qdq.onnx
+- rfilename: onnx/int8-qdq/part_b.qdq.onnx
+- rfilename: torch-tensorrt/l4-trt10.12.0.36/part_a.ep
+- rfilename: torch-tensorrt/l4-trt10.12.0.36/part_b.ep
+spaces: []
+createdAt: '2026-11-23T19:05:32.000Z'
+usedStorage: 5418422251
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson: null
+onnxFiles:
+  onnx/fp16/part_a.onnx: 253.7
+  onnx/fp16/part_b.onnx: 115.8
+  onnx/fp32/part_a.onnx: 507.3
+  onnx/fp32/part_b.onnx: 231.5
+  onnx/int8-qdq-conv/part_a.qdq.onnx: 253.8
+  onnx/int8-qdq-conv/part_b.onnx: 115.8
+  onnx/int8-qdq-layers-1-12/part_a.qdq.onnx: 254.6
+  onnx/int8-qdq-layers-1-12/part_b.onnx: 115.8
+  onnx/int8-qdq/part_a.qdq.onnx: 254.6
+  onnx/int8-qdq/part_b.qdq.onnx: 116.2
+safetensorsSizeMb: 0.0
+approxSizeMb: 0.0
+fetchedAt: '2026-12-17T09:33:32.000Z'

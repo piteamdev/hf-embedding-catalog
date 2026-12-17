@@ -1,0 +1,66 @@
+_id: 6b232936be1144e57a84522b
+id: zeromodels/embeddinggemma-300m
+private: false
+pipeline_tag: sentence-similarity
+library_name: zeromodels
+tags:
+- zeromodels
+- keras
+- sentence-transformers
+- sentence-similarity
+- gemma3_text
+- text-embeddings
+- multilingual
+- base_model:google/embeddinggemma-300m
+- base_model:finetune:google/embeddinggemma-300m
+- license:gemma
+- region:us
+downloads: 0
+likes: 0
+modelId: zeromodels/embeddinggemma-300m
+author: zeromodels
+sha: 01c42fad7c814fc669a9e7ee8ff8ede602fae2c1
+lastModified: '2026-12-17T00:22:44.000Z'
+gated: false
+disabled: false
+widgetData:
+- source_sentence: That is a happy person
+  sentences:
+  - That is a happy dog
+  - That is a very happy person
+  - Today is a sunny day
+model-index: null
+config: {}
+cardData:
+  pipeline_tag: sentence-similarity
+  license: gemma
+  base_model: google/embeddinggemma-300m
+  library_name: zeromodels
+  tags:
+  - keras
+  - zeromodels
+  - sentence-transformers
+  - sentence-similarity
+  - gemma3_text
+  - text-embeddings
+  - multilingual
+siblings:
+- rfilename: .gitattributes
+- rfilename: NOTICE
+- rfilename: README.md
+- rfilename: model.weights.h5
+- rfilename: tokenizer.json
+- rfilename: zm_config.json
+- rfilename: zm_preprocessor.json
+spaces: []
+createdAt: '2026-12-17T00:13:42.000Z'
+usedStorage: 1264646136
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson: null
+onnxFiles: {}
+safetensorsSizeMb: 0.0
+approxSizeMb: 0.0
+fetchedAt: '2026-12-17T09:33:32.000Z'

@@ -1,0 +1,116 @@
+_id: 6b224fb582856d9d72526998
+id: ChopinMaster8888/Hydra-Encoder-Omni-1.0
+private: false
+pipeline_tag: feature-extraction
+library_name: transformers
+tags:
+- transformers
+- safetensors
+- universal_anyfile_encoder
+- multimodal
+- embeddings
+- any-file-encoder
+- feature-extraction
+- cross-modal-retrieval
+- siglip2
+- wav2vec2
+- audio
+- video
+- long-context
+- custom_code
+- multilingual
+- dataset:ashraq/esc50
+- base_model:facebook/wav2vec2-large-960h
+- base_model:finetune:facebook/wav2vec2-large-960h
+- license:apache-2.0
+- endpoints_compatible
+- region:us
+downloads: 0
+likes: 0
+modelId: ChopinMaster8888/Hydra-Encoder-Omni-1.0
+author: ChopinMaster8888
+sha: c9145f628e7b7253cd0963d9d6e367b523f57208
+lastModified: '2026-12-16T19:49:21.000Z'
+gated: false
+disabled: false
+model-index: null
+config:
+  auto_map:
+    AutoConfig: configuration_anyfile.UniversalAnyFileConfig
+    AutoModel: modeling_anyfile.UniversalAnyFileEncoder
+  model_type: universal_anyfile_encoder
+cardData:
+  license: apache-2.0
+  library_name: transformers
+  pipeline_tag: feature-extraction
+  base_model:
+  - google/siglip2-large-patch16-384
+  - facebook/wav2vec2-large-960h
+  datasets:
+  - ashraq/esc50
+  language:
+  - multilingual
+  tags:
+  - multimodal
+  - embeddings
+  - any-file-encoder
+  - feature-extraction
+  - cross-modal-retrieval
+  - siglip2
+  - wav2vec2
+  - audio
+  - video
+  - long-context
+  - custom_code
+transformersInfo:
+  auto_model: AutoModel
+siblings:
+- rfilename: .gitattributes
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: configuration_anyfile.py
+- rfilename: model.safetensors
+- rfilename: modeling_anyfile.py
+spaces: []
+createdAt: '2026-12-16T08:45:41.000Z'
+safetensors:
+  parameters:
+    F32: 1200435328
+  total: 1200435328
+usedStorage: 4801890376
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson:
+  transformers_version: 5.20.2
+  architectures: null
+  output_hidden_states: false
+  return_dict: true
+  dtype: null
+  chunk_size_feed_forward: 0
+  is_encoder_decoder: false
+  id2label:
+    '0': LABEL_0
+    '1': LABEL_1
+  label2id:
+    LABEL_0: 0
+    LABEL_1: 1
+  problem_type: null
+  _name_or_path: ''
+  vision_text_model_id: google/siglip2-large-patch16-384
+  audio_model_id: facebook/wav2vec2-large-960h
+  embed_dim: 1024
+  default_max_tokens: 2048
+  default_max_audio_sec: 60.0
+  default_video_frames: 16
+  default_max_pdf_pages: 8
+  model_type: universal_anyfile_encoder
+  output_attentions: false
+  auto_map:
+    AutoConfig: configuration_anyfile.UniversalAnyFileConfig
+    AutoModel: modeling_anyfile.UniversalAnyFileEncoder
+onnxFiles: {}
+safetensorsSizeMb: 4801.9
+approxSizeMb: 4801.7
+fetchedAt: '2026-12-17T09:33:32.000Z'

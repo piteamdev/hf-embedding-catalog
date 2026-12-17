@@ -1,0 +1,66 @@
+_id: 6b0469a90cb022ae395ceea4
+id: charcot-ai/marimba-quant-cpu-int8
+private: false
+pipeline_tag: feature-extraction
+library_name: marimba
+tags:
+- marimba
+- audio
+- speech
+- quantization
+- openvino
+- nncf
+- int8
+- feature-extraction
+- base_model:charcot-ai/marimba
+- base_model:quantized:charcot-ai/marimba
+- license:apache-2.0
+- region:us
+downloads: 0
+likes: 1
+modelId: charcot-ai/marimba-quant-cpu-int8
+author: charcot-ai
+sha: 56459ba75dff5bc7a755bd0b3e489570084fbc6b
+lastModified: '2026-12-16T18:11:20.000Z'
+gated: false
+disabled: false
+model-index: null
+config: {}
+cardData:
+  license: apache-2.0
+  base_model: charcot-ai/marimba
+  base_model_relation: quantized
+  library_name: marimba
+  pipeline_tag: feature-extraction
+  tags:
+  - audio
+  - speech
+  - quantization
+  - openvino
+  - nncf
+  - int8
+siblings:
+- rfilename: .gitattributes
+- rfilename: README.md
+- rfilename: nncf-acc-0p01/encoder.bin
+- rfilename: nncf-acc-0p01/encoder.xml
+- rfilename: nncf-ptq/encoder.bin
+- rfilename: nncf-ptq/encoder.xml
+- rfilename: ov-fp16/encoder.bin
+- rfilename: ov-fp16/encoder.xml
+- rfilename: ov-w8/encoder.bin
+- rfilename: ov-w8/encoder.xml
+- rfilename: pt2e-float-convs/encoder_l12.pt2
+- rfilename: pt2e-float-convs/encoder_l18.pt2
+spaces: []
+createdAt: '2026-11-23T16:28:25.000Z'
+usedStorage: 3928252336
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson: null
+onnxFiles: {}
+safetensorsSizeMb: 0.0
+approxSizeMb: 0.0
+fetchedAt: '2026-12-17T09:33:32.000Z'

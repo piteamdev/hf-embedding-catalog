@@ -1,0 +1,150 @@
+_id: 6b22d5514d289f97c194dbb7
+id: Abhay2310/vektor-82m
+private: false
+pipeline_tag: sentence-similarity
+library_name: sentence-transformers
+tags:
+- sentence-transformers
+- safetensors
+- modernbert
+- sentence-similarity
+- feature-extraction
+- embeddings
+- contrastive-learning
+- pretrained-from-scratch
+- en
+- license:apache-2.0
+- text-embeddings-inference
+- endpoints_compatible
+- region:us
+downloads: 0
+likes: 0
+modelId: Abhay2310/vektor-82m
+author: Abhay2310
+sha: 028300ce8e881b4555d059759e9bb54dc5a06ffc
+lastModified: '2026-12-16T18:40:31.000Z'
+gated: false
+disabled: false
+mask_token: <|mask|>
+widgetData:
+- source_sentence: That is a happy person
+  sentences:
+  - That is a happy dog
+  - That is a very happy person
+  - Today is a sunny day
+model-index: null
+config:
+  architectures:
+  - ModernBertModel
+  model_type: modernbert
+  tokenizer_config:
+    bos_token: <|endoftext|>
+    eos_token: <|endoftext|>
+    sep_token: <|endoftext|>
+    pad_token: <|pad|>
+    cls_token: <|endoftext|>
+    mask_token: <|mask|>
+cardData:
+  license: apache-2.0
+  language:
+  - en
+  library_name: sentence-transformers
+  pipeline_tag: sentence-similarity
+  tags:
+  - sentence-transformers
+  - sentence-similarity
+  - feature-extraction
+  - embeddings
+  - modernbert
+  - contrastive-learning
+  - pretrained-from-scratch
+siblings:
+- rfilename: .gitattributes
+- rfilename: 1_Pooling/config.json
+- rfilename: 2_Normalize/config.json
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: config_sentence_transformers.json
+- rfilename: model.safetensors
+- rfilename: modules.json
+- rfilename: sentence_bert_config.json
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+spaces:
+- Abhay2310/vektor-82M-space
+createdAt: '2026-12-16T18:15:45.000Z'
+safetensors:
+  parameters:
+    F32: 82188864
+  total: 82188864
+usedStorage: 328764968
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson:
+  architectures:
+  - ModernBertModel
+  attention_bias: false
+  attention_dropout: 0.0
+  bos_token_id: 0
+  classifier_activation: gelu
+  classifier_bias: false
+  classifier_dropout: 0.0
+  classifier_pooling: cls
+  cls_token_id: 0
+  decoder_bias: true
+  deterministic_flash_attn: false
+  dtype: float32
+  embedding_dropout: 0.0
+  eos_token_id: 0
+  hidden_activation: gelu
+  hidden_size: 576
+  initializer_cutoff_factor: 2.0
+  initializer_range: 0.02
+  intermediate_size: 1536
+  layer_types:
+  - full_attention
+  - full_attention
+  - full_attention
+  - full_attention
+  - full_attention
+  - full_attention
+  - full_attention
+  - full_attention
+  - full_attention
+  - full_attention
+  - full_attention
+  - full_attention
+  - full_attention
+  - full_attention
+  - full_attention
+  - full_attention
+  local_attention: 128
+  max_position_embeddings: 512
+  mlp_bias: false
+  mlp_dropout: 0.0
+  model_type: modernbert
+  norm_bias: false
+  norm_eps: 1.0e-05
+  num_attention_heads: 9
+  num_hidden_layers: 16
+  pad_token_id: 1
+  rope_parameters:
+    full_attention:
+      rope_theta: 160000.0
+      rope_type: default
+    sliding_attention:
+      rope_theta: 10000.0
+      rope_type: default
+  sep_token_id: 0
+  sparse_pred_ignore_index: -100
+  sparse_prediction: false
+  tie_word_embeddings: true
+  transformers_version: 5.27.0
+  use_cache: false
+  vocab_size: 32064
+onnxFiles: {}
+safetensorsSizeMb: 328.8
+approxSizeMb: 328.8
+fetchedAt: '2026-12-17T09:33:32.000Z'

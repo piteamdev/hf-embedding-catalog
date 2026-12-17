@@ -1,0 +1,119 @@
+_id: 6b1d1350d7e04aa116ef9bef
+id: akashiitkanpur/indian-legal-lm-58m-prior-case-retrieval
+private: false
+pipeline_tag: sentence-similarity
+library_name: transformers
+tags:
+- transformers
+- safetensors
+- legal_lm
+- feature-extraction
+- legal
+- indian-law
+- retrieval
+- prior-case-retrieval
+- custom_code
+- sentence-similarity
+- en
+- base_model:akashiitkanpur/indian-legal-lm-58m
+- base_model:finetune:akashiitkanpur/indian-legal-lm-58m
+- license:other
+- region:us
+downloads: 4
+likes: 0
+modelId: akashiitkanpur/indian-legal-lm-58m-prior-case-retrieval
+author: akashiitkanpur
+sha: 4a1cb09b6a724e757922cd989282a14a1639eb93
+lastModified: '2026-12-17T07:19:19.000Z'
+gated: false
+disabled: false
+widgetData:
+- source_sentence: That is a happy person
+  sentences:
+  - That is a happy dog
+  - That is a very happy person
+  - Today is a sunny day
+model-index: null
+config:
+  architectures:
+  - LegalLMForCaseRetrieval
+  auto_map:
+    AutoConfig: modeling_legal_lm.LegalLMConfig
+    AutoModel: modeling_legal_lm.LegalLMForCaseRetrieval
+  model_type: legal_lm
+  tokenizer_config:
+    bos_token: <s>
+    eos_token: </s>
+    unk_token: <unk>
+    pad_token: <pad>
+cardData:
+  license: other
+  language:
+  - en
+  library_name: transformers
+  pipeline_tag: sentence-similarity
+  base_model: akashiitkanpur/indian-legal-lm-58m
+  tags:
+  - legal
+  - indian-law
+  - retrieval
+  - prior-case-retrieval
+  - custom_code
+transformersInfo:
+  auto_model: AutoModel
+  custom_class: modeling_legal_lm.LegalLMForCaseRetrieval
+  pipeline_tag: feature-extraction
+siblings:
+- rfilename: .gitattributes
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: model.safetensors
+- rfilename: modeling_legal_lm.py
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+- rfilename: training_config.json
+spaces: []
+createdAt: '2026-12-12T09:26:40.000Z'
+safetensors:
+  parameters:
+    F32: 58847040
+  total: 58847040
+usedStorage: 235395816
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 4
+inferenceProviderMapping: {}
+configJson:
+  architectures:
+  - LegalLMForCaseRetrieval
+  attention: mha
+  auto_map:
+    AutoConfig: modeling_legal_lm.LegalLMConfig
+    AutoModel: modeling_legal_lm.LegalLMForCaseRetrieval
+  bidirectional: true
+  bos_token_id: 2
+  chunk_len: 512
+  chunk_select: spread
+  d_model: 576
+  dtype: float32
+  eos_token_id: 3
+  ffn_hidden: 1536
+  fusion_alpha: 0.9
+  max_chars: 32000
+  max_chunks: 8
+  max_len: 1024
+  model_type: legal_lm
+  n_head: 9
+  n_layer: 10
+  pad_token_id: 0
+  proj_dim: 256
+  rms_eps: 1.0e-06
+  rope_base: 10000.0
+  score_kind: maxsim
+  transformers_version: 5.27.1
+  unk_token_id: 1
+  vocab_size: 32768
+onnxFiles: {}
+safetensorsSizeMb: 235.4
+approxSizeMb: 235.4
+fetchedAt: '2026-12-17T09:33:32.000Z'

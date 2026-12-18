@@ -31,14 +31,15 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 0
-likes: 0
+downloads: 3
+likes: 1
 modelId: aigentic/LateOn-Code-ONNX
 author: aigentic
 sha: 96f9ed1c2487900e169ec9e5d8ef24d826532e0d
 lastModified: '2026-06-21T06:41:25.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: That is a happy person
   sentences:
@@ -1040,7 +1041,7 @@ cardData:
   base_model:
   - lightonai/LateOn-Code
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -1060,8 +1061,10 @@ siblings:
 - rfilename: tokenizer_config.json
 spaces: []
 createdAt: '2026-06-21T06:41:13.000Z'
-usedStorage: 0
-downloadsAllTime: 0
+usedStorage: 1559423636
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 61
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -1117,4 +1120,4 @@ onnxFiles:
   onnx/model_uint8.onnx: 149.9
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-21T08:06:45.000Z'
+fetchedAt: '2026-12-18T09:22:46.000Z'

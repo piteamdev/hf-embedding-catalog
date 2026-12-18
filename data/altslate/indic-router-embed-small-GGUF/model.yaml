@@ -1,0 +1,106 @@
+_id: 6b23cb8ccc47083bfd546508
+id: altslate/indic-router-embed-small-GGUF
+private: false
+pipeline_tag: sentence-similarity
+tags:
+- gguf
+- llama.cpp
+- router
+- llm-routing
+- semantic-router
+- intent-routing
+- intent-classification
+- hinglish
+- indic
+- india
+- sentence-similarity
+- en
+- hi
+- bn
+- ta
+- te
+- kn
+- ml
+- mr
+- gu
+- ur
+- pa
+- or
+- base_model:altslate/indic-router-embed-small
+- base_model:quantized:altslate/indic-router-embed-small
+- license:apache-2.0
+- endpoints_compatible
+- region:us
+- feature-extraction
+downloads: 0
+likes: 0
+modelId: altslate/indic-router-embed-small-GGUF
+author: altslate
+sha: a59f25019aa02c49af5550ca42139a2d97128c5a
+lastModified: '2026-12-17T11:49:43.000Z'
+gated: false
+disabled: false
+widgetData:
+- source_sentence: That is a happy person
+  sentences:
+  - That is a happy dog
+  - That is a very happy person
+  - Today is a sunny day
+model-index: null
+config: {}
+cardData:
+  license: apache-2.0
+  base_model: altslate/indic-router-embed-small
+  base_model_relation: quantized
+  language:
+  - en
+  - hi
+  - bn
+  - ta
+  - te
+  - kn
+  - ml
+  - mr
+  - gu
+  - ur
+  - pa
+  - or
+  pipeline_tag: sentence-similarity
+  tags:
+  - gguf
+  - llama.cpp
+  - router
+  - llm-routing
+  - semantic-router
+  - intent-routing
+  - intent-classification
+  - hinglish
+  - indic
+  - india
+gguf:
+  total: 140493696
+  architecture: modern-bert
+  context_length: 8192
+  causal: false
+  bos_token: <bos>
+  eos_token: <eos>
+  pooling_type: 1
+  totalFileSize: 295894624
+siblings:
+- rfilename: .gitattributes
+- rfilename: README.md
+- rfilename: dense.npz
+- rfilename: indic-router-embed-small-F16.gguf
+- rfilename: indic-router-embed-small-Q8_0.gguf
+spaces: []
+createdAt: '2026-12-17T11:46:20.000Z'
+usedStorage: 461670074
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson: null
+onnxFiles: {}
+safetensorsSizeMb: 0.0
+approxSizeMb: 0.0
+fetchedAt: '2026-12-18T09:22:46.000Z'

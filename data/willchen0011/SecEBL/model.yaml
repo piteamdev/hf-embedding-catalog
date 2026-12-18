@@ -18,18 +18,19 @@ tags:
 - sentence-similarity
 - base_model:Alibaba-NLP/gte-modernbert-base
 - base_model:finetune:Alibaba-NLP/gte-modernbert-base
-- license:other
+- license:apache-2.0
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 0
+downloads: 33
 likes: 1
 modelId: willchen0011/SecEBL
 author: willchen0011
-sha: 8ae30a311514491707b25e9a00cbe1919645f8c8
-lastModified: '2026-06-21T03:17:34.000Z'
+sha: 21c1d18c98d8ecf49fdbb08713ec2d5cdecef1c3
+lastModified: '2026-06-24T14:34:32.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: That is a happy person
   sentences:
@@ -48,8 +49,7 @@ config:
     sep_token: '[SEP]'
     unk_token: '[UNK]'
 cardData:
-  license: other
-  license_name: secebl-model-license-1.0
+  license: apache-2.0
   base_model: Alibaba-NLP/gte-modernbert-base
   library_name: sentence-transformers
   pipeline_tag: sentence-similarity
@@ -70,14 +70,20 @@ siblings:
 - rfilename: README.md
 - rfilename: config.json
 - rfilename: config_sentence_transformers.json
+- rfilename: examples/README.md
+- rfilename: examples/k8s/example_gold.rev20.jsonl
+- rfilename: examples/k8s/example_sessions.jsonl
+- rfilename: examples/linux/example_gold.rev20.jsonl
+- rfilename: examples/linux/example_sessions.jsonl
+- rfilename: examples/manifest.json
 - rfilename: l2_artifacts/README.md
 - rfilename: l2_artifacts/logreg.joblib
 - rfilename: l2_artifacts/tag_risk_policy.rev20.json
 - rfilename: l2_artifacts/train_summary.json
 - rfilename: model.safetensors
 - rfilename: modules.json
+- rfilename: rev20_tag_rfc.md
 - rfilename: schema/tags_schema_rev20.json
-- rfilename: score_calibration.rev20.json
 - rfilename: semantic_texts.jsonl
 - rfilename: sentence_bert_config.json
 - rfilename: special_tokens_map.json
@@ -85,8 +91,15 @@ siblings:
 - rfilename: tokenizer_config.json
 spaces: []
 createdAt: '2026-06-20T12:42:33.000Z'
-usedStorage: 0
-downloadsAllTime: 0
+safetensors:
+  parameters:
+    F32: 149014272
+  total: 149014272
+  totalFileSize: 596070136
+usedStorage: 613300218
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 518
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -133,5 +146,5 @@ configJson:
   vocab_size: 50368
 onnxFiles: {}
 safetensorsSizeMb: 596.1
-approxSizeMb: 0.0
-fetchedAt: '2026-06-21T08:06:45.000Z'
+approxSizeMb: 596.1
+fetchedAt: '2026-12-18T09:22:46.000Z'

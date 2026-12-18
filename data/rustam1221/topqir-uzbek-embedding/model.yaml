@@ -1,0 +1,290 @@
+_id: 6b24baee3e53f7851401dc57
+id: rustam1221/topqir-uzbek-embedding
+private: false
+pipeline_tag: sentence-similarity
+library_name: sentence-transformers
+tags:
+- sentence-transformers
+- onnx
+- safetensors
+- openvino
+- modernbert
+- feature-extraction
+- sentence-similarity
+- text-embeddings
+- retrieval
+- rag
+- semantic-search
+- matryoshka
+- knowledge-distillation
+- uzbek
+- uz
+- ru
+- en
+- dataset:Digitaluz/uzbek-language-corpus
+- dataset:miracl/miracl
+- arxiv:2612.01794
+- base_model:hotchpotch/bekko-embedding-v1-a25m
+- base_model:quantized:hotchpotch/bekko-embedding-v1-a25m
+- license:mit
+- model-index
+- text-embeddings-inference
+- endpoints_compatible
+- region:us
+downloads: 0
+likes: 1
+modelId: rustam1221/topqir-uzbek-embedding
+author: rustam1221
+sha: c9c4a840f95d549ecb89cadb9d4534e6cb4ddade
+lastModified: '2026-12-18T05:02:36.000Z'
+gated: false
+disabled: false
+mask_token: <mask>
+model-index:
+- name: topqir-uzbek-embedding
+  results:
+  - task:
+      type: retrieval
+      name: Retrieval
+    dataset:
+      name: Belebele (uzn_Latn, question to passage)
+      type: facebook/belebele
+      config: uzn_Latn
+      split: test
+    metrics:
+    - type: accuracy_at_1
+      value: 83.1
+      name: Accuracy@1
+      verified: false
+  - task:
+      type: retrieval
+      name: Retrieval
+    dataset:
+      name: Belebele (rus_Cyrl, question to passage)
+      type: facebook/belebele
+      config: rus_Cyrl
+      split: test
+    metrics:
+    - type: accuracy_at_1
+      value: 75
+      name: Accuracy@1
+      verified: false
+  - task:
+      type: retrieval
+      name: Retrieval
+    dataset:
+      name: Belebele (eng_Latn, question to passage)
+      type: facebook/belebele
+      config: eng_Latn
+      split: test
+    metrics:
+    - type: accuracy_at_1
+      value: 90.6
+      name: Accuracy@1
+      verified: false
+  - task:
+      type: retrieval
+      name: Retrieval
+    dataset:
+      name: Uzbek news retrieval
+      type: Dovud-Asadov/uzbek-embedding-dataset
+      split: test
+    metrics:
+    - type: accuracy_at_1
+      value: 77.7
+      name: Accuracy@1
+      verified: false
+config:
+  architectures:
+  - ModernBertModel
+  model_type: modernbert
+  tokenizer_config:
+    bos_token: <bos>
+    eos_token: <eos>
+    unk_token: <unk>
+    sep_token: <eos>
+    pad_token: <pad>
+    cls_token: <bos>
+    mask_token: <mask>
+cardData:
+  language:
+  - uz
+  - ru
+  - en
+  license: mit
+  base_model: hotchpotch/bekko-embedding-v1-a25m
+  library_name: sentence-transformers
+  pipeline_tag: sentence-similarity
+  tags:
+  - sentence-transformers
+  - feature-extraction
+  - sentence-similarity
+  - text-embeddings
+  - retrieval
+  - rag
+  - semantic-search
+  - matryoshka
+  - knowledge-distillation
+  - modernbert
+  - uzbek
+  - openvino
+  - onnx
+  datasets:
+  - Digitaluz/uzbek-language-corpus
+  - miracl/miracl
+  model-index:
+  - name: topqir-uzbek-embedding
+    results:
+    - task:
+        type: retrieval
+        name: Retrieval
+      dataset:
+        name: Belebele (uzn_Latn, question to passage)
+        type: facebook/belebele
+        config: uzn_Latn
+        split: test
+      metrics:
+      - type: accuracy_at_1
+        value: 83.1
+        name: Accuracy@1
+        verified: false
+    - task:
+        type: retrieval
+        name: Retrieval
+      dataset:
+        name: Belebele (rus_Cyrl, question to passage)
+        type: facebook/belebele
+        config: rus_Cyrl
+        split: test
+      metrics:
+      - type: accuracy_at_1
+        value: 75
+        name: Accuracy@1
+        verified: false
+    - task:
+        type: retrieval
+        name: Retrieval
+      dataset:
+        name: Belebele (eng_Latn, question to passage)
+        type: facebook/belebele
+        config: eng_Latn
+        split: test
+      metrics:
+      - type: accuracy_at_1
+        value: 90.6
+        name: Accuracy@1
+        verified: false
+    - task:
+        type: retrieval
+        name: Retrieval
+      dataset:
+        name: Uzbek news retrieval
+        type: Dovud-Asadov/uzbek-embedding-dataset
+        split: test
+      metrics:
+      - type: accuracy_at_1
+        value: 77.7
+        name: Accuracy@1
+        verified: false
+siblings:
+- rfilename: .gitattributes
+- rfilename: 1_Pooling/config.json
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: config_sentence_transformers.json
+- rfilename: model.safetensors
+- rfilename: modules.json
+- rfilename: onnx/model.onnx
+- rfilename: onnx/model_quantized.onnx
+- rfilename: openvino/openvino_model.bin
+- rfilename: openvino/openvino_model.xml
+- rfilename: openvino/openvino_model_qint8.bin
+- rfilename: openvino/openvino_model_qint8.xml
+- rfilename: sentence_bert_config.json
+- rfilename: special_tokens_map.json
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+spaces:
+- rustam1221/topqir-demo
+createdAt: '2026-12-18T04:47:42.000Z'
+safetensors:
+  parameters:
+    F32: 70745088
+  total: 70745088
+  totalFileSize: 282988128
+usedStorage: 717663653
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson:
+  architectures:
+  - ModernBertModel
+  attention_bias: false
+  attention_dropout: 0.0
+  bos_token_id: 2
+  classifier_activation: gelu
+  classifier_bias: false
+  classifier_dropout: 0.0
+  classifier_pooling: mean
+  cls_token_id: 1
+  decoder_bias: true
+  deterministic_flash_attn: false
+  dtype: float32
+  embedding_dropout: 0.0
+  eos_token_id: 1
+  global_attn_every_n_layers: 3
+  global_rope_theta: 160000.0
+  gradient_checkpointing: false
+  hidden_activation: gelu
+  hidden_size: 384
+  initializer_cutoff_factor: 2.0
+  initializer_range: 0.02
+  intermediate_size: 1152
+  layer_norm_eps: 1.0e-05
+  layer_types:
+  - full_attention
+  - sliding_attention
+  - sliding_attention
+  - full_attention
+  - sliding_attention
+  - sliding_attention
+  - full_attention
+  - sliding_attention
+  - sliding_attention
+  - full_attention
+  - sliding_attention
+  - sliding_attention
+  - full_attention
+  local_attention: 128
+  local_rope_theta: 160000.0
+  mask_token_id: 4
+  max_position_embeddings: 8192
+  mlp_bias: false
+  mlp_dropout: 0.0
+  model_type: modernbert
+  norm_bias: false
+  norm_eps: 1.0e-05
+  num_attention_heads: 6
+  num_hidden_layers: 13
+  pad_token_id: 0
+  position_embedding_type: sans_pos
+  repad_logits_with_grad: false
+  rope_parameters:
+    full_attention:
+      rope_theta: 160000
+      rope_type: default
+    sliding_attention:
+      rope_theta: 160000
+      rope_type: default
+  sep_token_id: 1
+  sparse_pred_ignore_index: -100
+  sparse_prediction: false
+  transformers_version: 4.57.6
+  vocab_size: 119309
+onnxFiles:
+  onnx/model.onnx: 146.0
+  onnx/model_quantized.onnx: 71.5
+safetensorsSizeMb: 283.0
+approxSizeMb: 283.0
+fetchedAt: '2026-12-18T09:22:46.000Z'

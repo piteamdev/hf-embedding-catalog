@@ -1,0 +1,266 @@
+_id: 6b24d8855357a4830a2fc5dc
+id: TIB/SCI-JEPA-1.0
+private: false
+pipeline_tag: feature-extraction
+library_name: pytorch
+tags:
+- pytorch
+- safetensors
+- jepa
+- self-supervised-learning
+- world-model
+- graph-neural-network
+- scientific-knowledge
+- scientific-reasoning
+- knowledge-graph
+- feature-extraction
+- en
+- arxiv:2507.14014
+- arxiv:2602.05784
+- arxiv:2509.16576
+- license:cc-by-nc-4.0
+- region:us
+downloads: 0
+likes: 0
+modelId: TIB/SCI-JEPA-1.0
+author: TIB
+sha: 762af5fb29e9e1873852f30a0f8a123d25b35e35
+lastModified: '2026-12-18T07:18:23.000Z'
+gated: false
+disabled: false
+model-index: null
+config: {}
+cardData:
+  license: cc-by-nc-4.0
+  language:
+  - en
+  library_name: pytorch
+  pipeline_tag: feature-extraction
+  tags:
+  - jepa
+  - self-supervised-learning
+  - world-model
+  - graph-neural-network
+  - scientific-knowledge
+  - scientific-reasoning
+  - knowledge-graph
+  - safetensors
+siblings:
+- rfilename: .gitattributes
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: model.safetensors
+- rfilename: results.json
+spaces: []
+createdAt: '2026-12-18T06:53:57.000Z'
+safetensors:
+  parameters:
+    F32: 71278976
+  total: 71278976
+  totalFileSize: 285147048
+usedStorage: 285147048
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson:
+  model_name: SCI-JEPA-1.0
+  model_family: SCI-JEPA
+  code_package: sci_jepa
+  max_papers: 0
+  data_seed: 0
+  rows_per_shard: 100
+  field_balance: temperature
+  field_alpha: 0.5
+  field_cap: 0
+  field_pool: 4
+  train_domain_alpha: 0.5
+  primary_average: macro
+  min_domain_queries: 20
+  min_domains: 3
+  year_min: 1900
+  year_max: 2100
+  index_on_disk: true
+  gpu_lr_rule: sqrt
+  synthetic: false
+  ku_mode: section
+  pm_templates: full
+  split_mode: time
+  time_T: 2023
+  test_open_ended: true
+  encoder_cutoff_year: 2024
+  split_seed: 42
+  split:
+  - 0.8
+  - 0.1
+  - 0.1
+  ku_min_chars: 20
+  optional_kus: []
+  min_kus_per_paper: 8
+  required_kus:
+  - result
+  - claim
+  embedder: gte-modernbert
+  embed_model: Alibaba-NLP/gte-modernbert-base
+  embed_max_tokens: 2048
+  embed_batch: 256
+  embed_prefix: ''
+  embed_long_texts: truncate
+  embed_shorten: false
+  embed_chunk: 262144
+  snippet_chars: 240
+  proxy_types:
+  - method
+  proxy_tau: 0.86
+  proxy_topk: 10
+  target_types:
+  - context
+  - question
+  - method
+  - procedure
+  - result
+  - interpretation
+  - limitation
+  - claim
+  - evidence
+  - implication
+  mask_schedule: mixed
+  replay_frac: 0.0
+  epochs: 1.0
+  min_epochs: 10
+  patience: 0
+  select_best: true
+  select_metric: reasoning_index
+  n_subgraphs: 8
+  hops: 2
+  fill_policy: same_subfield
+  max_comp_per_paper: 24
+  mask_policy: token+edges+children+siblings
+  audit_tau: 0.87
+  audit_drop: false
+  resample_each_epoch: true
+  use_degree_features: false
+  n_probe_edges: 4
+  task_mask_p: 0.5
+  motif_p: 0.0
+  rwse_steps: 0
+  ku_subgraph: true
+  max_sent_per_ku: 16
+  typed_channels: true
+  sent_mask_p: 0.6
+  sent_mask_k: 2
+  edit_p: 0.25
+  lambda_vicreg: 0.1
+  lambda_equi: 0.3
+  equi_kinds:
+  - direction
+  - negation
+  - number
+  - substitution
+  equi_dim: 32
+  equi_batch: 32
+  lit_p: 0.3
+  lit_keep:
+  - question
+  equi_space: rank
+  equi_margin: 0.1
+  equi_start_frac: 0.3
+  equi_ramp_frac: 0.2
+  equi_start: 3.0
+  lit_edges: true
+  fuse:
+  - text
+  - bm25
+  split_papers: []
+  baseline: ''
+  llm_score: pmi
+  llm_dtype: bfloat16
+  llm_mps_dtype: float32
+  llm_batch: 8
+  llm_ctx_tokens: 1536
+  llm_cand_tokens: 256
+  llm_eval_instances: 600
+  llm_shape_bucket: 64
+  llm_allow_cpu: false
+  encoder: rgat
+  wm_p_action: 0.0
+  geometry: flat-cosine
+  curvature: 1.0
+  attention: softmax
+  free_radius: false
+  d_model: 512
+  n_heads: 8
+  enc_layers: 8
+  pred_layers: 6
+  dropout: 0.0
+  feat_dim: 768
+  jepa_loss: l2
+  target_scope: paper
+  lambda_inv: 0.0
+  lambda_reg: 0.0
+  reg_grouping: across
+  reg_projections: 64
+  lambda_contrast: 0.0
+  contrast_margin: 0.5
+  lambda_align: 0.0
+  align_tau: 0.1
+  shape_spec: null
+  lambda_shacl: 0.0
+  tnorm: product
+  shape_depth: null
+  shape_factored: true
+  shape_subset: all
+  batch_size: 128
+  steps: 200000
+  steps_per_epoch: 1000
+  lr: 0.0003
+  train_steps: 200000
+  warmup: 20000
+  lr_schedule: cosine
+  lr_min: 1.0e-06
+  weight_decay: 0.05
+  ema_start: 0.996
+  ema_end: 1.0
+  grad_clip: 1.0
+  seeds:
+  - 0
+  - 1
+  - 2
+  attn_impl: sdpa
+  amp: bf16
+  prefetch: 2
+  batch_workers: 8
+  tf32: true
+  fused_adamw: true
+  targets_per_instance: 1
+  embed_bucket: 8
+  embed_tokens: 32768
+  embed_dtype: float16
+  eval_instances: 4000
+  eval_bank_papers: 0
+  balanced_k: 100
+  sim_threshold: 0.8
+  candidate_encoder: ''
+  pool_mode: topic
+  mp_filter: true
+  mp_filter_tau: 0.9
+  mp_kind_tau: 0.9
+  minimal_pairs: true
+  probe_papers: 200
+  log_every: 4000
+  eval_every: 20000
+  live_eval_instances: 300
+  neuron_report: true
+  neuron_instances: 128
+  eval_at_epochs: true
+  epoch_eval_instances: 1000
+  eval_tasks: true
+  task_eval_instances: 1500
+  test_task_instances: 2000
+  save_model: true
+  epoch_worldview: true
+  eval_worldview: true
+onnxFiles: {}
+safetensorsSizeMb: 285.1
+approxSizeMb: 285.1
+fetchedAt: '2026-12-18T09:22:46.000Z'

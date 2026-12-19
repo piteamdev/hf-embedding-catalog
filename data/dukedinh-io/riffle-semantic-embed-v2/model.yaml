@@ -1,0 +1,78 @@
+_id: 6b1deb8709012bdd9f2b0ccc
+id: dukedinh-io/riffle-semantic-embed-v2
+private: false
+pipeline_tag: feature-extraction
+library_name: onnx
+tags:
+- onnx
+- riffle
+- on-device
+- int8
+- sentence-embeddings
+- feature-extraction
+- semantic-search
+- sentence-transformers
+- multilingual
+- en
+- vi
+- base_model:sentence-transformers/distiluse-base-multilingual-cased-v2
+- base_model:quantized:sentence-transformers/distiluse-base-multilingual-cased-v2
+- license:apache-2.0
+- region:us
+downloads: 0
+likes: 0
+modelId: dukedinh-io/riffle-semantic-embed-v2
+author: dukedinh-io
+sha: 36bdf59234fd4f93af226d9379e7117e48b03021
+lastModified: '2026-12-19T07:08:26.000Z'
+gated: false
+disabled: false
+mask_token: '[MASK]'
+model-index: null
+config:
+  tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
+    cls_token: '[CLS]'
+    mask_token: '[MASK]'
+cardData:
+  language:
+  - multilingual
+  - en
+  - vi
+  license: apache-2.0
+  base_model: sentence-transformers/distiluse-base-multilingual-cased-v2
+  tags:
+  - riffle
+  - on-device
+  - onnx
+  - int8
+  - sentence-embeddings
+  - feature-extraction
+  - semantic-search
+  - sentence-transformers
+  pipeline_tag: feature-extraction
+  library_name: onnx
+siblings:
+- rfilename: .gitattributes
+- rfilename: LICENSE
+- rfilename: README.md
+- rfilename: manifest.json
+- rfilename: riffle_semantic_embed_v2_int8.onnx
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+- rfilename: vocab.txt
+spaces: []
+createdAt: '2026-12-13T00:49:11.000Z'
+usedStorage: 65115416
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson: null
+onnxFiles:
+  riffle_semantic_embed_v2_int8.onnx: 65.1
+safetensorsSizeMb: 0.0
+approxSizeMb: 0.0
+fetchedAt: '2026-12-19T09:01:34.000Z'

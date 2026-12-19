@@ -1,0 +1,109 @@
+_id: 6b2636b37c4d3bb2efd4c6ed
+id: cycloevan/ransom-similarity
+private: false
+pipeline_tag: feature-extraction
+library_name: transformers
+tags:
+- transformers
+- safetensors
+- malware-analysis
+- ransomware
+- binary-code-similarity
+- assembly
+- distilbert
+- simcse
+- siamese
+- feature-extraction
+- base_model:distilbert/distilbert-base-uncased
+- base_model:finetune:distilbert/distilbert-base-uncased
+- license:apache-2.0
+- endpoints_compatible
+- region:us
+downloads: 0
+likes: 0
+modelId: cycloevan/ransom-similarity
+author: cycloevan
+sha: fe05e2c5c13adf1d05a215afe4edc77205f34a7b
+lastModified: '2026-12-19T08:46:57.000Z'
+gated: false
+disabled: false
+model-index: null
+config: {}
+cardData:
+  license: apache-2.0
+  library_name: transformers
+  base_model: distilbert/distilbert-base-uncased
+  pipeline_tag: feature-extraction
+  tags:
+  - malware-analysis
+  - ransomware
+  - binary-code-similarity
+  - assembly
+  - distilbert
+  - simcse
+  - siamese
+transformersInfo:
+  auto_model: AutoModel
+siblings:
+- rfilename: .gitattributes
+- rfilename: README.md
+- rfilename: eval/mlm_eval_history.json
+- rfilename: eval/siamese-v1_pair_eval.json
+- rfilename: eval/siamese-v1_sample_eval.json
+- rfilename: legacy/binary-classifier/config.json
+- rfilename: legacy/binary-classifier/model.safetensors
+- rfilename: legacy/binary-classifier/special_tokens_map.json
+- rfilename: legacy/binary-classifier/tokenizer_config.json
+- rfilename: legacy/binary-classifier/vocab.txt
+- rfilename: legacy/family-classifier-95/config.json
+- rfilename: legacy/family-classifier-95/model.safetensors
+- rfilename: legacy/family-classifier-95/special_tokens_map.json
+- rfilename: legacy/family-classifier-95/tokenizer_config.json
+- rfilename: legacy/family-classifier-95/vocab.txt
+- rfilename: mlm/config.json
+- rfilename: mlm/model.safetensors
+- rfilename: mlm/special_tokens_map.json
+- rfilename: mlm/tokenizer.json
+- rfilename: mlm/tokenizer_config.json
+- rfilename: mlm/training_meta.json
+- rfilename: siamese-v1/encoder/config.json
+- rfilename: siamese-v1/encoder/model.safetensors
+- rfilename: siamese-v1/heads.safetensors
+- rfilename: siamese-v1/model_config.json
+- rfilename: siamese-v1/reference_db.npz
+- rfilename: siamese-v1/special_tokens_map.json
+- rfilename: siamese-v1/tokenizer.json
+- rfilename: siamese-v1/tokenizer_config.json
+- rfilename: siamese-v1/training_meta.json
+- rfilename: siamese-v2/encoder/config.json
+- rfilename: siamese-v2/encoder/model.safetensors
+- rfilename: siamese-v2/heads.safetensors
+- rfilename: siamese-v2/model_config.json
+- rfilename: siamese-v2/special_tokens_map.json
+- rfilename: siamese-v2/tokenizer.json
+- rfilename: siamese-v2/tokenizer_config.json
+- rfilename: siamese-v2/training_meta.json
+- rfilename: simcse/config.json
+- rfilename: simcse/model.safetensors
+- rfilename: simcse/special_tokens_map.json
+- rfilename: simcse/tokenizer.json
+- rfilename: simcse/tokenizer_config.json
+- rfilename: simcse/training_meta.json
+- rfilename: tokenizer/special_tokens_map.json
+- rfilename: tokenizer/tokenizer.json
+- rfilename: tokenizer/tokenizer_config.json
+- rfilename: tokenizer/train_meta.json
+- rfilename: tokenizer/validation_report.json
+- rfilename: tokenizer/vocab.txt
+spaces: []
+createdAt: '2026-12-19T07:48:03.000Z'
+usedStorage: 1376637236
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson: null
+onnxFiles: {}
+safetensorsSizeMb: 1371.4
+approxSizeMb: 0.0
+fetchedAt: '2026-12-19T09:01:34.000Z'

@@ -1,0 +1,240 @@
+_id: 6b1b221fe3099b07f9914f22
+id: carlanomaly/mask4former-carla-lidar
+private: false
+pipeline_tag: feature-extraction
+library_name: transformers
+tags:
+- transformers
+- safetensors
+- carla-mask4former
+- feature-extraction
+- lidar
+- point-cloud
+- lidar-segmentation
+- panoptic-segmentation
+- semantic-segmentation
+- mask4former
+- carla
+- autonomous-driving
+- synthetic-data
+- carlanomaly
+- custom_code
+- arxiv:2102.12472
+- arxiv:2612.06583
+- license:cc-by-4.0
+- region:us
+downloads: 0
+likes: 0
+modelId: carlanomaly/mask4former-carla-lidar
+author: carlanomaly
+sha: 882c6d59fccc5e991b369a1d221ca40d2abb22ab
+lastModified: '2026-12-18T20:08:27.000Z'
+gated: false
+disabled: false
+model-index: null
+config:
+  architectures:
+  - CarlaMask4Former
+  auto_map:
+    AutoConfig: configuration_carla_mask4former.CarlaMask4FormerConfig
+    AutoModel: modeling_carla_mask4former.CarlaMask4Former
+  model_type: carla-mask4former
+cardData:
+  license: cc-by-4.0
+  library_name: transformers
+  tags:
+  - lidar
+  - point-cloud
+  - lidar-segmentation
+  - panoptic-segmentation
+  - semantic-segmentation
+  - mask4former
+  - carla
+  - autonomous-driving
+  - synthetic-data
+  - carlanomaly
+transformersInfo:
+  auto_model: AutoModel
+  custom_class: modeling_carla_mask4former.CarlaMask4Former
+  pipeline_tag: feature-extraction
+siblings:
+- rfilename: .gitattributes
+- rfilename: LICENSE.mask4former
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: configuration_carla_mask4former.py
+- rfilename: m4f_attention.py
+- rfilename: m4f_mask4former.py
+- rfilename: m4f_position_embedding.py
+- rfilename: m4f_res16unet.py
+- rfilename: media/clip.mp4
+- rfilename: media/clip_instances.mp4
+- rfilename: media/preview.jpg
+- rfilename: model.safetensors
+- rfilename: modeling_carla_mask4former.py
+- rfilename: training_config.yaml
+spaces: []
+createdAt: '2026-12-10T22:05:19.000Z'
+safetensors:
+  parameters:
+    F32: 39657057
+  total: 39657057
+  totalFileSize: 158682980
+usedStorage: 165440084
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson:
+  architectures:
+  - CarlaMask4Former
+  auto_map:
+    AutoConfig: configuration_carla_mask4former.CarlaMask4FormerConfig
+    AutoModel: modeling_carla_mask4former.CarlaMask4Former
+  backbone_kwargs:
+    bn_momentum: 0.02
+    conv1_kernel_size: 3
+    in_channels: 2
+    init_dim: 32
+    layers:
+    - 2
+    - 3
+    - 4
+    - 6
+    - 2
+    - 2
+    - 2
+    - 2
+    out_channels: 26
+    planes:
+    - 32
+    - 64
+    - 128
+    - 256
+    - 256
+    - 128
+    - 96
+    - 96
+  carla_tag_to_learning_id:
+    '0': 0
+    '1': 10
+    '2': 11
+    '3': 12
+    '4': 13
+    '5': 14
+    '6': 15
+    '7': 1
+    '8': 16
+    '9': 17
+    '10': 18
+    '11': 0
+    '12': 2
+    '13': 3
+    '14': 4
+    '15': 5
+    '16': 6
+    '17': 7
+    '18': 8
+    '19': 9
+    '20': 19
+    '21': 20
+    '22': 0
+    '23': 21
+    '24': 22
+    '25': 23
+    '26': 24
+    '27': 25
+    '28': 26
+  dtype: float32
+  id2label:
+    '0': traffic-light
+    '1': pedestrian
+    '2': rider
+    '3': car
+    '4': truck
+    '5': bus
+    '6': train
+    '7': motorcycle
+    '8': bicycle
+    '9': road
+    '10': sidewalk
+    '11': building
+    '12': wall
+    '13': fence
+    '14': pole
+    '15': traffic-sign
+    '16': vegetation
+    '17': terrain
+    '18': static
+    '19': dynamic
+    '20': water
+    '21': road-line
+    '22': ground
+    '23': bridge
+    '24': rail-track
+    '25': guard-rail
+  label2id:
+    bicycle: 8
+    bridge: 23
+    building: 11
+    bus: 5
+    car: 3
+    dynamic: 19
+    fence: 13
+    ground: 22
+    guard-rail: 25
+    motorcycle: 7
+    pedestrian: 1
+    pole: 14
+    rail-track: 24
+    rider: 2
+    road: 9
+    road-line: 21
+    sidewalk: 10
+    static: 18
+    terrain: 17
+    traffic-light: 0
+    traffic-sign: 15
+    train: 6
+    truck: 4
+    vegetation: 16
+    wall: 12
+    water: 20
+  model_kwargs:
+    dim_feedforward: 1024
+    mask_dim: 128
+    num_decoders: 3
+    num_heads: 8
+    num_labels: 26
+    num_levels: 4
+    num_queries: 100
+    sample_sizes:
+    - 4000
+    - 8000
+    - 16000
+    - 32000
+  model_type: carla-mask4former
+  stuff_class_ids:
+  - 9
+  - 10
+  - 11
+  - 12
+  - 13
+  - 14
+  - 15
+  - 16
+  - 17
+  - 18
+  - 19
+  - 20
+  - 21
+  - 22
+  - 23
+  - 24
+  - 25
+  transformers_version: 5.21.0
+  voxel_size: 0.05
+onnxFiles: {}
+safetensorsSizeMb: 158.7
+approxSizeMb: 158.6
+fetchedAt: '2026-12-19T09:01:34.000Z'

@@ -1,0 +1,196 @@
+_id: 6b1efd531be747ba0b240047
+id: RikkaBotan/NexteraBERTv2-JaEn-base-msmarco-ja
+private: false
+pipeline_tag: sentence-similarity
+library_name: sentence-transformers
+tags:
+- sentence-transformers
+- safetensors
+- nexterabert_v2
+- sentence-similarity
+- feature-extraction
+- mteb
+- custom_code
+- ja
+- en
+- dataset:sentence-transformers/msmarco-co-condenser-margin-mse-sym-mnrl-mean-v1
+- dataset:hpprc/msmarco-ja
+- base_model:RikkaBotan/NexteraBERTv2-JaEn-base
+- base_model:finetune:RikkaBotan/NexteraBERTv2-JaEn-base
+- license:cc-by-nc-4.0
+- endpoints_compatible
+- region:us
+downloads: 0
+likes: 0
+modelId: RikkaBotan/NexteraBERTv2-JaEn-base-msmarco-ja
+author: RikkaBotan
+sha: e6e0033d8987d3254a83c83b058fa24c35ae4980
+lastModified: '2026-12-18T17:42:04.000Z'
+gated: false
+disabled: false
+mask_token: '[MASK]'
+model-index: null
+config:
+  architectures:
+  - NexteraBERTv2Model
+  auto_map:
+    AutoConfig: configuration_nexterabert_v2.NexteraBERTv2Config
+    AutoModel: modeling_nexterabert_v2_hf.NexteraBERTv2Model
+    AutoModelForMaskedLM: modeling_nexterabert_v2_hf.NexteraBERTv2ForMaskedLM
+    AutoModelForMultipleChoice: modeling_nexterabert_v2_hf.NexteraBERTv2ForMultipleChoice
+    AutoModelForQuestionAnswering: modeling_nexterabert_v2_hf.NexteraBERTv2ForQuestionAnswering
+    AutoModelForSequenceClassification: modeling_nexterabert_v2_hf.NexteraBERTv2ForSequenceClassification
+    AutoModelForTokenClassification: modeling_nexterabert_v2_hf.NexteraBERTv2ForTokenClassification
+  model_type: nexterabert_v2
+  tokenizer_config:
+    bos_token: '[CLS]'
+    eos_token: '[SEP]'
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
+    cls_token: '[CLS]'
+    mask_token: '[MASK]'
+cardData:
+  license: cc-by-nc-4.0
+  language:
+  - ja
+  - en
+  library_name: sentence-transformers
+  pipeline_tag: sentence-similarity
+  base_model: RikkaBotan/NexteraBERTv2-JaEn-base
+  tags:
+  - nexterabert_v2
+  - sentence-transformers
+  - sentence-similarity
+  - feature-extraction
+  - mteb
+  - custom_code
+  datasets:
+  - sentence-transformers/msmarco-co-condenser-margin-mse-sym-mnrl-mean-v1
+  - hpprc/msmarco-ja
+siblings:
+- rfilename: .gitattributes
+- rfilename: 1_Pooling/config.json
+- rfilename: README.md
+- rfilename: assets/NexteraBERTv2_logo.webp
+- rfilename: bgm_kernels.py
+- rfilename: config.json
+- rfilename: config_sentence_transformers.json
+- rfilename: configuration_nexterabert_v2.py
+- rfilename: contrastive_run.json
+- rfilename: model.safetensors
+- rfilename: modeling_nexterabert_v2.py
+- rfilename: modeling_nexterabert_v2_hf.py
+- rfilename: modules.json
+- rfilename: mteb_search.json
+- rfilename: sentence_bert_config.json
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+spaces: []
+createdAt: '2026-12-13T20:17:23.000Z'
+safetensors:
+  parameters:
+    F32: 164483792
+  total: 164483792
+  totalFileSize: 657962416
+usedStorage: 657962416
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson:
+  architectures:
+  - NexteraBERTv2Model
+  attn_gate: exclusive
+  attn_qk_norm: dyt
+  auto_map:
+    AutoConfig: configuration_nexterabert_v2.NexteraBERTv2Config
+    AutoModel: modeling_nexterabert_v2_hf.NexteraBERTv2Model
+    AutoModelForMaskedLM: modeling_nexterabert_v2_hf.NexteraBERTv2ForMaskedLM
+    AutoModelForMultipleChoice: modeling_nexterabert_v2_hf.NexteraBERTv2ForMultipleChoice
+    AutoModelForQuestionAnswering: modeling_nexterabert_v2_hf.NexteraBERTv2ForQuestionAnswering
+    AutoModelForSequenceClassification: modeling_nexterabert_v2_hf.NexteraBERTv2ForSequenceClassification
+    AutoModelForTokenClassification: modeling_nexterabert_v2_hf.NexteraBERTv2ForTokenClassification
+  bgm_a_bias: false
+  bgm_chunk_size: 64
+  bgm_kernel: auto
+  block_size: 4
+  block_types:
+  - lily
+  - swa
+  - lily
+  - swa
+  - lily
+  - attn
+  - lily
+  - swa
+  - bgm2s
+  - lily
+  - swa
+  - lily
+  - attn
+  - lily
+  - swa
+  - bgm2s
+  - swa
+  - lily
+  - attn
+  - lily
+  bos_token_id: 96871
+  classifier_dropout: 0.0
+  cls_token_id: 96871
+  dtype: float32
+  eos_token_id: 96868
+  expand: 1
+  gate_activation: sigmoid
+  hidden_size: 768
+  mask_token_id: 96867
+  model_type: nexterabert_v2
+  mudd_dim: 64
+  mudd_layers:
+  - 12
+  - 14
+  - 17
+  - 19
+  mudd_sources:
+  - - -1
+    - 5
+    - 12
+  - - -1
+    - 12
+    - 14
+  - - -1
+    - 12
+    - 17
+  - - -1
+    - 5
+    - 12
+    - 17
+  n_embd: 768
+  n_head: 12
+  n_inter: 1728
+  n_kernel: 7
+  n_kv_head: 6
+  n_layer: 20
+  num_attention_heads: 12
+  num_hidden_layers: 20
+  pad_token_id: 96869
+  rope_base: 100000
+  rope_ntk_train_len: 0
+  sep_token_id: 96868
+  ssmax_b: 0.1
+  ssmax_base: 0.1
+  ssmax_mode: sssmax
+  ssmax_s: 0.43
+  swa_rope_base: 10000
+  swa_window: 256
+  tie_word_embeddings: true
+  transformers_version: 5.27.0
+  type_vocab_size: 2
+  unpadding: false
+  use_cache: false
+  vocab_size: 96896
+onnxFiles: {}
+safetensorsSizeMb: 658.0
+approxSizeMb: 657.9
+fetchedAt: '2026-12-19T09:01:34.000Z'

@@ -1,0 +1,71 @@
+_id: 6b255e6652619bd070ab3573
+id: RikkaBotan/NexteraBERTv2-extratiny-msmarco-gguf
+private: false
+pipeline_tag: sentence-similarity
+library_name: gguf
+tags:
+- gguf
+- nexterabert_v2
+- encoder
+- quantized
+- sentence-similarity
+- en
+- base_model:RikkaBotan/NexteraBERTv2-extratiny-msmarco
+- base_model:quantized:RikkaBotan/NexteraBERTv2-extratiny-msmarco
+- license:cc-by-nc-4.0
+- region:us
+downloads: 0
+likes: 0
+modelId: RikkaBotan/NexteraBERTv2-extratiny-msmarco-gguf
+author: RikkaBotan
+sha: a5c4062d45cc04d97242a225298f235a0bcf4d0b
+lastModified: '2026-12-18T17:12:12.000Z'
+gated: false
+disabled: false
+widgetData:
+- source_sentence: That is a happy person
+  sentences:
+  - That is a happy dog
+  - That is a very happy person
+  - Today is a sunny day
+model-index: null
+config: {}
+cardData:
+  license: cc-by-nc-4.0
+  language:
+  - en
+  base_model: RikkaBotan/NexteraBERTv2-extratiny-msmarco
+  base_model_relation: quantized
+  library_name: gguf
+  pipeline_tag: sentence-similarity
+  tags:
+  - nexterabert_v2
+  - encoder
+  - gguf
+  - quantized
+gguf:
+  total: 19491602
+  architecture: nexterabert_v2
+  totalFileSize: 42798400
+siblings:
+- rfilename: .gitattributes
+- rfilename: NexteraBERTv2-extratiny-msmarco-F16.gguf
+- rfilename: NexteraBERTv2-extratiny-msmarco-F32.gguf
+- rfilename: NexteraBERTv2-extratiny-msmarco-Q4_K_M.gguf
+- rfilename: NexteraBERTv2-extratiny-msmarco-Q5_K_M.gguf
+- rfilename: NexteraBERTv2-extratiny-msmarco-Q6_K.gguf
+- rfilename: NexteraBERTv2-extratiny-msmarco-Q8_0.gguf
+- rfilename: README.md
+- rfilename: verify.json
+spaces: []
+createdAt: '2026-12-18T16:25:10.000Z'
+usedStorage: 203766048
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson: null
+onnxFiles: {}
+safetensorsSizeMb: 0.0
+approxSizeMb: 0.0
+fetchedAt: '2026-12-19T09:01:34.000Z'

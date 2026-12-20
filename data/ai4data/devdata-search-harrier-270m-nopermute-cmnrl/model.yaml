@@ -17,7 +17,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 18
+downloads: 12
 likes: 0
 modelId: ai4data/devdata-search-harrier-270m-nopermute-cmnrl
 author: ai4data
@@ -25,6 +25,7 @@ sha: 8778344073d15068066fbe7e07b0f21bc4399536
 lastModified: '2026-06-21T20:31:38.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -66,8 +67,11 @@ safetensors:
   parameters:
     BF16: 268098176
   total: 268098176
-usedStorage: 0
-downloadsAllTime: 18
+  totalFileSize: 536221640
+usedStorage: 569606900
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 309
 inferenceProviderMapping: {}
 configJson:
   _sliding_window_pattern: 1
@@ -131,4 +135,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 536.2
 approxSizeMb: 536.2
-fetchedAt: '2026-06-22T09:18:14.000Z'
+fetchedAt: '2026-12-20T09:13:23.000Z'

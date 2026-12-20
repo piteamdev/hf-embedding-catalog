@@ -22,7 +22,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 14
+downloads: 5
 likes: 0
 modelId: ddesotto/legalize-embed-raw
 author: ddesotto
@@ -30,7 +30,7 @@ sha: 85c1b5f6dc4c7955442eee6abedb3647edda31cf
 lastModified: '2026-06-21T10:43:57.000Z'
 gated: false
 disabled: false
-mask_token: '[MASK]'
+mask_token: <mask>
 widgetData:
 - source_sentence: La autoridad judicial constituirá la curatela mediante resolución motivada cuando no exista otra medida
     de apoyo suficiente para la persona con discapacidad.
@@ -758,8 +758,11 @@ safetensors:
   parameters:
     F32: 117653760
   total: 117653760
-usedStorage: 0
-downloadsAllTime: 14
+  totalFileSize: 470637416
+usedStorage: 2838826303
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 369
 inferenceProviderMapping: {}
 configJson:
   add_cross_attention: false
@@ -792,4 +795,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1411.9
 approxSizeMb: 470.6
-fetchedAt: '2026-06-22T09:18:14.000Z'
+fetchedAt: '2026-12-20T09:13:23.000Z'

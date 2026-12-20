@@ -22,7 +22,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 0
+downloads: 4
 likes: 0
 modelId: thivy/granite-embedding-311m-r2-norwegian-health-cachedmnrl-merged-v3
 author: thivy
@@ -30,6 +30,7 @@ sha: 243eea829797d9b4d249784c891857ad436cff90
 lastModified: '2026-06-22T17:32:39.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 widgetData:
 - source_sentence: planlagt arbeid med å bygge ferdigheiter hos barnet, ikkje berre medisinsk behandling
   sentences:
@@ -2863,8 +2864,11 @@ safetensors:
   parameters:
     F32: 311664384
   total: 311664384
-usedStorage: 0
-downloadsAllTime: 0
+  totalFileSize: 1246670736
+usedStorage: 1280055556
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 404
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -2912,4 +2916,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1246.7
 approxSizeMb: 1246.7
-fetchedAt: '2026-06-23T06:57:07.000Z'
+fetchedAt: '2026-12-20T09:13:23.000Z'

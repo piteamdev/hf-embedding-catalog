@@ -23,15 +23,15 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 0
-likes: 1
+downloads: 105
+likes: 2
 modelId: vishnu-n/Morgan-Tanglish-v7
 author: vishnu-n
-sha: 3071fefe4aa33d77076c2d8a7539e79183c1a777
-lastModified: '2026-06-22T07:39:47.000Z'
+sha: 87357d507a03bc00ac46924695b3673636b844ec
+lastModified: '2026-06-23T02:30:37.000Z'
 gated: false
 disabled: false
-mask_token: '[MASK]'
+mask_token: <mask>
 model-index:
 - name: Morgan-Tanglish-v7
   results:
@@ -58,6 +58,8 @@ config:
     sep_token: </s>
     unk_token: <unk>
 cardData:
+  title: Morgan-Tanglish-v7
+  pretty_name: Morgan-Tanglish-v7
   language:
   - ta
   - en
@@ -70,6 +72,7 @@ cardData:
   - tamil
   - indian-nlp
   - embeddings
+  library_name: sentence-transformers
   license: apache-2.0
   base_model: sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2
   pipeline_tag: sentence-similarity
@@ -111,8 +114,11 @@ safetensors:
   parameters:
     F32: 117653760
   total: 117653760
-usedStorage: 0
-downloadsAllTime: 0
+  totalFileSize: 470637416
+usedStorage: 488046328
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 8584
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: models/tanglish-mnrl-v6
@@ -141,4 +147,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 470.6
 approxSizeMb: 470.6
-fetchedAt: '2026-06-22T09:18:14.000Z'
+fetchedAt: '2026-12-20T09:13:23.000Z'

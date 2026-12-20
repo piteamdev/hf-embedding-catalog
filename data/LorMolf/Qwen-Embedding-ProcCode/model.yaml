@@ -18,12 +18,12 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 26
+downloads: 8
 likes: 0
 modelId: LorMolf/Qwen-Embedding-ProcCode
 author: LorMolf
-sha: 639fa5797071f879b788ac589e027956e21baf80
-lastModified: '2026-06-22T00:45:20.000Z'
+sha: d1bdb72414fdff4cb2714f4cc1b00c878167de38
+lastModified: '2026-06-25T06:24:51.000Z'
 gated: false
 disabled: false
 model-index: null
@@ -82,7 +82,7 @@ cardData:
   - procurement
   - lora-merged
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModelForCausalLM
   pipeline_tag: text-generation
   processor: AutoTokenizer
 siblings:
@@ -101,8 +101,11 @@ safetensors:
   parameters:
     BF16: 595776512
   total: 595776512
-usedStorage: 0
-downloadsAllTime: 26
+  totalFileSize: 1191588280
+usedStorage: 3586188541
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 1017
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -166,4 +169,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1191.6
 approxSizeMb: 1191.6
-fetchedAt: '2026-06-22T09:18:14.000Z'
+fetchedAt: '2026-12-20T09:13:23.000Z'

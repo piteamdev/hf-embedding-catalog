@@ -23,8 +23,8 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 0
-likes: 0
+downloads: 1
+likes: 1
 modelId: Masterjorj/bge-m3-legal-ru-cocktail-40-60-ONNX
 author: Masterjorj
 sha: f32842835f0b25defb0bdc6fe3d3c037293544ba
@@ -72,7 +72,7 @@ cardData:
   base_model:
   - Roflmax/bge-m3-legal-ru-cocktail-40-60
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -93,8 +93,10 @@ siblings:
 - rfilename: tokenizer_config.json
 spaces: []
 createdAt: '2026-06-22T14:10:18.000Z'
-usedStorage: 0
-downloadsAllTime: 0
+usedStorage: 5369388292
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 54
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -132,4 +134,4 @@ onnxFiles:
   onnx/model_uint8.onnx: 568.5
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-23T06:57:07.000Z'
+fetchedAt: '2026-12-20T09:13:23.000Z'

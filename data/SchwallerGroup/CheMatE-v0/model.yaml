@@ -18,7 +18,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 0
+downloads: 25
 likes: 0
 modelId: SchwallerGroup/CheMatE-v0
 author: SchwallerGroup
@@ -26,6 +26,7 @@ sha: c1c924c17f59492c4f30f2a1597d8915ace65663
 lastModified: '2026-06-21T12:49:12.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -69,8 +70,11 @@ safetensors:
   parameters:
     F32: 149014272
   total: 149014272
-usedStorage: 0
-downloadsAllTime: 0
+  totalFileSize: 596070136
+usedStorage: 596070136
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 607
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: /iopsstor/scratch/cscs/davidsegura/CheModernBERT_outputs/contrastive_matryoshka_v0_filtered_mean_debug/run_1977386/exports/epoch_1/hf
@@ -120,4 +124,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 596.1
 approxSizeMb: 596.1
-fetchedAt: '2026-06-22T09:18:14.000Z'
+fetchedAt: '2026-12-20T09:13:23.000Z'

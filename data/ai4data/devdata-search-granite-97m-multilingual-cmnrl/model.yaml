@@ -17,7 +17,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 21
+downloads: 17
 likes: 0
 modelId: ai4data/devdata-search-granite-97m-multilingual-cmnrl
 author: ai4data
@@ -25,6 +25,7 @@ sha: 375bde36cabb2bc7bc557d8cd13a4928e0c2e010
 lastModified: '2026-06-21T20:31:06.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -66,8 +67,11 @@ safetensors:
   parameters:
     BF16: 97441152
   total: 97441152
-usedStorage: 0
-downloadsAllTime: 21
+  totalFileSize: 194889568
+usedStorage: 220191237
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 458
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -134,4 +138,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 194.9
 approxSizeMb: 194.9
-fetchedAt: '2026-06-22T09:18:14.000Z'
+fetchedAt: '2026-12-20T09:13:23.000Z'

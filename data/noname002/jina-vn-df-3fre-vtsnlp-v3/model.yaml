@@ -23,7 +23,7 @@ tags:
 - base_model:quantized:jinaai/jina-embeddings-v5-text-nano
 - license:cc-by-nc-4.0
 - region:us
-downloads: 0
+downloads: 7
 likes: 0
 modelId: noname002/jina-vn-df-3fre-vtsnlp-v3
 author: noname002
@@ -31,6 +31,7 @@ sha: 5091b0d87193cdcba868a8d31282038fd57ebeaf
 lastModified: '2026-06-22T10:54:16.000Z'
 gated: false
 disabled: false
+mask_token: <|mask|>
 model-index: null
 config:
   architectures:
@@ -83,8 +84,11 @@ safetensors:
   parameters:
     BF16: 113658624
   total: 113658624
-usedStorage: 0
-downloadsAllTime: 0
+  totalFileSize: 227328816
+usedStorage: 227328816
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 358
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -159,4 +163,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 227.3
 approxSizeMb: 227.3
-fetchedAt: '2026-06-23T06:57:07.000Z'
+fetchedAt: '2026-12-20T09:13:23.000Z'

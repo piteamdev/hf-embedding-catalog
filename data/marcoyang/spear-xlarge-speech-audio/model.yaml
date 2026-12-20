@@ -7,13 +7,12 @@ tags:
 - transformers
 - safetensors
 - spear
-- image-feature-extraction
+- feature-extraction
 - speech
 - audio
 - speech-representation-learning
 - audio-representation-learning
 - self-supervised-learning
-- feature-extraction
 - legacy
 - v1
 - arxiv:2510.25955
@@ -23,7 +22,7 @@ tags:
 - arxiv:2203.03022
 - license:apache-2.0
 - region:us
-downloads: 8150
+downloads: 358
 likes: 7
 modelId: marcoyang/spear-xlarge-speech-audio
 author: marcoyang
@@ -57,7 +56,7 @@ cardData:
 transformersInfo:
   auto_model: AutoModel
   custom_class: modeling_spear.SpearModel
-  pipeline_tag: image-feature-extraction
+  pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
@@ -74,8 +73,11 @@ safetensors:
   parameters:
     F32: 596973348
   total: 596973348
+  totalFileSize: 2387980808
 usedStorage: 2387980808
-downloadsAllTime: 152467
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 197125
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -102,4 +104,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 2388.0
 approxSizeMb: 2387.9
-fetchedAt: '2026-06-23T06:57:07.000Z'
+fetchedAt: '2026-12-20T09:13:23.000Z'

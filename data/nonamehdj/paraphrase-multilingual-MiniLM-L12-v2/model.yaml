@@ -69,7 +69,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 0
+downloads: 26
 likes: 0
 modelId: nonamehdj/paraphrase-multilingual-MiniLM-L12-v2
 author: nonamehdj
@@ -77,7 +77,7 @@ sha: 0d7b09f237a83460d21defeae408751ba572fb2b
 lastModified: '2026-06-23T14:26:07.000Z'
 gated: false
 disabled: false
-mask_token: '[MASK]'
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -202,8 +202,11 @@ safetensors:
     I64: 512
     F32: 117653760
   total: 117654272
-usedStorage: 0
-downloadsAllTime: 0
+  totalFileSize: 470641600
+usedStorage: 6650862358
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 400
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: old_models/paraphrase-multilingual-MiniLM-L12-v2/0_Transformer
@@ -239,4 +242,4 @@ onnxFiles:
   onnx/model_quint8_avx2.onnx: 118.5
 safetensorsSizeMb: 470.6
 approxSizeMb: 470.6
-fetchedAt: '2026-06-24T06:54:48.000Z'
+fetchedAt: '2026-12-21T10:21:18.000Z'

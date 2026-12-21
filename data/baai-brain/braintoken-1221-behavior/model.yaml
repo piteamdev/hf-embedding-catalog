@@ -1,0 +1,126 @@
+_id: 6b267add240dc30859553b80
+id: baai-brain/braintoken-1221-behavior
+private: false
+pipeline_tag: feature-extraction
+library_name: braintoken
+tags:
+- braintoken
+- safetensors
+- pytorch
+- brainmu
+- neuroscience
+- vector-quantization
+- behavior
+- physiology
+- time-series
+- feature-extraction
+- license:apache-2.0
+- region:us
+downloads: 2
+likes: 1
+modelId: baai-brain/braintoken-1221-behavior
+author: baai-brain
+sha: 1b89d5dc38c3448850609c668ed866142ffe9302
+lastModified: '2026-12-19T15:20:00.000Z'
+gated: false
+disabled: false
+model-index: null
+config:
+  model_type: braintoken
+cardData:
+  license: apache-2.0
+  library_name: braintoken
+  pipeline_tag: feature-extraction
+  tags:
+  - pytorch
+  - safetensors
+  - brainmu
+  - neuroscience
+  - vector-quantization
+  - behavior
+  - physiology
+  - time-series
+siblings:
+- rfilename: .gitattributes
+- rfilename: LICENSE
+- rfilename: README.md
+- rfilename: SHA256SUMS
+- rfilename: assets/braintoken.png
+- rfilename: config.json
+- rfilename: model.safetensors
+spaces: []
+createdAt: '2026-12-19T12:38:53.000Z'
+safetensors:
+  parameters:
+    F32: 650270209
+  total: 650270209
+  totalFileSize: 2601198148
+usedStorage: 2601198148
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 2
+inferenceProviderMapping: {}
+configJson:
+  model_type: braintoken
+  format_version: 1
+  tokenizer: behavior
+  architecture:
+    hidden_size: 1024
+    encoder_layers: 24
+    decoder_layers: 24
+    attention_heads: 16
+    codebooks: 8
+    codebook_size: 4096
+    code_dim: 8
+  weights:
+    file: model.safetensors
+    sha256: 3216af8032449e474c8b1a03749c7bae7e433f27658f062996245027d0e6800a
+    dtype: float32
+    state: ema
+  inputs:
+    behavior/continuous:
+      layout: grid_2d
+      canvas:
+      - 1
+      - 7680
+      patch:
+      - 1
+      - 8
+      in_channels: 1
+      encoder_stem_stride:
+      - 1
+      - 2
+      encoder_stage_strides:
+      - - 1
+        - 2
+      - - 1
+        - 2
+      shortcut_downsample: conv
+      detail_refiner: false
+      position_capacity:
+      - 1
+      - 960
+      rope_base:
+      - 50.0
+      accepts_groups:
+        ecg: V
+        emg: V
+        eog: V
+        respiration: au
+        locomotion: au
+        eye: au
+        orofacial: au
+        limb: au
+        pose: au
+        force: au
+        effector: au
+        task: au
+        other: au
+      resample: none
+      normalize: center_scale
+      activation: identity
+      rate_candidates: []
+onnxFiles: {}
+safetensorsSizeMb: 2601.2
+approxSizeMb: 2601.1
+fetchedAt: '2026-12-21T10:21:18.000Z'

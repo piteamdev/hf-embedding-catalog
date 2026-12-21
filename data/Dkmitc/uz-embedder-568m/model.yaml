@@ -1,0 +1,274 @@
+_id: 6b27c4da092425b27f7fc7eb
+id: Dkmitc/uz-embedder-568m
+private: false
+pipeline_tag: sentence-similarity
+library_name: sentence-transformers
+tags:
+- sentence-transformers
+- safetensors
+- xlm-roberta
+- feature-extraction
+- sentence-similarity
+- text-embeddings
+- retrieval
+- rag
+- semantic-search
+- matryoshka
+- bge-m3
+- uzbek
+- karakalpak
+- russian
+- english
+- uz
+- kaa
+- ru
+- en
+- base_model:BAAI/bge-m3
+- base_model:finetune:BAAI/bge-m3
+- license:mit
+- model-index
+- text-embeddings-inference
+- endpoints_compatible
+- region:us
+downloads: 0
+likes: 0
+modelId: Dkmitc/uz-embedder-568m
+author: Dkmitc
+sha: 3fd9b37a5b9dbf6d72dd628d4c08a3accbe12a21
+lastModified: '2026-12-21T05:05:34.000Z'
+gated: false
+disabled: false
+mask_token: <mask>
+model-index:
+- name: uz-embedder-568m
+  results:
+  - task:
+      type: retrieval
+      name: Retrieval
+    dataset:
+      name: Belebele (Uzbek, uzn_Latn)
+      type: facebook/belebele
+      config: uzn_Latn
+      split: test
+    metrics:
+    - type: ndcg_at_10
+      value: 92.5
+      name: nDCG@10
+      verified: false
+    - type: accuracy_at_1
+      value: 87.8
+      name: Accuracy@1
+      verified: false
+  - task:
+      type: retrieval
+      name: Retrieval
+    dataset:
+      name: Belebele (Russian, rus_Cyrl)
+      type: facebook/belebele
+      config: rus_Cyrl
+      split: test
+    metrics:
+    - type: ndcg_at_10
+      value: 94.7
+      name: nDCG@10
+      verified: false
+    - type: accuracy_at_1
+      value: 90.7
+      name: Accuracy@1
+      verified: false
+  - task:
+      type: retrieval
+      name: Retrieval
+    dataset:
+      name: Belebele (English, eng_Latn)
+      type: facebook/belebele
+      config: eng_Latn
+      split: test
+    metrics:
+    - type: ndcg_at_10
+      value: 96.1
+      name: nDCG@10
+      verified: false
+    - type: accuracy_at_1
+      value: 92.3
+      name: Accuracy@1
+      verified: false
+  - task:
+      type: retrieval
+      name: Retrieval
+    dataset:
+      name: Uzbek news retrieval
+      type: Dovud-Asadov/uzbek-embedding-dataset
+      split: test
+    metrics:
+    - type: accuracy_at_1
+      value: 80
+      name: Accuracy@1
+      verified: false
+config:
+  architectures:
+  - XLMRobertaModel
+  model_type: xlm-roberta
+  tokenizer_config:
+    bos_token: <s>
+    eos_token: </s>
+    unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
+    mask_token:
+      __type: AddedToken
+      content: <mask>
+      lstrip: true
+      normalized: true
+      rstrip: false
+      single_word: false
+cardData:
+  language:
+  - uz
+  - kaa
+  - ru
+  - en
+  license: mit
+  base_model: BAAI/bge-m3
+  library_name: sentence-transformers
+  pipeline_tag: sentence-similarity
+  tags:
+  - sentence-transformers
+  - feature-extraction
+  - sentence-similarity
+  - text-embeddings
+  - retrieval
+  - rag
+  - semantic-search
+  - matryoshka
+  - xlm-roberta
+  - bge-m3
+  - uzbek
+  - karakalpak
+  - russian
+  - english
+  model-index:
+  - name: uz-embedder-568m
+    results:
+    - task:
+        type: retrieval
+        name: Retrieval
+      dataset:
+        name: Belebele (Uzbek, uzn_Latn)
+        type: facebook/belebele
+        config: uzn_Latn
+        split: test
+      metrics:
+      - type: ndcg_at_10
+        value: 92.5
+        name: nDCG@10
+        verified: false
+      - type: accuracy_at_1
+        value: 87.8
+        name: Accuracy@1
+        verified: false
+    - task:
+        type: retrieval
+        name: Retrieval
+      dataset:
+        name: Belebele (Russian, rus_Cyrl)
+        type: facebook/belebele
+        config: rus_Cyrl
+        split: test
+      metrics:
+      - type: ndcg_at_10
+        value: 94.7
+        name: nDCG@10
+        verified: false
+      - type: accuracy_at_1
+        value: 90.7
+        name: Accuracy@1
+        verified: false
+    - task:
+        type: retrieval
+        name: Retrieval
+      dataset:
+        name: Belebele (English, eng_Latn)
+        type: facebook/belebele
+        config: eng_Latn
+        split: test
+      metrics:
+      - type: ndcg_at_10
+        value: 96.1
+        name: nDCG@10
+        verified: false
+      - type: accuracy_at_1
+        value: 92.3
+        name: Accuracy@1
+        verified: false
+    - task:
+        type: retrieval
+        name: Retrieval
+      dataset:
+        name: Uzbek news retrieval
+        type: Dovud-Asadov/uzbek-embedding-dataset
+        split: test
+      metrics:
+      - type: accuracy_at_1
+        value: 80
+        name: Accuracy@1
+        verified: false
+siblings:
+- rfilename: .gitattributes
+- rfilename: 1_Pooling/config.json
+- rfilename: LICENSE
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: config_sentence_transformers.json
+- rfilename: model.safetensors
+- rfilename: modules.json
+- rfilename: sentence_bert_config.json
+- rfilename: sentencepiece.bpe.model
+- rfilename: special_tokens_map.json
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+spaces: []
+createdAt: '2026-12-20T12:06:50.000Z'
+safetensors:
+  parameters:
+    BF16: 567754752
+  total: 567754752
+  totalFileSize: 1135554736
+usedStorage: 1157721895
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson:
+  add_cross_attention: false
+  architectures:
+  - XLMRobertaModel
+  attention_probs_dropout_prob: 0.1
+  bos_token_id: 0
+  classifier_dropout: null
+  dtype: bfloat16
+  eos_token_id: 2
+  hidden_act: gelu
+  hidden_dropout_prob: 0.1
+  hidden_size: 1024
+  initializer_range: 0.02
+  intermediate_size: 4096
+  is_decoder: false
+  layer_norm_eps: 1.0e-05
+  max_position_embeddings: 8194
+  model_type: xlm-roberta
+  num_attention_heads: 16
+  num_hidden_layers: 24
+  output_past: true
+  pad_token_id: 1
+  position_embedding_type: absolute
+  tie_word_embeddings: true
+  torch_dtype: bfloat16
+  type_vocab_size: 1
+  use_cache: true
+  vocab_size: 250002
+onnxFiles: {}
+safetensorsSizeMb: 1135.6
+approxSizeMb: 1135.5
+fetchedAt: '2026-12-21T10:21:18.000Z'

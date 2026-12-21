@@ -9,28 +9,31 @@ tags:
 - bert
 - feature-extraction
 - sentence-similarity
-- retrieval
 - bangla
 - bengali
 - banglish
 - romanized-bengali
+- cross-script-retrieval
+- retrieval
+- cross-lingual
+- knowledge-distillation
 - bn
 - en
 - base_model:intfloat/multilingual-e5-small
 - base_model:finetune:intfloat/multilingual-e5-small
-- license:apache-2.0
+- license:mit
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 0
-likes: 0
+downloads: 254
+likes: 1
 modelId: kazalbrur/bangla-embed-e5-small-banglish
 author: kazalbrur
-sha: da4c446ce876dc0371296e6328548c2608718e68
-lastModified: '2026-06-24T02:13:17.000Z'
+sha: 388b11b5f77b481e7821face58f741196bdd166a
+lastModified: '2026-07-05T22:37:41.000Z'
 gated: false
 disabled: false
-mask_token: '[MASK]'
+mask_token: <mask>
 widgetData:
 - source_sentence: সে একজন সুখী ব্যক্তি
   sentences:
@@ -51,22 +54,25 @@ config:
     sep_token: </s>
     unk_token: <unk>
 cardData:
+  license: mit
+  language:
+  - bn
+  - en
   library_name: sentence-transformers
   pipeline_tag: sentence-similarity
   tags:
   - sentence-transformers
   - feature-extraction
   - sentence-similarity
-  - retrieval
   - bangla
   - bengali
   - banglish
   - romanized-bengali
-  language:
-  - bn
-  - en
+  - cross-script-retrieval
+  - retrieval
+  - cross-lingual
+  - knowledge-distillation
   base_model: intfloat/multilingual-e5-small
-  license: apache-2.0
 siblings:
 - rfilename: .gitattributes
 - rfilename: 1_Pooling/config.json
@@ -88,20 +94,27 @@ safetensors:
   parameters:
     F32: 117653760
   total: 117653760
-usedStorage: 0
-downloadsAllTime: 0
+  totalFileSize: 470637416
+usedStorage: 494366575
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 4215
 inferenceProviderMapping: {}
 configJson:
+  add_cross_attention: false
   architectures:
   - BertModel
   attention_probs_dropout_prob: 0.1
+  bos_token_id: null
   classifier_dropout: null
   dtype: float32
+  eos_token_id: null
   hidden_act: gelu
   hidden_dropout_prob: 0.1
   hidden_size: 384
   initializer_range: 0.02
   intermediate_size: 1536
+  is_decoder: false
   layer_norm_eps: 1.0e-12
   max_position_embeddings: 512
   model_type: bert
@@ -109,12 +122,13 @@ configJson:
   num_hidden_layers: 12
   pad_token_id: 0
   position_embedding_type: absolute
-  tokenizer_class: XLMRobertaTokenizerFast
-  transformers_version: 4.57.6
+  tie_word_embeddings: true
+  tokenizer_class: XLMRobertaTokenizer
+  transformers_version: 5.9.0
   type_vocab_size: 2
   use_cache: true
   vocab_size: 250037
 onnxFiles: {}
 safetensorsSizeMb: 472.2
 approxSizeMb: 470.6
-fetchedAt: '2026-06-24T06:54:48.000Z'
+fetchedAt: '2026-12-21T10:21:18.000Z'

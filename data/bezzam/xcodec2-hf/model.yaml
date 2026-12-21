@@ -7,14 +7,14 @@ tags:
 - transformers
 - safetensors
 - xcodec2
+- feature-extraction
 - audio
 - codec
-- feature-extraction
 - arxiv:2502.04128
 - license:cc-by-nc-4.0
 - endpoints_compatible
 - region:us
-downloads: 0
+downloads: 95
 likes: 0
 modelId: bezzam/xcodec2-hf
 author: bezzam
@@ -36,6 +36,8 @@ cardData:
   - codec
 transformersInfo:
   auto_model: AutoModel
+  pipeline_tag: feature-extraction
+  processor: AutoFeatureExtractor
 siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
@@ -48,8 +50,11 @@ safetensors:
   parameters:
     F32: 629281706
   total: 629281706
-usedStorage: 0
-downloadsAllTime: 0
+  totalFileSize: 2517231448
+usedStorage: 2517231448
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 1793
 inferenceProviderMapping: {}
 configJson:
   activation_dropout: 0.1
@@ -172,4 +177,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 2517.2
 approxSizeMb: 2517.1
-fetchedAt: '2026-06-24T06:54:48.000Z'
+fetchedAt: '2026-12-21T10:21:18.000Z'

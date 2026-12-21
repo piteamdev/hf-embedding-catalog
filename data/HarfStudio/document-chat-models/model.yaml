@@ -1,0 +1,80 @@
+_id: 6b280194ac074a08e1111eba
+id: HarfStudio/document-chat-models
+private: false
+pipeline_tag: sentence-similarity
+tags:
+- gguf
+- llama.cpp
+- sentence-similarity
+- document-question-answering
+- base_model:Qwen/Qwen3.5-9B
+- base_model:quantized:Qwen/Qwen3.5-9B
+- license:apache-2.0
+- endpoints_compatible
+- region:us
+- feature-extraction
+downloads: 0
+likes: 0
+modelId: HarfStudio/document-chat-models
+author: HarfStudio
+sha: ef7b9a09460ae742662a35023a3e4a19a2d25018
+lastModified: '2026-12-20T16:46:24.000Z'
+gated: false
+disabled: false
+widgetData:
+- source_sentence: That is a happy person
+  sentences:
+  - That is a happy dog
+  - That is a very happy person
+  - Today is a sunny day
+model-index: null
+config: {}
+cardData:
+  license: apache-2.0
+  license_link: https://huggingface.co/HarfStudio/document-chat-models/blob/main/LICENSES.txt
+  base_model:
+  - Qwen/Qwen3.5-9B
+  - google/embeddinggemma-2
+  tags:
+  - gguf
+  - llama.cpp
+  - sentence-similarity
+  - document-question-answering
+gguf:
+  total: 271002648
+  architecture: gemma-embedding2
+  context_length: 262144
+  causal: false
+  chat_template: '{%- for msg in messages if msg.get(''role'') == ''system'' -%}{%- if msg.get(''content'') is string -%}{{
+    msg[''content''] }}{%- else -%}{%- for item in msg[''content''] if item.get(''type'') == ''text'' -%}{{ item[''text'']
+    }}{%- endfor -%}{%- endif -%}{%- endfor -%}{%- for msg in messages if msg.get(''role'') != ''system'' -%}{%- if msg.get(''content'')
+    is string -%}{{ msg[''content''] }}{%- else -%}{%- set existing_text = msg[''content''] | selectattr(''type'', ''equalto'',
+    ''text'') | map(attribute=''text'') | join -%}{%- set has_manual_placeholders = (''<|image|>'' in existing_text) or (''<|video|>''
+    in existing_text) or (''<|audio|>'' in existing_text) -%}{%- for item in msg[''content''] -%}{%- if item.get(''type'')
+    == ''text'' -%}{{ item[''text''] }}{%- elif not has_manual_placeholders and item.get(''type'') == ''image'' -%}<|image|>{%-
+    elif not has_manual_placeholders and item.get(''type'') == ''video'' -%}<|video|>{%- elif not has_manual_placeholders
+    and item.get(''type'') == ''audio'' -%}<|audio|>{%- endif -%}{%- endfor -%}{%- endif -%}{%- endfor -%}'
+  bos_token: <bos>
+  eos_token: <eos>
+  pooling_type: 1
+  totalFileSize: 309855520
+siblings:
+- rfilename: .gitattributes
+- rfilename: LICENSES.txt
+- rfilename: README.md
+- rfilename: SHA256SUMS
+- rfilename: embeddinggemma-2-q8_0.gguf
+- rfilename: embeddinggemma-2-vision-q8_0.gguf
+- rfilename: qwen3.5-9b-q4_k_m.gguf
+spaces: []
+createdAt: '2026-12-20T16:25:56.000Z'
+usedStorage: 6316288928
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson: null
+onnxFiles: {}
+safetensorsSizeMb: 0.0
+approxSizeMb: 0.0
+fetchedAt: '2026-12-21T10:21:18.000Z'

@@ -7,18 +7,17 @@ tags:
 - transformers
 - safetensors
 - chest2vec
-- image-feature-extraction
+- feature-extraction
 - text-embeddings
 - retrieval
 - radiology
 - chest
 - qwen
-- feature-extraction
 - custom_code
 - base_model:Qwen/Qwen3-Embedding-4B
 - base_model:finetune:Qwen/Qwen3-Embedding-4B
 - region:us
-downloads: 17
+downloads: 26
 likes: 0
 modelId: chest2vec/chest2vec_4B
 author: chest2vec
@@ -75,7 +74,7 @@ cardData:
 transformersInfo:
   auto_model: AutoModel
   custom_class: modeling_chest2vec.Chest2VecModel
-  pipeline_tag: image-feature-extraction
+  pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitattributes
 - rfilename: .gitignore
@@ -97,8 +96,11 @@ safetensors:
   parameters:
     BF16: 4021774336
   total: 4021774336
+  totalFileSize: 8043594560
 usedStorage: 66124752
-downloadsAllTime: 17
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 263
 inferenceProviderMapping: {}
 configJson:
   model_type: chest2vec
@@ -237,4 +239,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 8109.7
 approxSizeMb: 8043.5
-fetchedAt: '2026-06-24T06:54:48.000Z'
+fetchedAt: '2026-12-21T10:21:18.000Z'

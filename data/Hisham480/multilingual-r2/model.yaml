@@ -73,7 +73,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 0
+downloads: 38
 likes: 0
 modelId: Hisham480/multilingual-r2
 author: Hisham480
@@ -81,6 +81,7 @@ sha: 2148ebe19b99d6e38f86384d1bf54f1127c53dbf
 lastModified: '2026-06-23T11:18:35.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -161,7 +162,7 @@ cardData:
   - onnx
   - openvino
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -188,8 +189,11 @@ safetensors:
   parameters:
     BF16: 97441152
   total: 97441152
-usedStorage: 0
-downloadsAllTime: 0
+  totalFileSize: 194889568
+usedStorage: 1196158798
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 539
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -238,4 +242,4 @@ onnxFiles:
   onnx/model.onnx: 98.2
 safetensorsSizeMb: 194.9
 approxSizeMb: 194.9
-fetchedAt: '2026-06-24T06:54:48.000Z'
+fetchedAt: '2026-12-21T10:21:18.000Z'

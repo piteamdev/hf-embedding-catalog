@@ -13,7 +13,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 0
+downloads: 3
 likes: 0
 modelId: cheasuar/klue-roberta-base-klue-sts-mrc-a
 author: cheasuar
@@ -21,7 +21,7 @@ sha: 488ab79cd859535f895d207043b8b0925c997b58
 lastModified: '2026-06-24T06:20:01.000Z'
 gated: false
 disabled: false
-mask_token: <mask>
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: That is a happy person
   sentences:
@@ -50,7 +50,7 @@ cardData:
   - sentence-similarity
   - transformers
 transformersInfo:
-  auto_model: AutoModelForMultimodalLM
+  auto_model: AutoModel
   pipeline_tag: feature-extraction
   processor: AutoTokenizer
 siblings:
@@ -72,8 +72,11 @@ safetensors:
   parameters:
     F32: 110618112
   total: 110618112
-usedStorage: 0
-downloadsAllTime: 0
+  totalFileSize: 442494816
+usedStorage: 442494816
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 392
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: cheasuar/klue-roberta-base-klue-sts
@@ -105,4 +108,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 442.5
 approxSizeMb: 442.5
-fetchedAt: '2026-06-24T06:54:48.000Z'
+fetchedAt: '2026-12-21T10:21:18.000Z'

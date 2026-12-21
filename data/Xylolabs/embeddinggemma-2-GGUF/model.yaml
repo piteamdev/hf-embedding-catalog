@@ -1,0 +1,86 @@
+_id: 6b279d2c3b7fcb0489647861
+id: Xylolabs/embeddinggemma-2-GGUF
+private: false
+pipeline_tag: feature-extraction
+library_name: gguf
+tags:
+- gguf
+- quantized
+- embedding
+- feature-extraction
+- arxiv:2610.37364
+- base_model:google/embeddinggemma-2
+- base_model:quantized:google/embeddinggemma-2
+- license:apache-2.0
+- endpoints_compatible
+- region:us
+- imatrix
+downloads: 0
+likes: 0
+modelId: Xylolabs/embeddinggemma-2-GGUF
+author: Xylolabs
+sha: 50d512070a35457b37b48cfd36d960691d97c0a5
+lastModified: '2026-12-20T09:18:19.000Z'
+gated: false
+disabled: false
+model-index: null
+config: {}
+cardData:
+  license: apache-2.0
+  base_model:
+  - google/embeddinggemma-2
+  base_model_relation: quantized
+  library_name: gguf
+  pipeline_tag: feature-extraction
+  tags:
+  - gguf
+  - quantized
+  - embedding
+gguf:
+  total: 271002648
+  architecture: gemma-embedding2
+  context_length: 262144
+  quantize_imatrix_file: imatrix-clean.gguf
+  causal: false
+  chat_template: '{%- for msg in messages if msg.get(''role'') == ''system'' -%}{%- if msg.get(''content'') is string -%}{{
+    msg[''content''] }}{%- else -%}{%- for item in msg[''content''] if item.get(''type'') == ''text'' -%}{{ item[''text'']
+    }}{%- endfor -%}{%- endif -%}{%- endfor -%}{%- for msg in messages if msg.get(''role'') != ''system'' -%}{%- if msg.get(''content'')
+    is string -%}{{ msg[''content''] }}{%- else -%}{%- set existing_text = msg[''content''] | selectattr(''type'', ''equalto'',
+    ''text'') | map(attribute=''text'') | join -%}{%- set has_manual_placeholders = (''<|image|>'' in existing_text) or (''<|video|>''
+    in existing_text) or (''<|audio|>'' in existing_text) -%}{%- for item in msg[''content''] -%}{%- if item.get(''type'')
+    == ''text'' -%}{{ item[''text''] }}{%- elif not has_manual_placeholders and item.get(''type'') == ''image'' -%}<|image|>{%-
+    elif not has_manual_placeholders and item.get(''type'') == ''video'' -%}<|video|>{%- elif not has_manual_placeholders
+    and item.get(''type'') == ''audio'' -%}<|audio|>{%- endif -%}{%- endfor -%}{%- endif -%}{%- endfor -%}'
+  bos_token: <bos>
+  eos_token: <eos>
+  pooling_type: 1
+  totalFileSize: 152859136
+siblings:
+- rfilename: .gitattributes
+- rfilename: BENCHMARKS.md
+- rfilename: LICENSE
+- rfilename: MANIFEST
+- rfilename: NOTICE
+- rfilename: README.md
+- rfilename: accuracy-by-size.csv
+- rfilename: accuracy-cosine-dist-dark.png
+- rfilename: accuracy-top1-dark.png
+- rfilename: embeddinggemma-2-Q3_K_M.gguf
+- rfilename: embeddinggemma-2-Q4_K_M.gguf
+- rfilename: embeddinggemma-2-Q4_K_S.gguf
+- rfilename: embeddinggemma-2-Q5_K_M.gguf
+- rfilename: embeddinggemma-2-Q6_K.gguf
+- rfilename: embeddinggemma-2-Q8_0.gguf
+- rfilename: mmproj-embeddinggemma-2-Q8_0.gguf
+spaces: []
+createdAt: '2026-12-20T09:17:32.000Z'
+usedStorage: 1876776801
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson: null
+onnxFiles: {}
+safetensorsSizeMb: 0.0
+approxSizeMb: 0.0
+fetchedAt: '2026-12-21T10:21:18.000Z'

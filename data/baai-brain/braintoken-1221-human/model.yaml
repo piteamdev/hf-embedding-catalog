@@ -1,0 +1,381 @@
+_id: 6b267ad777e4e8241aa5f37e
+id: baai-brain/braintoken-1221-human
+private: false
+pipeline_tag: feature-extraction
+library_name: braintoken
+tags:
+- braintoken
+- safetensors
+- pytorch
+- brainmu
+- neuroscience
+- vector-quantization
+- eeg
+- ieeg
+- meg
+- fnirs
+- fmri
+- feature-extraction
+- license:apache-2.0
+- region:us
+downloads: 2
+likes: 2
+modelId: baai-brain/braintoken-1221-human
+author: baai-brain
+sha: bf352541ea64cc6bea1a323cc9f589578d492178
+lastModified: '2026-12-19T15:25:56.000Z'
+gated: false
+disabled: false
+model-index: null
+config:
+  model_type: braintoken
+cardData:
+  license: apache-2.0
+  library_name: braintoken
+  pipeline_tag: feature-extraction
+  tags:
+  - pytorch
+  - safetensors
+  - brainmu
+  - neuroscience
+  - vector-quantization
+  - eeg
+  - ieeg
+  - meg
+  - fnirs
+  - fmri
+siblings:
+- rfilename: .gitattributes
+- rfilename: LICENSE
+- rfilename: README.md
+- rfilename: SHA256SUMS
+- rfilename: assets/braintoken.png
+- rfilename: config.json
+- rfilename: model.safetensors
+spaces: []
+createdAt: '2026-12-19T12:38:47.000Z'
+safetensors:
+  parameters:
+    F32: 784729166
+  total: 784729166
+  totalFileSize: 3139112392
+usedStorage: 3139112392
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 2
+inferenceProviderMapping: {}
+configJson:
+  model_type: braintoken
+  format_version: 1
+  tokenizer: human
+  architecture:
+    hidden_size: 1024
+    encoder_layers: 24
+    decoder_layers: 24
+    attention_heads: 16
+    codebooks: 8
+    codebook_size: 4096
+    code_dim: 8
+  weights:
+    file: model.safetensors
+    sha256: 46ee82ad8f13b152f353be8d86065c72c75051d3a48fd28956d82cd21fa98e1b
+    dtype: float32
+    state: ema
+  inputs:
+    human/eeg:
+      layout: grid_2d
+      canvas:
+      - 256
+      - 3840
+      patch:
+      - 8
+      - 8
+      in_channels: 1
+      encoder_stem_stride:
+      - 2
+      - 2
+      encoder_stage_strides:
+      - - 2
+        - 2
+      - - 2
+        - 2
+      shortcut_downsample: conv
+      detail_refiner: false
+      stem_group: voltage_2d
+      position_capacity:
+      - 64
+      - 960
+      rope_base:
+      - 50.0
+      - 200.0
+      accepts_groups:
+        eeg: V
+      resample: interp_antialias
+      normalize: center_scale
+      activation: identity
+      supported_rate_hz:
+      - 128
+      - 1024
+      rate_candidates:
+      - 128
+      - 256
+      - 512
+      - 768
+      - 1024
+    human/ieeg:
+      layout: grid_2d
+      canvas:
+      - 256
+      - 3840
+      patch:
+      - 8
+      - 8
+      in_channels: 1
+      encoder_stem_stride:
+      - 2
+      - 2
+      encoder_stage_strides:
+      - - 2
+        - 2
+      - - 2
+        - 2
+      shortcut_downsample: conv
+      detail_refiner: false
+      stem_group: voltage_2d
+      position_capacity:
+      - 64
+      - 960
+      rope_base:
+      - 50.0
+      - 200.0
+      accepts_groups:
+        ieeg: V
+        ieeg_au: au
+      resample: interp_antialias
+      normalize: center_scale
+      activation: identity
+      supported_rate_hz:
+      - 128
+      - 1024
+      rate_candidates:
+      - 128
+      - 256
+      - 512
+      - 768
+      - 1024
+    human/meg:
+      layout: grid_2d
+      canvas:
+      - 384
+      - 2400
+      patch:
+      - 8
+      - 8
+      in_channels: 3
+      encoder_stem_stride:
+      - 2
+      - 2
+      encoder_stage_strides:
+      - - 2
+        - 2
+      - - 2
+        - 2
+      shortcut_downsample: conv
+      detail_refiner: false
+      position_capacity:
+      - 96
+      - 600
+      rope_base:
+      - 50.0
+      - 200.0
+      accepts_groups:
+        mag: T
+        grad_axial: T
+        grad_planar: T/m
+      resample: interp_antialias
+      normalize: center_scale
+      activation: identity
+      supported_rate_hz:
+      - 300
+      - 1200
+      rate_candidates:
+      - 300
+      - 400
+      - 500
+      - 600
+      - 800
+      - 1000
+      - 1200
+      slots:
+      - name: radial
+        sensor_groups:
+        - mag
+        - grad_axial
+        resample: interp_antialias
+        normalize: center_scale
+        activation: identity
+      - name: grad_planar_a
+        sensor_groups:
+        - grad_planar
+        resample: interp_antialias
+        normalize: center_scale
+        activation: identity
+      - name: grad_planar_b
+        sensor_groups:
+        - grad_planar
+        resample: interp_antialias
+        normalize: center_scale
+        activation: identity
+    human/fnirs:
+      layout: grid_2d
+      canvas:
+      - 128
+      - 320
+      patch:
+      - 8
+      - 8
+      in_channels: 2
+      encoder_stem_stride:
+      - 2
+      - 2
+      encoder_stage_strides:
+      - - 2
+        - 2
+      - - 2
+        - 2
+      shortcut_downsample: conv
+      detail_refiner: false
+      position_capacity:
+      - 32
+      - 80
+      rope_base:
+      - 50.0
+      - 200.0
+      accepts_groups:
+        hbo: M
+        hbr: M
+      resample: interp_antialias
+      normalize: center_scale
+      activation: identity
+      supported_rate_hz:
+      - 4
+      - 10
+      rate_candidates:
+      - 4
+      - 5
+      - 8
+      - 10
+      slots:
+      - name: hbo
+        sensor_groups:
+        - hbo
+        resample: interp_antialias
+        normalize: center_scale
+        activation: identity
+      - name: hbr
+        sensor_groups:
+        - hbr
+        resample: interp_antialias
+        normalize: center_scale
+        activation: identity
+    human/fmri_dynamic:
+      layout: volume_4d
+      canvas:
+      - 2
+      - 96
+      - 96
+      - 96
+      patch:
+      - 2
+      - 8
+      - 8
+      - 8
+      in_channels: 1
+      encoder_stem_stride:
+      - 2
+      - 2
+      - 2
+      - 2
+      encoder_stage_strides:
+      - - 1
+        - 2
+        - 2
+        - 2
+      - - 1
+        - 2
+        - 2
+        - 2
+      shortcut_downsample: conv
+      detail_refiner: true
+      position_capacity:
+      - 2
+      - 24
+      - 24
+      - 24
+      rope_base:
+      - 10.0
+      representation: dynamic
+      accepts_groups:
+        bold: au
+      resample: none
+      normalize: voxel
+      activation: identity
+      rate_candidates: []
+    human/fmri_static:
+      layout: volume_4d
+      canvas:
+      - 1
+      - 96
+      - 96
+      - 96
+      patch:
+      - 1
+      - 8
+      - 8
+      - 8
+      in_channels: 2
+      encoder_stem_stride:
+      - 1
+      - 2
+      - 2
+      - 2
+      encoder_stage_strides:
+      - - 1
+        - 2
+        - 2
+        - 2
+      - - 1
+        - 2
+        - 2
+        - 2
+      shortcut_downsample: conv
+      detail_refiner: true
+      position_capacity:
+      - 2
+      - 24
+      - 24
+      - 24
+      rope_base:
+      - 10.0
+      representation: static
+      accepts_groups:
+        bold: au
+      resample: none
+      normalize: global_brain
+      activation: identity
+      rate_candidates: []
+      slots:
+      - name: mean_map
+        sensor_groups: []
+        resample: none
+        normalize: global_brain
+        activation: identity
+      - name: log_sigma_map
+        sensor_groups: []
+        resample: none
+        normalize: none
+        activation: identity
+onnxFiles: {}
+safetensorsSizeMb: 3139.1
+approxSizeMb: 3138.9
+fetchedAt: '2026-12-21T10:21:18.000Z'

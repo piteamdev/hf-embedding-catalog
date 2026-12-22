@@ -20,7 +20,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 0
+downloads: 4
 likes: 0
 modelId: REDSOULTM/baxy-router-encoder-ft
 author: REDSOULTM
@@ -28,7 +28,7 @@ sha: 788f46fd1dacf9db64c833728e360b6eda0e9e5c
 lastModified: '2026-06-25T01:46:30.000Z'
 gated: false
 disabled: false
-mask_token: '[MASK]'
+mask_token: <mask>
 widgetData:
 - source_sentence: abre o Netflix
   sentences:
@@ -181,8 +181,11 @@ safetensors:
   parameters:
     F32: 117653760
   total: 117653760
+  totalFileSize: 470637416
 usedStorage: 726719523
-downloadsAllTime: 0
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 412
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2
@@ -212,4 +215,4 @@ onnxFiles:
   model_int8.onnx: 118.1
 safetensorsSizeMb: 470.6
 approxSizeMb: 470.6
-fetchedAt: '2026-06-25T06:54:05.000Z'
+fetchedAt: '2026-12-22T10:00:02.000Z'

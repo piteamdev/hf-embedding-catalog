@@ -1,0 +1,152 @@
+_id: 6b2a09ce58e1f297dc0bfa9d
+id: amado2020/islam-museum-static-en
+private: false
+pipeline_tag: sentence-similarity
+tags:
+- safetensors
+- static-token-embedding
+- islam
+- islamic
+- quran
+- hadith
+- tafsir
+- seerah
+- fiqh
+- islamic-history
+- muslim
+- embeddings
+- word-embeddings
+- static-embeddings
+- semantic-search
+- information-retrieval
+- retrieval
+- rag
+- numpy
+- javascript
+- offline
+- sentence-similarity
+- en
+- license:cc-by-sa-4.0
+- region:us
+downloads: 0
+likes: 0
+modelId: amado2020/islam-museum-static-en
+author: amado2020
+sha: 8e90cdf747597e0102890d34b1014d28655ba7a1
+lastModified: '2026-12-22T08:17:52.000Z'
+gated: false
+disabled: false
+widgetData:
+- source_sentence: That is a happy person
+  sentences:
+  - That is a happy dog
+  - That is a very happy person
+  - Today is a sunny day
+model-index: null
+config:
+  model_type: static-token-embedding
+cardData:
+  language:
+  - en
+  license: cc-by-sa-4.0
+  pipeline_tag: sentence-similarity
+  tags:
+  - islam
+  - islamic
+  - quran
+  - hadith
+  - tafsir
+  - seerah
+  - fiqh
+  - islamic-history
+  - muslim
+  - embeddings
+  - word-embeddings
+  - static-embeddings
+  - semantic-search
+  - information-retrieval
+  - retrieval
+  - rag
+  - numpy
+  - javascript
+  - offline
+siblings:
+- rfilename: .gitattributes
+- rfilename: CHECKS.json
+- rfilename: CITATION.cff
+- rfilename: EXAMPLES.md
+- rfilename: README.md
+- rfilename: TRAINING-DATA.md
+- rfilename: code/README.md
+- rfilename: code/add_theory.py
+- rfilename: code/baselines.py
+- rfilename: code/bert.py
+- rfilename: code/common.py
+- rfilename: code/counts.py
+- rfilename: code/cover_counts.py
+- rfilename: code/evaluate.py
+- rfilename: code/examples.py
+- rfilename: code/examples_static.py
+- rfilename: code/export.py
+- rfilename: code/export_gguf.py
+- rfilename: code/final.py
+- rfilename: code/gguf_io.py
+- rfilename: code/lib.py
+- rfilename: code/make_clean.py
+- rfilename: code/make_js.py
+- rfilename: code/make_tokenizer.mjs
+- rfilename: code/model.py
+- rfilename: code/pages.py
+- rfilename: code/parity_clean.py
+- rfilename: code/parity_loaders.py
+- rfilename: code/parity_tok.py
+- rfilename: code/prep.py
+- rfilename: code/split.py
+- rfilename: code/train.py
+- rfilename: code/train_bert.py
+- rfilename: code/usable_text.py
+- rfilename: code/wp.py
+- rfilename: config.json
+- rfilename: embeddings.npy
+- rfilename: islam_embed.js
+- rfilename: islam_embed.py
+- rfilename: model.safetensors
+- rfilename: package.json
+- rfilename: token_log_weight.npy
+- rfilename: tokenizer.js
+- rfilename: tokenizer.json
+- rfilename: tokenizer.py
+- rfilename: vocab.txt
+spaces: []
+createdAt: '2026-12-22T05:25:34.000Z'
+safetensors:
+  parameters:
+    F16: 40004352
+    F32: 44179
+  total: 40048531
+  totalFileSize: 80185628
+usedStorage: 323648416
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson:
+  name: islam-museum-static-en
+  model_type: static-token-embedding
+  language: en
+  dim: 384
+  vocab_size: 44178
+  ngram_buckets: 60000
+  ngram_min: 3
+  ngram_max: 5
+  hash: fnv1a-32
+  max_words: 256
+  similarity: cosine
+  dtype: float16
+  training_run: b4_d384
+  corpus_commit: 3e94a6109c5dcf4551e49dbcf367fb07f14a90c0
+  seed: 20261221
+onnxFiles: {}
+safetensorsSizeMb: 80.2
+approxSizeMb: 80.2
+fetchedAt: '2026-12-22T10:00:02.000Z'

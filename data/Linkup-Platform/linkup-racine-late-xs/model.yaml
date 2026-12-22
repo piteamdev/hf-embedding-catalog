@@ -1,0 +1,155 @@
+_id: 6b1aaf69f943fb122091299a
+id: Linkup-Platform/linkup-racine-late-xs
+private: false
+pipeline_tag: feature-extraction
+library_name: sentence-transformers
+tags:
+- sentence-transformers
+- safetensors
+- modernbert
+- late-interaction
+- multi-vector
+- colbert
+- maxsim
+- retrieval
+- custom-code
+- bm25-normalization
+- feature-extraction
+- en
+- dataset:Linkup-Platform/racine-fine-tuning-filtered
+- arxiv:2612.31336
+- base_model:Linkup-Platform/linkup-racine-late-pretrain-xs
+- base_model:finetune:Linkup-Platform/linkup-racine-late-pretrain-xs
+- license:apache-2.0
+- text-embeddings-inference
+- endpoints_compatible
+- region:us
+downloads: 0
+likes: 5
+modelId: Linkup-Platform/linkup-racine-late-xs
+author: Linkup-Platform
+sha: f8d8d256400cb517e93c07500942e0982a6f2ab4
+lastModified: '2026-12-21T11:14:43.000Z'
+gated: false
+disabled: false
+mask_token: '[MASK]'
+model-index: null
+config:
+  architectures:
+  - ModernBertModel
+  model_type: modernbert
+  tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
+    cls_token: '[CLS]'
+    mask_token: '[MASK]'
+cardData:
+  license: apache-2.0
+  library_name: sentence-transformers
+  pipeline_tag: feature-extraction
+  base_model: Linkup-Platform/linkup-racine-late-pretrain-xs
+  base_model_relation: finetune
+  language:
+  - en
+  datasets:
+  - Linkup-Platform/racine-fine-tuning-filtered
+  tags:
+  - late-interaction
+  - multi-vector
+  - colbert
+  - maxsim
+  - retrieval
+  - sentence-transformers
+  - custom-code
+  - bm25-normalization
+siblings:
+- rfilename: .gitattributes
+- rfilename: 1_Dense/config.json
+- rfilename: 1_Dense/model.safetensors
+- rfilename: 2_Normalize/config.json
+- rfilename: 3_MultiVectorMask/config.json
+- rfilename: 4_MultiVectorMask/config.json
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: config_sentence_transformers.json
+- rfilename: images/racine1.png
+- rfilename: model.safetensors
+- rfilename: modules.json
+- rfilename: normalize.py
+- rfilename: sentence_bert_config.json
+- rfilename: tokenization_lextok.py
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+spaces: []
+createdAt: '2026-12-10T13:55:53.000Z'
+safetensors:
+  parameters:
+    F32: 16797952
+  total: 16797952
+  totalFileSize: 67195976
+usedStorage: 68009916
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson:
+  architectures:
+  - ModernBertModel
+  attention_bias: false
+  attention_dropout: 0.0
+  bos_token_id: 2
+  classifier_activation: silu
+  classifier_bias: false
+  classifier_dropout: 0.0
+  classifier_pooling: mean
+  cls_token_id: 2
+  decoder_bias: true
+  deterministic_flash_attn: false
+  dtype: float32
+  embedding_dropout: 0.0
+  eos_token_id: 3
+  global_attn_every_n_layers: 3
+  gradient_checkpointing: false
+  hidden_activation: gelu
+  hidden_size: 256
+  initializer_cutoff_factor: 2.0
+  initializer_range: 0.02
+  intermediate_size: 384
+  layer_norm_eps: 1.0e-05
+  layer_types:
+  - full_attention
+  - sliding_attention
+  - sliding_attention
+  - full_attention
+  - sliding_attention
+  - sliding_attention
+  - full_attention
+  local_attention: 128
+  max_position_embeddings: 8192
+  mlp_bias: false
+  mlp_dropout: 0.0
+  model_type: modernbert
+  norm_bias: false
+  norm_eps: 1.0e-05
+  num_attention_heads: 4
+  num_hidden_layers: 7
+  pad_token_id: 0
+  position_embedding_type: absolute
+  rope_parameters:
+    full_attention:
+      rope_theta: 160000.0
+      rope_type: default
+    sliding_attention:
+      rope_theta: 10000.0
+      rope_type: default
+  sep_token_id: 3
+  sparse_pred_ignore_index: -100
+  sparse_prediction: false
+  tie_word_embeddings: true
+  transformers_version: 5.3.0
+  vocab_size: 50370
+onnxFiles: {}
+safetensorsSizeMb: 67.3
+approxSizeMb: 67.2
+fetchedAt: '2026-12-22T10:00:02.000Z'

@@ -1,0 +1,116 @@
+_id: 6b2962824c9941072a5613a4
+id: nikkikaelar/embeddinggemma-biomed-gguf-bench
+private: false
+pipeline_tag: feature-extraction
+library_name: llama.cpp
+tags:
+- llama.cpp
+- gguf
+- quantized
+- embedding
+- biomedical
+- multimodal-embedding
+- matryoshka
+- mmproj
+- benchmark
+- antimeme-systemworks
+- feature-extraction
+- en
+- multilingual
+- dataset:mteb/nfcorpus
+- dataset:mteb/scifact
+- dataset:eltorio/ROCOv2-radiology
+- dataset:nikkikaelar/embeddinggemma-biomed-quant-bench
+- base_model:google/embeddinggemma-biomed
+- base_model:quantized:google/embeddinggemma-biomed
+- license:other
+- endpoints_compatible
+- region:us
+downloads: 0
+likes: 0
+modelId: nikkikaelar/embeddinggemma-biomed-gguf-bench
+author: nikkikaelar
+sha: 04d70c22f59dcf72c2b1019a106204864af3663a
+lastModified: '2026-12-21T17:38:55.000Z'
+gated: false
+disabled: false
+model-index: null
+config: {}
+cardData:
+  license: other
+  license_name: health-ai-developer-foundations
+  license_link: https://developers.google.com/health-ai-developer-foundations/terms
+  library_name: llama.cpp
+  pipeline_tag: feature-extraction
+  base_model: google/embeddinggemma-biomed
+  base_model_relation: quantized
+  datasets:
+  - mteb/nfcorpus
+  - mteb/scifact
+  - eltorio/ROCOv2-radiology
+  - nikkikaelar/embeddinggemma-biomed-quant-bench
+  language:
+  - en
+  - multilingual
+  tags:
+  - gguf
+  - quantized
+  - embedding
+  - biomedical
+  - multimodal-embedding
+  - matryoshka
+  - mmproj
+  - llama.cpp
+  - benchmark
+  - antimeme-systemworks
+gguf:
+  total: 271002648
+  architecture: gemma-embedding2
+  context_length: 262144
+  causal: false
+  chat_template: '{%- for msg in messages if msg.get(''role'') == ''system'' -%}{%- if msg.get(''content'') is string -%}{{
+    msg[''content''] }}{%- else -%}{%- for item in msg[''content''] if item.get(''type'') == ''text'' -%}{{ item[''text'']
+    }}{%- endfor -%}{%- endif -%}{%- endfor -%}{%- for msg in messages if msg.get(''role'') != ''system'' -%}{%- if msg.get(''content'')
+    is string -%}{{ msg[''content''] }}{%- else -%}{%- set existing_text = msg[''content''] | selectattr(''type'', ''equalto'',
+    ''text'') | map(attribute=''text'') | join -%}{%- set has_manual_placeholders = (''<|image|>'' in existing_text) or (''<|video|>''
+    in existing_text) or (''<|audio|>'' in existing_text) -%}{%- for item in msg[''content''] -%}{%- if item.get(''type'')
+    == ''text'' -%}{{ item[''text''] }}{%- elif not has_manual_placeholders and item.get(''type'') == ''image'' -%}<|image|>{%-
+    elif not has_manual_placeholders and item.get(''type'') == ''video'' -%}<|video|>{%- elif not has_manual_placeholders
+    and item.get(''type'') == ''audio'' -%}<|audio|>{%- endif -%}{%- endfor -%}{%- endif -%}{%- endfor -%}'
+  bos_token: <bos>
+  eos_token: <eos>
+  pooling_type: 1
+  totalFileSize: 120402496
+siblings:
+- rfilename: .gitattributes
+- rfilename: README.md
+- rfilename: assets/antimeme-final-header.jpg
+- rfilename: assets/fig01_text_quant_mrl.png
+- rfilename: assets/fig02_mmproj_radiology.png
+- rfilename: data/SHA256SUMS.txt
+- rfilename: data/mmproj_radiology_retrieval.csv
+- rfilename: data/mmproj_vector_fidelity.csv
+- rfilename: data/text_retrieval_ladder.csv
+- rfilename: data/text_vector_fidelity.csv
+- rfilename: data/throughput_bench.csv
+- rfilename: embeddinggemma-biomed-Q2_K.gguf
+- rfilename: embeddinggemma-biomed-Q3_K_M.gguf
+- rfilename: embeddinggemma-biomed-Q4_0.gguf
+- rfilename: embeddinggemma-biomed-Q4_K_M.gguf
+- rfilename: embeddinggemma-biomed-Q5_K_M.gguf
+- rfilename: embeddinggemma-biomed-Q6_K.gguf
+- rfilename: mmproj-embeddinggemma-biomed-Q4_K_M.gguf
+- rfilename: mmproj-embeddinggemma-biomed-Q6_K.gguf
+spaces:
+- nikkikaelar/embeddinggemma-biomed-quant-picker
+createdAt: '2026-12-21T17:31:46.000Z'
+usedStorage: 1893977372
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson: null
+onnxFiles: {}
+safetensorsSizeMb: 0.0
+approxSizeMb: 0.0
+fetchedAt: '2026-12-22T10:00:02.000Z'

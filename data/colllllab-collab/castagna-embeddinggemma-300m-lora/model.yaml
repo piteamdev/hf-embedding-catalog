@@ -1,0 +1,115 @@
+_id: 6b2969ca46a37165c7e313ea
+id: colllllab-collab/castagna-embeddinggemma-300m-lora
+private: false
+pipeline_tag: sentence-similarity
+library_name: peft
+tags:
+- peft
+- safetensors
+- sentence-transformers
+- embeddings
+- lora
+- hard-negatives
+- negation
+- retrieval
+- sentence-similarity
+- en
+- zh
+- de
+- fr
+- es
+- vi
+- it
+- pt
+- ko
+- ja
+- nl
+- id
+- ru
+- sv
+- ar
+- pl
+- tr
+- cs
+- hi
+- el
+- bn
+- dataset:colllllab-collab/castagna-minimal-pairs-hard-negatives
+- base_model:google/embeddinggemma-300m
+- base_model:adapter:google/embeddinggemma-300m
+- license:gemma
+- region:us
+downloads: 0
+likes: 0
+modelId: colllllab-collab/castagna-embeddinggemma-300m-lora
+author: colllllab-collab
+sha: 2cbb753fbfcae03cfb537d94fa602dd666f4cd4e
+lastModified: '2026-12-21T18:43:59.000Z'
+gated: false
+disabled: false
+widgetData:
+- source_sentence: That is a happy person
+  sentences:
+  - That is a happy dog
+  - That is a very happy person
+  - Today is a sunny day
+model-index: null
+config:
+  peft:
+    base_model_name_or_path: google/embeddinggemma-300m
+cardData:
+  base_model: google/embeddinggemma-300m
+  base_model_relation: adapter
+  library_name: peft
+  pipeline_tag: sentence-similarity
+  thumbnail: https://huggingface.co/datasets/colllllab-collab/castagna-minimal-pairs-hard-negatives/resolve/main/assets/castagna_banner.png
+  license: gemma
+  language:
+  - en
+  - zh
+  - de
+  - fr
+  - es
+  - vi
+  - it
+  - pt
+  - ko
+  - ja
+  - nl
+  - id
+  - ru
+  - sv
+  - ar
+  - pl
+  - tr
+  - cs
+  - hi
+  - el
+  - bn
+  datasets:
+  - colllllab-collab/castagna-minimal-pairs-hard-negatives
+  tags:
+  - sentence-transformers
+  - embeddings
+  - lora
+  - hard-negatives
+  - negation
+  - retrieval
+siblings:
+- rfilename: .gitattributes
+- rfilename: NOTICE
+- rfilename: README.md
+- rfilename: adapter_config.json
+- rfilename: adapter_model.safetensors
+spaces: []
+createdAt: '2026-12-21T18:02:50.000Z'
+usedStorage: 25099200
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson: null
+onnxFiles: {}
+safetensorsSizeMb: 25.1
+approxSizeMb: 0.0
+fetchedAt: '2026-12-22T10:00:02.000Z'

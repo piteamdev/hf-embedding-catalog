@@ -1,0 +1,111 @@
+_id: 6b2a43d658e1f297dc13e1b4
+id: Mitu-kumar/facet-gte-small-esci
+private: false
+pipeline_tag: sentence-similarity
+library_name: sentence-transformers
+tags:
+- sentence-transformers
+- safetensors
+- bert
+- e-commerce
+- product-search
+- esci
+- sentence-similarity
+- en
+- base_model:thenlper/gte-small
+- base_model:finetune:thenlper/gte-small
+- license:mit
+- text-embeddings-inference
+- endpoints_compatible
+- region:us
+downloads: 0
+likes: 0
+modelId: Mitu-kumar/facet-gte-small-esci
+author: Mitu-kumar
+sha: fad51d3e7aa27895c2acf2a52d905c397fee8d76
+lastModified: '2026-12-22T09:35:16.000Z'
+gated: false
+disabled: false
+mask_token: '[MASK]'
+widgetData:
+- source_sentence: That is a happy person
+  sentences:
+  - That is a happy dog
+  - That is a very happy person
+  - Today is a sunny day
+model-index: null
+config:
+  architectures:
+  - BertModel
+  model_type: bert
+  tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
+    cls_token: '[CLS]'
+    mask_token: '[MASK]'
+cardData:
+  license: mit
+  base_model: thenlper/gte-small
+  library_name: sentence-transformers
+  pipeline_tag: sentence-similarity
+  language:
+  - en
+  tags:
+  - e-commerce
+  - product-search
+  - esci
+siblings:
+- rfilename: .gitattributes
+- rfilename: 1_Pooling/config.json
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: config_sentence_transformers.json
+- rfilename: model.safetensors
+- rfilename: modules.json
+- rfilename: sentence_bert_config.json
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+spaces: []
+createdAt: '2026-12-22T09:33:10.000Z'
+safetensors:
+  parameters:
+    F32: 33360000
+  total: 33360000
+  totalFileSize: 133462128
+usedStorage: 133462128
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson:
+  add_cross_attention: false
+  architectures:
+  - BertModel
+  attention_probs_dropout_prob: 0.1
+  bos_token_id: null
+  classifier_dropout: null
+  dtype: float32
+  eos_token_id: null
+  hidden_act: gelu
+  hidden_dropout_prob: 0.1
+  hidden_size: 384
+  initializer_range: 0.02
+  intermediate_size: 1536
+  is_decoder: false
+  layer_norm_eps: 1.0e-12
+  max_position_embeddings: 512
+  model_type: bert
+  num_attention_heads: 12
+  num_hidden_layers: 12
+  pad_token_id: 0
+  position_embedding_type: absolute
+  tie_word_embeddings: true
+  transformers_version: 5.20.2
+  type_vocab_size: 2
+  use_cache: true
+  vocab_size: 30522
+onnxFiles: {}
+safetensorsSizeMb: 133.5
+approxSizeMb: 133.4
+fetchedAt: '2026-12-22T10:00:02.000Z'

@@ -1,0 +1,179 @@
+_id: 6b2a45cd85b3b0dd2a0a543b
+id: Andemand11/k2hz8wt3
+private: false
+pipeline_tag: feature-extraction
+library_name: transformers
+tags:
+- transformers
+- safetensors
+- next_latent
+- feature-extraction
+- audio
+- speech
+- representation-learning
+- custom_code
+- region:us
+downloads: 0
+likes: 0
+modelId: Andemand11/k2hz8wt3
+author: Andemand11
+sha: ee27c03a7278e81eb0442746fcc81daac7e853c6
+lastModified: '2026-12-22T09:41:43.000Z'
+gated: false
+disabled: false
+model-index: null
+config:
+  architectures:
+  - NextLatentModel
+  auto_map:
+    AutoConfig: configuration_next_latent.NextLatentConfig
+    AutoModel: modeling_next_latent.NextLatentModel
+  model_type: next_latent
+cardData:
+  library_name: transformers
+  tags:
+  - audio
+  - speech
+  - representation-learning
+  - feature-extraction
+  - custom_code
+transformersInfo:
+  auto_model: AutoModel
+  custom_class: modeling_next_latent.NextLatentModel
+  pipeline_tag: feature-extraction
+siblings:
+- rfilename: .gitattributes
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: configuration_next_latent.py
+- rfilename: conv.py
+- rfilename: mamba.py
+- rfilename: model.safetensors
+- rfilename: modeling_next_latent.py
+- rfilename: spectral_init.py
+- rfilename: utils.py
+spaces: []
+createdAt: '2026-12-22T09:41:33.000Z'
+safetensors:
+  parameters:
+    F32: 102032224
+  total: 102032224
+  totalFileSize: 408149696
+usedStorage: 408149696
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson:
+  model_type: next_latent
+  architectures:
+  - NextLatentModel
+  auto_map:
+    AutoConfig: configuration_next_latent.NextLatentConfig
+    AutoModel: modeling_next_latent.NextLatentModel
+  layers:
+  - encoder:
+      _args_:
+      - _target_: core.networks.QuadratureConvEncoder
+        compression: power
+        in_channels: 1
+        is_causal: true
+        kernel_size: 400
+        out_channels: 128
+        power_exponent: 0.3
+        stride: 160
+        use_gabor_mel: true
+        use_norm: false
+      - _target_: core.networks.Conv1d
+        in_channels: 128
+        is_causal: true
+        kernel_size: 1
+        out_channels: 768
+        stride: 1
+      _target_: torch.nn.Sequential
+    network:
+      _target_: core.networks.MambaNetModel
+      d_model: 768
+      dropout: 0.1
+      expand: 2
+      head_dim: 64
+      in_dim: 768
+      is_causal: true
+      n_layers: 2
+      normalize_output: false
+      out_dim: 768
+      skip_autotuner: false
+  - encoder:
+      _target_: torch.nn.Identity
+    network:
+      _target_: core.networks.MambaNetModel
+      d_model: 768
+      dropout: 0.1
+      expand: 2
+      head_dim: 64
+      in_dim: 768
+      is_causal: true
+      n_layers: 2
+      normalize_output: false
+      out_dim: 768
+      skip_autotuner: false
+  - encoder:
+      _target_: torch.nn.Identity
+    network:
+      _target_: core.networks.MambaNetModel
+      d_model: 768
+      dropout: 0.1
+      expand: 2
+      head_dim: 64
+      in_dim: 768
+      is_causal: true
+      n_layers: 2
+      normalize_output: false
+      out_dim: 768
+      skip_autotuner: false
+  - encoder:
+      _target_: torch.nn.Identity
+    network:
+      _target_: core.networks.MambaNetModel
+      d_model: 768
+      dropout: 0.1
+      expand: 2
+      head_dim: 64
+      in_dim: 768
+      is_causal: true
+      n_layers: 2
+      normalize_output: false
+      out_dim: 768
+      skip_autotuner: false
+  - encoder:
+      _target_: torch.nn.Identity
+    network:
+      _target_: core.networks.MambaNetModel
+      d_model: 768
+      dropout: 0.1
+      expand: 2
+      head_dim: 64
+      in_dim: 768
+      is_causal: true
+      n_layers: 2
+      normalize_output: false
+      out_dim: 768
+      skip_autotuner: false
+  - encoder:
+      _target_: torch.nn.Identity
+    network:
+      _target_: core.networks.MambaNetModel
+      d_model: 768
+      dropout: 0.1
+      expand: 2
+      head_dim: 64
+      in_dim: 768
+      is_causal: true
+      n_layers: 2
+      normalize_output: false
+      out_dim: 768
+      skip_autotuner: false
+onnxFiles: {}
+safetensorsSizeMb: 408.1
+approxSizeMb: 408.1
+fetchedAt: '2026-12-22T10:00:02.000Z'

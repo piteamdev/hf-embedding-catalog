@@ -1,0 +1,110 @@
+_id: 6b2974c2a50d5764896822a1
+id: alexeyhramov/gLM2-FlexMDM-infill-poc
+private: false
+pipeline_tag: feature-extraction
+library_name: transformers
+tags:
+- transformers
+- safetensors
+- gLM2
+- feature-extraction
+- biology
+- genomics
+- metagenomics
+- masked-diffusion
+- diffusion
+- flexmdm
+- infilling
+- custom_code
+- dataset:alexeyhramov/OMG_screened
+- arxiv:2509.01025
+- base_model:alexeyhramov/gLM2-FlexMDM
+- base_model:finetune:alexeyhramov/gLM2-FlexMDM
+- license:apache-2.0
+- region:us
+downloads: 0
+likes: 0
+modelId: alexeyhramov/gLM2-FlexMDM-infill-poc
+author: alexeyhramov
+sha: ff348a859818166a3fbb3609c5cea7d2db89be99
+lastModified: '2026-12-21T19:05:17.000Z'
+gated: false
+disabled: false
+mask_token: <mask>
+model-index: null
+config:
+  architectures:
+  - gLM2ForFlexMDM
+  auto_map:
+    AutoConfig: configuration_glm2.gLM2Config
+    AutoModel: modeling_glm2.gLM2ForFlexMDM
+  model_type: gLM2
+  tokenizer_config:
+    eos_token: <eos>
+    unk_token: <unk>
+    sep_token: <sep>
+    pad_token: <pad>
+    cls_token: <cls>
+    mask_token: <mask>
+cardData:
+  license: apache-2.0
+  library_name: transformers
+  base_model: alexeyhramov/gLM2-FlexMDM
+  datasets:
+  - alexeyhramov/OMG_screened
+  tags:
+  - biology
+  - genomics
+  - metagenomics
+  - gLM2
+  - masked-diffusion
+  - diffusion
+  - flexmdm
+  - infilling
+transformersInfo:
+  auto_model: AutoModel
+  custom_class: modeling_glm2.gLM2ForFlexMDM
+  pipeline_tag: feature-extraction
+siblings:
+- rfilename: .gitattributes
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: configuration_glm2.py
+- rfilename: glm_tokenizer.py
+- rfilename: model.safetensors
+- rfilename: modeling_glm2.py
+- rfilename: special_tokens_map.json
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+spaces: []
+createdAt: '2026-12-21T18:49:38.000Z'
+safetensors:
+  parameters:
+    F32: 793589761
+  total: 793589761
+  totalFileSize: 3174395140
+usedStorage: 3174395140
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson:
+  architectures:
+  - gLM2ForFlexMDM
+  auto_map:
+    AutoConfig: configuration_glm2.gLM2Config
+    AutoModel: modeling_glm2.gLM2ForFlexMDM
+  depth: 33
+  dim: 1280
+  ffn_dim_multiplier: null
+  heads: 20
+  model_type: gLM2
+  norm_eps: 1.0e-05
+  swiglu_multiple_of: 256
+  torch_dtype: float32
+  transformers_version: 4.44.1
+  vocab_size: 37
+onnxFiles: {}
+safetensorsSizeMb: 3174.4
+approxSizeMb: 3174.4
+fetchedAt: '2026-12-22T10:00:02.000Z'

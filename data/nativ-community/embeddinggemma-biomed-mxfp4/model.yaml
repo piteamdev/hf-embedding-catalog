@@ -1,0 +1,250 @@
+_id: 6b297121b0512f83349df664
+id: nativ-community/embeddinggemma-biomed-mxfp4
+private: false
+pipeline_tag: feature-extraction
+library_name: mlx
+tags:
+- mlx
+- safetensors
+- embedding_gemma2
+- mlx-vlm
+- embedding
+- biomedical
+- multimodal
+- image-feature-extraction
+- sentence-similarity
+- mxfp4
+- feature-extraction
+- multilingual
+- base_model:google/embeddinggemma-biomed
+- base_model:quantized:google/embeddinggemma-biomed
+- license:other
+- 4-bit
+- region:us
+downloads: 0
+likes: 0
+modelId: nativ-community/embeddinggemma-biomed-mxfp4
+author: nativ-community
+sha: 4933578f2f11330ab9adff6e86c4d1b961ecef1c
+lastModified: '2026-12-21T21:32:58.000Z'
+gated: false
+disabled: false
+mask_token: <mask>
+model-index: null
+config:
+  architectures:
+  - EmbeddingGemma2Model
+  model_type: embedding_gemma2
+  quantization_config:
+    bits: 4
+  tokenizer_config:
+    bos_token: <bos>
+    eos_token: <eos>
+    unk_token: <unk>
+    pad_token: <pad>
+    mask_token: <mask>
+  chat_template_jinja: '{%- for msg in messages if msg.get(''role'') == ''system'' -%}{%- if msg.get(''content'') is string
+    -%}{{ msg[''content''] }}{%- else -%}{%- for item in msg[''content''] if item.get(''type'') == ''text'' -%}{{ item[''text'']
+    }}{%- endfor -%}{%- endif -%}{%- endfor -%}{%- for msg in messages if msg.get(''role'') != ''system'' -%}{%- if msg.get(''content'')
+    is string -%}{{ msg[''content''] }}{%- else -%}{%- set existing_text = msg[''content''] | selectattr(''type'', ''equalto'',
+    ''text'') | map(attribute=''text'') | join -%}{%- set has_manual_placeholders = (''<|image|>'' in existing_text) or (''<|video|>''
+    in existing_text) or (''<|audio|>'' in existing_text) -%}{%- for item in msg[''content''] -%}{%- if item.get(''type'')
+    == ''text'' -%}{{ item[''text''] }}{%- elif not has_manual_placeholders and item.get(''type'') == ''image'' -%}<|image|>{%-
+    elif not has_manual_placeholders and item.get(''type'') == ''video'' -%}<|video|>{%- elif not has_manual_placeholders
+    and item.get(''type'') == ''audio'' -%}<|audio|>{%- endif -%}{%- endfor -%}{%- endif -%}{%- endfor -%}'
+cardData:
+  base_model: google/embeddinggemma-biomed
+  language:
+  - multilingual
+  library_name: mlx
+  license: other
+  license_name: health-ai-developer-foundations
+  license_link: https://developers.google.com/health-ai-developer-foundations/terms
+  pipeline_tag: feature-extraction
+  tags:
+  - mlx
+  - mlx-vlm
+  - embedding
+  - biomedical
+  - multimodal
+  - image-feature-extraction
+  - sentence-similarity
+  - mxfp4
+siblings:
+- rfilename: .gitattributes
+- rfilename: 1_Pooling/config.json
+- rfilename: 2_Normalize/config.json
+- rfilename: LICENSE
+- rfilename: MODIFICATIONS.txt
+- rfilename: NOTICE
+- rfilename: PROHIBITED_USE_POLICY.txt
+- rfilename: README.md
+- rfilename: assets/embeddinggemma-biomed-nativ-card.png
+- rfilename: canonical_genes.tsv
+- rfilename: chat_template.jinja
+- rfilename: config.json
+- rfilename: config_sentence_transformers.json
+- rfilename: model.safetensors
+- rfilename: model.safetensors.index.json
+- rfilename: modules.json
+- rfilename: preprocessor_config.json
+- rfilename: processor_config.json
+- rfilename: sentence_bert_config.json
+- rfilename: tokenizer.json
+- rfilename: tokenizer.model
+- rfilename: tokenizer_config.json
+spaces: []
+createdAt: '2026-12-21T18:34:09.000Z'
+safetensors:
+  parameters:
+    BF16: 473445688
+    U32: 270925824
+  total: 744371512
+  totalFileSize: 1091019040
+usedStorage: 1129259798
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson:
+  _modification_notice: Modified by nativ-community. Converted google/embeddinggemma-biomed to MLX (mxfp4). See MODIFICATIONS.txt.
+  architectures:
+  - EmbeddingGemma2Model
+  audio_config:
+    attention_chunk_size: 12
+    attention_context_left: 13
+    attention_context_right: 0
+    attention_invalid_logits_value: -1000000000.0
+    attention_logit_cap: 50.0
+    conv_kernel_size: 5
+    dtype: bfloat16
+    gradient_clipping: 10000000000.0
+    hidden_act: silu
+    hidden_size: 1024
+    initializer_range: 0.02
+    model_type: gemma4_audio
+    num_attention_heads: 8
+    num_hidden_layers: 12
+    output_proj_dims: 1536
+    residual_weight: 0.5
+    rms_norm_eps: 1.0e-06
+    subsampling_conv_channels:
+    - 128
+    - 32
+    use_clipped_linears: true
+  audio_token_id: 258881
+  boa_token_id: 256000
+  boi_token_id: 255999
+  dtype: bfloat16
+  eoa_token_index: 258883
+  eoi_token_id: 258882
+  image_token_id: 258880
+  initializer_range: 0.02
+  model_type: embedding_gemma2
+  quantization:
+    group_size: 32
+    bits: 4
+    mode: mxfp4
+  quantization_config:
+    group_size: 32
+    bits: 4
+    mode: mxfp4
+  text_config:
+    attention_bias: false
+    attention_dropout: 0.0
+    bos_token_id: 2
+    dtype: bfloat16
+    embedding_dim: 768
+    eos_token_id: 1
+    head_dim: 256
+    hidden_activation: gelu_pytorch_tanh
+    hidden_size: 512
+    hidden_size_per_layer_input: 512
+    initializer_range: 0.02
+    intermediate_size: 2048
+    layer_types:
+    - sliding_attention
+    - sliding_attention
+    - sliding_attention
+    - sliding_attention
+    - sliding_attention
+    - full_attention
+    - sliding_attention
+    - sliding_attention
+    - sliding_attention
+    - sliding_attention
+    - sliding_attention
+    - full_attention
+    - sliding_attention
+    - sliding_attention
+    - sliding_attention
+    - sliding_attention
+    - sliding_attention
+    - full_attention
+    - sliding_attention
+    - sliding_attention
+    - sliding_attention
+    - sliding_attention
+    - sliding_attention
+    - full_attention
+    max_position_embeddings: 262144
+    model_type: embedding_gemma2_text
+    num_attention_heads: 4
+    num_hidden_layers: 24
+    num_key_value_heads: 2
+    pad_token_id: 0
+    per_layer_config:
+      '05':
+        head_dim: 512
+        num_key_value_heads: 1
+      '11':
+        head_dim: 512
+        num_key_value_heads: 1
+      '17':
+        head_dim: 512
+        num_key_value_heads: 1
+      '23':
+        head_dim: 512
+        num_key_value_heads: 1
+    rms_norm_eps: 1.0e-06
+    rope_parameters:
+      full_attention:
+        rope_theta: 1000000.0
+        rope_type: default
+      sliding_attention:
+        rope_theta: 10000.0
+        rope_type: default
+    sliding_window: 512
+    vocab_size: 262144
+  transformers_version: 5.22.1
+  video_token_id: 258884
+  vision_config:
+    attention_bias: false
+    attention_dropout: 0.0
+    default_output_length: 280
+    dtype: bfloat16
+    global_head_dim: 64
+    head_dim: 64
+    hidden_activation: gelu_pytorch_tanh
+    hidden_size: 768
+    initializer_range: 0.02
+    intermediate_size: 3072
+    max_position_embeddings: 131072
+    model_type: gemma4_vision
+    num_attention_heads: 12
+    num_hidden_layers: 16
+    num_key_value_heads: 12
+    patch_size: 16
+    pooling_kernel_size: 3
+    position_embedding_size: 10240
+    rms_norm_eps: 1.0e-06
+    rope_parameters:
+      rope_theta: 100.0
+      rope_type: axial
+    standardize: false
+    use_clipped_linears: false
+  vision_soft_tokens_per_image: 280
+onnxFiles: {}
+safetensorsSizeMb: 1091.0
+approxSizeMb: 2030.6
+fetchedAt: '2026-12-22T10:00:02.000Z'

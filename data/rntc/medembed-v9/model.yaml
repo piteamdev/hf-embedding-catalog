@@ -20,7 +20,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 0
+downloads: 2
 likes: 0
 modelId: rntc/medembed-v9
 author: rntc
@@ -28,6 +28,7 @@ sha: 4f19c97cc899a0ba5a1ac2dfe05dffeb8998b2a0
 lastModified: '2026-06-25T15:00:00.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: R10-R19 Symptômes et signes relatifs à l'appareil digestif et à l'abdomen
   sentences:
@@ -220,8 +221,11 @@ safetensors:
   parameters:
     F32: 135497472
   total: 135497472
+  totalFileSize: 542002936
 usedStorage: 542002936
-downloadsAllTime: 0
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 347
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -269,4 +273,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 542.0
 approxSizeMb: 542.0
-fetchedAt: '2026-06-26T07:00:37.000Z'
+fetchedAt: '2026-12-23T09:46:40.000Z'

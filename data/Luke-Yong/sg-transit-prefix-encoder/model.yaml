@@ -16,19 +16,19 @@ tags:
 - en
 - license:mit
 - region:us
-downloads: 0
+downloads: 42
 likes: 1
 modelId: Luke-Yong/sg-transit-prefix-encoder
 author: Luke-Yong
-sha: 8b1db8f6a694fcbb36956bca0ff824a4899c7155
-lastModified: '2026-06-25T09:24:44.000Z'
+sha: b3c54ea5ffa2a93db770d17718e37dc0cab905d8
+lastModified: '2026-11-24T08:26:52.000Z'
 gated: false
 disabled: false
 model-index: null
 config:
-  model_type: char_level_siamese_encoder
   architectures:
   - CharEncoder
+  model_type: char_level_siamese_encoder
 cardData:
   license: mit
   language:
@@ -46,6 +46,7 @@ cardData:
 siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
+- rfilename: busstops_and_stations_words_prefixes.csv
 - rfilename: char_encoder.py
 - rfilename: char_vocab.json
 - rfilename: config.json
@@ -55,21 +56,23 @@ siblings:
 - rfilename: prefix_encoder_scripted.pt
 spaces: []
 createdAt: '2026-06-25T09:14:14.000Z'
-usedStorage: 3796478
-downloadsAllTime: 0
+usedStorage: 19912778
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 301
 inferenceProviderMapping: {}
 configJson:
   model_type: char_level_siamese_encoder
   architectures:
   - CharEncoder
-  vocab_size: 47
+  vocab_size: 45
   max_len: 40
-  char_dim: 48
-  hidden_dim: 96
-  embedding_dim: 128
+  char_dim: 24
+  hidden_dim: 48
+  embedding_dim: 64
   num_gru_layers: 1
   bidirectional: true
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-26T07:00:37.000Z'
+fetchedAt: '2026-12-23T09:46:40.000Z'

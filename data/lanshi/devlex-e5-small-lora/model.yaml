@@ -1,0 +1,75 @@
+_id: 6b2a80d5ba6a611bfc8cdd5d
+id: lanshi/devlex-e5-small-lora
+private: false
+pipeline_tag: feature-extraction
+library_name: peft
+tags:
+- peft
+- safetensors
+- devlex
+- terminology-retrieval
+- lora
+- embedding
+- e5-small
+- feature-extraction
+- base_model:intfloat/multilingual-e5-small
+- base_model:adapter:intfloat/multilingual-e5-small
+- region:us
+downloads: 0
+likes: 0
+modelId: lanshi/devlex-e5-small-lora
+author: lanshi
+sha: 0c5406c0751bb78a5669204714e361f1eddcaf87
+lastModified: '2026-12-23T02:35:40.000Z'
+gated: false
+disabled: false
+mask_token: <mask>
+model-index: null
+config:
+  tokenizer_config:
+    bos_token: <s>
+    eos_token: </s>
+    unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
+    mask_token: <mask>
+  peft:
+    base_model_name_or_path: intfloat/multilingual-e5-small
+    task_type: FEATURE_EXTRACTION
+cardData:
+  base_model: intfloat/multilingual-e5-small
+  library_name: peft
+  pipeline_tag: feature-extraction
+  tags:
+  - devlex
+  - terminology-retrieval
+  - peft
+  - lora
+  - embedding
+  - e5-small
+siblings:
+- rfilename: .gitattributes
+- rfilename: ADAPTER_README.md
+- rfilename: README.md
+- rfilename: adapter_config.json
+- rfilename: adapter_model.safetensors
+- rfilename: evaluation/metrics.json
+- rfilename: evaluation/metrics.md
+- rfilename: sentencepiece.bpe.model
+- rfilename: special_tokens_map.json
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+- rfilename: training_summary.json
+spaces: []
+createdAt: '2026-12-22T13:53:25.000Z'
+usedStorage: 27529264
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson: null
+onnxFiles: {}
+safetensorsSizeMb: 5.4
+approxSizeMb: 0.0
+fetchedAt: '2026-12-23T09:46:40.000Z'

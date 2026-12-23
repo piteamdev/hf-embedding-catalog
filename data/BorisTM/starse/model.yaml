@@ -12,16 +12,20 @@ tags:
 - binary
 - russian
 - ru
+- dataset:unicamp-dl/mmarco
+- dataset:deepvk/ru-HNP
+- dataset:deepvk/cultura_ru_edu
+- dataset:cointegrated/ru-paraphrase-NMT-Leipzig
 - license:apache-2.0
 - endpoints_compatible
 - 8-bit
 - region:us
-downloads: 0
-likes: 0
+downloads: 331
+likes: 4
 modelId: BorisTM/starse
 author: BorisTM
-sha: 8ae7fd7f139bb1ae7c52af8e9a3df419abe66777
-lastModified: '2026-06-25T17:19:34.000Z'
+sha: 631d686dfb773e745f234b7cff6b95636db35626
+lastModified: '2026-07-17T19:25:57.000Z'
 gated: false
 disabled: false
 widgetData:
@@ -45,6 +49,11 @@ cardData:
   - static-embeddings
   - binary
   - russian
+  datasets:
+  - unicamp-dl/mmarco
+  - deepvk/ru-HNP
+  - deepvk/cultura_ru_edu
+  - cointegrated/ru-paraphrase-NMT-Leipzig
 siblings:
 - rfilename: .gitattributes
 - rfilename: 1_Normalize/config.json
@@ -52,7 +61,7 @@ siblings:
 - rfilename: README.md
 - rfilename: assets/rumteb_cpu_latency.png
 - rfilename: binary_static_embedding.py
-- rfilename: binary_static_embedding_config.json
+- rfilename: config.json
 - rfilename: config_sentence_transformers.json
 - rfilename: model.safetensors
 - rfilename: modules.json
@@ -84,18 +93,26 @@ siblings:
 - rfilename: results/mteb_rus_v1_1/summary_compact.json
 - rfilename: starse_static_meta.json
 - rfilename: tokenizer.json
-spaces: []
+spaces:
+- mteb/leaderboard
 createdAt: '2026-05-23T09:46:21.000Z'
 safetensors:
   parameters:
     F32: 120138
     U8: 7688832
   total: 7808970
+  totalFileSize: 8169544
 usedStorage: 8323454
-downloadsAllTime: 0
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 2256
 inferenceProviderMapping: {}
-configJson: null
+configJson:
+  embedding_dim: 512
+  vocab_size: 120138
+  packed_bit_order: big
+  scale: norm / sqrt(embedding_dim)
 onnxFiles: {}
 safetensorsSizeMb: 8.2
 approxSizeMb: 8.2
-fetchedAt: '2026-06-26T07:00:37.000Z'
+fetchedAt: '2026-12-23T09:46:40.000Z'

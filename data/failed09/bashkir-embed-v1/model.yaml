@@ -1,0 +1,100 @@
+_id: 6b2a5eccb1757bcb17d21014
+id: failed09/bashkir-embed-v1
+private: false
+pipeline_tag: feature-extraction
+library_name: onnxruntime
+tags:
+- onnxruntime
+- onnx
+- bashkir
+- russian
+- embeddings
+- retrieval
+- rag
+- int8
+- cross-lingual
+- feature-extraction
+- ba
+- ru
+- base_model:intfloat/multilingual-e5-small
+- base_model:quantized:intfloat/multilingual-e5-small
+- license:apache-2.0
+- region:us
+downloads: 0
+likes: 0
+modelId: failed09/bashkir-embed-v1
+author: failed09
+sha: 350d683ed5901271e56f96610b40e14a29c58197
+lastModified: '2026-12-22T11:28:14.000Z'
+gated: false
+disabled: false
+model-index: null
+config: {}
+cardData:
+  language:
+  - ba
+  - ru
+  license: apache-2.0
+  pretty_name: BashkirEmbed v1
+  library_name: onnxruntime
+  pipeline_tag: feature-extraction
+  base_model: intfloat/multilingual-e5-small
+  tags:
+  - bashkir
+  - russian
+  - embeddings
+  - retrieval
+  - rag
+  - onnx
+  - int8
+  - cross-lingual
+siblings:
+- rfilename: .gitattributes
+- rfilename: LICENSE
+- rfilename: META.json
+- rfilename: README.md
+- rfilename: SHA256SUMS
+- rfilename: bashkirembed-v1.int8.onnx
+- rfilename: config.json
+- rfilename: example.py
+- rfilename: requirements.txt
+- rfilename: runtime.py
+- rfilename: test_runtime.py
+- rfilename: tokenizer.json
+spaces: []
+createdAt: '2026-12-22T11:28:12.000Z'
+usedStorage: 40145259
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson:
+  inputs:
+  - - input_ids
+    - tensor(int64)
+    - - batch
+      - sequence
+  - - attention_mask
+    - tensor(int64)
+    - - batch
+      - sequence
+  outputs:
+  - - embedding
+    - tensor(float)
+    - - batch
+      - 384
+  dimension: 384
+  opset: 17
+  query_prefix: 'query: '
+  passage_prefix: 'passage: '
+  query_max_length: 96
+  passage_max_length: 512
+  normalization: L2
+  pooling: masked_mean
+  quantization_variant: A
+  vocabulary: 45000
+onnxFiles:
+  bashkirembed-v1.int8.onnx: 40.1
+safetensorsSizeMb: 0.0
+approxSizeMb: 0.0
+fetchedAt: '2026-12-23T09:46:40.000Z'

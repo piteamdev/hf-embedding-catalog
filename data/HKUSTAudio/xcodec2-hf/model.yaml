@@ -14,8 +14,8 @@ tags:
 - license:cc-by-nc-4.0
 - endpoints_compatible
 - region:us
-downloads: 0
-likes: 1
+downloads: 1840
+likes: 7
 modelId: HKUSTAudio/xcodec2-hf
 author: HKUSTAudio
 sha: 64bd034d12d441299cdd535b15c33efd6ccdf252
@@ -44,15 +44,25 @@ siblings:
 - rfilename: config.json
 - rfilename: model.safetensors
 - rfilename: preprocessor_config.json
-spaces: []
+spaces:
+- jeffkn/llasa-yue-tts
+- felipedutrain/Cadence
 createdAt: '2026-06-25T09:17:54.000Z'
 safetensors:
   parameters:
     F32: 629281706
   total: 629281706
+  totalFileSize: 2517231448
 usedStorage: 2517231448
-downloadsAllTime: 0
-inferenceProviderMapping: {}
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 43288
+inferenceProviderMapping:
+  hf-inference:
+    status: error
+    providerId: HKUSTAudio/xcodec2-hf
+    task: feature-extraction
+    isModelAuthor: false
 configJson:
   activation_dropout: 0.1
   architectures:
@@ -174,4 +184,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 2517.2
 approxSizeMb: 2517.1
-fetchedAt: '2026-06-26T07:00:37.000Z'
+fetchedAt: '2026-12-23T09:46:40.000Z'

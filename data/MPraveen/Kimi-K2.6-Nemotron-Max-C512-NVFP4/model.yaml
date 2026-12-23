@@ -19,7 +19,7 @@ tags:
 - base_model:quantized:moonshotai/Kimi-K2.6
 - license:other
 - region:us
-downloads: 0
+downloads: 12
 likes: 0
 modelId: MPraveen/Kimi-K2.6-Nemotron-Max-C512-NVFP4
 author: MPraveen
@@ -99,6 +99,7 @@ transformersInfo:
   auto_model: AutoModel
   custom_class: modeling_kimi_k25.KimiK25ForConditionalGeneration
   pipeline_tag: feature-extraction
+  processor: AutoProcessor
 siblings:
 - rfilename: .gitattributes
 - rfilename: .quant_summary.txt
@@ -187,7 +188,9 @@ siblings:
 spaces: []
 createdAt: '2026-06-25T12:41:02.000Z'
 usedStorage: 595249603430
-downloadsAllTime: 0
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 119
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -518,4 +521,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 595185.4
 approxSizeMb: 0.0
-fetchedAt: '2026-06-26T07:00:37.000Z'
+fetchedAt: '2026-12-23T09:46:40.000Z'

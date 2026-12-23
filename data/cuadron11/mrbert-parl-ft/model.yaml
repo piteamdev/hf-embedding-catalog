@@ -21,7 +21,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 0
+downloads: 2
 likes: 0
 modelId: cuadron11/mrbert-parl-ft
 author: cuadron11
@@ -29,6 +29,7 @@ sha: b2afb9fdca875ac034e4179c7568ba7ab0c7ef7b
 lastModified: '2026-06-25T10:45:29.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 widgetData:
 - source_sentence: Noiz egingo dio aurre Eusko Jaurlaritzak 2012ko aparteko ordainsariaren likidazioari langile publikoekin?
   sentences:
@@ -361,8 +362,11 @@ safetensors:
   parameters:
     BF16: 307037952
   total: 307037952
+  totalFileSize: 614089088
 usedStorage: 651096872
-downloadsAllTime: 0
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 250
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -438,4 +442,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 614.1
 approxSizeMb: 614.1
-fetchedAt: '2026-06-26T07:00:37.000Z'
+fetchedAt: '2026-12-23T09:46:40.000Z'

@@ -1,0 +1,102 @@
+_id: 6b2ad8bce02e35740b17d5a9
+id: unamedai/Kate-tokenizer-preview
+private: false
+pipeline_tag: feature-extraction
+tags:
+- safetensors
+- feature-extraction
+- dataset:ashraq/esc50
+- dataset:CSTR-Edinburgh/vctk
+- dataset:philgzl/fma-medium
+- license:mit
+- region:us
+downloads: 0
+likes: 0
+modelId: unamedai/Kate-tokenizer-preview
+author: unamedai
+sha: 7681e43114e979c25e7825f410dccf994804e4e6
+lastModified: '2026-12-23T13:45:14.000Z'
+gated: false
+disabled: false
+model-index: null
+config: {}
+cardData:
+  license: mit
+  datasets:
+  - ashraq/esc50
+  - CSTR-Edinburgh/vctk
+  - philgzl/fma-medium
+  pipeline_tag: feature-extraction
+siblings:
+- rfilename: .gitattributes
+- rfilename: README.md
+- rfilename: benchmark.png
+- rfilename: config.json
+- rfilename: model.safetensors
+spaces: []
+createdAt: '2026-12-22T20:08:28.000Z'
+safetensors:
+  parameters:
+    F32: 20245793
+  total: 20245793
+  totalFileSize: 81012076
+usedStorage: 163685904
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson:
+  format: katesrcodec-mel-44k-v2
+  sample_rate: 44100
+  n_fft: 2048
+  hop_length: 512
+  win_length: 2048
+  n_mels: 128
+  f_min: 0.0
+  f_max: null
+  strides:
+  - - 2
+    - 2
+  - - 2
+    - 2
+  - - 2
+    - 2
+  channels:
+  - 64
+  - 128
+  - 256
+  - 384
+  enc_blocks:
+  - 1
+  - 3
+  - 2
+  dec_blocks:
+  - 4
+  - 4
+  - 2
+  enc_attn_blocks: 2
+  dec_attn_blocks: 3
+  attn_heads: 6
+  attn_window: 32
+  attn_mlp_ratio: 4.0
+  kernel_size: 7
+  block_expansion: 3
+  layerscale_init: 0.1
+  latent_dim: 32
+  codebook_size: 8192
+  vq_beta: 0.25
+  vq_decay: 0.99
+  vq_dead_steps: 100
+  vq_normalize: true
+  input_mean: -5.0
+  input_std: 3.0
+  frame_rate_hz: 10.7666015625
+  token_rate_hz: 172.265625
+  bits_per_token: 13.0
+  bits_per_frame: 208.0
+  bitrate_bps: 2239.453125
+  vocoder: nvidia/BigVGAN_v2_44khz_128band_512x
+onnxFiles: {}
+safetensorsSizeMb: 81.0
+approxSizeMb: 81.0
+fetchedAt: '2026-12-24T10:02:35.000Z'

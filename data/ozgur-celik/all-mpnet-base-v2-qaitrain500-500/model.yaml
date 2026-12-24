@@ -20,7 +20,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 0
+downloads: 2
 likes: 0
 modelId: ozgur-celik/all-mpnet-base-v2-qaitrain500-500
 author: ozgur-celik
@@ -28,6 +28,7 @@ sha: a1d394cda965c6830fb0b309c492715db4c05920
 lastModified: '2026-06-26T12:19:05.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 widgetData:
 - source_sentence: Which type of doctor should a patient visit if there is doubt about the health of their maxillary sinus
     before undergoing surgery?
@@ -1163,8 +1164,11 @@ safetensors:
   parameters:
     F32: 109486464
   total: 109486464
+  totalFileSize: 437967672
 usedStorage: 437967672
-downloadsAllTime: 0
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 365
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -1190,4 +1194,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 438.0
 approxSizeMb: 437.9
-fetchedAt: '2026-06-27T06:34:21.000Z'
+fetchedAt: '2026-12-24T10:02:35.000Z'

@@ -13,7 +13,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 0
+downloads: 4
 likes: 0
 modelId: hyuksoo1009/klue-roberta-base-klue-sts
 author: hyuksoo1009
@@ -21,7 +21,7 @@ sha: d8c99cb344725afb9572add0ca1b6580724e709a
 lastModified: '2026-06-27T03:34:58.000Z'
 gated: false
 disabled: false
-mask_token: <mask>
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: That is a happy person
   sentences:
@@ -73,8 +73,11 @@ safetensors:
   parameters:
     F32: 110618112
   total: 110618112
+  totalFileSize: 442494816
 usedStorage: 442494816
-downloadsAllTime: 0
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 408
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: klue/roberta-base
@@ -106,4 +109,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 442.5
 approxSizeMb: 442.5
-fetchedAt: '2026-06-27T06:34:21.000Z'
+fetchedAt: '2026-12-24T10:02:35.000Z'

@@ -10,35 +10,69 @@ tags:
 - sentence-similarity
 - feature-extraction
 - generated_from_trainer
-- dataset_size:142
-- loss:CosineSimilarityLoss
-- medical
+- dataset_size:8879
+- loss:MultipleNegativesRankingLoss
+- arxiv:1908.10084
+- arxiv:1807.03748
 - base_model:FremyCompany/BioLORD-2023-M
 - base_model:finetune:FremyCompany/BioLORD-2023-M
+- model-index
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 0
+downloads: 1
 likes: 0
 modelId: Aman0026/ArogyaAI-BioBERT-BioLORD
 author: Aman0026
-sha: abe2758a18f3b8c891a0ad31d126de90553887a6
-lastModified: '2026-06-26T17:23:32.000Z'
+sha: 4f2f55a6aeb3da5d0388987bb910253fdd9eedcc
+lastModified: '2026-06-30T07:40:32.000Z'
 gated: false
 disabled: false
 mask_token: <mask>
 widgetData:
-- source_sentence: I have heartburn
+- source_sentence: સુગરના કારણે રાત્રે વારંવાર પેશાબ કરવા ઉઠવું પડે છે
   sentences:
-  - Omeprazole 20mg
-  - Mujhe seene mein jalan hai
-  - Mujhe seene mein dard hai
-- source_sentence: Ecosprin 75
+  - Diabetes
+  - Tonsillitis
+  - Migraine
+- source_sentence: मला बद्धकोष्ठता असते आणि शौचाच्या वेळी खूप जोर द्यावा लागतो
   sentences:
-  - heart bypass
-  - Aspirin 75mg
-  - cardiac bypass surgery
-model-index: null
+  - Piles
+  - naak ke andar maas ya gadood badh gaye hain allergy ki wajah se
+  - Allium cepa / Onion juice
+- source_sentence: Vertigo
+  sentences:
+  - Chickenpox
+  - Psoriasis
+  - kallu thiruguthunnayi
+- source_sentence: mella kannu
+  sentences:
+  - Strabismus
+  - bachedani ke bahari hisse mein sujan aur bhari dard lagatar rehta hai
+  - મારા પેશાબનો રંગ બહુ પીળો છે અને તેમાંથી વાસ આવે છે
+- source_sentence: Leukemia
+  sentences:
+  - test mein blood cancer bataya hai, safed khoon (WBC) count abnormal hai
+  - Piper nigrum / Black Pepper
+  - मला मूळव्याध झाला आहे आणि बसायला त्रास होतोय
+model-index:
+- name: SentenceTransformer based on FremyCompany/BioLORD-2023-M
+  results:
+  - task:
+      type: semantic-similarity
+      name: Semantic Similarity
+    dataset:
+      name: Unknown
+      type: unknown
+    metrics:
+    - type: pearson_cosine
+      value: 0.3431684194411731
+      name: Pearson Cosine
+      verified: false
+    - type: spearman_cosine
+      value: 0.4021491897363075
+      name: Spearman Cosine
+      verified: false
 config:
   architectures:
   - XLMRobertaModel
@@ -57,26 +91,58 @@ cardData:
   - sentence-similarity
   - feature-extraction
   - generated_from_trainer
-  - dataset_size:142
-  - loss:CosineSimilarityLoss
-  - medical
+  - dataset_size:8879
+  - loss:MultipleNegativesRankingLoss
   base_model: FremyCompany/BioLORD-2023-M
   widget:
-  - source_sentence: I have heartburn
+  - source_sentence: સુગરના કારણે રાત્રે વારંવાર પેશાબ કરવા ઉઠવું પડે છે
     sentences:
-    - Omeprazole 20mg
-    - Mujhe seene mein jalan hai
-    - Mujhe seene mein dard hai
-  - source_sentence: Ecosprin 75
+    - Diabetes
+    - Tonsillitis
+    - Migraine
+  - source_sentence: मला बद्धकोष्ठता असते आणि शौचाच्या वेळी खूप जोर द्यावा लागतो
     sentences:
-    - heart bypass
-    - Aspirin 75mg
-    - cardiac bypass surgery
+    - Piles
+    - naak ke andar maas ya gadood badh gaye hain allergy ki wajah se
+    - Allium cepa / Onion juice
+  - source_sentence: Vertigo
+    sentences:
+    - Chickenpox
+    - Psoriasis
+    - kallu thiruguthunnayi
+  - source_sentence: mella kannu
+    sentences:
+    - Strabismus
+    - bachedani ke bahari hisse mein sujan aur bhari dard lagatar rehta hai
+    - મારા પેશાબનો રંગ બહુ પીળો છે અને તેમાંથી વાસ આવે છે
+  - source_sentence: Leukemia
+    sentences:
+    - test mein blood cancer bataya hai, safed khoon (WBC) count abnormal hai
+    - Piper nigrum / Black Pepper
+    - मला मूळव्याध झाला आहे आणि बसायला त्रास होतोय
   pipeline_tag: sentence-similarity
   library_name: sentence-transformers
   metrics:
   - pearson_cosine
   - spearman_cosine
+  model-index:
+  - name: SentenceTransformer based on FremyCompany/BioLORD-2023-M
+    results:
+    - task:
+        type: semantic-similarity
+        name: Semantic Similarity
+      dataset:
+        name: Unknown
+        type: unknown
+      metrics:
+      - type: pearson_cosine
+        value: 0.3431684194411731
+        name: Pearson Cosine
+        verified: false
+      - type: spearman_cosine
+        value: 0.4021491897363075
+        name: Spearman Cosine
+        verified: false
 siblings:
 - rfilename: .gitattributes
 - rfilename: 1_Pooling/config.json
@@ -94,10 +160,13 @@ spaces: []
 createdAt: '2026-06-26T08:50:15.000Z'
 safetensors:
   parameters:
-    F32: 278043648
+    BF16: 278043648
   total: 278043648
-usedStorage: 1129280082
-downloadsAllTime: 0
+  totalFileSize: 556109872
+usedStorage: 1685389954
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 478
 inferenceProviderMapping: {}
 configJson:
   add_cross_attention: false
@@ -106,7 +175,7 @@ configJson:
   attention_probs_dropout_prob: 0.1
   bos_token_id: 0
   classifier_dropout: null
-  dtype: float32
+  dtype: bfloat16
   eos_token_id: 2
   gradient_checkpointing: false
   hidden_act: gelu
@@ -129,6 +198,6 @@ configJson:
   use_cache: false
   vocab_size: 250002
 onnxFiles: {}
-safetensorsSizeMb: 1112.2
-approxSizeMb: 1112.2
-fetchedAt: '2026-06-27T06:34:21.000Z'
+safetensorsSizeMb: 556.1
+approxSizeMb: 556.1
+fetchedAt: '2026-12-24T10:02:35.000Z'

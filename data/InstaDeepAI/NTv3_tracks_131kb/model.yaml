@@ -1,0 +1,113 @@
+_id: 6b2b822555a93c00ea10d7d1
+id: InstaDeepAI/NTv3_tracks_131kb
+private: false
+pipeline_tag: feature-extraction
+library_name: transformers
+tags:
+- transformers
+- safetensors
+- ntv3_tracks
+- feature-extraction
+- genomics
+- dna
+- biology
+- ntv3
+- long-range
+- functional-genomics
+- custom_code
+- license:other
+- region:us
+downloads: 0
+likes: 0
+modelId: InstaDeepAI/NTv3_tracks_131kb
+author: InstaDeepAI
+sha: 93b414ef4a9605751a7908e34a91653f0b583d60
+lastModified: '2026-12-23T10:35:25.000Z'
+gated: auto
+disabled: false
+mask_token: <mask>
+model-index: null
+config:
+  architectures:
+  - NTv3Tracks
+  auto_map:
+    AutoConfig: InstaDeepAI/NTv3_pretrained--configuration_ntv3.NTv3TracksConfig
+    AutoModel: InstaDeepAI/NTv3_pretrained--modeling_ntv3.NTv3Tracks
+  model_type: ntv3_tracks
+  tokenizer_config:
+    bos_token: <bos>
+    eos_token: <eos>
+    unk_token: <unk>
+    pad_token: <pad>
+    cls_token: <cls>
+    mask_token: <mask>
+cardData:
+  library_name: transformers
+  tags:
+  - genomics
+  - dna
+  - biology
+  - ntv3
+  - long-range
+  - functional-genomics
+  license: other
+  license_name: instadeep-open-model-licence
+  license_link: https://github.com/instadeepai/nucleotide-transformer/blob/main/MODEL-LICENSE.md
+  extra_gated_heading: Request access to the NTv3 models
+  extra_gated_description: One approval grants access to every gated NTv3 model.
+  extra_gated_prompt: The NTv3 weights are released under the [InstaDeep Open Model Licence](https://github.com/instadeepai/nucleotide-transformer/blob/main/MODEL-LICENSE.md)
+    for non-commercial use only, and its terms also cover the models' outputs. For commercial use, contact legal@instadeep.com.
+  extra_gated_fields:
+    Full name: text
+    Affiliation: text
+    Institutional email: text
+    Organisation type:
+      type: select
+      options:
+      - University
+      - Public research institute
+      - Non-profit
+      - Hospital
+      - Company
+      - Other
+    Country: country
+    Intended use: text
+    I will use NTv3 and its outputs for non-commercial purposes only, under the InstaDeep Open Model Licence: checkbox
+  extra_gated_button_content: Request access
+transformersInfo:
+  auto_model: AutoModel
+  custom_class: InstaDeepAI/NTv3_pretrained--modeling_ntv3.NTv3Tracks
+  pipeline_tag: feature-extraction
+siblings:
+- rfilename: .gitattributes
+- rfilename: MODEL-LICENSE.md
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: jax_model/conditions_tokenizers.json
+- rfilename: jax_model/flax_model.msgpack
+- rfilename: jax_model/hyperparameters.json
+- rfilename: jax_model/roundtrip_fixture.npz
+- rfilename: jax_model/tokenizer_config.json
+- rfilename: model.safetensors
+- rfilename: ntv3_tracks_pipeline.py
+- rfilename: tokenizer_config.json
+- rfilename: track_descriptions.csv
+- rfilename: track_metadata.json
+- rfilename: vocab.json
+spaces: []
+createdAt: '2026-12-23T08:11:17.000Z'
+safetensors:
+  parameters:
+    F32: 711309399
+  total: 711309399
+  totalFileSize: 2845294832
+usedStorage: 8618594923
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson: null
+onnxFiles: {}
+safetensorsSizeMb: 2845.3
+approxSizeMb: 2845.2
+fetchedAt: '2026-12-24T10:02:35.000Z'

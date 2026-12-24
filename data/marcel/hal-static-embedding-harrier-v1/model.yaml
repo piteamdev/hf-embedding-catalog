@@ -1,0 +1,122 @@
+_id: 6b2c5570aaabf4dc2d04a817
+id: marcel/hal-static-embedding-harrier-v1
+private: false
+pipeline_tag: feature-extraction
+tags:
+- safetensors
+- hal
+- hashed-additive-lookup
+- static-embeddings
+- sentence-similarity
+- retrieval
+- feature-extraction
+- rust
+- mteb
+- en
+- base_model:microsoft/harrier-oss-v1-27b
+- base_model:finetune:microsoft/harrier-oss-v1-27b
+- license:apache-2.0
+- 8-bit
+- region:us
+downloads: 0
+likes: 0
+modelId: marcel/hal-static-embedding-harrier-v1
+author: marcel
+sha: 284d9028639030c95d7238b29593f9f536814ea9
+lastModified: '2026-12-24T03:27:19.000Z'
+gated: false
+disabled: false
+model-index: null
+config: {}
+cardData:
+  language:
+  - en
+  license: apache-2.0
+  tags:
+  - hal
+  - hashed-additive-lookup
+  - static-embeddings
+  - sentence-similarity
+  - retrieval
+  - feature-extraction
+  - safetensors
+  - rust
+  - mteb
+  base_model: microsoft/harrier-oss-v1-27b
+  pipeline_tag: feature-extraction
+siblings:
+- rfilename: .gitattributes
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: figures/hal_vs_blink_mteb_beir.png
+- rfilename: figures/hal_vs_hf_nanobeir_cpu.png
+- rfilename: hal_rust.py
+- rfilename: hal_stdlib.py
+- rfilename: model.safetensors
+spaces: []
+createdAt: '2026-12-23T23:12:48.000Z'
+safetensors:
+  parameters:
+    F32: 983488
+    F16: 983040
+    I8: 440401920
+  total: 442368448
+  totalFileSize: 446302272
+usedStorage: 446860655
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson:
+  architecture: HAL
+  buckets:
+  - 262144
+  - 262144
+  - 131072
+  - 65536
+  - 262144
+  stream_weights:
+  - 2.2
+  - 1.0
+  - 0.25
+  - 0.0
+  - 1.5
+  has_proj_v: false
+  embedding_dim: 448
+  rank: 448
+  soup_label: Soup_H15_S2_35_S3_50
+  soup_weights_H_S2_S3:
+  - 0.15
+  - 0.35
+  - 0.5
+  ms_1k: 1.52
+  sent_per_s: 659878
+  mteb7:
+    STS-B: 0.7738183348830372
+    SICK-R: 0.6616877703987578
+    STS12: 0.6023030394973116
+    STS15: 0.8368163590505368
+    Bank77: 0.9187256176853056
+    SciFact: 0.6758087393759677
+    TwSemAP: 0.5995002649559384
+    mean: 0.7240943036924078
+  nanobeir:
+    mean: 0.5332467087157062
+    tasks:
+      NanoClimateFEVER: 0.24535468490298296
+      NanoDBPedia: 0.5730428999294092
+      NanoFEVER: 0.7006289850308858
+      NanoFiQA2018: 0.5148458981024362
+      NanoHotpotQA: 0.7528230416988234
+      NanoMSMARCO: 0.4981477624379744
+      NanoNFCorpus: 0.3525275267501613
+      NanoNQ: 0.5671370425491784
+      NanoQuoraRetrieval: 0.9160300893763875
+      NanoSCIDOCS: 0.3578422981578276
+      NanoArguAna: 0.3173067420268296
+      NanoSciFact: 0.6499043049151338
+      NanoTouche2020: 0.4866159374261502
+onnxFiles: {}
+safetensorsSizeMb: 446.3
+approxSizeMb: 446.3
+fetchedAt: '2026-12-24T10:02:35.000Z'

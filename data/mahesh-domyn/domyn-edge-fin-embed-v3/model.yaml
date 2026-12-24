@@ -1,0 +1,78 @@
+_id: 6b2ca4cbaf5f89fa77233b29
+id: mahesh-domyn/domyn-edge-fin-embed-v3
+private: false
+pipeline_tag: feature-extraction
+library_name: sentence-transformers
+tags:
+- sentence-transformers
+- safetensors
+- domynedge
+- sentence-similarity
+- feature-extraction
+- finance
+- custom_code
+- en
+- endpoints_compatible
+- region:us
+downloads: 0
+likes: 0
+modelId: mahesh-domyn/domyn-edge-fin-embed-v3
+author: mahesh-domyn
+sha: b92a09f55c1b4513d430b5851cbbdbeaddbae9ce
+lastModified: '2026-12-24T04:53:04.000Z'
+gated: manual
+disabled: false
+model-index: null
+config:
+  architectures:
+  - DomynEdgeModel
+  auto_map:
+    AutoConfig: configuration_domynedge.DomynEdgeConfig
+    AutoModel: modeling_domynedge.DomynEdgeModel
+    AutoModelForCausalLM: modeling_domynedge.DomynEdgeForCausalLM
+  model_type: domynedge
+  tokenizer_config:
+    bos_token: <|beginoftext|>
+    eos_token: <|endoftext|>
+    pad_token: <|pad|>
+cardData:
+  language:
+  - en
+  tags:
+  - sentence-transformers
+  - sentence-similarity
+  - feature-extraction
+  - finance
+  library_name: sentence-transformers
+  pipeline_tag: feature-extraction
+siblings:
+- rfilename: .gitattributes
+- rfilename: 1_Pooling/config.json
+- rfilename: 2_Normalize/config.json
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: config_sentence_transformers.json
+- rfilename: configuration_domynedge.py
+- rfilename: model.safetensors
+- rfilename: modeling_domynedge.py
+- rfilename: modules.json
+- rfilename: sentence_bert_config.json
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+spaces: []
+createdAt: '2026-12-24T04:51:23.000Z'
+safetensors:
+  parameters:
+    BF16: 3928787968
+  total: 3928787968
+  totalFileSize: 7857624344
+usedStorage: 7873581981
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson: null
+onnxFiles: {}
+safetensorsSizeMb: 7857.6
+approxSizeMb: 7857.6
+fetchedAt: '2026-12-24T10:02:35.000Z'

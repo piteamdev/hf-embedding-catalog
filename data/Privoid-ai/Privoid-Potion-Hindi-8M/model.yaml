@@ -1,0 +1,198 @@
+_id: 6b2be2ba506138bc834dba0f
+id: Privoid-ai/Privoid-Potion-Hindi-8M
+private: false
+pipeline_tag: sentence-similarity
+library_name: model2vec
+tags:
+- model2vec
+- onnx
+- safetensors
+- sentence-transformers
+- static-embeddings
+- sentence-similarity
+- feature-extraction
+- transformers.js
+- edge-ai
+- rag
+- semantic-search
+- privoid
+- en
+- hi
+- base_model:intfloat/multilingual-e5-small
+- base_model:quantized:intfloat/multilingual-e5-small
+- license:apache-2.0
+- model-index
+- region:us
+downloads: 0
+likes: 0
+modelId: Privoid-ai/Privoid-Potion-Hindi-8M
+author: Privoid-ai
+sha: b49e440ea3579a2a7d1bcda0734a1333be25ba6d
+lastModified: '2026-12-23T15:48:48.000Z'
+gated: false
+disabled: false
+widgetData:
+- source_sentence: That is a happy person
+  sentences:
+  - That is a happy dog
+  - That is a very happy person
+  - Today is a sunny day
+model-index:
+- name: Privoid-Potion-Hindi-8M
+  results:
+  - task:
+      type: retrieval
+      name: hi-en retrieval (opus-100)
+    dataset:
+      name: hi-en retrieval (opus-100)
+      type: opus-100
+    metrics:
+    - name: MRR@10 (int8 ONNX)
+      type: mrr_at_10
+      value: 0.9053
+      verified: false
+  - task:
+      type: retrieval
+      name: rom-en retrieval (findnitai/english-to-hinglish)
+    dataset:
+      name: rom-en retrieval (findnitai/english-to-hinglish)
+      type: findnitai/english-to-hinglish
+    metrics:
+    - name: MRR@10 (int8 ONNX)
+      type: mrr_at_10
+      value: 0.9832
+      verified: false
+  - task:
+      type: retrieval
+      name: SIB-200 hin_Deva -> eng_Latn retrieval (Davlan/sib200)
+    dataset:
+      name: SIB-200 hin_Deva -> eng_Latn retrieval (Davlan/sib200)
+      type: Davlan/sib200
+    metrics:
+    - name: MRR@10 (int8 ONNX)
+      type: mrr_at_10
+      value: 0.9975
+      verified: false
+  - task:
+      type: text-classification
+      name: SIB-200 topic classification
+    dataset:
+      name: Davlan/sib200
+      type: Davlan/sib200
+    metrics:
+    - name: Accuracy (int8 ONNX, logistic regression probe)
+      type: accuracy
+      value: 0.7598
+      verified: false
+config: {}
+cardData:
+  library_name: model2vec
+  pipeline_tag: sentence-similarity
+  license: apache-2.0
+  base_model: intfloat/multilingual-e5-small
+  language:
+  - en
+  - hi
+  tags:
+  - model2vec
+  - sentence-transformers
+  - static-embeddings
+  - sentence-similarity
+  - feature-extraction
+  - onnx
+  - transformers.js
+  - edge-ai
+  - rag
+  - semantic-search
+  - privoid
+  model-index:
+  - name: Privoid-Potion-Hindi-8M
+    results:
+    - task:
+        type: retrieval
+        name: hi-en retrieval (opus-100)
+      dataset:
+        name: hi-en retrieval (opus-100)
+        type: opus-100
+      metrics:
+      - name: MRR@10 (int8 ONNX)
+        type: mrr_at_10
+        value: 0.9053
+        verified: false
+    - task:
+        type: retrieval
+        name: rom-en retrieval (findnitai/english-to-hinglish)
+      dataset:
+        name: rom-en retrieval (findnitai/english-to-hinglish)
+        type: findnitai/english-to-hinglish
+      metrics:
+      - name: MRR@10 (int8 ONNX)
+        type: mrr_at_10
+        value: 0.9832
+        verified: false
+    - task:
+        type: retrieval
+        name: SIB-200 hin_Deva -> eng_Latn retrieval (Davlan/sib200)
+      dataset:
+        name: SIB-200 hin_Deva -> eng_Latn retrieval (Davlan/sib200)
+        type: Davlan/sib200
+      metrics:
+      - name: MRR@10 (int8 ONNX)
+        type: mrr_at_10
+        value: 0.9975
+        verified: false
+    - task:
+        type: text-classification
+        name: SIB-200 topic classification
+      dataset:
+        name: Davlan/sib200
+        type: Davlan/sib200
+      metrics:
+      - name: Accuracy (int8 ONNX, logistic regression probe)
+        type: accuracy
+        value: 0.7598
+        verified: false
+transformersInfo:
+  auto_model: AutoModel
+siblings:
+- rfilename: .gitattributes
+- rfilename: README.md
+- rfilename: assets/benchmark_mrr.png
+- rfilename: assets/hero.png
+- rfilename: assets/size_vs_quality.png
+- rfilename: benchmark_results.json
+- rfilename: config.json
+- rfilename: int8/config.json
+- rfilename: int8/model.safetensors
+- rfilename: int8/modules.json
+- rfilename: int8/tokenizer.json
+- rfilename: model.safetensors
+- rfilename: modules.json
+- rfilename: onnx/model.onnx
+- rfilename: onnx/model_quantized.onnx
+- rfilename: onnx/tokenizer.json
+- rfilename: tokenizer.json
+spaces: []
+createdAt: '2026-12-23T15:03:22.000Z'
+safetensors:
+  parameters:
+    F16: 8192000
+  total: 8192000
+  totalFileSize: 16384088
+usedStorage: 65540895
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson:
+  normalize: true
+  embedding_dtype: float16
+  hidden_dim: 256
+  tokenizer_name: Privoid-ai/Privoid-Potion-Hindi-8M
+  max_length: 512
+onnxFiles:
+  onnx/model.onnx: 32.8
+  onnx/model_quantized.onnx: 8.2
+safetensorsSizeMb: 24.6
+approxSizeMb: 16.4
+fetchedAt: '2026-12-24T10:02:35.000Z'

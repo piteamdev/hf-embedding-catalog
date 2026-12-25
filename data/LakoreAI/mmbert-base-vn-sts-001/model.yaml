@@ -20,7 +20,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 13
+downloads: 24
 likes: 0
 modelId: LakoreAI/mmbert-base-vn-sts-001
 author: LakoreAI
@@ -28,6 +28,7 @@ sha: a1050628483f5b0ced767c0488a71874fcf4e72b
 lastModified: '2025-10-29T16:07:06.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 widgetData:
 - source_sentence: Bộ Y tế Trung Quốc cho biết thêm 5 người đã chết vì Sars và thêm 159 người bị nhiễm bệnh.
   sentences:
@@ -191,8 +192,11 @@ safetensors:
   parameters:
     F32: 306939648
   total: 306939648
+  totalFileSize: 1227771776
 usedStorage: 1262135218
-downloadsAllTime: 51
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 349
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -241,4 +245,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1227.8
 approxSizeMb: 1227.8
-fetchedAt: '2026-06-28T07:07:53.000Z'
+fetchedAt: '2026-12-25T10:09:33.000Z'

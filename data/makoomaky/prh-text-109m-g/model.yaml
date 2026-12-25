@@ -1,0 +1,110 @@
+_id: 6b2d4c118a4670da58a5a12e
+id: makoomaky/prh-text-109m-g
+private: false
+pipeline_tag: feature-extraction
+library_name: transformers
+tags:
+- transformers
+- safetensors
+- bert
+- feature-extraction
+- text-embeddings
+- arxiv:2610.39302
+- dataset:UCSC-VLAA/Recap-DataComp-1B
+- license:apache-2.0
+- text-embeddings-inference
+- endpoints_compatible
+- region:us
+downloads: 0
+likes: 0
+modelId: makoomaky/prh-text-109m-g
+author: makoomaky
+sha: 5942487b17fbd02b4f7a9aac7a863759e55bf63e
+lastModified: '2026-12-24T18:05:34.000Z'
+gated: false
+disabled: false
+mask_token: '[MASK]'
+model-index: null
+config:
+  architectures:
+  - BertModel
+  model_type: bert
+  tokenizer_config: {}
+cardData:
+  license: apache-2.0
+  library_name: transformers
+  pipeline_tag: feature-extraction
+  datasets:
+  - UCSC-VLAA/Recap-DataComp-1B
+  tags:
+  - bert
+  - text-embeddings
+  - arxiv:2610.39302
+transformersInfo:
+  auto_model: AutoModel
+  pipeline_tag: feature-extraction
+  processor: AutoTokenizer
+siblings:
+- rfilename: .gitattributes
+- rfilename: LICENSE
+- rfilename: LICENSE-tokenizer
+- rfilename: README.md
+- rfilename: SHA256SUMS
+- rfilename: config.json
+- rfilename: epochs/01/model.safetensors
+- rfilename: epochs/02/model.safetensors
+- rfilename: epochs/03/model.safetensors
+- rfilename: epochs/05/model.safetensors
+- rfilename: epochs/10/model.safetensors
+- rfilename: epochs/24/model.safetensors
+- rfilename: epochs/25/model.safetensors
+- rfilename: epochs/49/model.safetensors
+- rfilename: epochs/50/model.safetensors
+- rfilename: epochs/75/model.safetensors
+- rfilename: model.safetensors
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+- rfilename: vocab.txt
+spaces: []
+createdAt: '2026-12-24T16:45:05.000Z'
+safetensors:
+  parameters:
+    F32: 108891648
+  total: 108891648
+  totalFileSize: 435588776
+usedStorage: 4791476536
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson:
+  add_cross_attention: false
+  architectures:
+  - BertModel
+  attention_probs_dropout_prob: 0.1
+  bos_token_id: null
+  classifier_dropout: null
+  eos_token_id: null
+  gradient_checkpointing: false
+  hidden_act: gelu
+  hidden_dropout_prob: 0.1
+  hidden_size: 768
+  initializer_range: 0.02
+  intermediate_size: 3072
+  is_decoder: false
+  layer_norm_eps: 1.0e-12
+  max_position_embeddings: 512
+  model_type: bert
+  num_attention_heads: 12
+  num_hidden_layers: 12
+  pad_token_id: 0
+  position_embedding_type: absolute
+  tie_word_embeddings: true
+  transformers_version: 5.27.1
+  type_vocab_size: 2
+  use_cache: true
+  vocab_size: 30522
+onnxFiles: {}
+safetensorsSizeMb: 4791.5
+approxSizeMb: 435.6
+fetchedAt: '2026-12-25T10:09:33.000Z'

@@ -1,0 +1,56 @@
+_id: 6b2dc6445871452246292756
+id: ziphell/embeddinggemma-2-onnx-q4-audio
+private: false
+pipeline_tag: sentence-similarity
+tags:
+- onnx
+- embeddings
+- audio
+- sentence-similarity
+- base_model:google/embeddinggemma-2
+- base_model:quantized:google/embeddinggemma-2
+- license:apache-2.0
+- region:us
+downloads: 0
+likes: 0
+modelId: ziphell/embeddinggemma-2-onnx-q4-audio
+author: ziphell
+sha: 5fbbce9e63a9adda326a579c919b44e63c3a9e04
+lastModified: '2026-12-25T01:28:06.000Z'
+gated: false
+disabled: false
+widgetData:
+- source_sentence: That is a happy person
+  sentences:
+  - That is a happy dog
+  - That is a very happy person
+  - Today is a sunny day
+model-index: null
+config: {}
+cardData:
+  license: apache-2.0
+  base_model: google/embeddinggemma-2
+  tags:
+  - onnx
+  - embeddings
+  - audio
+  - sentence-similarity
+siblings:
+- rfilename: .gitattributes
+- rfilename: README.md
+- rfilename: SHA256SUMS
+- rfilename: onnx/audio_encoder_q4.onnx
+- rfilename: onnx/audio_encoder_q4.onnx_data
+spaces: []
+createdAt: '2026-12-25T01:26:28.000Z'
+usedStorage: 189321511
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson: null
+onnxFiles:
+  onnx/audio_encoder_q4.onnx: 0.2
+safetensorsSizeMb: 0.0
+approxSizeMb: 0.0
+fetchedAt: '2026-12-25T10:09:33.000Z'

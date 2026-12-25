@@ -1,0 +1,314 @@
+_id: 6b2dd59e70350b9df5d620d1
+id: DelvixAI/Delvix-Cyber-Decision-8B-NVFP4
+private: false
+pipeline_tag: feature-extraction
+library_name: transformers
+tags:
+- transformers
+- safetensors
+- ministral3
+- feature-extraction
+- cybersecurity
+- soc
+- security-triage
+- phishing
+- prompt-injection
+- decision-model
+- system-1
+- classification
+- structured-output
+- custom_code
+- nemotron-3.5
+- pytorch
+- vllm
+- sglang
+- nvfp4
+- modelopt
+- quantized
+- en
+- dataset:DelvixAI/Delvix-Cyber-Decision-Benchmark
+- base_model:DelvixAI/Delvix-Cyber-Decision-8B-BF16
+- base_model:quantized:DelvixAI/Delvix-Cyber-Decision-8B-BF16
+- license:other
+- 8-bit
+- region:us
+downloads: 0
+likes: 0
+modelId: DelvixAI/Delvix-Cyber-Decision-8B-NVFP4
+author: DelvixAI
+sha: b43f6de26dd3062f9dddb6dd911b8a64edac5bc3
+lastModified: '2026-12-25T02:36:38.000Z'
+gated: false
+disabled: false
+model-index: null
+config:
+  architectures:
+  - NemotronForDecision
+  auto_map:
+    AutoModel: modeling_nemotron_decision.NemotronForDecision
+    AutoModelForDecision: modeling_nemotron_decision.NemotronForDecision
+  model_type: ministral3
+  quantization_config:
+    quant_method: modelopt
+    config_groups:
+      group_0:
+        targets:
+        - Linear
+        weights:
+          num_bits: 4
+    ignore:
+    - lm_head
+    - model.embed_tokens
+  tokenizer_config:
+    bos_token: <s>
+    eos_token: <|im_end|>
+    unk_token: <unk>
+  chat_template_jinja: "{% macro render_extra_keys(json_dict, handled_keys) %}\n    {%- if json_dict is mapping %}\n     \
+    \   {%- for json_key in json_dict if json_key not in handled_keys %}\n            {%- if json_dict[json_key] is mapping\
+    \ or (json_dict[json_key] is sequence and json_dict[json_key] is not string) %}\n                {{- '\\n<' ~ json_key\
+    \ ~ '>' ~ (json_dict[json_key] | tojson | safe) ~ '</' ~ json_key ~ '>' }}\n            {%- else %}\n                {{-'\\\
+    n<' ~ json_key ~ '>' ~ (json_dict[json_key] | string) ~ '</' ~ json_key ~ '>' }}\n            {%- endif %}\n        {%-\
+    \ endfor %}\n    {%- endif %}\n{% endmacro %}\n{%- set enable_thinking = enable_thinking if enable_thinking is defined\
+    \ else False %}\n{%- set truncate_history_thinking = truncate_history_thinking if truncate_history_thinking is defined\
+    \ else True %}\n{%- set ns = namespace(last_user_idx = -1) %}\n{%- set loop_messages = messages %}\n{%- for m in loop_messages\
+    \ %}\n  {%- if m[\"role\"] == \"user\" %}\n    {%- set ns.last_user_idx = loop.index0 %}\n  {%- endif %}\n{%- endfor %}\n\
+    {%- if messages[0][\"role\"] == \"system\" %}\n    {%- set system_message = messages[0][\"content\"] %}\n    {%- set loop_messages\
+    \ = messages[1:] %}\n{%- else %}\n    {%- set system_message = \"\" %}\n    {%- set loop_messages = messages %}\n{%- endif\
+    \ %}\n{%- if not tools is defined %}\n    {%- set tools = [] %}\n{%- endif %}\n{# Recompute last_user_idx relative to\
+    \ loop_messages after handling system #}\n{%- set ns = namespace(last_user_idx = -1) %}\n{%- for m in loop_messages %}\n\
+    \  {%- if m[\"role\"] == \"user\" %}\n    {%- set ns.last_user_idx = loop.index0 %}\n  {%- endif %}\n{%- endfor %}\n{%-\
+    \ if system_message is defined %}\n    {{- \"<|im_start|>system\\n\" + system_message }}\n{%- else %}\n    {%- if tools\
+    \ is iterable and tools | length > 0 %}\n        {{- \"<|im_start|>system\\n\" }}\n    {%- endif %}\n{%- endif %}\n{%-\
+    \ if tools is iterable and tools | length > 0 %}\n    {%- if system_message is defined and system_message | length > 0\
+    \ %}\n        {{- \"\\n\\n\" }}\n    {%- endif %}\n    {{- \"# Tools\\n\\nYou have access to the following functions:\\\
+    n\\n\" }}\n    {{- \"<tools>\" }}\n    {%- for tool in tools %}\n        {%- if tool.function is defined %}\n        \
+    \    {%- set tool = tool.function %}\n        {%- endif %}\n        {{- \"\\n<function>\\n<name>\" ~ tool.name ~ \"</name>\"\
+    \ }}\n        {%- if tool.description is defined %}\n            {{- '\\n<description>' ~ (tool.description | trim) ~\
+    \ '</description>' }}\n        {%- endif %}\n        {{- '\\n<parameters>' }}\n        {%- if tool.parameters is defined\
+    \ and tool.parameters is mapping and tool.parameters.properties is defined and tool.parameters.properties is mapping %}\n\
+    \            {%- for param_name, param_fields in tool.parameters.properties|items %}\n                {{- '\\n<parameter>'\
+    \ }}\n                {{- '\\n<name>' ~ param_name ~ '</name>' }}\n                {%- if param_fields.type is defined\
+    \ %}\n                    {{- '\\n<type>' ~ (param_fields.type | string) ~ '</type>' }}\n                {%- endif %}\n\
+    \                {%- if param_fields.description is defined %}\n                    {{- '\\n<description>' ~ (param_fields.description\
+    \ | trim) ~ '</description>' }}\n                {%- endif %}\n                {%- if param_fields.enum is defined %}\n\
+    \                    {{- '\\n<enum>' ~ (param_fields.enum | tojson | safe) ~ '</enum>' }}\n                {%- endif %}\n\
+    \                {%- set handled_keys = ['name', 'type', 'description', 'enum'] %}\n                {{- render_extra_keys(param_fields,\
+    \ handled_keys) }}\n                {{- '\\n</parameter>' }}\n            {%- endfor %}\n        {%- endif %}\n      \
+    \  {% set handled_keys = ['type', 'properties', 'required'] %}\n        {{- render_extra_keys(tool.parameters, handled_keys)\
+    \ }}\n        {%- if tool.parameters is defined and tool.parameters.required is defined %}\n            {{- '\\n<required>'\
+    \ ~ (tool.parameters.required | tojson | safe) ~ '</required>' }}\n        {%- endif %}\n        {{- '\\n</parameters>'\
+    \ }}\n        {%- set handled_keys = ['type', 'name', 'description', 'parameters'] %}\n        {{- render_extra_keys(tool,\
+    \ handled_keys) }}\n        {{- '\\n</function>' }}\n    {%- endfor %}\n    {{- \"\\n</tools>\" }}\n    {{- '\\n\\nIf\
+    \ you choose to call a function ONLY reply in the following format with NO suffix:\\n\\n<tool_call>\\n<function=example_function_name>\\\
+    n<parameter=example_parameter_1>\\nvalue_1\\n</parameter>\\n<parameter=example_parameter_2>\\nThis is the value for the\
+    \ second parameter\\nthat can span\\nmultiple lines\\n</parameter>\\n</function>\\n</tool_call>\\n\\n<IMPORTANT>\\nReminder:\\\
+    n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call>\
+    \ XML tags\\n- Required parameters MUST be specified\\n- You may provide optional reasoning for your function call in\
+    \ natural language BEFORE the function call, but NOT after\\n- If there is no function call available, answer the question\
+    \ like normal with your current knowledge and do not tell the user about function calls\\n</IMPORTANT>' }}\n{%- endif\
+    \ %}\n{%- if system_message is defined %}\n    {{- '<|im_end|>\\n' }}\n{%- else %}\n    {%- if tools is iterable and tools\
+    \ | length > 0 %}\n        {{- '<|im_end|>\\n' }}\n    {%- endif %}\n{%- endif %}\n{%- for message in loop_messages %}\n\
+    \    {%- if message.role == \"assistant\" %}\n        {# Add reasoning content in to content field for unified processing\
+    \ below. #}\n        {%- if message.reasoning_content is defined and message.reasoning_content is string and message.reasoning_content\
+    \ | trim | length > 0 %}\n            {%- set content = \"<think>\\n\" ~ message.reasoning_content ~ \"\\n</think>\\n\"\
+    \ ~ (message.content | default('', true)) %}\n        {%- else %}\n            {%- set content = message.content | default('',\
+    \ true) %}\n            {%- if content is string -%}\n                {# Allow downstream logic to to take care of broken\
+    \ thought, only handle coherent reasoning here. #}\n                {%- if '<think>' not in content and '</think>' not\
+    \ in content -%}\n                    {%- set content = \"<think></think>\" ~ content -%}\n                {%- endif -%}\n\
+    \            {%- else -%}\n                {%- set content = content -%}\n            {%- endif -%}\n        {%- endif\
+    \ %}\n        {%- if message.tool_calls is defined and message.tool_calls is iterable and message.tool_calls | length\
+    \ > 0 %}\n            {# Assistant message has tool calls. #}\n            {{- '<|im_start|>assistant\\n' }}\n       \
+    \         {%- set include_content = not (truncate_history_thinking and loop.index0 < ns.last_user_idx) %}\n          \
+    \      {%- if content is string and content | trim | length > 0 %}\n                    {%- if include_content %}\n  \
+    \                      {{- (content | trim) ~ '\\n' -}}\n                    {%- else %}\n                        {%-\
+    \ set c = (content | string) %}\n                        {%- if '</think>' in c %}\n                            {# Keep\
+    \ only content after the last closing think. Also generation prompt causes this. #}\n                            {%- set\
+    \ c = c.split('</think>')[-1] %}\n                        {%- elif '<think>' in c %}\n                            {# If\
+    \ <think> was opened but never closed, drop the trailing think segment #}\n                            {%- set c = c.split('<think>')[0]\
+    \ %}\n                        {%- endif %}\n                        {%- set c = \"<think></think>\" ~ c | trim %}\n  \
+    \                      {%- if c | length > 0 %}\n                            {{- c ~ '\\n' -}}\n                     \
+    \   {%- endif %}\n                    {%- endif %}\n                {%- else %}\n                    {{- \"<think></think>\"\
+    \ -}}\n                {%- endif %}\n                {%- for tool_call in message.tool_calls %}\n                    {%-\
+    \ if tool_call.function is defined %}\n                        {%- set tool_call = tool_call.function %}\n           \
+    \         {%- endif %}\n                    {{- '<tool_call>\\n<function=' ~ tool_call.name ~ '>\\n' -}}\n           \
+    \             {%- if tool_call.arguments is defined %}\n                            {%- for args_name, args_value in tool_call.arguments|items\
+    \ %}\n                                {{- '<parameter=' ~ args_name ~ '>\\n' -}}\n                                   \
+    \ {%- set args_value = args_value | tojson | safe if args_value is mapping or (args_value is sequence and args_value is\
+    \ not string) else args_value | string %}\n                                {{- args_value ~ '\\n</parameter>\\n' -}}\n\
+    \                            {%- endfor %}\n                        {%- endif %}\n                    {{- '</function>\\\
+    n</tool_call>\\n' -}}\n                {%- endfor %}\n                {{- '<|im_end|>\\n' }}\n        {%- else %}\n  \
+    \          {# Assistant message doesn't have tool calls. #}\n            {%- if not (truncate_history_thinking and loop.index0\
+    \ < ns.last_user_idx) %}\n                {{- '<|im_start|>assistant\\n' ~ (content | default('', true) | string | trim)\
+    \ ~ '<|im_end|>\\n' }}\n            {%- else %}\n                {%- set c = (content | default('', true) | string) %}\n\
+    \                {%- if '<think>' in c and '</think>' in c %}\n                    {%- set c = \"<think></think>\" ~ c.split('</think>')[-1]\
+    \ %}\n                {%- endif %}\n                {%- set c = c | trim %}\n                {%- if c | length > 0 %}\n\
+    \                    {{- '<|im_start|>assistant\\n' ~ c ~ '<|im_end|>\\n' }}\n                {%- else %}\n          \
+    \          {{- '<|im_start|>assistant\\n<|im_end|>\\n' }}\n                {%- endif %}\n            {%- endif %}\n  \
+    \      {%- endif %}\n    {%- elif message.role == \"user\" or message.role == \"system\" %}\n        {{- '<|im_start|>'\
+    \ + message.role + '\\n' }}\n        {%- set content = message.content | string %}\n        {{- content }}\n        {{-\
+    \ '<|im_end|>\\n' }}\n    {%- elif message.role == \"tool\" %}\n        {%- if loop.previtem and loop.previtem.role !=\
+    \ \"tool\" %}\n            {{- '<|im_start|>user\\n' }}\n        {%- endif %}\n        {{- '<tool_response>\\n' }}\n \
+    \       {{- message.content }}\n        {{- '\\n</tool_response>\\n' }}\n        {%- if not loop.last and loop.nextitem.role\
+    \ != \"tool\" %}\n            {{- '<|im_end|>\\n' }}\n        {%- elif loop.last %}\n            {{- '<|im_end|>\\n' }}\n\
+    \        {%- endif %}\n    {%- else %}\n        {{- '<|im_start|>' + message.role + '\\n' + message.content + '<|im_end|>\\\
+    n' }}\n    {%- endif %}\n{%- endfor %}\n{%- if add_generation_prompt %}\n    {%- if enable_thinking %}\n        {{- '<|im_start|>assistant\\\
+    n<think>\\n' }}\n    {%- else %}\n        {{- '<|im_start|>assistant\\n<think></think>' }}\n    {%- endif %}\n{%- endif\
+    \ %}\n"
+cardData:
+  library_name: transformers
+  license: other
+  license_name: delvix-research-nc-1.0
+  license_link: https://huggingface.co/DelvixAI/Delvix-Cyber-Decision-8B-NVFP4/blob/main/LICENSE_DELVIX_RESEARCH.md
+  base_model: DelvixAI/Delvix-Cyber-Decision-8B-BF16
+  base_model_relation: quantized
+  datasets:
+  - DelvixAI/Delvix-Cyber-Decision-Benchmark
+  language:
+  - en
+  tags:
+  - cybersecurity
+  - soc
+  - security-triage
+  - phishing
+  - prompt-injection
+  - decision-model
+  - system-1
+  - classification
+  - structured-output
+  - custom_code
+  - nemotron-3.5
+  - pytorch
+  - vllm
+  - sglang
+  - nvfp4
+  - modelopt
+  - quantized
+transformersInfo:
+  auto_model: AutoModel
+  custom_class: modeling_nemotron_decision.NemotronForDecision
+  pipeline_tag: feature-extraction
+  processor: AutoTokenizer
+siblings:
+- rfilename: .gitattributes
+- rfilename: LICENSE
+- rfilename: LICENSE_DELVIX_RESEARCH.md
+- rfilename: NOTICE
+- rfilename: README.md
+- rfilename: SHA256SUMS
+- rfilename: bias.md
+- rfilename: chat_template.jinja
+- rfilename: config.json
+- rfilename: decision.json
+- rfilename: decision_attention.py
+- rfilename: decision_template.jinja
+- rfilename: decision_utils.py
+- rfilename: explainability.md
+- rfilename: hf_quant_config.json
+- rfilename: model.safetensors
+- rfilename: modeling_nemotron_decision.py
+- rfilename: privacy.md
+- rfilename: requirements.txt
+- rfilename: safety.md
+- rfilename: special_tokens_map.json
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+spaces: []
+createdAt: '2026-12-25T02:31:58.000Z'
+safetensors:
+  parameters:
+    BF16: 1074024448
+    U8: 7415529472
+  total: 8489553920
+  totalFileSize: 6319398552
+usedStorage: 6336476036
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson:
+  architectures:
+  - NemotronForDecision
+  attention_bias: false
+  attention_dropout: 0.0
+  auto_map:
+    AutoModel: modeling_nemotron_decision.NemotronForDecision
+    AutoModelForDecision: modeling_nemotron_decision.NemotronForDecision
+  bos_token_id: 1
+  decision_attention_layout: state_sees_no_questions
+  dtype: bfloat16
+  eos_token_id: 11
+  head_dim: 128
+  hidden_act: silu
+  hidden_size: 4096
+  initializer_range: 0.02
+  intermediate_size: 14336
+  is_causal: false
+  mask_token_id: 100
+  max_position_embeddings: 262144
+  mlp_bias: false
+  model_max_length: 131073
+  model_type: ministral3
+  num_attention_heads: 32
+  num_hidden_layers: 34
+  num_key_value_heads: 8
+  packed_read: true
+  pad_token_id: null
+  prompt_format: json-sep
+  read_layout:
+    attention: state->state; question->state+self; no question<->question
+    layout: '[state][question 1 + mask][question 2 + mask] ... in request order'
+    mask_token: <SPECIAL_100>
+    mask_token_id: 100
+    packed_read: true
+    positions: state 0..|S|-1; each question restarts at |S|
+    prompt_format: json-sep
+    read_slot: each question's mask token; softmax over its option-code tokens
+    single_read: 'packed_read false: one bidirectional sequence per question (prompt + mask), read at its mask'
+    state_end: state = the prompt up to and including the state_end_token (right after the state value)
+    state_end_token: <SPECIAL_101>
+    state_end_token_id: 101
+  rms_norm_eps: 1.0e-05
+  rope_parameters:
+    beta_fast: 32.0
+    beta_slow: 1.0
+    factor: 16.0
+    llama_4_scaling_beta: 0.1
+    mscale: 1.0
+    mscale_all_dim: 1.0
+    original_max_position_embeddings: 16384
+    rope_theta: 5000000.0
+    rope_type: yarn
+  sliding_window: null
+  state_end_token_id: 101
+  tie_word_embeddings: false
+  transformers_version: 5.27.1
+  use_cache: false
+  vocab_size: 131072
+  quantization_config:
+    config_groups:
+      group_0:
+        input_activations:
+          dynamic: false
+          num_bits: 4
+          type: float
+          group_size: 16
+        weights:
+          dynamic: false
+          num_bits: 4
+          type: float
+          group_size: 16
+        targets:
+        - Linear
+    ignore:
+    - lm_head
+    - model.embed_tokens
+    quant_algo: NVFP4
+    group_size: 16
+    producer:
+      name: modelopt
+      version: 0.49.0
+    quant_method: modelopt
+onnxFiles: {}
+safetensorsSizeMb: 6319.4
+approxSizeMb: 9563.6
+fetchedAt: '2026-12-25T10:09:33.000Z'

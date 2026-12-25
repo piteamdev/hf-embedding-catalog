@@ -21,7 +21,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 12
+downloads: 4
 likes: 0
 modelId: LakoreAI/mmbert-sts-0003-0001
 author: LakoreAI
@@ -29,6 +29,7 @@ sha: c91cd646b28c6262c07980fcbfb6eb5e19ea94c9
 lastModified: '2025-10-28T16:55:09.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 widgetData:
 - source_sentence: Đó là sự thật, tôi rất mong được rời đi.
   sentences:
@@ -197,8 +198,11 @@ safetensors:
   parameters:
     F32: 140493696
   total: 140493696
+  totalFileSize: 561987832
 usedStorage: 596351274
-downloadsAllTime: 52
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 396
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -247,4 +251,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 562.0
 approxSizeMb: 562.0
-fetchedAt: '2026-06-28T07:07:53.000Z'
+fetchedAt: '2026-12-25T10:09:33.000Z'

@@ -1,0 +1,67 @@
+_id: 6b2d0ec02d490eecdb90320e
+id: what-the-sid/tallymem
+private: false
+pipeline_tag: sentence-similarity
+library_name: onnx
+tags:
+- onnx
+- memory
+- retrieval
+- embeddings
+- tallymem
+- sentence-similarity
+- en
+- base_model:MongoDB/mdbr-leaf-ir
+- base_model:quantized:MongoDB/mdbr-leaf-ir
+- license:apache-2.0
+- region:us
+downloads: 0
+likes: 0
+modelId: what-the-sid/tallymem
+author: what-the-sid
+sha: 4b8ccb4054874014d0c8fd74ddd15f28babb44d4
+lastModified: '2026-12-24T12:56:14.000Z'
+gated: false
+disabled: false
+widgetData:
+- source_sentence: That is a happy person
+  sentences:
+  - That is a happy dog
+  - That is a very happy person
+  - Today is a sunny day
+model-index: null
+config: {}
+cardData:
+  license: apache-2.0
+  language:
+  - en
+  base_model: MongoDB/mdbr-leaf-ir
+  library_name: onnx
+  pipeline_tag: sentence-similarity
+  tags:
+  - memory
+  - retrieval
+  - embeddings
+  - onnx
+  - tallymem
+siblings:
+- rfilename: .gitattributes
+- rfilename: README.md
+- rfilename: model.onnx
+- rfilename: model_int8.onnx
+- rfilename: tallymem_model.json
+- rfilename: tokenizer.json
+spaces: []
+createdAt: '2026-12-24T12:23:28.000Z'
+usedStorage: 114786003
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson: null
+onnxFiles:
+  model.onnx: 91.6
+  model_int8.onnx: 23.2
+safetensorsSizeMb: 0.0
+approxSizeMb: 0.0
+fetchedAt: '2026-12-25T10:09:33.000Z'

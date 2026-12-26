@@ -1,0 +1,81 @@
+_id: 6b2caa696dfd7add89805567
+id: Savorcode/DenoLEM
+private: false
+pipeline_tag: feature-extraction
+library_name: denolem
+tags:
+- denolem
+- safetensors
+- eeg
+- foundation-model
+- brain-computer-interface
+- neuroscience
+- feature-extraction
+- license:cc-by-nc-4.0
+- region:us
+downloads: 0
+likes: 0
+modelId: Savorcode/DenoLEM
+author: Savorcode
+sha: eabdc846dda3702e192430457bfd3527784e463f
+lastModified: '2026-12-25T06:15:59.000Z'
+gated: false
+disabled: false
+model-index: null
+config:
+  architectures:
+  - DenoLEM
+  model_type: denolem
+cardData:
+  license: cc-by-nc-4.0
+  library_name: denolem
+  pipeline_tag: feature-extraction
+  tags:
+  - eeg
+  - foundation-model
+  - brain-computer-interface
+  - neuroscience
+siblings:
+- rfilename: .gitattributes
+- rfilename: LICENSE
+- rfilename: README.md
+- rfilename: assets/button-github.svg
+- rfilename: assets/button-project-page.svg
+- rfilename: assets/cover.webp
+- rfilename: assets/results-light.png
+- rfilename: config.json
+- rfilename: model.safetensors
+spaces: []
+createdAt: '2026-12-24T05:15:21.000Z'
+safetensors:
+  parameters:
+    F32: 101295360
+  total: 101295360
+  totalFileSize: 405201184
+usedStorage: 410986323
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson:
+  model_type: denolem
+  architectures:
+  - DenoLEM
+  format_version: 1
+  hidden_size: 768
+  num_hidden_layers: 14
+  num_attention_heads: 12
+  num_global_heads: 4
+  intermediate_size: 3072
+  conv_width: 32
+  num_regions: 20
+  temporal_patches: 4
+  window_samples: 320
+  sampling_rate: 160
+  input_sampling_rate: 200
+  montage: standard_1005
+  weight_sha256: b64f47d0cced7e1e2d1e1ef064f238c01eabfa512032b3213f2a48b9a017a4b7
+onnxFiles: {}
+safetensorsSizeMb: 405.2
+approxSizeMb: 405.2
+fetchedAt: '2026-12-26T09:40:46.000Z'

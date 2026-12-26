@@ -17,9 +17,8 @@ tags:
 - license:apache-2.0
 - endpoints_compatible
 - region:us
-- conversational
-downloads: 0
-likes: 0
+downloads: 139
+likes: 1
 modelId: hugger7326/Qwen3-Embedding-4B-Q8_0-GGUF
 author: hugger7326
 sha: 779e4c995fe545433ded8a046d4fc8906da69893
@@ -69,6 +68,7 @@ gguf:
     \ %}\n    {{- '<|im_start|>assistant\\n' }}\n{%- endif %}\n"
   bos_token: <|endoftext|>
   eos_token: <|endoftext|>
+  pooling_type: 3
   totalFileSize: 4279660224
 siblings:
 - rfilename: .gitattributes
@@ -77,10 +77,12 @@ siblings:
 spaces: []
 createdAt: '2026-06-28T14:04:53.000Z'
 usedStorage: 4279660224
-downloadsAllTime: 0
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 673
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-06-29T08:22:26.000Z'
+fetchedAt: '2026-12-26T09:40:46.000Z'

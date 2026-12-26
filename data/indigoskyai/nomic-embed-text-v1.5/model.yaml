@@ -22,7 +22,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 0
+downloads: 22
 likes: 0
 modelId: indigoskyai/nomic-embed-text-v1.5
 author: indigoskyai
@@ -30,6 +30,7 @@ sha: 4d83c74fcb8ca1523732d65e037a96d568c53bfc
 lastModified: '2026-06-29T04:03:48.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: That is a happy person
   sentences:
@@ -7267,8 +7268,11 @@ safetensors:
   parameters:
     F32: 136731648
   total: 136731648
+  totalFileSize: 546938168
 usedStorage: 4185527035
-downloadsAllTime: 0
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 280
 inferenceProviderMapping: {}
 configJson:
   activation_function: swiglu
@@ -7354,4 +7358,4 @@ onnxFiles:
   onnx/model_uint8.onnx: 137.3
 safetensorsSizeMb: 546.9
 approxSizeMb: 546.9
-fetchedAt: '2026-06-29T08:22:26.000Z'
+fetchedAt: '2026-12-26T09:40:46.000Z'

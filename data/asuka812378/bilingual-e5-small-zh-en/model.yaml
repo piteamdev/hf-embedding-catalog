@@ -1,0 +1,113 @@
+_id: 6b2f87df974774185cd91db7
+id: asuka812378/bilingual-e5-small-zh-en
+private: false
+pipeline_tag: feature-extraction
+library_name: transformers.js
+tags:
+- transformers.js
+- onnx
+- bert
+- feature-extraction
+- sentence-transformers
+- quantized
+- bilingual
+- chinese
+- english
+- zh
+- en
+- base_model:intfloat/multilingual-e5-small
+- base_model:quantized:intfloat/multilingual-e5-small
+- license:mit
+- text-embeddings-inference
+- endpoints_compatible
+- region:us
+downloads: 0
+likes: 0
+modelId: asuka812378/bilingual-e5-small-zh-en
+author: asuka812378
+sha: 71ea8778525057d12321116df1fb5c762d212d1e
+lastModified: '2026-12-26T09:28:22.000Z'
+gated: false
+disabled: false
+mask_token: <mask>
+model-index: null
+config:
+  architectures:
+  - BertModel
+  model_type: bert
+  tokenizer_config:
+    bos_token: <s>
+    eos_token: </s>
+    unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
+    mask_token: <mask>
+cardData:
+  license: mit
+  language:
+  - zh
+  - en
+  pipeline_tag: feature-extraction
+  library_name: transformers.js
+  tags:
+  - sentence-transformers
+  - feature-extraction
+  - onnx
+  - quantized
+  - bilingual
+  - chinese
+  - english
+  base_model: intfloat/multilingual-e5-small
+transformersInfo:
+  auto_model: AutoModel
+  pipeline_tag: feature-extraction
+  processor: AutoTokenizer
+siblings:
+- rfilename: .gitattributes
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: onnx/model_quantized.onnx
+- rfilename: special_tokens_map.json
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+spaces: []
+createdAt: '2026-12-26T09:24:47.000Z'
+usedStorage: 35531137
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson:
+  add_cross_attention: false
+  architectures:
+  - BertModel
+  attention_probs_dropout_prob: 0.1
+  bos_token_id: null
+  classifier_dropout: null
+  dtype: float32
+  eos_token_id: null
+  hidden_act: gelu
+  hidden_dropout_prob: 0.1
+  hidden_size: 384
+  initializer_range: 0.02
+  intermediate_size: 1536
+  is_decoder: false
+  layer_norm_eps: 1.0e-12
+  max_position_embeddings: 512
+  model_type: bert
+  num_attention_heads: 12
+  num_hidden_layers: 12
+  pad_token_id: 0
+  position_embedding_type: absolute
+  tie_word_embeddings: true
+  tokenizer_class: XLMRobertaTokenizer
+  transformers_version: 5.24.1
+  type_vocab_size: 2
+  use_cache: true
+  vocab_size: 35008
+onnxFiles:
+  onnx/model_quantized.onnx: 35.5
+safetensorsSizeMb: 0.0
+approxSizeMb: 0.0
+fetchedAt: '2026-12-26T09:40:46.000Z'

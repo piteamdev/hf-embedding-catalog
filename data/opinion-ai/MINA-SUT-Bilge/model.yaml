@@ -1,0 +1,130 @@
+_id: 6b2fe511e648c93692206736
+id: opinion-ai/MINA-SUT-Bilge
+private: false
+pipeline_tag: sentence-similarity
+library_name: sentence-transformers
+tags:
+- sentence-transformers
+- safetensors
+- llama
+- feature-extraction
+- retrieval
+- embeddings
+- turkish
+- healthcare
+- legal
+- custom_code
+- sentence-similarity
+- tr
+- base_model:BILGEM-AI/Bilge-embedding-1B
+- base_model:finetune:BILGEM-AI/Bilge-embedding-1B
+- license:other
+- text-embeddings-inference
+- endpoints_compatible
+- region:us
+downloads: 0
+likes: 0
+modelId: opinion-ai/MINA-SUT-Bilge
+author: opinion-ai
+sha: 3f3d445cb64e29726446e7942feb3c80a657a36b
+lastModified: '2026-12-27T08:01:29.000Z'
+gated: auto
+disabled: false
+mask_token: <|mask|>
+model-index: null
+config:
+  architectures:
+  - LlamaModel
+  auto_map:
+    AutoModel: modeling_llama_bidirect.LlamaModel
+    AutoModelForCausalLM: modeling_llama_bidirect.LlamaForCausalLM
+    AutoModelForMaskedLM: modeling_llama_bidirect.LlamaForMaskedLM
+    AutoModelForSequenceClassification: modeling_llama_bidirect.LlamaForSequenceClassification
+  model_type: llama
+  tokenizer_config:
+    bos_token: <|begin_of_text|>
+    eos_token: <|end_of_text|>
+    pad_token: <|pad|>
+    mask_token: <|mask|>
+cardData:
+  license: other
+  license_name: bilge-community-1.0
+  license_link: https://bilge.gov.tr/license
+  language:
+  - tr
+  base_model: BILGEM-AI/Bilge-embedding-1B
+  base_model_relation: finetune
+  library_name: sentence-transformers
+  pipeline_tag: sentence-similarity
+  tags:
+  - sentence-transformers
+  - feature-extraction
+  - retrieval
+  - embeddings
+  - turkish
+  - healthcare
+  - legal
+  - custom_code
+  extra_gated_heading: Dosyalara erişim / Access to the files
+  extra_gated_description: Ücretsizdir, onay beklemezsiniz. / Free of charge, approved automatically.
+  extra_gated_button_content: Kabul ediyorum, erişimi aç / I agree, open access
+  extra_gated_prompt: '**Kişisel verileriniz (KVKK bilgilendirmesi).** Erişim istediğinizde Hugging Face kullanıcı adınızı,
+    adınızı, e-posta adresinizi ve aşağıdaki yanıtlarınızı Opinion AI görür. Bu bilgileri, modeli kimlerin hangi amaçla kullandığını
+    anlamak ve modelle ilgili sizinle iletişim kurmak için kullanırız. Ürün tanıtımı için yalnız aşağıda "Evet" derseniz yazarız.
+    Bilgilerinize erişmek, düzeltilmelerini ya da silinmelerini istemek için: info@opinionmina.com
+
+
+    **Your personal data.** When you request access, Opinion AI receives your Hugging Face username, name, email address and
+    the answers below. We use them to understand who uses the model and why, and to contact you about the model. We send product
+    information only if you choose "Yes" below. To access, correct or delete your data: info@opinionmina.com'
+  extra_gated_fields:
+    Kurum / Organization: text
+    Kullanım amacı / Purpose:
+      type: select
+      options:
+      - Araştırma / Research
+      - Eğitim / Education
+      - Ürün geliştirme / Product development
+      - Kurum içi kullanım / Internal use
+      - Diğer / Other
+    Ürünlerimiz hakkında bilgi almak ister misiniz? / Would you like product information?:
+      type: select
+      options:
+      - label: Hayır / No
+        value: hayir
+      - label: Evet / Yes
+        value: evet
+siblings:
+- rfilename: .gitattributes
+- rfilename: 1_Pooling/config.json
+- rfilename: 2_Normalize/config.json
+- rfilename: LICENSE
+- rfilename: NOTICE
+- rfilename: README.md
+- rfilename: TRADEMARK.md
+- rfilename: config.json
+- rfilename: config_sentence_transformers.json
+- rfilename: model.safetensors
+- rfilename: modeling_llama_bidirect.py
+- rfilename: modules.json
+- rfilename: sentence_bert_config.json
+- rfilename: special_tokens_map.json
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+spaces: []
+createdAt: '2026-12-26T16:02:25.000Z'
+safetensors:
+  parameters:
+    BF16: 1268058112
+  total: 1268058112
+  totalFileSize: 2536132168
+usedStorage: 2546989848
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson: null
+onnxFiles: {}
+safetensorsSizeMb: 2536.1
+approxSizeMb: 2536.1
+fetchedAt: '2026-12-27T10:00:54.000Z'

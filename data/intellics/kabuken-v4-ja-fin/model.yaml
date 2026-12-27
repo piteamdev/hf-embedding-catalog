@@ -1,0 +1,69 @@
+_id: 6b2f98f63fa75cdc13f247a6
+id: intellics/kabuken-v4-ja-fin
+private: false
+pipeline_tag: feature-extraction
+tags:
+- onnx
+- japanese
+- finance
+- edinet
+- xbrl
+- retrieval
+- feature-extraction
+- ja
+- en
+- license:other
+- region:us
+downloads: 0
+likes: 0
+modelId: intellics/kabuken-v4-ja-fin
+author: intellics
+sha: 0e9b4d3dc6e93230de554e317f25b7e64efae6cd
+lastModified: '2026-12-26T12:11:45.000Z'
+gated: manual
+disabled: false
+model-index: null
+config: {}
+cardData:
+  license: other
+  license_name: kabuken-model-license-v1
+  license_link: LICENSE.md
+  language:
+  - ja
+  - en
+  pipeline_tag: feature-extraction
+  tags:
+  - japanese
+  - finance
+  - edinet
+  - xbrl
+  - retrieval
+  extra_gated_prompt: Weights are available on request for evaluation and research. Describe your use.
+  extra_gated_fields:
+    Organisation: text
+    Intended use: text
+siblings:
+- rfilename: .gitattributes
+- rfilename: APACHE-2.0.txt
+- rfilename: LICENSE.md
+- rfilename: NOTICE.md
+- rfilename: README.md
+- rfilename: question-encoder/model.onnx
+- rfilename: question-encoder/pooling-config.json
+- rfilename: question-encoder/tokenizer.json
+- rfilename: reranker/model.onnx
+- rfilename: reranker/tokenizer.json
+spaces: []
+createdAt: '2026-12-26T10:37:42.000Z'
+usedStorage: 294397076
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson: null
+onnxFiles:
+  question-encoder/model.onnx: 147.1
+  reranker/model.onnx: 147.3
+safetensorsSizeMb: 0.0
+approxSizeMb: 0.0
+fetchedAt: '2026-12-27T10:00:54.000Z'

@@ -23,21 +23,20 @@ tags:
 - dataset:stjiris/IRIS_sts
 - dataset:eduagarcia/sick-br
 - dataset:sentence-transformers/mldr
-- arxiv:1908.10084
-- arxiv:2205.13147
-- arxiv:1705.00652
+- arxiv:2607.04071
 - base_model:neuralmind/bert-large-portuguese-cased
 - base_model:finetune:neuralmind/bert-large-portuguese-cased
+- license:mit
 - model-index
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 0
+downloads: 29
 likes: 0
 modelId: iara-project/BERTimbau-large-matryoshka-sts-pt
 author: iara-project
-sha: 691472d1e970512b1f5e975bcc88c7d10b27cf4d
-lastModified: '2026-03-25T01:01:42.000Z'
+sha: 01cab80ce8b4ddee4d1b0ab45abf0c09bde4f213
+lastModified: '2026-07-17T00:46:31.000Z'
 gated: false
 disabled: false
 mask_token: '[MASK]'
@@ -754,6 +753,7 @@ cardData:
         value: 0.844199048564805
         name: Spearman Cosine
         verified: false
+  license: mit
 siblings:
 - rfilename: .gitattributes
 - rfilename: 1_Pooling/config.json
@@ -771,8 +771,11 @@ safetensors:
   parameters:
     F32: 334396416
   total: 334396416
+  totalFileSize: 1337630488
 usedStorage: 1337630488
-downloadsAllTime: 86
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 991
 inferenceProviderMapping: {}
 configJson:
   add_cross_attention: false
@@ -810,4 +813,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1337.6
 approxSizeMb: 1337.6
-fetchedAt: '2026-06-30T07:00:56.000Z'
+fetchedAt: '2026-12-27T10:00:54.000Z'

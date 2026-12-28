@@ -1,49 +1,42 @@
 _id: 6a43e6daeec3fb96d4c62410
 id: runanywhere/nv_embedcode_7b_HNPU
 private: false
-pipeline_tag: feature-extraction
-library_name: qhexrt
+pipeline_tag: sentence-similarity
 tags:
-- qhexrt
+- hnpu
 - hexagon
 - npu
-- qualcomm
 - embedding
-- code
-- on-device
 - v81
-- snapdragon
-- 7b
-- feature-extraction
+- sentence-similarity
 - license:other
 - region:us
 downloads: 0
 likes: 0
 modelId: runanywhere/nv_embedcode_7b_HNPU
 author: runanywhere
-sha: 2734f08603f9a78621211b56648dd017eae62b67
-lastModified: '2026-06-30T15:58:28.000Z'
+sha: 989632c4751889c72de1f476133f6809647e4535
+lastModified: '2026-07-08T06:49:53.000Z'
 gated: false
 disabled: false
+widgetData:
+- source_sentence: That is a happy person
+  sentences:
+  - That is a happy dog
+  - That is a very happy person
+  - Today is a sunny day
 model-index: null
 config: {}
 cardData:
   license: other
-  license_name: nvidia-open-model-license
-  base_model: nvidia/nv-embedcode-7b-v1
   tags:
-  - qhexrt
+  - hnpu
   - hexagon
   - npu
-  - qualcomm
   - embedding
-  - code
-  - on-device
   - v81
-  - snapdragon
-  - 7b
-  library_name: qhexrt
-  pipeline_tag: feature-extraction
+  base_model: nvidia/nv-embedcode-7b-v1
+  pipeline_tag: sentence-similarity
 siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
@@ -57,10 +50,12 @@ siblings:
 spaces: []
 createdAt: '2026-06-30T15:55:06.000Z'
 usedStorage: 7273361408
+hashAlgorithm: sha1
+storageVersion: 1
 downloadsAllTime: 0
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-07-01T07:18:09.000Z'
+fetchedAt: '2026-12-28T11:07:44.000Z'

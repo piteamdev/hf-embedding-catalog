@@ -1,0 +1,57 @@
+_id: 6b31490c3fa75cdc132df186
+id: sizetest-314242/size-test
+private: false
+pipeline_tag: feature-extraction
+library_name: transformers
+tags:
+- transformers
+- uid-size-poc
+- feature-extraction
+- custom_code
+- region:us
+downloads: 0
+likes: 0
+modelId: sizetest-314242/size-test
+author: sizetest-314242
+sha: a5b10f76506353195d54d15b9377a02cefbe9e6d
+lastModified: '2026-12-27T17:21:16.000Z'
+gated: false
+disabled: false
+model-index: null
+config:
+  architectures:
+  - UidSizeModel
+  auto_map:
+    AutoConfig: configuration_poc.UidSizeConfig
+    AutoModel: modeling_poc.UidSizeModel
+  model_type: uid-size-poc
+cardData:
+  library_name: transformers
+transformersInfo:
+  auto_model: AutoModel
+  custom_class: modeling_poc.UidSizeModel
+  pipeline_tag: feature-extraction
+siblings:
+- rfilename: .gitattributes
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: configuration_poc.py
+- rfilename: modeling_poc.py
+spaces: []
+createdAt: '2026-12-27T17:21:16.000Z'
+usedStorage: 0
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson:
+  model_type: uid-size-poc
+  architectures:
+  - UidSizeModel
+  auto_map:
+    AutoConfig: configuration_poc.UidSizeConfig
+    AutoModel: modeling_poc.UidSizeModel
+onnxFiles: {}
+safetensorsSizeMb: 0.0
+approxSizeMb: 0.0
+fetchedAt: '2026-12-28T11:07:44.000Z'

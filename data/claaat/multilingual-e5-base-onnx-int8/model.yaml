@@ -1,0 +1,171 @@
+_id: 6b31edc2c111b34fd45f1011
+id: claaat/multilingual-e5-base-onnx-int8
+private: false
+pipeline_tag: sentence-similarity
+library_name: transformers.js
+tags:
+- transformers.js
+- onnx
+- xlm-roberta
+- feature-extraction
+- int8
+- cpu
+- multilingual
+- sentence-similarity
+- text-embeddings
+- semantic-search
+- retrieval
+- rag
+- e5
+- ar
+- bn
+- de
+- en
+- es
+- fa
+- fi
+- fr
+- hi
+- id
+- ja
+- ko
+- ru
+- sw
+- te
+- th
+- yo
+- zh
+- arxiv:2402.05672
+- base_model:intfloat/multilingual-e5-base
+- base_model:quantized:intfloat/multilingual-e5-base
+- license:mit
+- region:us
+downloads: 0
+likes: 0
+modelId: claaat/multilingual-e5-base-onnx-int8
+author: claaat
+sha: fac046e74c40654024944197c870d1f89aa28814
+lastModified: '2026-12-28T05:04:54.000Z'
+gated: false
+disabled: false
+mask_token: <mask>
+widgetData:
+- source_sentence: هذا شخص سعيد
+  sentences:
+  - هذا كلب سعيد
+  - هذا شخص سعيد جدا
+  - اليوم هو يوم مشمس
+model-index: null
+config:
+  architectures:
+  - XLMRobertaModel
+  model_type: xlm-roberta
+  tokenizer_config:
+    bos_token: <s>
+    eos_token: </s>
+    unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
+    mask_token:
+      __type: AddedToken
+      content: <mask>
+      lstrip: true
+      normalized: true
+      rstrip: false
+      single_word: false
+cardData:
+  license: mit
+  base_model: intfloat/multilingual-e5-base
+  base_model_relation: quantized
+  pipeline_tag: sentence-similarity
+  library_name: transformers.js
+  language:
+  - ar
+  - bn
+  - de
+  - en
+  - es
+  - fa
+  - fi
+  - fr
+  - hi
+  - id
+  - ja
+  - ko
+  - ru
+  - sw
+  - te
+  - th
+  - yo
+  - zh
+  tags:
+  - onnx
+  - int8
+  - cpu
+  - multilingual
+  - sentence-similarity
+  - feature-extraction
+  - text-embeddings
+  - semantic-search
+  - retrieval
+  - rag
+  - e5
+transformersInfo:
+  auto_model: AutoModel
+  pipeline_tag: feature-extraction
+  processor: AutoTokenizer
+siblings:
+- rfilename: .gitattributes
+- rfilename: 1_Pooling/config.json
+- rfilename: EVALUATION.md
+- rfilename: LICENSE
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: modules.json
+- rfilename: onnx/model_quantized.onnx
+- rfilename: sentence_bert_config.json
+- rfilename: special_tokens_map.json
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+spaces:
+- claaat/int8-files-tested
+createdAt: '2026-12-28T05:04:02.000Z'
+usedStorage: 359348264
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson:
+  _name_or_path: tmp/
+  architectures:
+  - XLMRobertaModel
+  attention_probs_dropout_prob: 0.1
+  bos_token_id: 0
+  classifier_dropout: null
+  eos_token_id: 2
+  hidden_act: gelu
+  hidden_dropout_prob: 0.1
+  hidden_size: 768
+  initializer_range: 0.02
+  intermediate_size: 3072
+  layer_norm_eps: 1.0e-05
+  max_position_embeddings: 514
+  model_type: xlm-roberta
+  num_attention_heads: 12
+  num_hidden_layers: 12
+  output_past: true
+  pad_token_id: 1
+  position_embedding_type: absolute
+  torch_dtype: float32
+  transformers_version: 4.29.0.dev0
+  type_vocab_size: 1
+  use_cache: true
+  vocab_size: 250002
+  transformers.js_config:
+    dtype: q8
+onnxFiles:
+  onnx/model_quantized.onnx: 342.3
+safetensorsSizeMb: 0.0
+approxSizeMb: 0.0
+fetchedAt: '2026-12-28T11:07:44.000Z'

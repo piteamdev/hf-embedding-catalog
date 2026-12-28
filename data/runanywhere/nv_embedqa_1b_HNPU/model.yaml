@@ -2,16 +2,13 @@ _id: 6a43c2904bd936f214367ef3
 id: runanywhere/nv_embedqa_1b_HNPU
 private: false
 pipeline_tag: feature-extraction
-library_name: qhexrt
 tags:
-- qhexrt
+- hnpu
 - hexagon
 - npu
-- qualcomm
 - embedding
-- on-device
+- v75
 - v81
-- snapdragon
 - feature-extraction
 - base_model:nvidia/llama-nemotron-embed-1b-v2
 - base_model:finetune:nvidia/llama-nemotron-embed-1b-v2
@@ -21,42 +18,43 @@ downloads: 0
 likes: 0
 modelId: runanywhere/nv_embedqa_1b_HNPU
 author: runanywhere
-sha: 21f379c06829148231125f4b398fbf52011c6776
-lastModified: '2026-06-30T13:21:28.000Z'
+sha: 1e9385677eab4717a7f96a6660574664b26b2190
+lastModified: '2026-07-08T09:10:20.000Z'
 gated: false
 disabled: false
 model-index: null
 config: {}
 cardData:
   license: other
-  license_name: nvidia-open-model-license
-  base_model: nvidia/llama-3.2-nv-embedqa-1b-v2
   tags:
-  - qhexrt
+  - hnpu
   - hexagon
   - npu
-  - qualcomm
   - embedding
-  - on-device
+  - v75
   - v81
-  - snapdragon
-  library_name: qhexrt
+  base_model: nvidia/llama-3.2-nv-embedqa-1b-v2
   pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
+- rfilename: v75/nv-embedqa-1b.json
+- rfilename: v75/nvembedqa_embed_f16.bin
+- rfilename: v75/nvembedqa_enc.bin
+- rfilename: v75/tokenizer.json
 - rfilename: v81/nv-embedqa-1b.json
 - rfilename: v81/nvembedqa_embed_f16.bin
 - rfilename: v81/nvembedqa_enc.bin
 - rfilename: v81/tokenizer.json
-- rfilename: v81/tokenizer_config.json
 spaces: []
 createdAt: '2026-06-30T13:20:16.000Z'
-usedStorage: 2493024832
+usedStorage: 8341896384
+hashAlgorithm: sha1
+storageVersion: 1
 downloadsAllTime: 0
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-07-01T07:18:09.000Z'
+fetchedAt: '2026-12-28T11:07:44.000Z'

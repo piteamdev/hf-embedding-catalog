@@ -2,9 +2,9 @@ _id: 6a447942ef198080c2edeed1
 id: naver/v-splade-efficient
 private: false
 pipeline_tag: feature-extraction
-library_name: transformers
+library_name: sentence-transformers
 tags:
-- transformers
+- sentence-transformers
 - safetensors
 - modernvbert
 - sparse-retrieval
@@ -13,38 +13,56 @@ tags:
 - multimodal
 - information-retrieval
 - inference-free
+- sparse-encoder
 - feature-extraction
+- custom_code
 - en
 - arxiv:2605.30917
 - license:apache-2.0
 - endpoints_compatible
 - region:us
-downloads: 0
-likes: 1
+downloads: 129
+likes: 11
 modelId: naver/v-splade-efficient
 author: naver
-sha: 882a2d40cfb0b8c1bd1c08c6fea019d4ec2d062d
-lastModified: '2026-07-01T06:16:57.000Z'
+sha: ab0c2260c6d78bcb7d05076a9407a71f55d57eb1
+lastModified: '2026-07-08T04:35:49.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
+  auto_map:
+    AutoModelForMaskedLM: modeling_vsplade.VSPLADEForMaskedLM
   model_type: modernvbert
   architectures:
   - BiModernVBert
-  processor_config:
-    chat_template: '{% for message in messages %}{{message[''role''] | capitalize}}{% if message[''content''][0][''type'']
-      == ''image'' %}{{'':''}}{% else %}{{'': ''}}{% endif %}{% for line in message[''content''] %}{% if line[''type''] ==
-      ''text'' %}{{line[''text'']}}{% elif line[''type''] == ''image'' %}{{ ''<image>'' }}{% endif %}{% endfor %}{% if add_generation_prompt
-      %}<end_of_utterance>
-
-      {% endif %}{% endfor %}{% if add_generation_prompt %}{{ ''Assistant:'' }}{% endif %}'
   tokenizer_config:
     cls_token: '[CLS]'
     mask_token: '[MASK]'
     pad_token: '[PAD]'
     sep_token: '[SEP]'
     unk_token: '[UNK]'
+  chat_template_jinja: '{% for message in messages %}{{message[''role''] | capitalize}}{% if message[''content''][0][''type'']
+    == ''image'' %}{{'':''}}{% else %}{{'': ''}}{% endif %}{% for line in message[''content''] %}{% if line[''type''] == ''text''
+    %}{{line[''text'']}}{% elif line[''type''] == ''image'' %}{{ ''<image>'' }}{% endif %}{% endfor %}{% if add_generation_prompt
+    %}<end_of_utterance>
+
+    {% endif %}{% endfor %}{% if add_generation_prompt %}{{ ''Assistant:'' }}{% endif %}'
+  additional_chat_templates:
+    sentence_transformers: "{#- V-SPLADE input formatting for Sentence Transformers.\n    - Messages with an image render\
+      \ to the inference format from\n      github.com/naver/v-splade (vsplade_inference.py):\n      \"User:<image><end_of_utterance>\\\
+      nAssistant:\", with any text after the image.\n    - Text-only messages render as the raw text (the plain RLHN text-passage\n\
+      \      training format); the tokenizer adds [CLS]/[SEP]. -#}\n{%- for message in messages -%}\n    {%- if message['content']\
+      \ is string -%}\n        {{- message['content'] -}}\n    {%- else -%}\n        {%- set ns = namespace(has_image=false)\
+      \ -%}\n        {%- for line in message['content'] -%}\n            {%- if line['type'] == 'image' -%}{%- set ns.has_image\
+      \ = true -%}{%- endif -%}\n        {%- endfor -%}\n        {%- if ns.has_image -%}\n            {{- message['role']\
+      \ | capitalize -}}{{- ':' -}}\n            {%- for line in message['content'] -%}\n                {%- if line['type']\
+      \ == 'image' -%}{{- '<image>' -}}{%- endif -%}\n            {%- endfor -%}\n            {%- for line in message['content']\
+      \ -%}\n                {%- if line['type'] == 'text' -%}{{- line['text'] -}}{%- endif -%}\n            {%- endfor -%}\n\
+      \            {{- '<end_of_utterance>\\n' -}}{{- 'Assistant:' -}}\n        {%- else -%}\n            {%- for line in\
+      \ message['content'] -%}\n                {%- if line['type'] == 'text' -%}{{- line['text'] -}}{%- endif -%}\n     \
+      \       {%- endfor -%}\n        {%- endif -%}\n    {%- endif -%}\n{%- endfor -%}\n"
 cardData:
   license: apache-2.0
   language:
@@ -56,21 +74,31 @@ cardData:
   - multimodal
   - information-retrieval
   - inference-free
+  - sentence-transformers
+  - sparse-encoder
   pipeline_tag: feature-extraction
-  library_name: transformers
-transformersInfo:
-  auto_model: BiModernVBert
-  processor: AutoProcessor
+  library_name: sentence-transformers
 siblings:
 - rfilename: .gitattributes
+- rfilename: LICENSE
 - rfilename: README.md
-- rfilename: chat_template.json
+- rfilename: additional_chat_templates/sentence_transformers.jinja
+- rfilename: chat_template.jinja
 - rfilename: config.json
-- rfilename: configuration_modernvbert.py
+- rfilename: config_sentence_transformers.json
+- rfilename: document_1_SpladePooling/config.json
 - rfilename: model.safetensors
-- rfilename: modeling_modernvbert.py
+- rfilename: modeling_st_vsplade.py
+- rfilename: modeling_vsplade.py
+- rfilename: modules.json
 - rfilename: preprocessor_config.json
 - rfilename: processor_config.json
+- rfilename: query_0_VSPLADEStaticEmbedding/config.json
+- rfilename: query_0_VSPLADEStaticEmbedding/model.safetensors
+- rfilename: query_0_VSPLADEStaticEmbedding/tokenizer.json
+- rfilename: query_0_VSPLADEStaticEmbedding/tokenizer_config.json
+- rfilename: router_config.json
+- rfilename: sentence_bert_config.json
 - rfilename: special_tokens_map.json
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
@@ -82,10 +110,15 @@ safetensors:
   parameters:
     BF16: 330010817
   total: 330010817
-usedStorage: 661762111
-downloadsAllTime: 0
+  totalFileSize: 660070138
+usedStorage: 661963663
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 1094
 inferenceProviderMapping: {}
 configJson:
+  auto_map:
+    AutoModelForMaskedLM: modeling_vsplade.VSPLADEForMaskedLM
   image_token_id: 50407
   initializer_range: 0.02
   model_type: modernvbert
@@ -183,6 +216,6 @@ configJson:
     freeze_vision_layers: true
   additional_vocab_size: 40
 onnxFiles: {}
-safetensorsSizeMb: 660.1
+safetensorsSizeMb: 660.3
 approxSizeMb: 660.0
-fetchedAt: '2026-07-01T07:18:09.000Z'
+fetchedAt: '2026-12-28T11:07:44.000Z'

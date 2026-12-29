@@ -1,0 +1,66 @@
+_id: 6b3388c49397e1e4d68102cb
+id: yui-mhcp/audio_encoder_256_mel_lstm
+private: false
+pipeline_tag: feature-extraction
+library_name: keras
+tags:
+- keras
+- feature-extraction
+- fr
+- arxiv:1710.10467
+- license:agpl-3.0
+- region:us
+downloads: 0
+likes: 0
+modelId: yui-mhcp/audio_encoder_256_mel_lstm
+author: yui-mhcp
+sha: 0adeb7c893059808016457008e655134d4c9a497
+lastModified: '2026-12-29T10:18:03.000Z'
+gated: false
+disabled: false
+model-index: null
+config: {}
+cardData:
+  license: agpl-3.0
+  library_name: keras
+  pipeline_tag: feature-extraction
+  language: fr
+siblings:
+- rfilename: .gitattributes
+- rfilename: LICENSE
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: saving/checkpoint.json
+- rfilename: saving/ckpt-0000.weights.h5
+- rfilename: saving/config_models.json
+- rfilename: saving/mel_fn.json
+spaces: []
+createdAt: '2026-12-29T10:17:40.000Z'
+usedStorage: 10741008
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson:
+  class_name: AudioEncoder
+  config:
+    name: audio_encoder_256_mel_lstm
+    pretrained_name: null
+    input_type: mel
+    embedding_dim: 256
+    normalize: true
+    flatten_type: lstm
+    final_activation: relu
+    threshold: 0.5
+    embed_distance: true
+    distance_metric: euclidian
+    audio_rate: 22050
+    audio_format: mel
+    pad_mel_value: 0.0
+    mel_fn: pretrained_models/audio_encoder_256_mel_lstm/saving/mel_fn.json
+    max_audio_time: 3
+    use_fixed_length_input: false
+onnxFiles: {}
+safetensorsSizeMb: 0.0
+approxSizeMb: 0.0
+fetchedAt: '2026-12-29T10:43:22.000Z'

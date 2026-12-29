@@ -1,0 +1,99 @@
+_id: 6b328f915085eaf916bb6bc2
+id: AngeloCurti22/NStral
+private: false
+pipeline_tag: feature-extraction
+library_name: pytorch
+tags:
+- pytorch
+- safetensors
+- time-series
+- sensors
+- physical-ai
+- representation-learning
+- anomaly-detection
+- feature-extraction
+- dataset:Salesforce/lotsa_data
+- dataset:Forgis/FactoryNet
+- arxiv:2502.15637
+- arxiv:1805.08136
+- license:apache-2.0
+- region:us
+downloads: 0
+likes: 0
+modelId: AngeloCurti22/NStral
+author: AngeloCurti22
+sha: 9cd6934c83f152de1583437d0d355aa1ca86af7e
+lastModified: '2026-12-28T16:37:03.000Z'
+gated: false
+disabled: false
+model-index: null
+config: {}
+cardData:
+  license: apache-2.0
+  library_name: pytorch
+  pipeline_tag: feature-extraction
+  tags:
+  - time-series
+  - sensors
+  - physical-ai
+  - representation-learning
+  - anomaly-detection
+  datasets:
+  - Salesforce/lotsa_data
+  - Forgis/FactoryNet
+siblings:
+- rfilename: .gitattributes
+- rfilename: LICENSE
+- rfilename: README.md
+- rfilename: cafe.png
+- rfilename: config.json
+- rfilename: encoder.py
+- rfilename: model.safetensors
+- rfilename: seed-1/config.json
+- rfilename: seed-1/model.safetensors
+- rfilename: training-data.json
+spaces: []
+createdAt: '2026-12-28T16:34:25.000Z'
+safetensors:
+  parameters:
+    F32: 9410272
+  total: 9410272
+  totalFileSize: 37645916
+usedStorage: 75403766
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson:
+  base: blocks
+  depth: 4
+  loops: 1
+  hold: 2
+  filters: 32
+  level: true
+  level_on: all
+  octaves: 9
+  widths:
+  - 96
+  - 96
+  - 32
+  reads: []
+  unit: 1.0
+  timestral:
+    patch_size: 32
+    d_model: 384
+    num_heads: 6
+    mlp_hidden_dim: 1024
+    block_schedule:
+    - time
+    - time
+    - time
+    - time_variate
+    rope_theta: 10000.0
+    rope_partial_factor: 0.5
+    norm_eps: 1.0e-06
+    minimum_scale: 1.0e-06
+onnxFiles: {}
+safetensorsSizeMb: 75.3
+approxSizeMb: 37.6
+fetchedAt: '2026-12-29T10:43:22.000Z'

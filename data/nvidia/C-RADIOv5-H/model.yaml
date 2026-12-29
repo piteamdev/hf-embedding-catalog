@@ -1,0 +1,253 @@
+_id: 6ad52806fccdebd3c3bdb0f2
+id: nvidia/C-RADIOv5-H
+private: false
+pipeline_tag: feature-extraction
+library_name: transformers
+tags:
+- transformers
+- safetensors
+- feature-extraction
+- custom_code
+- arxiv:2312.06709
+- arxiv:2410.01680
+- arxiv:2412.07679
+- arxiv:2502.16025
+- arxiv:2601.17237
+- arxiv:2511.19704
+- arxiv:2603.22387
+- license:other
+- region:us
+downloads: 44
+likes: 2
+modelId: nvidia/C-RADIOv5-H
+author: nvidia
+sha: 0f319589a7fffbcb60d8f4c3d91c12989c087028
+lastModified: '2026-12-28T15:52:51.000Z'
+gated: false
+disabled: false
+model-index: null
+config:
+  architectures:
+  - RADIOModel
+  auto_map:
+    AutoConfig: hf_model.RADIOConfig
+    AutoModel: hf_model.RADIOModel
+cardData:
+  license: other
+  license_name: nvidia-open-model-license
+  license_link: https://developer.download.nvidia.com/licenses/nvidia-open-model-license-agreement-june-2024.pdf
+  library_name: transformers
+transformersInfo:
+  auto_model: AutoModel
+  custom_class: hf_model.RADIOModel
+  pipeline_tag: feature-extraction
+siblings:
+- rfilename: .gitattributes
+- rfilename: README.md
+- rfilename: THIRD_PARTY_NOTICES.md
+- rfilename: adaptor_attn.py
+- rfilename: adaptor_base.py
+- rfilename: adaptor_generic.py
+- rfilename: adaptor_mlp.py
+- rfilename: adaptor_module_factory.py
+- rfilename: adaptor_registry.py
+- rfilename: adaptor_xattn_all.py
+- rfilename: c-radio_v5-h_half.safetensors
+- rfilename: cls_token.py
+- rfilename: common.py
+- rfilename: config.json
+- rfilename: dinov2_arch.py
+- rfilename: dual_hybrid_vit.py
+- rfilename: enable_cpe_support.py
+- rfilename: enable_damp.py
+- rfilename: enable_navit_support.py
+- rfilename: enable_spectral_reparam.py
+- rfilename: eradio_model.py
+- rfilename: extra_models.py
+- rfilename: extra_timm_models.py
+- rfilename: feature_normalizer.py
+- rfilename: forward_intermediates.py
+- rfilename: hf_model.py
+- rfilename: input_conditioner.py
+- rfilename: model.safetensors
+- rfilename: open_clip_adaptor.py
+- rfilename: preprocessor_config.json
+- rfilename: radio1d.py
+- rfilename: radio_model.py
+- rfilename: siglip2_adaptor.py
+- rfilename: utils.py
+- rfilename: vision_transformer_navit.py
+- rfilename: vit_patch_generator.py
+- rfilename: vitdet.py
+spaces: []
+createdAt: '2026-10-18T20:11:50.000Z'
+safetensors:
+  parameters:
+    I64: 1
+    F32: 781312262
+  total: 781312263
+  totalFileSize: 3125307096
+usedStorage: 5655530208
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 104
+inferenceProviderMapping: {}
+configJson:
+  adaptor_configs:
+    da3:
+      feature:
+        hidden_dim: 2048
+        input_dim: 1280
+        num_inner: 2
+        output_dim: 4096
+        upsample_factor: 1
+        upsample_rank: null
+        version: v2
+      head_idx: 0
+    dino_v3_7b:
+      feature:
+        hidden_dim: 2048
+        input_dim: 1280
+        num_inner: 2
+        output_dim: 4096
+        upsample_factor: 1
+        upsample_rank: null
+        version: v2
+      head_idx: 0
+      summary:
+        hidden_dim: 2048
+        input_dim: 1280
+        num_inner: 2
+        output_dim: 4096
+        version: v2
+    sam:
+      feature:
+        hidden_dim: 2048
+        input_dim: 1280
+        num_inner: 2
+        output_dim: 1280
+        upsample_factor: 1
+        upsample_rank: null
+        version: v2
+      head_idx: 0
+    siglip2:
+      feature:
+        hidden_dim: 2048
+        input_dim: 1280
+        num_inner: 0
+        output_dim: 1152
+        upsample_factor: 1
+        upsample_rank: null
+        version: attn_rope
+      head_idx: 0
+      summary:
+        hidden_dim: 2048
+        input_dim: 1280
+        num_inner: 2
+        output_dim: 1152
+        version: v2
+  adaptor_names: null
+  architectures:
+  - RADIOModel
+  args:
+    bn_eps: null
+    bn_momentum: null
+    caption_decoder:
+      coord_bins: 500
+      depth: 12
+      dim: 768
+      heterogeneous_memory: true
+      max_len:
+        alt: 256
+        aref: 2048
+        cap: 16384
+        cdet: 4096
+        det: 16384
+        gcap: 4096
+        kdet: 4096
+        kpt: 256
+      memory_registers: true
+      num_heads: 12
+      token_ids:
+        bos: 1
+        det_noise: 31217
+        det_sep: 31150
+        digits:
+        - 28734
+        - 28740
+        - 28750
+        - 28770
+        - 28781
+        - 28782
+        - 28784
+        - 28787
+        - 28783
+        - 28774
+        eos: 2
+        kpt_absent: 31236
+      tokenizer: mistralai/Mistral-7B-v0.1
+      vocab_size: 32000
+    cls_token_per_teacher: false
+    cpe_max_size: 2048
+    cpe_num_registers: 8
+    drop: 0.0
+    drop_block: null
+    drop_path: null
+    dtype: float32
+    gp: null
+    in_chans: null
+    initial_checkpoint: ''
+    input_size: null
+    mlp_version: v2
+    model: vit_huge_patch16_224
+    model_kwargs: {}
+    model_norm: false
+    navit: true
+    num_classes: null
+    pos_embed_mode: crop
+    pretrained: false
+    register_multiple: 0
+    spectral_heads: false
+    spectral_reparam: false
+    teachers:
+    - model: siglip2-so400m
+      name: siglip2
+      spatial_mlp_version: attn
+      token_slot: 0
+      type: siglip2
+      use_summary: true
+    - model: dinov3_vit7b16
+      name: dino_v3_7b
+      token_slot: 1
+      type: dino_v3
+      use_summary: true
+    - model: vit-h
+      name: sam
+      token_slot: 2
+      type: sam
+      use_summary: false
+    - model: da3mono-large
+      name: da3
+      token_slot: 3
+      type: depth_anything_3
+      use_summary: false
+    torchscript: false
+  auto_map:
+    AutoConfig: hf_model.RADIOConfig
+    AutoModel: hf_model.RADIOModel
+  dtype: float32
+  feature_normalizer_config: null
+  inter_feature_normalizer_config: null
+  max_resolution: 2192
+  patch_size: 16
+  pos_embed_mode: crop
+  preferred_resolution:
+  - 512
+  - 512
+  transformers_version: 5.8.0.dev0
+  version: c-radio_v5-h
+  vitdet_window_size: null
+onnxFiles: {}
+safetensorsSizeMb: 5655.5
+approxSizeMb: 3125.2
+fetchedAt: '2026-12-29T10:43:22.000Z'

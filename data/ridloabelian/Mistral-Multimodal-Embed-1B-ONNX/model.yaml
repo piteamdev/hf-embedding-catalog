@@ -1,0 +1,115 @@
+_id: 6b335cd8afb897a4e394a381
+id: ridloabelian/Mistral-Multimodal-Embed-1B-ONNX
+private: false
+pipeline_tag: feature-extraction
+library_name: onnxruntime
+tags:
+- onnxruntime
+- onnx
+- mistral_contrastive
+- quantization
+- int8
+- multimodal
+- embeddings
+- mistral
+- clipstral
+- edge-ai
+- feature-extraction
+- custom_code
+- base_model:mistralai/Mistral-Multimodal-Embed-1B
+- base_model:quantized:mistralai/Mistral-Multimodal-Embed-1B
+- license:apache-2.0
+- region:us
+downloads: 0
+likes: 0
+modelId: ridloabelian/Mistral-Multimodal-Embed-1B-ONNX
+author: ridloabelian
+sha: 4302f8543b619e031f02fbc1cf2d557ed903917a
+lastModified: '2026-12-29T07:11:45.000Z'
+gated: false
+disabled: false
+model-index: null
+config:
+  auto_map:
+    AutoConfig: configuration_mistral_contrastive.MistralContrastiveConfig
+    AutoImageProcessor: image_processing_mistral_contrastive.MistralContrastiveImageProcessor
+    AutoModel: modeling_mistral_contrastive.MistralContrastiveModel
+  model_type: mistral_contrastive
+  tokenizer_config:
+    bos_token: <s>
+    eos_token: </s>
+    unk_token: <unk>
+    pad_token: <pad>
+cardData:
+  license: apache-2.0
+  library_name: onnxruntime
+  pipeline_tag: feature-extraction
+  base_model: mistralai/Mistral-Multimodal-Embed-1B
+  tags:
+  - onnx
+  - onnxruntime
+  - quantization
+  - int8
+  - multimodal
+  - embeddings
+  - mistral
+  - clipstral
+  - edge-ai
+siblings:
+- rfilename: .gitattributes
+- rfilename: LICENSE
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: eval_parity.json
+- rfilename: onnx/text_model_int8.onnx
+- rfilename: onnx/vision_model_int8.onnx
+- rfilename: preprocessor_config.json
+- rfilename: processor_config.json
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+spaces: []
+createdAt: '2026-12-29T07:10:16.000Z'
+usedStorage: 2027358954
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson:
+  auto_map:
+    AutoConfig: configuration_mistral_contrastive.MistralContrastiveConfig
+    AutoImageProcessor: image_processing_mistral_contrastive.MistralContrastiveImageProcessor
+    AutoModel: modeling_mistral_contrastive.MistralContrastiveModel
+  eos_token_id: 2
+  ln_pre: true
+  logit_scale_init: 2.659260036932778
+  model_type: mistral_contrastive
+  num_channels: 3
+  patch_size: 14
+  projection_dim: 1024
+  spatial_merge_size: 2
+  temporal_mlp_ratio: 4
+  temporal_num_attention_heads: 8
+  temporal_num_hidden_layers: 4
+  temporal_rope_theta: 10000.0
+  text_dim: 1792
+  text_head_dim: 128
+  text_intermediate_size: 4864
+  text_norm_eps: 1.0e-05
+  text_num_attention_heads: 14
+  text_num_hidden_layers: 14
+  text_rope_theta: 1000000.0
+  text_vocab_size: 131072
+  transformers_version: 5.8.0
+  vision_dim: 1024
+  vision_head_dim: 128
+  vision_intermediate_size: 4096
+  vision_norm_eps: 1.0e-05
+  vision_num_attention_heads: 8
+  vision_num_hidden_layers: 24
+  vision_rope_theta: 10000.0
+onnxFiles:
+  onnx/text_model_int8.onnx: 1291.4
+  onnx/vision_model_int8.onnx: 718.9
+safetensorsSizeMb: 0.0
+approxSizeMb: 0.0
+fetchedAt: '2026-12-29T10:43:22.000Z'

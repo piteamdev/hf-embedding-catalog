@@ -1,0 +1,94 @@
+_id: 6b2f919b6960db7e8e571bb4
+id: OpenMed/EmbeddingGemma2-BiomedicalEvidence-270M-v2-GGUF
+private: false
+pipeline_tag: sentence-similarity
+library_name: gguf
+tags:
+- gguf
+- llama-cpp
+- text-embeddings
+- semantic-search
+- retrieval
+- medical
+- biomedical
+- consumer-health
+- embeddinggemma
+- openmed
+- sentence-similarity
+- en
+- base_model:OpenMed/EmbeddingGemma2-BiomedicalEvidence-270M-v2
+- base_model:quantized:OpenMed/EmbeddingGemma2-BiomedicalEvidence-270M-v2
+- license:apache-2.0
+- endpoints_compatible
+- region:us
+- feature-extraction
+downloads: 6
+likes: 0
+modelId: OpenMed/EmbeddingGemma2-BiomedicalEvidence-270M-v2-GGUF
+author: OpenMed
+sha: ab77cda451ce800be088ddd098830c934a6342f6
+lastModified: '2026-12-29T00:47:43.000Z'
+gated: false
+disabled: false
+widgetData:
+- source_sentence: That is a happy person
+  sentences:
+  - That is a happy dog
+  - That is a very happy person
+  - Today is a sunny day
+model-index: null
+config: {}
+cardData:
+  license: apache-2.0
+  language:
+  - en
+  base_model: OpenMed/EmbeddingGemma2-BiomedicalEvidence-270M-v2
+  base_model_relation: quantized
+  pipeline_tag: sentence-similarity
+  library_name: gguf
+  tags:
+  - gguf
+  - llama-cpp
+  - text-embeddings
+  - semantic-search
+  - retrieval
+  - medical
+  - biomedical
+  - consumer-health
+  - embeddinggemma
+  - openmed
+gguf:
+  total: 271002648
+  architecture: gemma-embedding2
+  context_length: 262144
+  causal: false
+  chat_template: '{%- for msg in messages if msg.get(''role'') == ''system'' -%}{%- if msg.get(''content'') is string -%}{{
+    msg[''content''] }}{%- else -%}{%- for item in msg[''content''] if item.get(''type'') == ''text'' -%}{{ item[''text'']
+    }}{%- endfor -%}{%- endif -%}{%- endfor -%}{%- for msg in messages if msg.get(''role'') != ''system'' -%}{%- if msg.get(''content'')
+    is string -%}{{ msg[''content''] }}{%- else -%}{%- set existing_text = msg[''content''] | selectattr(''type'', ''equalto'',
+    ''text'') | map(attribute=''text'') | join -%}{%- set has_manual_placeholders = (''<|image|>'' in existing_text) or (''<|video|>''
+    in existing_text) or (''<|audio|>'' in existing_text) -%}{%- for item in msg[''content''] -%}{%- if item.get(''type'')
+    == ''text'' -%}{{ item[''text''] }}{%- elif not has_manual_placeholders and item.get(''type'') == ''image'' -%}<|image|>{%-
+    elif not has_manual_placeholders and item.get(''type'') == ''video'' -%}<|video|>{%- elif not has_manual_placeholders
+    and item.get(''type'') == ''audio'' -%}<|audio|>{%- endif -%}{%- endfor -%}{%- endif -%}{%- endfor -%}'
+  bos_token: <bos>
+  eos_token: <eos>
+  pooling_type: 1
+  totalFileSize: 557950432
+siblings:
+- rfilename: .gitattributes
+- rfilename: README.md
+- rfilename: embeddinggemma2-biomedicalevidence-270m-v2-bf16.gguf
+- rfilename: embeddinggemma2-biomedicalevidence-270m-v2-q8_0.gguf
+spaces: []
+createdAt: '2026-12-26T10:06:19.000Z'
+usedStorage: 880389056
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 6
+inferenceProviderMapping: {}
+configJson: null
+onnxFiles: {}
+safetensorsSizeMb: 0.0
+approxSizeMb: 0.0
+fetchedAt: '2026-12-29T10:43:22.000Z'

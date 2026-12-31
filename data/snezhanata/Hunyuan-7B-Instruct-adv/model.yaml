@@ -12,7 +12,7 @@ tags:
 - custom_code
 - arxiv:1910.09700
 - region:us
-downloads: 5
+downloads: 17
 likes: 0
 modelId: snezhanata/Hunyuan-7B-Instruct-adv
 author: snezhanata
@@ -29,6 +29,7 @@ config:
     AutoModel: modeling_hunyuan.HunYuanForCausalLM
     AutoModelForCausalLM: tencent/Hunyuan-7B-Instruct--modeling_hunyuan.HunYuanForCausalLM
   model_type: hunyuan
+  num_experts: 1
   tokenizer_config:
     eos_token: <|endoftext|>
     pad_token: <|endoftext|>
@@ -70,8 +71,11 @@ safetensors:
   parameters:
     BF16: 7508078592
   total: 7508078592
+  totalFileSize: 15016209942
 usedStorage: 15368534424
-downloadsAllTime: 34
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 78
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -233,4 +237,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 15016.2
 approxSizeMb: 15016.2
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

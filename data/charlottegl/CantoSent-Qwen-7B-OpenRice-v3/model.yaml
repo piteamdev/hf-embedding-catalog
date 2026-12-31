@@ -11,7 +11,7 @@ tags:
 - llama-factory
 - custom_code
 - region:us
-downloads: 3
+downloads: 5
 likes: 0
 modelId: charlottegl/CantoSent-Qwen-7B-OpenRice-v3
 author: charlottegl
@@ -29,6 +29,8 @@ config:
     AutoModelForCausalLM: stvlynn/Qwen-7B-Chat-Cantonese--modeling_qwen.QWenLMHeadModel
   model_type: qwen
   tokenizer_config:
+    eos_token: <|im_end|>
+    pad_token: <|im_end|>
     chat_template: '{% if messages[0][''role''] == ''system'' %}{% set loop_messages = messages[1:] %}{% set system_message
       = messages[0][''content''] %}{% else %}{% set loop_messages = messages %}{% endif %}{% if system_message is defined
       %}{{ ''System: '' + system_message + ''<|im_end|>'' + ''
@@ -39,8 +41,6 @@ config:
       Assistant:'' }}{% elif message[''role''] == ''assistant'' %}{{ content + ''<|im_end|>'' + ''
 
       '' }}{% endif %}{% endfor %}'
-    eos_token: <|im_end|>
-    pad_token: <|im_end|>
 cardData:
   library_name: transformers
   tags:
@@ -73,8 +73,11 @@ safetensors:
   parameters:
     F16: 7721324544
   total: 7721324544
+  totalFileSize: 15442696587
 usedStorage: 15442677040
-downloadsAllTime: 32
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 69
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -118,4 +121,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 15442.7
 approxSizeMb: 15442.6
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

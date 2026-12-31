@@ -13,12 +13,12 @@ tags:
 - custom_code
 - license:mit
 - region:us
-downloads: 34
+downloads: 26
 likes: 0
 modelId: gitter-lab/METL
 author: gitter-lab
-sha: 96ebc35e657fb840fe68a6aab4c6c1ac953fe037
-lastModified: '2025-09-18T19:54:16.000Z'
+sha: b1bfdc9debcb6dc09de1a7f89ecaf41eff7a4866
+lastModified: '2026-09-16T02:41:43.000Z'
 gated: false
 disabled: false
 model-index: null
@@ -60,8 +60,11 @@ safetensors:
   parameters:
     F32: 2
   total: 2
-usedStorage: 784112
-downloadsAllTime: 3294
+  totalFileSize: 176
+usedStorage: 784464
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 3681
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -69,11 +72,11 @@ configJson:
   auto_map:
     AutoConfig: huggingface_wrapper.METLConfig
     AutoModel: huggingface_wrapper.METLModel
+  dtype: float32
   id: null
   model_type: METL
-  torch_dtype: float32
-  transformers_version: 4.51.3
+  transformers_version: 5.17.0
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

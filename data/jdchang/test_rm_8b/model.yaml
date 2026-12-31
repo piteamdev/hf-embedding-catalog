@@ -11,7 +11,7 @@ tags:
 - custom_code
 - arxiv:1910.09700
 - region:us
-downloads: 1
+downloads: 7
 likes: 0
 modelId: jdchang/test_rm_8b
 author: jdchang
@@ -29,6 +29,8 @@ config:
   model_type: pairwise_rm
   tokenizer_config:
     bos_token: <|begin_of_text|>
+    eos_token: <|eot_id|>
+    pad_token: '[PAD]'
     chat_template: '{% set loop_messages = messages %}{% for message in loop_messages %}{% set content = ''<|start_header_id|>''
       + message[''role''] + ''<|end_header_id|>
 
@@ -38,8 +40,6 @@ config:
 
 
       '' }}{% endif %}'
-    eos_token: <|eot_id|>
-    pad_token: '[PAD]'
 cardData:
   library_name: transformers
   tags: []
@@ -70,8 +70,11 @@ safetensors:
   parameters:
     F32: 8047054849
   total: 8047054849
+  totalFileSize: 32188284646
 usedStorage: 32188256940
-downloadsAllTime: 583
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 622
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -151,4 +154,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 32188.3
 approxSizeMb: 32188.2
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

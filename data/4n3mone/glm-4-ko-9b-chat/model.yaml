@@ -12,7 +12,7 @@ tags:
 - ko
 - arxiv:1910.09700
 - region:us
-downloads: 1
+downloads: 18
 likes: 0
 modelId: 4n3mone/glm-4-ko-9b-chat
 author: 4n3mone
@@ -32,6 +32,8 @@ config:
     AutoModelForSequenceClassification: THUDM/glm-4-9b-chat--modeling_chatglm.ChatGLMForSequenceClassification
   model_type: chatglm
   tokenizer_config:
+    eos_token: <|endoftext|>
+    pad_token: <|endoftext|>
     chat_template: '[gMASK]<sop>{% for message in messages %}{% if loop.first and messages[0][''role''] != ''system'' %}{{
       ''system
 
@@ -44,8 +46,6 @@ config:
       ''}}{% endfor %}{% if add_generation_prompt %}{{ ''assistant
 
       '' }}{% endif %}'
-    eos_token: <|endoftext|>
-    pad_token: <|endoftext|>
 cardData:
   language:
   - ko
@@ -77,8 +77,11 @@ safetensors:
   parameters:
     BF16: 9399951392
   total: 9399951392
+  totalFileSize: 18799970278
 usedStorage: 37602506082
-downloadsAllTime: 270
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 365
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: /workspace/new_korean_llama/src/checkpoints/checkpoint-600
@@ -129,4 +132,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 18799.9
 approxSizeMb: 18799.9
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

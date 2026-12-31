@@ -33,7 +33,7 @@ tags:
 - dataset:fixie-ai/covost2
 - license:mit
 - region:us
-downloads: 5
+downloads: 23
 likes: 0
 modelId: beratcmn/ultravox-v0_4_1-llama-3_1-8b_tr
 author: beratcmn
@@ -51,6 +51,8 @@ config:
   model_type: ultravox
   tokenizer_config:
     bos_token: <|begin_of_text|>
+    eos_token: <|eot_id|>
+    pad_token: <|eot_id|>
     chat_template: "{{- bos_token }}\n{%- if custom_tools is defined %}\n    {%- set tools = custom_tools %}\n{%- endif %}\n\
       {%- if not tools_in_user_message is defined %}\n    {%- set tools_in_user_message = true %}\n{%- endif %}\n{%- if not\
       \ date_string is defined %}\n    {%- set date_string = \"26 Jul 2024\" %}\n{%- endif %}\n{%- if not tools is defined\
@@ -92,8 +94,6 @@ config:
       \ is mapping or message.content is iterable %}\n            {{- message.content | tojson }}\n        {%- else %}\n \
       \           {{- message.content }}\n        {%- endif %}\n        {{- \"<|eot_id|>\" }}\n    {%- endif %}\n{%- endfor\
       \ %}\n{%- if add_generation_prompt %}\n    {{- '<|start_header_id|>assistant<|end_header_id|>\\n\\n' }}\n{%- endif %}\n"
-    eos_token: <|eot_id|>
-    pad_token: <|eot_id|>
 cardData:
   language:
   - ar
@@ -146,8 +146,11 @@ safetensors:
   parameters:
     BF16: 50345984
   total: 50345984
+  totalFileSize: 100692448
 usedStorage: 117902368
-downloadsAllTime: 285
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 373
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: /ultravox-expts/artifacts/model-zhuang.2024-10-09-v0_4_1.stacking-4b.8c44a2e:v8
@@ -179,4 +182,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 100.7
 approxSizeMb: 100.7
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

@@ -15,7 +15,7 @@ tags:
 - license:cc-by-4.0
 - text-embeddings-inference
 - region:us
-downloads: 636
+downloads: 2002
 likes: 2
 modelId: dicta-il/dictabert-tiny-joint
 author: dicta-il
@@ -32,11 +32,11 @@ config:
     AutoModel: dicta-il/dictabert-joint--BertForJointParsing.BertForJointParsing
   model_type: bert
   tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
     cls_token: '[CLS]'
     mask_token: '[MASK]'
-    pad_token: '[PAD]'
-    sep_token: '[SEP]'
-    unk_token: '[UNK]'
 cardData:
   license: cc-by-4.0
   language:
@@ -63,8 +63,11 @@ safetensors:
   parameters:
     F32: 45232541
   total: 45232541
+  totalFileSize: 180943460
 usedStorage: 725315134
-downloadsAllTime: 64458
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 76842
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -156,4 +159,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 180.9
 approxSizeMb: 180.9
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

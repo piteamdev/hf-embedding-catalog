@@ -12,7 +12,7 @@ tags:
 - arxiv:2403.11703
 - arxiv:2308.12038
 - region:us
-downloads: 3
+downloads: 6
 likes: 0
 modelId: Liuyq1995/test0320
 author: Liuyq1995
@@ -29,11 +29,11 @@ config:
     AutoModelForCausalLM: modeling_minicpmv.MiniCPMV
   model_type: minicpmv
   tokenizer_config:
+    use_default_system_prompt: false
     bos_token: <s>
     eos_token: </s>
-    pad_token: <unk>
     unk_token: <unk>
-    use_default_system_prompt: false
+    pad_token: <unk>
 transformersInfo:
   auto_model: AutoModel
   custom_class: modeling_minicpmv.MiniCPMV
@@ -59,7 +59,9 @@ siblings:
 spaces: []
 createdAt: '2024-03-20T02:00:05.000Z'
 usedStorage: 21934914
-downloadsAllTime: 31
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 91
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: openbmb/MiniCPM-V-2
@@ -106,4 +108,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

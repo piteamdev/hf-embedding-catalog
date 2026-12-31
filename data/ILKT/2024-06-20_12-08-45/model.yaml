@@ -11,7 +11,7 @@ tags:
 - custom_code
 - arxiv:1910.09700
 - region:us
-downloads: 1
+downloads: 5
 likes: 0
 modelId: ILKT/2024-06-20_12-08-45
 author: ILKT
@@ -19,6 +19,7 @@ sha: ebe94c641f430d6e8b57cb5ff9436a3e03459831
 lastModified: '2024-06-20T10:11:18.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -29,12 +30,12 @@ config:
   model_type: ILKT
   tokenizer_config:
     bos_token: '[CLS]'
-    cls_token: '[CLS]'
     eos_token: '[SEP]'
-    mask_token: '[MASK]'
-    pad_token: '[PAD]'
-    sep_token: '[SEP]'
     unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
+    cls_token: '[CLS]'
+    mask_token: '[MASK]'
 cardData:
   library_name: transformers
   tags: []
@@ -60,8 +61,11 @@ safetensors:
   parameters:
     F32: 471237752
   total: 471237752
+  totalFileSize: 1884975744
 usedStorage: 1905612143
-downloadsAllTime: 17
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 51
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -98,4 +102,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1885.0
 approxSizeMb: 1885.0
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

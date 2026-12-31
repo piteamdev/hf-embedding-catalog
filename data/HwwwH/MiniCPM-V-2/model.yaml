@@ -10,7 +10,7 @@ tags:
 - feature-extraction
 - custom_code
 - region:us
-downloads: 11
+downloads: 59
 likes: 2
 modelId: HwwwH/MiniCPM-V-2
 author: HwwwH
@@ -27,14 +27,14 @@ config:
     AutoModelForCausalLM: modeling_minicpmv.MiniCPMV
   model_type: minicpmv
   tokenizer_config:
+    use_default_system_prompt: false
     bos_token: <s>
     eos_token: </s>
+    unk_token: <unk>
+    pad_token: <unk>
     chat_template: '{% set loop_messages = messages %}{% for message in loop_messages %}{% set content = ''<'' + message[''role'']
       + ''>''+ message[''content''] | trim %}{% if loop.index0 == 0 %}{% set content = bos_token + content %}{% endif %}{{
       content }}{% endfor %}{{ ''<AI>'' }}'
-    pad_token: <unk>
-    unk_token: <unk>
-    use_default_system_prompt: false
 transformersInfo:
   auto_model: AutoModel
   custom_class: modeling_minicpmv.MiniCPMV
@@ -65,8 +65,11 @@ safetensors:
   parameters:
     BF16: 3434965792
   total: 3434965792
+  totalFileSize: 6870063384
 usedStorage: 6919301976
-downloadsAllTime: 7199
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 7494
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: openbmb/MiniCPM-V-2
@@ -114,4 +117,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 6870.0
 approxSizeMb: 6869.9
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

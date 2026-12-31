@@ -11,7 +11,7 @@ tags:
 - custom_code
 - arxiv:1910.09700
 - region:us
-downloads: 3
+downloads: 11
 likes: 0
 modelId: diffusion-reasoning/LLaDA-8B-Instruct-wd1-acecode-iter180
 author: diffusion-reasoning
@@ -19,6 +19,7 @@ sha: 13b9a8620cb8c73ea0f192277d7d3e1e8c0e5826
 lastModified: '2025-11-15T10:17:58.000Z'
 gated: false
 disabled: false
+mask_token: <|mdm_mask|>
 model-index: null
 config:
   architectures:
@@ -30,10 +31,10 @@ config:
   model_type: llada
   tokenizer_config:
     bos_token: <|startoftext|>
-    cls_token: '[CLS]'
     eos_token: <|endoftext|>
-    mask_token: <|mdm_mask|>
     pad_token: <|endoftext|>
+    cls_token: '[CLS]'
+    mask_token: <|mdm_mask|>
   chat_template_jinja: '{% set loop_messages = messages %}{% for message in loop_messages %}{% set content = ''<|start_header_id|>''
     + message[''role''] + ''<|end_header_id|>
 
@@ -74,8 +75,11 @@ safetensors:
   parameters:
     F32: 8015581184
   total: 8015581184
+  totalFileSize: 32062384286
 usedStorage: 32062359344
-downloadsAllTime: 82
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 152
 inferenceProviderMapping: {}
 configJson:
   activation_type: silu
@@ -132,4 +136,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 32062.4
 approxSizeMb: 32062.3
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

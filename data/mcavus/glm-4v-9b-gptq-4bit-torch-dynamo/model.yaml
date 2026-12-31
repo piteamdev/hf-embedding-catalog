@@ -13,7 +13,7 @@ tags:
 - 4-bit
 - gptq
 - region:us
-downloads: 7
+downloads: 90
 likes: 1
 modelId: mcavus/glm-4v-9b-gptq-4bit-torch-dynamo
 author: mcavus
@@ -56,8 +56,16 @@ siblings:
 - rfilename: tokenizer_config.json
 spaces: []
 createdAt: '2024-10-09T04:43:47.000Z'
+safetensors:
+  parameters:
+    F32: 1285922336
+    I32: 12620398592
+  total: 13906320928
+  totalFileSize: 11907611126
 usedStorage: 11907370880
-downloadsAllTime: 172
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 315
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: alexwww94/glm-4v-9b-gptq-4bit
@@ -157,5 +165,5 @@ configJson:
   vocab_size: 151552
 onnxFiles: {}
 safetensorsSizeMb: 11907.4
-approxSizeMb: 0.0
-fetchedAt: '2026-07-04T06:26:13.000Z'
+approxSizeMb: 55625.3
+fetchedAt: '2026-12-31T10:30:21.000Z'

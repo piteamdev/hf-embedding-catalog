@@ -13,7 +13,7 @@ tags:
 - weight-tied
 - custom_code
 - region:us
-downloads: 4
+downloads: 15
 likes: 2
 modelId: trashpanda-org/gemma4-26b-DARKLY-DARKNESS-DARKEST-DARKLING-DARKEN-DARK-DARKENED-DARKER-DARKSOME
 author: trashpanda-org
@@ -21,6 +21,7 @@ sha: ceb50f01e965ce675e9ae283482e2db3248ea46f
 lastModified: '2026-05-28T17:18:14.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -34,9 +35,9 @@ config:
   tokenizer_config:
     bos_token: <bos>
     eos_token: <eos>
-    mask_token: <mask>
-    pad_token: <pad>
     unk_token: <unk>
+    pad_token: <pad>
+    mask_token: <mask>
 cardData:
   base_model:
   - google/gemma-4-26b-a4b
@@ -68,8 +69,11 @@ safetensors:
   parameters:
     BF16: 25805936206
   total: 25805936206
+  totalFileSize: 51612113067
 usedStorage: 51644179986
-downloadsAllTime: 42
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 124
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -211,4 +215,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 51612.0
 approxSizeMb: 51611.9
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

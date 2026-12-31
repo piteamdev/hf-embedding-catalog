@@ -15,7 +15,7 @@ tags:
 - doi:10.57967/hf/7175
 - license:mit
 - region:us
-downloads: 4
+downloads: 25
 likes: 0
 modelId: mahdin70/UnixCoder-VulnCWE
 author: mahdin70
@@ -27,10 +27,10 @@ model-index: null
 config:
   architectures:
   - MultiTaskUnixCoder
-  model_type: multi_task_unixcoder
   auto_map:
     AutoConfig: modeling_multi_task_unixcoder.MultiTaskUnixCoderConfig
     AutoModel: modeling_multi_task_unixcoder.MultiTaskUnixCoder
+  model_type: multi_task_unixcoder
 cardData:
   license: mit
   datasets:
@@ -55,8 +55,11 @@ safetensors:
   parameters:
     F32: 125940494
   total: 125940494
+  totalFileSize: 503785688
 usedStorage: 503790928
-downloadsAllTime: 296
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 393
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: microsoft/unixcoder-base
@@ -92,4 +95,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 503.8
 approxSizeMb: 503.8
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

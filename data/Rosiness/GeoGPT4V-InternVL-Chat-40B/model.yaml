@@ -10,7 +10,7 @@ tags:
 - feature-extraction
 - custom_code
 - region:us
-downloads: 6
+downloads: 9
 likes: 1
 modelId: Rosiness/GeoGPT4V-InternVL-Chat-40B
 author: Rosiness
@@ -26,7 +26,11 @@ config:
     AutoModel: modeling_internvl_chat.InternVLChatModel
   model_type: internvl_chat
   tokenizer_config:
+    use_default_system_prompt: false
     bos_token: <|startoftext|>
+    eos_token: <|im_end|>
+    unk_token: <unk>
+    pad_token: <unk>
     chat_template: '{% for message in messages %}{{''<|im_start|>'' + message[''role''] + ''
 
       '' + message[''content''] + ''<|im_end|>'' + ''
@@ -34,10 +38,6 @@ config:
       ''}}{% endfor %}{% if add_generation_prompt %}{{ ''<|im_start|>assistant
 
       '' }}{% endif %}'
-    eos_token: <|im_end|>
-    pad_token: <unk>
-    unk_token: <unk>
-    use_default_system_prompt: false
 transformersInfo:
   auto_model: AutoModel
   custom_class: modeling_internvl_chat.InternVLChatModel
@@ -83,8 +83,11 @@ safetensors:
   parameters:
     BF16: 40068684160
   total: 40068684160
+  totalFileSize: 80137615118
 usedStorage: 80138549892
-downloadsAllTime: 168
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 232
 inferenceProviderMapping: {}
 configJson:
   _commit_hash: 21d6ce2f09ce86a2dd76e1d6672d2143e060de34
@@ -265,4 +268,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 80137.5
 approxSizeMb: 80137.4
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

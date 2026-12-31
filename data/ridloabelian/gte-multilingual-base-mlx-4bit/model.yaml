@@ -1,0 +1,123 @@
+_id: 6b34383a1f9d3ece13b45049
+id: ridloabelian/gte-multilingual-base-mlx-4bit
+private: false
+pipeline_tag: feature-extraction
+library_name: mlx
+tags:
+- mlx
+- safetensors
+- gte
+- apple-silicon
+- 4bit
+- embeddings
+- multilingual
+- sentence-similarity
+- feature-extraction
+- base_model:Alibaba-NLP/gte-multilingual-base
+- base_model:finetune:Alibaba-NLP/gte-multilingual-base
+- license:apache-2.0
+- region:us
+downloads: 0
+likes: 1
+modelId: ridloabelian/gte-multilingual-base-mlx-4bit
+author: ridloabelian
+sha: 88336f5b0f3dd96a89840802ef4c9e8e7f52743e
+lastModified: '2026-12-29T22:46:39.000Z'
+gated: false
+disabled: false
+mask_token: <mask>
+model-index: null
+config:
+  architectures:
+  - GteModel
+  - GteForTokenClassification
+  model_type: gte
+  tokenizer_config:
+    bos_token: <s>
+    eos_token: </s>
+    unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
+    mask_token: <mask>
+cardData:
+  license: apache-2.0
+  base_model: Alibaba-NLP/gte-multilingual-base
+  pipeline_tag: feature-extraction
+  library_name: mlx
+  tags:
+  - mlx
+  - apple-silicon
+  - 4bit
+  - embeddings
+  - multilingual
+  - sentence-similarity
+siblings:
+- rfilename: .gitattributes
+- rfilename: LICENSE
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: gte_mlx.py
+- rfilename: mlx_benchmark.json
+- rfilename: model.safetensors
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+spaces: []
+createdAt: '2026-12-29T22:46:18.000Z'
+safetensors:
+  parameters:
+    F16: 84480
+    U32: 305283840
+  total: 305368320
+  totalFileSize: 191009472
+usedStorage: 208092459
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson:
+  transformers_version: 5.27.1
+  architectures:
+  - GteModel
+  - GteForTokenClassification
+  output_hidden_states: false
+  return_dict: true
+  dtype: float16
+  chunk_size_feed_forward: 0
+  is_encoder_decoder: false
+  id2label:
+    '0': LABEL_0
+  label2id:
+    LABEL_0: 0
+  problem_type: null
+  vocab_size: 250048
+  hidden_size: 768
+  num_hidden_layers: 12
+  num_attention_heads: 12
+  intermediate_size: 3072
+  hidden_act: gelu
+  hidden_dropout_prob: 0.1
+  attention_probs_dropout_prob: 0.0
+  max_position_embeddings: 8192
+  type_vocab_size: 1
+  initializer_range: 0.02
+  layer_norm_eps: 1.0e-12
+  pad_token_id: 1
+  classifier_dropout: 0.0
+  bos_token_id: null
+  eos_token_id: null
+  tie_word_embeddings: true
+  rope_parameters:
+    factor: 1.0671404006768237
+    rope_theta: 160000.0
+    rope_type: linear
+  _name_or_path: Alibaba-NLP/gte-multilingual-base
+  model_type: gte
+  output_attentions: false
+  quantization:
+    group_size: 32
+    bits: 4
+onnxFiles: {}
+safetensorsSizeMb: 191.0
+approxSizeMb: 1221.3
+fetchedAt: '2026-12-31T10:30:21.000Z'

@@ -11,7 +11,7 @@ tags:
 - custom_code
 - arxiv:1910.09700
 - region:us
-downloads: 2
+downloads: 4
 likes: 0
 modelId: HARISH20205/CoDA-v0-Instruct-fp16
 author: HARISH20205
@@ -19,6 +19,7 @@ sha: 52b9ee00ef02815cf69d2ef4217f8f2e29495695
 lastModified: '2026-03-09T18:40:17.000Z'
 gated: false
 disabled: false
+mask_token: <|mask|>
 model-index: null
 config:
   architectures:
@@ -29,6 +30,11 @@ config:
   model_type: CoDA
   tokenizer_config:
     bos_token: <|im_end|>
+    eos_token: <|im_end|>
+    unk_token: null
+    sep_token: <|file_sep|>
+    pad_token: <|endoftext|>
+    mask_token: <|mask|>
     chat_template: "{%- if tools %}\n    {{- '<|im_start|>system\\n' }}\n    {%- if messages[0].role == 'system' %}\n    \
       \    {{- messages[0].content + '\\n\\n' }}\n    {%- endif %}\n    {{- \"# Tools\\n\\nYou may call one or more functions\
       \ to assist with the user query.\\n\\nYou are provided with function signatures within <tools></tools> XML tags:\\n<tools>\"\
@@ -66,11 +72,6 @@ config:
       ) %}\n            {{- '<|im_end|>\\n' }}\n        {%- endif %}\n    {%- endif %}\n{%- endfor %}\n{%- if add_generation_prompt\
       \ %}\n    {{- '<|im_start|>assistant\\n' }}\n    {%- if enable_thinking is defined and enable_thinking is false %}\n\
       \        {{- '<think>\\n\\n</think>\\n\\n' }}\n    {%- endif %}\n{%- endif %}"
-    eos_token: <|im_end|>
-    mask_token: <|mask|>
-    pad_token: <|endoftext|>
-    sep_token: <|file_sep|>
-    unk_token: null
 cardData:
   library_name: transformers
   tags: []
@@ -96,8 +97,11 @@ safetensors:
   parameters:
     F16: 2031739904
   total: 2031739904
+  totalFileSize: 4063515328
 usedStorage: 4074938166
-downloadsAllTime: 43
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 85
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: Salesforce/CoDA-v0-Instruct
@@ -153,4 +157,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 4063.5
 approxSizeMb: 4063.5
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

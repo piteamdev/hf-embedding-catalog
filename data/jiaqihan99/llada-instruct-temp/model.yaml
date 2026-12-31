@@ -11,7 +11,7 @@ tags:
 - custom_code
 - arxiv:1910.09700
 - region:us
-downloads: 10
+downloads: 4
 likes: 0
 modelId: jiaqihan99/llada-instruct-temp
 author: jiaqihan99
@@ -30,6 +30,9 @@ config:
   model_type: llada
   tokenizer_config:
     bos_token: <|startoftext|>
+    eos_token: <|endoftext|>
+    pad_token: <|endoftext|>
+    cls_token: '[CLS]'
     chat_template: '{% set loop_messages = messages %}{% for message in loop_messages %}{% set content = ''<|start_header_id|>''
       + message[''role''] + ''<|end_header_id|>
 
@@ -39,9 +42,6 @@ config:
 
 
       '' }}'
-    cls_token: '[CLS]'
-    eos_token: <|endoftext|>
-    pad_token: <|endoftext|>
 cardData:
   library_name: transformers
   tags: []
@@ -73,8 +73,11 @@ safetensors:
   parameters:
     F32: 8015581184
   total: 8015581184
+  totalFileSize: 32062384286
 usedStorage: 32062359344
-downloadsAllTime: 270
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 315
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: /juice5b/scr5b/jiangm/jiaqi_projects/llada-dpo/output/llada-instruct_lr-5e-06_beta-2.0_loss-dpo_num_responses-2
@@ -132,4 +135,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 32062.4
 approxSizeMb: 32062.3
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

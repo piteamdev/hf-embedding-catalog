@@ -14,8 +14,8 @@ tags:
 - endpointing
 - custom_code
 - region:us
-downloads: 0
-likes: 1
+downloads: 9
+likes: 0
 modelId: 0x3/ultraVAD
 author: '0x3'
 sha: 2c0e5e87d6e396cfa22ecb9948d621f382b7aa44
@@ -33,6 +33,8 @@ config:
   model_type: ultravox
   tokenizer_config:
     bos_token: <|begin_of_text|>
+    eos_token: <|eot_id|>
+    pad_token: <|eot_id|>
     chat_template: "{{- bos_token }}\n{%- if custom_tools is defined %}\n    {%- set tools = custom_tools %}\n{%- endif %}\n\
       {%- if not tools_in_user_message is defined %}\n    {%- set tools_in_user_message = true %}\n{%- endif %}\n{%- if not\
       \ date_string is defined %}\n    {%- set date_string = \"26 Jul 2024\" %}\n{%- endif %}\n{%- if not tools is defined\
@@ -75,8 +77,6 @@ config:
       \     {%- else %}\n            {{- message.content }}\n        {%- endif %}\n        {{- \"<|eot_id|>\" }}\n    {%-\
       \ endif %}\n{%- endfor %}\n{%- if add_generation_prompt %}\n    {{- \"<|start_header_id|>assistant<|end_header_id|>\\\
       n\\n\" }}\n{%- endif %}"
-    eos_token: <|eot_id|>
-    pad_token: <|eot_id|>
 cardData:
   library_name: transformers
   tags:
@@ -108,8 +108,11 @@ safetensors:
   parameters:
     BF16: 687312896
   total: 687312896
+  totalFileSize: 1374682344
 usedStorage: 1391892450
-downloadsAllTime: 0
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 89
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -186,4 +189,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1374.7
 approxSizeMb: 1374.6
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

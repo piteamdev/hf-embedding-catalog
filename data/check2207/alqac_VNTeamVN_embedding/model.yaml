@@ -19,7 +19,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 0
+downloads: 4
 likes: 0
 modelId: check2207/alqac_VNTeamVN_embedding
 author: check2207
@@ -120,12 +120,12 @@ config:
   model_type: xlm-roberta
   tokenizer_config:
     bos_token: <s>
-    cls_token: <s>
     eos_token: </s>
-    mask_token: <mask>
-    pad_token: <pad>
-    sep_token: </s>
     unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
+    mask_token: <mask>
 cardData:
   tags:
   - sentence-transformers
@@ -247,8 +247,11 @@ safetensors:
   parameters:
     F32: 567754752
   total: 567754752
+  totalFileSize: 2271064456
 usedStorage: 6827220737
-downloadsAllTime: 0
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 404
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -278,4 +281,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 2271.1
 approxSizeMb: 2271.0
-fetchedAt: '2026-07-03T06:38:32.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

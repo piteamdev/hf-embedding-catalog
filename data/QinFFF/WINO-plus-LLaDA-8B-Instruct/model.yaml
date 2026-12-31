@@ -18,7 +18,7 @@ tags:
 - base_model:finetune:GSAI-ML/LLaDA-8B-Instruct
 - license:other
 - region:us
-downloads: 1
+downloads: 7
 likes: 0
 modelId: QinFFF/WINO-plus-LLaDA-8B-Instruct
 author: QinFFF
@@ -37,6 +37,9 @@ config:
   model_type: llada
   tokenizer_config:
     bos_token: <|startoftext|>
+    eos_token: <|endoftext|>
+    pad_token: <|endoftext|>
+    cls_token: '[CLS]'
     chat_template: '{% set loop_messages = messages %}{% for message in loop_messages %}{% set content = ''<|start_header_id|>''
       + message[''role''] + ''<|end_header_id|>
 
@@ -46,9 +49,6 @@ config:
 
 
       '' }}'
-    cls_token: '[CLS]'
-    eos_token: <|endoftext|>
-    pad_token: <|endoftext|>
 cardData:
   license: other
   library_name: transformers
@@ -82,8 +82,11 @@ safetensors:
   parameters:
     BF16: 8015581184
   total: 8015581184
+  totalFileSize: 16031222126
 usedStorage: 16031197184
-downloadsAllTime: 30
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 82
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: /remote-home/fanqinzeng/DLLM/model/LLaDA-8B-Instruct
@@ -141,4 +144,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 16031.2
 approxSizeMb: 16031.2
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

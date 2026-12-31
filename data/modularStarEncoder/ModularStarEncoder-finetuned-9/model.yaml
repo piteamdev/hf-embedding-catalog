@@ -9,22 +9,22 @@ tags:
 - ModularStarEncoder
 - feature-extraction
 - custom_code
-- dataset:bigcode/the-stack-v2
-- dataset:modularStarEncoder/SynthCode2Code2NL-neardedup
-- arxiv:2503.03008
+- dataset:modularStarEncoder/SynthCoNL-neardedup
 - arxiv:2307.16885
-- base_model:modularStarEncoder/ModularStarEncoder
-- base_model:finetune:modularStarEncoder/ModularStarEncoder
+- arxiv:2503.03008
+- base_model:modularStarEncoder/ModularStarEncoder-finetuned
+- base_model:finetune:modularStarEncoder/ModularStarEncoder-finetuned
 - license:bigcode-openrail-m
 - region:us
-downloads: 10
+downloads: 4720
 likes: 1
 modelId: modularStarEncoder/ModularStarEncoder-finetuned-9
 author: modularStarEncoder
-sha: de0cec5052584607138edb0e5f2e537e1e2628d4
-lastModified: '2025-05-21T08:25:59.000Z'
+sha: f78d353976723d8caa9a05b4445453692ca8b60e
+lastModified: '2026-12-18T15:14:28.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -35,26 +35,26 @@ config:
   model_type: ModularStarEncoder
   tokenizer_config:
     bos_token: <|endoftext|>
-    cls_token: <cls>
     eos_token: <|endoftext|>
-    mask_token: <mask>
-    pad_token: <|endoftext|>
-    sep_token: <sep>
     unk_token: <|endoftext|>
+    sep_token: <sep>
+    pad_token: <|endoftext|>
+    cls_token: <cls>
+    mask_token: <mask>
 cardData:
   library_name: transformers
-  datasets:
-  - bigcode/the-stack-v2
-  - modularStarEncoder/SynthCode2Code2NL-neardedup
+  pipeline_tag: feature-extraction
   license: bigcode-openrail-m
-  base_model:
-  - modularStarEncoder/ModularStarEncoder
+  base_model: modularStarEncoder/ModularStarEncoder-finetuned
+  datasets:
+  - modularStarEncoder/SynthCoNL-neardedup
 transformersInfo:
   auto_model: AutoModel
   custom_class: modularStarEncoder.ModularStarEncoder
   pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitattributes
+- rfilename: LICENSE.md
 - rfilename: README.md
 - rfilename: added_tokens.json
 - rfilename: config.json
@@ -70,10 +70,13 @@ spaces: []
 createdAt: '2025-02-20T14:18:49.000Z'
 safetensors:
   parameters:
-    BF16: 302702081
-  total: 302702081
-usedStorage: 605421890
-downloadsAllTime: 249485
+    BF16: 302700033
+  total: 302700033
+  totalFileSize: 605417602
+usedStorage: 1210839492
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 254291
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -90,32 +93,30 @@ configJson:
   hidden_size: 1024
   initializer_range: 0.018042
   intermediate_size: 12288
-  keys_to_ignore_at_inference: past_key_values
   layer_matryoshka_loss: true
   layer_norm_eps: 1.0e-05
   matryoshka_layers:
-  - 4
   - 9
-  - 18
-  - 27
-  - 36
   max_position_embeddings: 2048
-  mlp_type: default
   model_type: ModularStarEncoder
   norm_epsilon: 1.0e-05
-  norm_type: layer_norm
   num_attention_heads: 16
-  num_hidden_layers: 36
+  num_hidden_layers: 9
   num_key_value_heads: 4
   residual_dropout: 0.1
   rope_theta: 999999.4420358813
   sliding_window: null
   torch_dtype: bfloat16
-  transformers_version: 4.39.3
   use_bias: true
   use_cache: false
   vocab_size: 49156
+  pad_token_id: 0
+  sep_token_id: 49152
+  output_hidden_states: true
+  tie_word_embeddings: false
+  truncated: true
+  task: retrieval
 onnxFiles: {}
 safetensorsSizeMb: 605.4
 approxSizeMb: 605.4
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

@@ -53,8 +53,8 @@ tags:
 - base_model:finetune:internlm/internlm2-20b
 - license:other
 - region:us
-downloads: 9
-likes: 5
+downloads: 30
+likes: 6
 modelId: jondurbin/bagel-20b-v04
 author: jondurbin
 sha: f07fac3846beee2b1ab53c955065849c7845b39b
@@ -71,11 +71,11 @@ config:
     AutoModelForCausalLM: modeling_internlm2.InternLM2ForCausalLM
   model_type: internlm2
   tokenizer_config:
+    use_default_system_prompt: false
     bos_token: <s>
     eos_token: </s>
-    pad_token: </s>
     unk_token: <unk>
-    use_default_system_prompt: false
+    pad_token: </s>
     chat_template: '{%- for idx in range(0, messages|length) -%}
 
       {%- if messages[idx][''role''] == ''user'' -%}
@@ -186,8 +186,11 @@ safetensors:
   parameters:
     BF16: 19861149696
   total: 19861149696
+  totalFileSize: 39722365307
 usedStorage: 39725968386
-downloadsAllTime: 410
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 617
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: bagel-20b-v04
@@ -222,4 +225,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 39722.3
 approxSizeMb: 39722.3
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

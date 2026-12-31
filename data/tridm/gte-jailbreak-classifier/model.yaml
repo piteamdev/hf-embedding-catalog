@@ -13,7 +13,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 6
+downloads: 16
 likes: 0
 modelId: tridm/gte-jailbreak-classifier
 author: tridm
@@ -21,6 +21,7 @@ sha: ea9d6f58b2b6213853fedc5fcd06d84cb24bf411
 lastModified: '2025-04-08T09:06:49.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -36,12 +37,12 @@ config:
   model_type: new
   tokenizer_config:
     bos_token: <s>
-    cls_token: <s>
     eos_token: </s>
-    mask_token: <mask>
-    pad_token: <pad>
-    sep_token: </s>
     unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
+    mask_token: <mask>
 cardData:
   library_name: transformers
   tags: []
@@ -63,8 +64,11 @@ safetensors:
   parameters:
     F32: 305368320
   total: 305368320
+  totalFileSize: 1221487872
 usedStorage: 1238570606
-downloadsAllTime: 23
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 73
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -112,4 +116,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1221.5
 approxSizeMb: 1221.5
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

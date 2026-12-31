@@ -17,12 +17,12 @@ tags:
 - base_model:finetune:ali-elganzory/1.7b-Comma0.1-300BT-longsft_16k-DPO-Tulu3-decontaminated
 - license:other
 - region:us
-downloads: 1
+downloads: 25
 likes: 0
 modelId: open-sci/sft__ot30k_1.7b-Comma0.1-300BT-longsft_16k-DPO-Tulu3-decontaminate
 author: open-sci
-sha: 153a178b1297b13cd8200a082dfab8dd1458a214
-lastModified: '2026-05-03T11:30:00.000Z'
+sha: 02e05627be8dd2a72e895637b4f65b4d54adc6b2
+lastModified: '2026-10-30T12:03:28.000Z'
 gated: false
 disabled: false
 model-index:
@@ -39,8 +39,8 @@ config:
   tokenizer_config:
     bos_token: <|endoftext|>
     eos_token: <end_of_turn>
-    pad_token: <end_of_turn>
     unk_token: <|endoftext|>
+    pad_token: <end_of_turn>
   chat_template_jinja: "\n{%- for message in messages -%}\n\t{%- if message[\"role\"] == \"system\" -%}\n\t\t{{- \"<|system|>\n\
     \" + message[\"content\"] + \"\n\" -}}\n\t{%- elif message[\"role\"] == \"user\" -%}\n\t\t{{- \"<|user|>\n\" + message[\"\
     content\"] + \"\n\" -}}\n\t{%- elif message[\"role\"] == \"assistant\" -%}\n\t\t{%- if not loop.last -%}\n\t\t\t{{- \"\
@@ -69,6 +69,141 @@ siblings:
 - rfilename: README.md
 - rfilename: all_results.json
 - rfilename: chat_template.jinja
+- rfilename: checkpoint-1000/chat_template.jinja
+- rfilename: checkpoint-1000/config.json
+- rfilename: checkpoint-1000/configuration_opensci.py
+- rfilename: checkpoint-1000/generation_config.json
+- rfilename: checkpoint-1000/latest
+- rfilename: checkpoint-1000/model.safetensors
+- rfilename: checkpoint-1000/modeling_opensci.py
+- rfilename: checkpoint-1000/rng_state_0.pth
+- rfilename: checkpoint-1000/rng_state_1.pth
+- rfilename: checkpoint-1000/rng_state_10.pth
+- rfilename: checkpoint-1000/rng_state_11.pth
+- rfilename: checkpoint-1000/rng_state_12.pth
+- rfilename: checkpoint-1000/rng_state_13.pth
+- rfilename: checkpoint-1000/rng_state_14.pth
+- rfilename: checkpoint-1000/rng_state_15.pth
+- rfilename: checkpoint-1000/rng_state_16.pth
+- rfilename: checkpoint-1000/rng_state_17.pth
+- rfilename: checkpoint-1000/rng_state_18.pth
+- rfilename: checkpoint-1000/rng_state_19.pth
+- rfilename: checkpoint-1000/rng_state_2.pth
+- rfilename: checkpoint-1000/rng_state_20.pth
+- rfilename: checkpoint-1000/rng_state_21.pth
+- rfilename: checkpoint-1000/rng_state_22.pth
+- rfilename: checkpoint-1000/rng_state_23.pth
+- rfilename: checkpoint-1000/rng_state_24.pth
+- rfilename: checkpoint-1000/rng_state_25.pth
+- rfilename: checkpoint-1000/rng_state_26.pth
+- rfilename: checkpoint-1000/rng_state_27.pth
+- rfilename: checkpoint-1000/rng_state_28.pth
+- rfilename: checkpoint-1000/rng_state_29.pth
+- rfilename: checkpoint-1000/rng_state_3.pth
+- rfilename: checkpoint-1000/rng_state_30.pth
+- rfilename: checkpoint-1000/rng_state_31.pth
+- rfilename: checkpoint-1000/rng_state_4.pth
+- rfilename: checkpoint-1000/rng_state_5.pth
+- rfilename: checkpoint-1000/rng_state_6.pth
+- rfilename: checkpoint-1000/rng_state_7.pth
+- rfilename: checkpoint-1000/rng_state_8.pth
+- rfilename: checkpoint-1000/rng_state_9.pth
+- rfilename: checkpoint-1000/scheduler.pt
+- rfilename: checkpoint-1000/tokenizer.json
+- rfilename: checkpoint-1000/tokenizer_config.json
+- rfilename: checkpoint-1000/trainer_state.json
+- rfilename: checkpoint-1000/training_args.bin
+- rfilename: checkpoint-1000/zero_to_fp32.py
+- rfilename: checkpoint-1175/chat_template.jinja
+- rfilename: checkpoint-1175/config.json
+- rfilename: checkpoint-1175/configuration_opensci.py
+- rfilename: checkpoint-1175/generation_config.json
+- rfilename: checkpoint-1175/latest
+- rfilename: checkpoint-1175/model.safetensors
+- rfilename: checkpoint-1175/modeling_opensci.py
+- rfilename: checkpoint-1175/rng_state_0.pth
+- rfilename: checkpoint-1175/rng_state_1.pth
+- rfilename: checkpoint-1175/rng_state_10.pth
+- rfilename: checkpoint-1175/rng_state_11.pth
+- rfilename: checkpoint-1175/rng_state_12.pth
+- rfilename: checkpoint-1175/rng_state_13.pth
+- rfilename: checkpoint-1175/rng_state_14.pth
+- rfilename: checkpoint-1175/rng_state_15.pth
+- rfilename: checkpoint-1175/rng_state_16.pth
+- rfilename: checkpoint-1175/rng_state_17.pth
+- rfilename: checkpoint-1175/rng_state_18.pth
+- rfilename: checkpoint-1175/rng_state_19.pth
+- rfilename: checkpoint-1175/rng_state_2.pth
+- rfilename: checkpoint-1175/rng_state_20.pth
+- rfilename: checkpoint-1175/rng_state_21.pth
+- rfilename: checkpoint-1175/rng_state_22.pth
+- rfilename: checkpoint-1175/rng_state_23.pth
+- rfilename: checkpoint-1175/rng_state_24.pth
+- rfilename: checkpoint-1175/rng_state_25.pth
+- rfilename: checkpoint-1175/rng_state_26.pth
+- rfilename: checkpoint-1175/rng_state_27.pth
+- rfilename: checkpoint-1175/rng_state_28.pth
+- rfilename: checkpoint-1175/rng_state_29.pth
+- rfilename: checkpoint-1175/rng_state_3.pth
+- rfilename: checkpoint-1175/rng_state_30.pth
+- rfilename: checkpoint-1175/rng_state_31.pth
+- rfilename: checkpoint-1175/rng_state_4.pth
+- rfilename: checkpoint-1175/rng_state_5.pth
+- rfilename: checkpoint-1175/rng_state_6.pth
+- rfilename: checkpoint-1175/rng_state_7.pth
+- rfilename: checkpoint-1175/rng_state_8.pth
+- rfilename: checkpoint-1175/rng_state_9.pth
+- rfilename: checkpoint-1175/scheduler.pt
+- rfilename: checkpoint-1175/tokenizer.json
+- rfilename: checkpoint-1175/tokenizer_config.json
+- rfilename: checkpoint-1175/trainer_state.json
+- rfilename: checkpoint-1175/training_args.bin
+- rfilename: checkpoint-1175/zero_to_fp32.py
+- rfilename: checkpoint-500/chat_template.jinja
+- rfilename: checkpoint-500/config.json
+- rfilename: checkpoint-500/configuration_opensci.py
+- rfilename: checkpoint-500/generation_config.json
+- rfilename: checkpoint-500/latest
+- rfilename: checkpoint-500/model.safetensors
+- rfilename: checkpoint-500/modeling_opensci.py
+- rfilename: checkpoint-500/rng_state_0.pth
+- rfilename: checkpoint-500/rng_state_1.pth
+- rfilename: checkpoint-500/rng_state_10.pth
+- rfilename: checkpoint-500/rng_state_11.pth
+- rfilename: checkpoint-500/rng_state_12.pth
+- rfilename: checkpoint-500/rng_state_13.pth
+- rfilename: checkpoint-500/rng_state_14.pth
+- rfilename: checkpoint-500/rng_state_15.pth
+- rfilename: checkpoint-500/rng_state_16.pth
+- rfilename: checkpoint-500/rng_state_17.pth
+- rfilename: checkpoint-500/rng_state_18.pth
+- rfilename: checkpoint-500/rng_state_19.pth
+- rfilename: checkpoint-500/rng_state_2.pth
+- rfilename: checkpoint-500/rng_state_20.pth
+- rfilename: checkpoint-500/rng_state_21.pth
+- rfilename: checkpoint-500/rng_state_22.pth
+- rfilename: checkpoint-500/rng_state_23.pth
+- rfilename: checkpoint-500/rng_state_24.pth
+- rfilename: checkpoint-500/rng_state_25.pth
+- rfilename: checkpoint-500/rng_state_26.pth
+- rfilename: checkpoint-500/rng_state_27.pth
+- rfilename: checkpoint-500/rng_state_28.pth
+- rfilename: checkpoint-500/rng_state_29.pth
+- rfilename: checkpoint-500/rng_state_3.pth
+- rfilename: checkpoint-500/rng_state_30.pth
+- rfilename: checkpoint-500/rng_state_31.pth
+- rfilename: checkpoint-500/rng_state_4.pth
+- rfilename: checkpoint-500/rng_state_5.pth
+- rfilename: checkpoint-500/rng_state_6.pth
+- rfilename: checkpoint-500/rng_state_7.pth
+- rfilename: checkpoint-500/rng_state_8.pth
+- rfilename: checkpoint-500/rng_state_9.pth
+- rfilename: checkpoint-500/scheduler.pt
+- rfilename: checkpoint-500/tokenizer.json
+- rfilename: checkpoint-500/tokenizer_config.json
+- rfilename: checkpoint-500/trainer_state.json
+- rfilename: checkpoint-500/training_args.bin
+- rfilename: checkpoint-500/zero_to_fp32.py
 - rfilename: config.json
 - rfilename: configuration_opensci.py
 - rfilename: generation_config.json
@@ -88,8 +223,11 @@ safetensors:
   parameters:
     BF16: 1714377728
   total: 1714377728
-usedStorage: 3428812353
-downloadsAllTime: 55
+  totalFileSize: 3428804400
+usedStorage: 10286919518
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 137
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -129,7 +267,11 @@ configJson:
   transformers_version: 5.5.0
   use_cache: false
   vocab_size: 50304
+  rope_scaling:
+    factor: 8.0
+    original_max_position_embeddings: 4096
+    rope_type: yarn
 onnxFiles: {}
-safetensorsSizeMb: 3428.8
+safetensorsSizeMb: 13715.2
 approxSizeMb: 3428.8
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

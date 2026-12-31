@@ -19,7 +19,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 9
+downloads: 146
 likes: 7
 modelId: iioSnail/ReaLiSe-for-csc
 author: iioSnail
@@ -36,11 +36,11 @@ config:
     AutoModel: csc_model.ReaLiseForCSC
   model_type: bert
   tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
     cls_token: '[CLS]'
     mask_token: '[MASK]'
-    pad_token: '[PAD]'
-    sep_token: '[SEP]'
-    unk_token: '[UNK]'
 cardData:
   license: afl-3.0
   language:
@@ -66,15 +66,17 @@ siblings:
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
 - rfilename: vocab.txt
-spaces:
-- eduagarcia/multilingual-tokenizer-leaderboard
+spaces: []
 createdAt: '2023-09-21T02:47:49.000Z'
 safetensors:
   parameters:
     F32: 285158411
   total: 285158411
+  totalFileSize: 1140684052
 usedStorage: 2281454463
-downloadsAllTime: 667
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 1322
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -113,4 +115,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1140.7
 approxSizeMb: 1140.6
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

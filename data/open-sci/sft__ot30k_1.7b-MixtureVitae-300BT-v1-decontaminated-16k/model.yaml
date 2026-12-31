@@ -13,20 +13,18 @@ tags:
 - generated_from_trainer
 - custom_code
 - dataset:arrow
-- base_model:ali-elganzory/1.7b-MixtureVitae-300BT-v1-decontaminated-16k
-- base_model:finetune:ali-elganzory/1.7b-MixtureVitae-300BT-v1-decontaminated-16k
 - license:other
 - region:us
-downloads: 2
+downloads: 20
 likes: 0
 modelId: open-sci/sft__ot30k_1.7b-MixtureVitae-300BT-v1-decontaminated-16k
 author: open-sci
-sha: 07e86034380e5a5e03328af377a4a0bc4ac5a065
-lastModified: '2026-04-21T15:17:55.000Z'
+sha: bca9171eb3daaa8100df59bd2c6f026b74cf76cd
+lastModified: '2026-10-30T12:03:49.000Z'
 gated: false
 disabled: false
 model-index:
-- name: sft__f679a5c592c8dffb__26216262d14072e67caa__sdpa-open-sci-steps
+- name: sft__f679a5c592c8dffb__1-7b-MixtureVitae-30__sdpa-open-sci-steps__1.7b-MixtureVitae-30
   results: []
 config:
   architectures:
@@ -39,8 +37,8 @@ config:
   tokenizer_config:
     bos_token: <|endoftext|>
     eos_token: <end_of_turn>
-    pad_token: <end_of_turn>
     unk_token: <|endoftext|>
+    pad_token: <end_of_turn>
   chat_template_jinja: "\n{%- for message in messages -%}\n\t{%- if message[\"role\"] == \"system\" -%}\n\t\t{{- \"<|system|>\n\
     \" + message[\"content\"] + \"\n\" -}}\n\t{%- elif message[\"role\"] == \"user\" -%}\n\t\t{{- \"<|user|>\n\" + message[\"\
     content\"] + \"\n\" -}}\n\t{%- elif message[\"role\"] == \"assistant\" -%}\n\t\t{%- if not loop.last -%}\n\t\t\t{{- \"\
@@ -50,7 +48,6 @@ config:
 cardData:
   library_name: transformers
   license: other
-  base_model: ali-elganzory/1.7b-MixtureVitae-300BT-v1-decontaminated-16k
   tags:
   - llama-factory
   - full
@@ -58,7 +55,7 @@ cardData:
   datasets:
   - arrow
   model-index:
-  - name: sft__f679a5c592c8dffb__26216262d14072e67caa__sdpa-open-sci-steps
+  - name: sft__f679a5c592c8dffb__1-7b-MixtureVitae-30__sdpa-open-sci-steps__1.7b-MixtureVitae-30
     results: []
 transformersInfo:
   auto_model: AutoModel
@@ -89,8 +86,11 @@ safetensors:
   parameters:
     BF16: 1714377728
   total: 1714377728
-usedStorage: 3428813121
-downloadsAllTime: 29
+  totalFileSize: 3428804400
+usedStorage: 6857617521
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 90
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -133,4 +133,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 3428.8
 approxSizeMb: 3428.8
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

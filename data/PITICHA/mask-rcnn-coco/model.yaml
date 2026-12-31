@@ -11,7 +11,7 @@ tags:
 - generated_from_trainer
 - custom_code
 - region:us
-downloads: 5
+downloads: 6
 likes: 0
 modelId: PITICHA/mask-rcnn-coco
 author: PITICHA
@@ -25,10 +25,10 @@ model-index:
 config:
   architectures:
   - MaskRCNNForInstanceSegmentation
-  model_type: maskrcnn
   auto_map:
     AutoConfig: model.configuration_maskrcnn.MaskRCNNConfig
     AutoModel: model.modeling_maskrcnn.MaskRCNNForInstanceSegmentation
+  model_type: maskrcnn
 cardData:
   library_name: transformers
   tags:
@@ -55,8 +55,11 @@ safetensors:
   parameters:
     F32: 44077073
   total: 44077073
+  totalFileSize: 176342084
 usedStorage: 352695850
-downloadsAllTime: 121
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 171
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -72,4 +75,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 176.3
 approxSizeMb: 176.3
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

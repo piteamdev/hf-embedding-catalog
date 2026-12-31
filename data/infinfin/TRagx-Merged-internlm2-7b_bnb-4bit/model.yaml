@@ -12,7 +12,7 @@ tags:
 - 4-bit
 - bitsandbytes
 - region:us
-downloads: 2
+downloads: 9
 likes: 0
 modelId: infinfin/TRagx-Merged-internlm2-7b_bnb-4bit
 author: infinfin
@@ -35,8 +35,8 @@ config:
   tokenizer_config:
     bos_token: <s>
     eos_token: </s>
-    pad_token: </s>
     unk_token: <unk>
+    pad_token: </s>
 transformersInfo:
   auto_model: AutoModel
   custom_class: internlm/internlm2-7b--modeling_internlm2.InternLM2ForCausalLM
@@ -60,12 +60,14 @@ spaces: []
 createdAt: '2024-05-25T08:50:38.000Z'
 safetensors:
   parameters:
-    F32: 469504
     F16: 758386688
-    U8: 7197480644
-  total: 7956336836
+    U8: 6979321856
+  total: 7737708544
+  totalFileSize: 5117608466
 usedStorage: 5118990852
-downloadsAllTime: 17
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 72
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: rayliuca/TRagx-Merged-internlm2-7b
@@ -113,5 +115,5 @@ configJson:
   vocab_size: 92544
 onnxFiles: {}
 safetensorsSizeMb: 5117.5
-approxSizeMb: 8716.1
-fetchedAt: '2026-07-04T06:26:13.000Z'
+approxSizeMb: 8496.1
+fetchedAt: '2026-12-31T10:30:21.000Z'

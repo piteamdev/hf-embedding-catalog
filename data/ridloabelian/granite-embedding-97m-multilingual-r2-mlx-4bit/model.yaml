@@ -1,0 +1,149 @@
+_id: 6b35d9fc641808f35a15496e
+id: ridloabelian/granite-embedding-97m-multilingual-r2-mlx-4bit
+private: false
+pipeline_tag: feature-extraction
+library_name: mlx
+tags:
+- mlx
+- safetensors
+- modernbert
+- apple-silicon
+- 4-bit
+- granite
+- multilingual
+- embeddings
+- retrieval
+- feature-extraction
+- en
+- id
+- ar
+- fr
+- de
+- es
+- ja
+- zh
+- base_model:ibm-granite/granite-embedding-97m-multilingual-r2
+- base_model:finetune:ibm-granite/granite-embedding-97m-multilingual-r2
+- license:apache-2.0
+- region:us
+downloads: 0
+likes: 0
+modelId: ridloabelian/granite-embedding-97m-multilingual-r2-mlx-4bit
+author: ridloabelian
+sha: 6d16d18cc20126b3fc54d0a7c2925cd1f92214d3
+lastModified: '2026-12-31T04:28:59.000Z'
+gated: false
+disabled: false
+mask_token: '[MASK]'
+model-index: null
+config:
+  architectures:
+  - ModernBertModel
+  model_type: modernbert
+  tokenizer_config:
+    bos_token: <|startoftext|>
+    eos_token: <|return|>
+    sep_token: <|return|>
+    pad_token: <|endoftext|>
+    cls_token: <|startoftext|>
+    mask_token: '[MASK]'
+cardData:
+  license: apache-2.0
+  base_model: ibm-granite/granite-embedding-97m-multilingual-r2
+  pipeline_tag: feature-extraction
+  language:
+  - multilingual
+  - en
+  - id
+  - ar
+  - fr
+  - de
+  - es
+  - ja
+  - zh
+  library_name: mlx
+  tags:
+  - mlx
+  - apple-silicon
+  - 4-bit
+  - modernbert
+  - granite
+  - multilingual
+  - embeddings
+  - retrieval
+siblings:
+- rfilename: .gitattributes
+- rfilename: 1_Pooling/config.json
+- rfilename: LICENSE
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: granite_modernbert_mlx.py
+- rfilename: model.safetensors
+- rfilename: modules.json
+- rfilename: sentence_bert_config.json
+- rfilename: special_tokens_map.json
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+spaces: []
+createdAt: '2026-12-31T04:28:44.000Z'
+safetensors:
+  parameters:
+    F16: 9600
+    U32: 97431552
+  total: 97441152
+  totalFileSize: 60930216
+usedStorage: 86231888
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson:
+  architectures:
+  - ModernBertModel
+  attention_bias: false
+  attention_dropout: 0.0
+  bos_token_id: 179934
+  classifier_activation: silu
+  classifier_bias: false
+  classifier_dropout: 0.0
+  classifier_pooling: cls
+  cls_token_id: 179934
+  decoder_bias: true
+  deterministic_flash_attn: false
+  dtype: bfloat16
+  embedding_dropout: 0.0
+  eos_token_id: 179938
+  global_attn_every_n_layers: 3
+  global_rope_theta: 150000.0
+  gradient_checkpointing: false
+  hidden_activation: silu
+  hidden_size: 384
+  initializer_cutoff_factor: 2.0
+  initializer_range: 0.02
+  intermediate_size: 1536
+  layer_norm_eps: 1.0e-05
+  local_attention: 128
+  local_rope_theta: 160000.0
+  max_position_embeddings: 32768
+  mlp_bias: false
+  mlp_dropout: 0.0
+  model_type: modernbert
+  norm_bias: false
+  norm_eps: 1.0e-05
+  num_attention_heads: 12
+  num_hidden_layers: 12
+  pad_token_id: 179935
+  position_embedding_type: absolute
+  repad_logits_with_grad: false
+  sep_token_id: 179938
+  sparse_pred_ignore_index: -100
+  sparse_prediction: false
+  transformers_version: 4.56.2
+  vocab_size: 180000
+  quantization:
+    group_size: 32
+    bits: 4
+onnxFiles: {}
+safetensorsSizeMb: 60.9
+approxSizeMb: 389.7
+fetchedAt: '2026-12-31T10:30:21.000Z'

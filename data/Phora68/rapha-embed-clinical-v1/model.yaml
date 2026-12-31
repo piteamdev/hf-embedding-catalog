@@ -20,7 +20,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 0
+downloads: 4
 likes: 0
 modelId: Phora68/rapha-embed-clinical-v1
 author: Phora68
@@ -74,11 +74,11 @@ config:
   - BertModel
   model_type: bert
   tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
     cls_token: '[CLS]'
     mask_token: '[MASK]'
-    pad_token: '[PAD]'
-    sep_token: '[SEP]'
-    unk_token: '[UNK]'
 cardData:
   tags:
   - sentence-transformers
@@ -178,8 +178,11 @@ safetensors:
   parameters:
     F32: 33360000
   total: 33360000
+  totalFileSize: 133462128
 usedStorage: 798692643
-downloadsAllTime: 0
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 406
 inferenceProviderMapping: {}
 configJson:
   add_cross_attention: false
@@ -215,4 +218,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 400.4
 approxSizeMb: 133.4
-fetchedAt: '2026-07-03T06:38:32.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

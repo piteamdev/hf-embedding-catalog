@@ -10,7 +10,7 @@ tags:
 - feature-extraction
 - custom_code
 - region:us
-downloads: 0
+downloads: 8
 likes: 0
 modelId: chunfeng994/dummy-model
 author: chunfeng994
@@ -27,12 +27,12 @@ config:
     AutoModelForCausalLM: Qwen/Qwen-1_8B--modeling_qwen.QWenLMHeadModel
   model_type: qwen
   tokenizer_config:
+    eos_token: <|endoftext|>
+    pad_token: <|endoftext|>
     chat_template: '{% if messages[0][''role''] == ''system'' %}{% set system_message = messages[0][''content''] %}{% endif
       %}{% if system_message is defined %}{{ system_message + ''\n'' }}{% endif %}{% for message in messages %}{% set content
       = message[''content''] %}{% if message[''role''] == ''user'' %}{{ ''Human: '' + content + ''\nAssistant: '' }}{% elif
       message[''role''] == ''assistant'' %}{{ content + ''<|endoftext|>'' + ''\n'' }}{% endif %}{% endfor %}'
-    eos_token: <|endoftext|>
-    pad_token: <|endoftext|>
 transformersInfo:
   auto_model: AutoModel
   custom_class: modeling_qwen.QWenLMHeadModel
@@ -93,8 +93,11 @@ safetensors:
   parameters:
     F16: 1836828672
   total: 1836828672
+  totalFileSize: 3673678216
 usedStorage: 25716566384
-downloadsAllTime: 196
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 239
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: Qwen/Qwen-1_8B
@@ -139,4 +142,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 3673.7
 approxSizeMb: 3673.7
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

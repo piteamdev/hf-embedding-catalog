@@ -14,8 +14,8 @@ tags:
 - zero-shot
 - custom_code
 - region:us
-downloads: 74
-likes: 21
+downloads: 202
+likes: 26
 modelId: KRAFTON/Raon-VisionEncoder
 author: KRAFTON
 sha: 369acbac523d034a17f9e5d5e162493718566ad6
@@ -26,10 +26,10 @@ model-index: null
 config:
   architectures:
   - RaonVEModel
-  model_type: raon_ve
   auto_map:
     AutoConfig: configuration_raonve.RaonVEConfig
     AutoModel: modeling_raonve.RaonVEModel
+  model_type: raon_ve
 cardData:
   library_name: transformers
   tags:
@@ -70,8 +70,11 @@ safetensors:
   parameters:
     F32: 1135670960
   total: 1135670960
+  totalFileSize: 4542760616
 usedStorage: 4543042045
-downloadsAllTime: 720
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 1278
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -108,4 +111,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 4542.8
 approxSizeMb: 4542.7
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

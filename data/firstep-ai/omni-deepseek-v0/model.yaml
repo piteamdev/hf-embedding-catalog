@@ -10,7 +10,7 @@ tags:
 - feature-extraction
 - custom_code
 - region:us
-downloads: 4
+downloads: 24
 likes: 2
 modelId: firstep-ai/omni-deepseek-v0
 author: firstep-ai
@@ -29,6 +29,9 @@ config:
   model_type: internvl_chat
   tokenizer_config:
     bos_token: <s>
+    eos_token: </s>
+    unk_token: <unk>
+    pad_token: </s>
     chat_template: '{{ bos_token }}{% for message in messages %}{{''<|im_start|>'' + message[''role''] + ''
 
       '' + message[''content''] + ''<|im_end|>'' + ''
@@ -36,9 +39,6 @@ config:
       ''}}{% endfor %}{% if add_generation_prompt %}{{ ''<|im_start|>assistant
 
       '' }}{% endif %}'
-    eos_token: </s>
-    pad_token: </s>
-    unk_token: <unk>
 cardData:
   library_name: transformers
   tags: []
@@ -82,8 +82,11 @@ safetensors:
   parameters:
     BF16: 8075365376
   total: 8075365376
+  totalFileSize: 16150851599
 usedStorage: 16241805267
-downloadsAllTime: 273
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 381
 inferenceProviderMapping: {}
 configJson:
   _commit_hash: null
@@ -279,4 +282,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 16150.8
 approxSizeMb: 16150.7
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

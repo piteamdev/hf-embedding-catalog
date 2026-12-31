@@ -13,7 +13,7 @@ tags:
 - zh
 - license:apache-2.0
 - region:us
-downloads: 48
+downloads: 179
 likes: 0
 modelId: Casually/uie-nano
 author: Casually
@@ -21,13 +21,14 @@ sha: ac5edf22b990f836082fbbad00182c6a934d3527
 lastModified: '2025-03-03T04:12:07.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
-  model_type: ernie
   architectures:
   - UIE
   auto_map:
     AutoModel: modeling_uie.UIE
+  model_type: ernie
   tokenizer_config:
     unk_token: '[UNK]'
     sep_token: '[SEP]'
@@ -58,8 +59,11 @@ safetensors:
   parameters:
     F32: 17912858
   total: 17912858
+  totalFileSize: 71660240
 usedStorage: 143335394
-downloadsAllTime: 347
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 774
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: Casually/uie-nano
@@ -85,4 +89,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 71.7
 approxSizeMb: 71.7
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

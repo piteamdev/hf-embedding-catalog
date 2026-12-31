@@ -11,7 +11,7 @@ tags:
 - generated_from_trainer
 - custom_code
 - region:us
-downloads: 4
+downloads: 8
 likes: 0
 modelId: Mantis-VL/intern_vl_25_llava_next_700k_pretrain_packing_4096
 author: Mantis-VL
@@ -32,6 +32,9 @@ config:
   model_type: internvl_chat
   tokenizer_config:
     bos_token: <s>
+    eos_token: </s>
+    unk_token: <unk>
+    pad_token: </s>
     chat_template: '{{ bos_token }}{% for message in messages %}{{''<|im_start|>'' + message[''role''] + ''
 
       '' + message[''content''] + ''<|im_end|>'' + ''
@@ -39,9 +42,6 @@ config:
       ''}}{% endfor %}{% if add_generation_prompt %}{{ ''<|im_start|>assistant
 
       '' }}{% endif %}'
-    eos_token: </s>
-    pad_token: </s>
-    unk_token: <unk>
 cardData:
   library_name: transformers
   tags:
@@ -76,8 +76,11 @@ safetensors:
   parameters:
     BF16: 9417673760
   total: 9417673760
+  totalFileSize: 18835497855
 usedStorage: 75343220242
-downloadsAllTime: 133
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 171
 inferenceProviderMapping: {}
 configJson:
   _commit_hash: d64b85a1392275381ddbb7525db05e587303d59e
@@ -272,4 +275,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 18835.4
 approxSizeMb: 18835.3
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

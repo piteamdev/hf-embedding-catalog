@@ -21,7 +21,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 0
+downloads: 18
 likes: 0
 modelId: tphage/nomic-embed-text-v1.5
 author: tphage
@@ -29,6 +29,7 @@ sha: 5c662cf01917900b780865e0b6baf6f92d175eeb
 lastModified: '2026-04-30T12:47:29.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: That is a happy person
   sentences:
@@ -3629,11 +3630,11 @@ config:
     AutoModelForMaskedLM: nomic-ai/nomic-bert-2048--modeling_hf_nomic_bert.NomicBertForPreTraining
   model_type: nomic_bert
   tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
     cls_token: '[CLS]'
     mask_token: '[MASK]'
-    pad_token: '[PAD]'
-    sep_token: '[SEP]'
-    unk_token: '[UNK]'
 cardData:
   library_name: sentence-transformers
   pipeline_tag: sentence-similarity
@@ -7254,8 +7255,11 @@ safetensors:
   parameters:
     F32: 136731648
   total: 136731648
+  totalFileSize: 546938168
 usedStorage: 546938168
-downloadsAllTime: 0
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 263
 inferenceProviderMapping: {}
 configJson:
   activation_function: swiglu
@@ -7314,4 +7318,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 546.9
 approxSizeMb: 546.9
-fetchedAt: '2026-07-03T06:38:32.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

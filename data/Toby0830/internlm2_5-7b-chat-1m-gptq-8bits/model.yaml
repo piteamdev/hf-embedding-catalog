@@ -13,7 +13,7 @@ tags:
 - 8-bit
 - gptq
 - region:us
-downloads: 4
+downloads: 10
 likes: 1
 modelId: Toby0830/internlm2_5-7b-chat-1m-gptq-8bits
 author: Toby0830
@@ -35,6 +35,9 @@ config:
     quant_method: gptq
   tokenizer_config:
     bos_token: <s>
+    eos_token: </s>
+    unk_token: <unk>
+    pad_token: </s>
     chat_template: '{{ bos_token }}{% for message in messages %}{{''<|im_start|>'' + message[''role''] + ''
 
       '' + message[''content''] + ''<|im_end|>'' + ''
@@ -42,9 +45,6 @@ config:
       ''}}{% endfor %}{% if add_generation_prompt %}{{ ''<|im_start|>assistant
 
       '' }}{% endif %}'
-    eos_token: </s>
-    pad_token: </s>
-    unk_token: <unk>
 cardData:
   library_name: transformers
   tags: []
@@ -76,8 +76,11 @@ safetensors:
     I32: 6979321856
     F16: 758386688
   total: 7737708544
+  totalFileSize: 8663741428
 usedStorage: 8665162178
-downloadsAllTime: 22
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 82
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: internlm/internlm2_5-7b-chat-1m
@@ -137,4 +140,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 8663.7
 approxSizeMb: 29434.1
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

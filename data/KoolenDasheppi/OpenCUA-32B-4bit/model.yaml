@@ -12,7 +12,7 @@ tags:
 - 4-bit
 - bitsandbytes
 - region:us
-downloads: 6
+downloads: 9
 likes: 0
 modelId: KoolenDasheppi/OpenCUA-32B-4bit
 author: KoolenDasheppi
@@ -36,8 +36,8 @@ config:
   tokenizer_config:
     bos_token: '[BOS]'
     eos_token: '[EOS]'
-    pad_token: '[PAD]'
     unk_token: '[UNK]'
+    pad_token: '[PAD]'
   chat_template_jinja: '{%- for message in messages -%}{%- if loop.first and messages[0][''role''] != ''system'' -%}{{''<|im_system|>system<|im_middle|>You
     are a helpful assistant<|im_end|>''}}{%- endif -%}{%- if message[''role''] == ''system'' -%}{{''<|im_system|>''}}{%- endif
     -%}{%- if message[''role''] == ''user'' -%}{{''<|im_user|>''}}{%- endif -%}{%- if message[''role''] == ''assistant'' -%}{{''<|im_assistant|>''}}{%-
@@ -76,11 +76,13 @@ createdAt: '2025-09-11T00:32:51.000Z'
 safetensors:
   parameters:
     F16: 1560279296
-    F32: 498329120
-    U8: 31892538244
+    U8: 31892439040
   total: 33452718336
+  totalFileSize: 21060840673
 usedStorage: 21063095764
-downloadsAllTime: 73
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 126
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -340,5 +342,5 @@ configJson:
   vocab_size: 152064
 onnxFiles: {}
 safetensorsSizeMb: 21060.5
-approxSizeMb: 37006.4
-fetchedAt: '2026-07-04T06:26:13.000Z'
+approxSizeMb: 35013.0
+fetchedAt: '2026-12-31T10:30:21.000Z'

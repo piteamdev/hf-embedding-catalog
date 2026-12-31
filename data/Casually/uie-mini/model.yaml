@@ -13,21 +13,22 @@ tags:
 - zh
 - license:apache-2.0
 - region:us
-downloads: 78
-likes: 1
+downloads: 90
+likes: 2
 modelId: Casually/uie-mini
 author: Casually
 sha: 29e1bd77df6d3f097cb2b96ccd57b9d0b0bfc133
 lastModified: '2025-03-03T04:12:02.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
-  model_type: ernie
   architectures:
   - UIE
   auto_map:
     AutoModel: modeling_uie.UIE
+  model_type: ernie
   tokenizer_config:
     unk_token: '[UNK]'
     sep_token: '[SEP]'
@@ -58,8 +59,11 @@ safetensors:
   parameters:
     F32: 26950274
   total: 26950274
+  totalFileSize: 107813736
 usedStorage: 215650466
-downloadsAllTime: 416
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 872
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: Casually/uie-mini
@@ -85,4 +89,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 107.8
 approxSizeMb: 107.8
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

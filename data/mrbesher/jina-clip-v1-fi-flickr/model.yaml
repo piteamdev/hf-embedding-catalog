@@ -14,7 +14,7 @@ tags:
 - base_model:finetune:jinaai/jina-clip-v1
 - license:apache-2.0
 - region:us
-downloads: 7
+downloads: 9
 likes: 0
 modelId: mrbesher/jina-clip-v1-fi-flickr
 author: mrbesher
@@ -22,6 +22,7 @@ sha: 8152c26cb34d45ca1473e19c9632c7a1354afd23
 lastModified: '2025-05-08T17:46:50.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index:
 - name: jina-clip-v1-fi-flickr
   results: []
@@ -33,11 +34,11 @@ config:
     AutoModel: jinaai/jina-clip-implementation--modeling_clip.JinaCLIPModel
   model_type: jina_clip
   tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
     cls_token: '[CLS]'
     mask_token: '[MASK]'
-    pad_token: '[PAD]'
-    sep_token: '[SEP]'
-    unk_token: '[UNK]'
 cardData:
   library_name: transformers
   license: apache-2.0
@@ -70,8 +71,11 @@ safetensors:
   parameters:
     BF16: 222647040
   total: 222647040
+  totalFileSize: 445339570
 usedStorage: 3117387726
-downloadsAllTime: 99
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 175
 inferenceProviderMapping: {}
 configJson:
   _commit_hash: 76ee9586b3c6fc84e7ff98dd27fe9a24e2859ad1
@@ -247,4 +251,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 445.3
 approxSizeMb: 445.3
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

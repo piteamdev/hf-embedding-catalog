@@ -11,7 +11,7 @@ tags:
 - custom_code
 - arxiv:1910.09700
 - region:us
-downloads: 0
+downloads: 5
 likes: 0
 modelId: bangskitchen/EUEA_InternVL2_5-8B_ALFRED_wo_STP
 author: bangskitchen
@@ -31,8 +31,8 @@ config:
   tokenizer_config:
     bos_token: <s>
     eos_token: </s>
-    pad_token: </s>
     unk_token: <unk>
+    pad_token: </s>
   chat_template_jinja: '{{ bos_token }}{% for message in messages %}{{''<|im_start|>'' + message[''role''] + ''
 
     '' + message[''content''] + ''<|im_end|>'' + ''
@@ -76,8 +76,11 @@ safetensors:
   parameters:
     BF16: 8075365376
   total: 8075365376
+  totalFileSize: 16150851635
 usedStorage: 16152278186
-downloadsAllTime: 26
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 62
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -164,4 +167,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 16150.8
 approxSizeMb: 16150.7
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

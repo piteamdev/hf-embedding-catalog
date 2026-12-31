@@ -19,6 +19,7 @@ sha: 326e5a3979093828ec2a1a2b173802d486331356
 lastModified: '2026-01-16T16:19:58.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -30,9 +31,9 @@ config:
   tokenizer_config:
     bos_token: <bos>
     eos_token: <eos>
-    mask_token: <mask>
-    pad_token: <pad>
     unk_token: <unk>
+    pad_token: <pad>
+    mask_token: <mask>
 cardData:
   library_name: transformers
   tags: []
@@ -58,8 +59,11 @@ safetensors:
   parameters:
     F32: 118282912
   total: 118282912
+  totalFileSize: 473147680
 usedStorage: 473147680
-downloadsAllTime: 21
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 63
 inferenceProviderMapping: {}
 configJson:
   _name_: AMPLIFY
@@ -104,4 +108,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 473.1
 approxSizeMb: 473.1
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

@@ -11,7 +11,7 @@ tags:
 - custom_code
 - arxiv:1910.09700
 - region:us
-downloads: 4
+downloads: 9
 likes: 0
 modelId: harsh13333/gemma-270m-clip-vlm-v1
 author: harsh13333
@@ -23,16 +23,16 @@ model-index: null
 config:
   architectures:
   - GemmaCLIPVLM
-  model_type: gemma_clip_vlm
   auto_map:
     AutoConfig: configuration_gemma_clip_vlm.GemmaCLIPVLMConfig
     AutoModel: modeling_gemma_clip_vlm.GemmaCLIPVLM
+  model_type: gemma_clip_vlm
   tokenizer_config:
+    use_default_system_prompt: false
     bos_token: <bos>
     eos_token: <eos>
-    pad_token: <pad>
     unk_token: <unk>
-    use_default_system_prompt: false
+    pad_token: <pad>
   chat_template_jinja: "{{ bos_token }}\n{%- if messages[0]['role'] == 'system' -%}\n    {%- if messages[0]['content'] is\
     \ string -%}\n        {%- set first_user_prefix = messages[0]['content'] + '\n\n' -%}\n    {%- else -%}\n        {%- set\
     \ first_user_prefix = messages[0]['content'][0]['text'] + '\n\n' -%}\n    {%- endif -%}\n    {%- set loop_messages = messages[1:]\
@@ -74,8 +74,11 @@ safetensors:
   parameters:
     F32: 354389760
   total: 354389760
+  totalFileSize: 1417612424
 usedStorage: 2873298742
-downloadsAllTime: 72
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 126
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -92,4 +95,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1417.6
 approxSizeMb: 1417.6
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

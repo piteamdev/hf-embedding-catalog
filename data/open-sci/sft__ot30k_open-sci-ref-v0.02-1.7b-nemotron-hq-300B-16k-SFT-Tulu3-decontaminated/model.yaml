@@ -18,12 +18,12 @@ tags:
 - base_model:finetune:ali-elganzory/open-sci-ref-v0.02-1.7b-nemotron-hq-300B-16k-SFT-Tulu3-decontaminated
 - license:other
 - region:us
-downloads: 1
+downloads: 62
 likes: 0
 modelId: open-sci/sft__ot30k_open-sci-ref-v0.02-1.7b-nemotron-hq-300B-16k-SFT-Tulu3-decontaminated
 author: open-sci
-sha: adebd7eb7b9a3977dc2a4220018edd72af8c5b83
-lastModified: '2026-05-03T11:30:03.000Z'
+sha: bee4f1caf0e34b7ec1d9ece5b3e1d546971f47fc
+lastModified: '2026-10-30T12:11:29.000Z'
 gated: false
 disabled: false
 model-index:
@@ -40,8 +40,8 @@ config:
   tokenizer_config:
     bos_token: <|endoftext|>
     eos_token: <end_of_turn>
-    pad_token: <end_of_turn>
     unk_token: <|endoftext|>
+    pad_token: <end_of_turn>
   chat_template_jinja: "\n{%- for message in messages -%}\n\t{%- if message[\"role\"] == \"system\" -%}\n\t\t{{- \"<|system|>\n\
     \" + message[\"content\"] + \"\n\" -}}\n\t{%- elif message[\"role\"] == \"user\" -%}\n\t\t{{- \"<|user|>\n\" + message[\"\
     content\"] + \"\n\" -}}\n\t{%- elif message[\"role\"] == \"assistant\" -%}\n\t\t{%- if not loop.last -%}\n\t\t\t{{- \"\
@@ -91,8 +91,11 @@ safetensors:
   parameters:
     BF16: 1714377728
   total: 1714377728
+  totalFileSize: 3428804400
 usedStorage: 3429352008
-downloadsAllTime: 53
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 179
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -122,7 +125,10 @@ configJson:
   pretraining_tp: 1
   qk_layernorm: true
   rms_norm_eps: 1.0e-05
-  rope_scaling: null
+  rope_scaling:
+    factor: 8.0
+    original_max_position_embeddings: 4096
+    rope_type: yarn
   rope_theta: 1000000
   tie_word_embeddings: true
   torch_dtype: bfloat16
@@ -132,4 +138,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 3428.8
 approxSizeMb: 3428.8
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

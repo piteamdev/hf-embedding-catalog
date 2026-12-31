@@ -14,7 +14,7 @@ tags:
 - base_model:finetune:GSAI-ML/LLaDA-8B-Instruct
 - license:apache-2.0
 - region:us
-downloads: 4
+downloads: 20
 likes: 1
 modelId: lamm-mit/LLaDA-8B-Bioinspired-dLLM-Instruct-11-21-2025
 author: lamm-mit
@@ -35,9 +35,9 @@ config:
   model_type: llada
   tokenizer_config:
     bos_token: <|startoftext|>
-    cls_token: '[CLS]'
     eos_token: <|endoftext|>
     pad_token: <|endoftext|>
+    cls_token: '[CLS]'
   chat_template_jinja: '{% set loop_messages = messages %}{% for message in loop_messages %}{% set content = ''<|start_header_id|>''
     + message[''role''] + ''<|end_header_id|>
 
@@ -85,8 +85,11 @@ safetensors:
   parameters:
     BF16: 8015581184
   total: 8015581184
+  totalFileSize: 16031222162
 usedStorage: 16031197184
-downloadsAllTime: 71
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 167
 inferenceProviderMapping: {}
 configJson:
   activation_type: silu
@@ -143,4 +146,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 16031.2
 approxSizeMb: 16031.2
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

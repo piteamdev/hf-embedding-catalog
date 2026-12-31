@@ -12,7 +12,7 @@ tags:
 - custom_code
 - arxiv:1910.09700
 - region:us
-downloads: 2
+downloads: 15
 likes: 0
 modelId: Moriacrafter/Qwen-1.8B-8bit_DepressionDetection
 author: Moriacrafter
@@ -30,12 +30,12 @@ config:
     AutoModelForCausalLM: Qwen/Qwen-1_8B--modeling_qwen.QWenLMHeadModel
   model_type: qwen
   tokenizer_config:
+    eos_token: <|endoftext|>
+    pad_token: <|endoftext|>
     chat_template: '{% if messages[0][''role''] == ''system'' %}{% set system_message = messages[0][''content''] %}{% endif
       %}{% if system_message is defined %}{{ system_message + ''\n'' }}{% endif %}{% for message in messages %}{% set content
       = message[''content''] %}{% if message[''role''] == ''user'' %}{{ ''Human: '' + content + ''\nAssistant: '' }}{% elif
       message[''role''] == ''assistant'' %}{{ content + ''<|endoftext|>'' + ''\n'' }}{% endif %}{% endfor %}'
-    eos_token: <|endoftext|>
-    pad_token: <|endoftext|>
 cardData:
   library_name: transformers
   tags:
@@ -68,8 +68,11 @@ safetensors:
   parameters:
     F16: 1836828672
   total: 1836828672
+  totalFileSize: 3673692658
 usedStorage: 3673677952
-downloadsAllTime: 44
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 98
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: Qwen/Qwen-1_8B
@@ -114,4 +117,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 3673.7
 approxSizeMb: 3673.7
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

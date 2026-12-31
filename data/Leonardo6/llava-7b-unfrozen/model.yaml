@@ -11,7 +11,7 @@ tags:
 - custom_code
 - arxiv:1910.09700
 - region:us
-downloads: 4
+downloads: 7
 likes: 0
 modelId: Leonardo6/llava-7b-unfrozen
 author: Leonardo6
@@ -23,16 +23,16 @@ model-index: null
 config:
   architectures:
   - VLMForCausalLM
-  model_type: vlm
   auto_map:
     AutoConfig: configuration_vlm.VLMConfig
     AutoModel: modeling_vlm.VLMForCausalLM
+  model_type: vlm
   tokenizer_config:
+    use_default_system_prompt: false
     bos_token: <s>
     eos_token: </s>
-    pad_token: <unk>
     unk_token: <unk>
-    use_default_system_prompt: false
+    pad_token: <unk>
 cardData:
   library_name: transformers
   tags: []
@@ -65,8 +65,11 @@ safetensors:
   parameters:
     BF16: 7062902784
   total: 7062902784
+  totalFileSize: 14125954106
 usedStorage: 14126390787
-downloadsAllTime: 97
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 140
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -141,4 +144,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 14125.9
 approxSizeMb: 14125.8
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

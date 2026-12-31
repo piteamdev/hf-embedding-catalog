@@ -13,8 +13,8 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 23
-likes: 8
+downloads: 115
+likes: 9
 modelId: silk-road/luotuo-bert
 author: silk-road
 sha: 5f2d82a726c4967eb2df07db2932b162ddb2c75a
@@ -25,15 +25,15 @@ mask_token: '[MASK]'
 config:
   architectures:
   - BertForCL
-  model_type: bert
   auto_map:
     AutoModel: models.BertForCL
+  model_type: bert
   tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
     cls_token: '[CLS]'
     mask_token: '[MASK]'
-    pad_token: '[PAD]'
-    sep_token: '[SEP]'
-    unk_token: '[UNK]'
 transformersInfo:
   auto_model: AutoModel
   custom_class: models.BertForCL
@@ -55,7 +55,6 @@ siblings:
 - rfilename: vocab.txt
 spaces:
 - silk-road/ChatHaruhi
-- eduagarcia/multilingual-tokenizer-leaderboard
 - silk-road/luotuo-embedding-lyrics-analysis
 - Luotuo-SilkRoad/luotuo-embedding-lyrics-analysis
 createdAt: '2023-04-14T01:26:16.000Z'
@@ -64,8 +63,11 @@ safetensors:
     I64: 512
     F32: 103448832
   total: 103449344
+  totalFileSize: 413822992
 usedStorage: 1655403960
-downloadsAllTime: 77055
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 78078
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: /workspace/Embedding/SimCSE/shenxiangyang_bert_3
@@ -104,4 +106,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 413.8
 approxSizeMb: 413.8
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

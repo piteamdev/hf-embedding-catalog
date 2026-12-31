@@ -10,7 +10,7 @@ tags:
 - custom_code
 - arxiv:1910.09700
 - region:us
-downloads: 7
+downloads: 9
 likes: 0
 modelId: thennal/L3Prune-Mistral-7B-Instruct-v0.2-small
 author: thennal
@@ -26,7 +26,11 @@ config:
     AutoConfig: llmencoder.LLMEncoderConfig
     AutoModel: llmencoder.LLMEncoder
   tokenizer_config:
+    use_default_system_prompt: false
     bos_token: <s>
+    eos_token: </s>
+    unk_token: <unk>
+    pad_token: </s>
     chat_template: "{%- if messages[0]['role'] == 'system' %}\n    {%- set system_message = messages[0]['content'] %}\n  \
       \  {%- set loop_messages = messages[1:] %}\n{%- else %}\n    {%- set loop_messages = messages %}\n{%- endif %}\n\n{{-\
       \ bos_token }}\n{%- for message in loop_messages %}\n    {%- if (message['role'] == 'user') != (loop.index0 % 2 == 0)\
@@ -37,10 +41,6 @@ config:
       \ == 'assistant' %}\n        {{- ' ' + message['content'] + eos_token}}\n    {%- else %}\n        {{- raise_exception('Only\
       \ user and assistant roles are supported, with the exception of an initial optional system message!') }}\n    {%- endif\
       \ %}\n{%- endfor %}\n"
-    eos_token: </s>
-    pad_token: </s>
-    unk_token: <unk>
-    use_default_system_prompt: false
 cardData:
   library_name: transformers
   tags: []
@@ -63,8 +63,11 @@ safetensors:
   parameters:
     BF16: 1875972096
   total: 1875972096
+  totalFileSize: 3751952736
 usedStorage: 3751952736
-downloadsAllTime: 24
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 67
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -157,4 +160,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 3752.0
 approxSizeMb: 3751.9
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

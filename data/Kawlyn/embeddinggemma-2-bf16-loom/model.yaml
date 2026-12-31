@@ -1,0 +1,93 @@
+_id: 6b359dc8cf074b48326fc768
+id: Kawlyn/embeddinggemma-2-bf16-loom
+private: false
+pipeline_tag: feature-extraction
+library_name: hrx-loom
+tags:
+- hrx-loom
+- gguf
+- loom
+- loom-serve
+- amdgpu
+- rdna4
+- rdna3
+- rx-9070-xt
+- gfx1201
+- embeddings
+- feature-extraction
+- gemma
+- base_model:google/embeddinggemma-2
+- base_model:quantized:google/embeddinggemma-2
+- license:apache-2.0
+- endpoints_compatible
+- region:us
+downloads: 0
+likes: 2
+modelId: Kawlyn/embeddinggemma-2-bf16-loom
+author: Kawlyn
+sha: d46685b86c493558074d540c3ce8ce8e8bd2016b
+lastModified: '2026-12-31T01:42:43.000Z'
+gated: false
+disabled: false
+model-index: null
+config: {}
+cardData:
+  library_name: hrx-loom
+  license: apache-2.0
+  base_model: google/embeddinggemma-2
+  pipeline_tag: feature-extraction
+  tags:
+  - hrx-loom
+  - loom
+  - loom-serve
+  - gguf
+  - amdgpu
+  - rdna4
+  - rdna3
+  - rx-9070-xt
+  - gfx1201
+  - embeddings
+  - feature-extraction
+  - gemma
+gguf:
+  total: 271002648
+  architecture: gemma-embedding2
+  context_length: 262144
+  causal: false
+  chat_template: '{%- for msg in messages if msg.get(''role'') == ''system'' -%}{%- if msg.get(''content'') is string -%}{{
+    msg[''content''] }}{%- else -%}{%- for item in msg[''content''] if item.get(''type'') == ''text'' -%}{{ item[''text'']
+    }}{%- endfor -%}{%- endif -%}{%- endfor -%}{%- for msg in messages if msg.get(''role'') != ''system'' -%}{%- if msg.get(''content'')
+    is string -%}{{ msg[''content''] }}{%- else -%}{%- set existing_text = msg[''content''] | selectattr(''type'', ''equalto'',
+    ''text'') | map(attribute=''text'') | join -%}{%- set has_manual_placeholders = (''<|image|>'' in existing_text) or (''<|video|>''
+    in existing_text) or (''<|audio|>'' in existing_text) -%}{%- for item in msg[''content''] -%}{%- if item.get(''type'')
+    == ''text'' -%}{{ item[''text''] }}{%- elif not has_manual_placeholders and item.get(''type'') == ''image'' -%}<|image|>{%-
+    elif not has_manual_placeholders and item.get(''type'') == ''video'' -%}<|video|>{%- elif not has_manual_placeholders
+    and item.get(''type'') == ''audio'' -%}<|audio|>{%- endif -%}{%- endfor -%}{%- endif -%}{%- endfor -%}'
+  bos_token: <bos>
+  eos_token: <eos>
+  pooling_type: 1
+  totalFileSize: 557950176
+siblings:
+- rfilename: .gitattributes
+- rfilename: README.md
+- rfilename: config.loom
+- rfilename: control.loom
+- rfilename: embeddinggemma-2-BF16.gguf
+- rfilename: model.json
+- rfilename: model.loom
+- rfilename: prepare.loom
+- rfilename: service.loom
+- rfilename: tokenizer.json
+- rfilename: weights.loom
+spaces: []
+createdAt: '2026-12-31T00:11:52.000Z'
+usedStorage: 590120686
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson: null
+onnxFiles: {}
+safetensorsSizeMb: 0.0
+approxSizeMb: 0.0
+fetchedAt: '2026-12-31T10:30:21.000Z'

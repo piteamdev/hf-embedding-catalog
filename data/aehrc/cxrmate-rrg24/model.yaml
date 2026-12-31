@@ -14,7 +14,7 @@ tags:
 - arxiv:2406.13181
 - license:apache-2.0
 - region:us
-downloads: 41
+downloads: 107
 likes: 1
 modelId: aehrc/cxrmate-rrg24
 author: aehrc
@@ -22,6 +22,7 @@ sha: 8a12800c5db0de96287d28f6b9f983950d63c7a8
 lastModified: '2025-10-12T20:23:19.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -31,12 +32,12 @@ config:
   model_type: vision-encoder-decoder
   tokenizer_config:
     bos_token: '[BOS]'
-    cls_token: '[BOS]'
     eos_token: '[EOS]'
-    mask_token: '[MASK]'
-    pad_token: '[PAD]'
-    sep_token: '[SEP]'
     unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
+    cls_token: '[BOS]'
+    mask_token: '[MASK]'
 cardData:
   datasets:
   - StanfordAIMI/interpret-cxr-test-public
@@ -67,8 +68,11 @@ safetensors:
   parameters:
     F32: 152379584
   total: 152379584
+  totalFileSize: 609603000
 usedStorage: 610898795
-downloadsAllTime: 2929
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 3460
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -277,4 +281,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 609.6
 approxSizeMb: 609.5
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

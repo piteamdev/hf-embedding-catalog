@@ -11,14 +11,15 @@ tags:
 - custom_code
 - arxiv:1910.09700
 - region:us
-downloads: 0
+downloads: 5
 likes: 0
 modelId: Denn231/VV-classifier-2.0-product-v2.2-exp
 author: Denn231
-sha: 9b56c917b5f4d0f3774aed2d8295f9cba647d7f8
-lastModified: '2026-07-03T06:12:45.000Z'
+sha: 3e647c220a756bfbe421004299c6eb69238de8c3
+lastModified: '2026-07-03T08:04:00.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -28,11 +29,11 @@ config:
     AutoModel: modeling_multihead.MultiHeadClassifier
   model_type: multihead_text_classifier
   tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
     cls_token: '[CLS]'
     mask_token: '[MASK]'
-    pad_token: '[PAD]'
-    sep_token: '[SEP]'
-    unk_token: '[UNK]'
 cardData:
   library_name: transformers
   tags: []
@@ -54,8 +55,11 @@ safetensors:
   parameters:
     F32: 128364313
   total: 128364313
-usedStorage: 3080889336
-downloadsAllTime: 0
+  totalFileSize: 513481556
+usedStorage: 3594370892
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 129
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -153,4 +157,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 513.5
 approxSizeMb: 513.5
-fetchedAt: '2026-07-03T06:38:32.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

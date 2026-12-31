@@ -11,7 +11,7 @@ tags:
 - custom_code
 - license:mit
 - region:us
-downloads: 7
+downloads: 69
 likes: 1
 modelId: IEETA/BioNExt-Tagger
 author: IEETA
@@ -19,6 +19,7 @@ sha: 82bd2af6d64a975fa4a5cebe1934b1504a2f4135
 lastModified: '2024-05-15T20:45:39.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -28,11 +29,11 @@ config:
     AutoModel: modeling_bionexttagger.BioNExtTaggerModel
   model_type: crf-tagger
   tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
     cls_token: '[CLS]'
     mask_token: '[MASK]'
-    pad_token: '[PAD]'
-    sep_token: '[SEP]'
-    unk_token: '[UNK]'
 cardData:
   license: mit
 transformersInfo:
@@ -56,8 +57,11 @@ safetensors:
   parameters:
     F32: 333489360
   total: 333489360
+  totalFileSize: 1334004696
 usedStorage: 1334004696
-downloadsAllTime: 2451
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 3129
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: michiyasunaga/BioLinkBERT-large
@@ -126,4 +130,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1334.0
 approxSizeMb: 1334.0
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

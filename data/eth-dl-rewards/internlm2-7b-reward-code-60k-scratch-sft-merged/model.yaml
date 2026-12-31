@@ -11,7 +11,7 @@ tags:
 - custom_code
 - arxiv:1910.09700
 - region:us
-downloads: 0
+downloads: 16
 likes: 0
 modelId: eth-dl-rewards/internlm2-7b-reward-code-60k-scratch-sft-merged
 author: eth-dl-rewards
@@ -29,6 +29,9 @@ config:
   model_type: internlm2
   tokenizer_config:
     bos_token: <s>
+    eos_token: </s>
+    unk_token: <unk>
+    pad_token: </s>
     chat_template: '{{ bos_token }}{% for message in messages %}{{''<|im_start|>'' + message[''role''] + ''
 
       '' + message[''content''] + ''<|im_end|>'' + ''
@@ -36,9 +39,6 @@ config:
       ''}}{% endfor %}{% if add_generation_prompt %}{{ ''<|im_start|>assistant
 
       '' }}{% endif %}{{ ''<|reward|>'' }}'
-    eos_token: </s>
-    pad_token: </s>
-    unk_token: <unk>
 cardData:
   library_name: transformers
   tags: []
@@ -71,8 +71,11 @@ safetensors:
   parameters:
     F32: 7358656512
   total: 7358656512
+  totalFileSize: 29434669882
 usedStorage: 58881322713
-downloadsAllTime: 26
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 102
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -106,4 +109,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 29434.7
 approxSizeMb: 29434.6
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

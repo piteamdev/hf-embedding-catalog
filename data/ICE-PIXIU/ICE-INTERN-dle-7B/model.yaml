@@ -10,7 +10,7 @@ tags:
 - feature-extraction
 - custom_code
 - region:us
-downloads: 5
+downloads: 10
 likes: 0
 modelId: ICE-PIXIU/ICE-INTERN-dle-7B
 author: ICE-PIXIU
@@ -27,11 +27,11 @@ config:
     AutoModelForCausalLM: modeling_internlm.InternLMForCausalLM
   model_type: internlm
   tokenizer_config:
+    use_default_system_prompt: false
     bos_token: <s>
     eos_token: </s>
-    pad_token: </s>
     unk_token: <unk>
-    use_default_system_prompt: false
+    pad_token: </s>
 transformersInfo:
   auto_model: AutoModel
   custom_class: modeling_internlm.InternLMForCausalLM
@@ -57,8 +57,11 @@ safetensors:
     F32: 2048
     F16: 7321948160
   total: 7321950208
+  totalFileSize: 14643992540
 usedStorage: 14645614115
-downloadsAllTime: 169
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 216
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: model/new_internlm-7b
@@ -92,4 +95,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 14644.0
 approxSizeMb: 14643.9
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

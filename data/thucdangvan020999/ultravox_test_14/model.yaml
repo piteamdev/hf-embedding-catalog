@@ -11,7 +11,7 @@ tags:
 - custom_code
 - arxiv:1910.09700
 - region:us
-downloads: 4
+downloads: 11
 likes: 0
 modelId: thucdangvan020999/ultravox_test_14
 author: thucdangvan020999
@@ -29,6 +29,8 @@ config:
   model_type: ultravox
   tokenizer_config:
     bos_token: <|begin_of_text|>
+    eos_token: <|eot_id|>
+    pad_token: <|eot_id|>
     chat_template: "{{- bos_token }}\n{%- if custom_tools is defined %}\n    {%- set tools = custom_tools %}\n{%- endif %}\n\
       {%- if not tools_in_user_message is defined %}\n    {%- set tools_in_user_message = true %}\n{%- endif %}\n{%- if not\
       \ date_string is defined %}\n    {%- if strftime_now is defined %}\n        {%- set date_string = strftime_now(\"%d\
@@ -64,8 +66,6 @@ config:
       \ }}\n        {%- else %}\n            {{- message.content }}\n        {%- endif %}\n        {{- \"<|eot_id|>\" }}\n\
       \    {%- endif %}\n{%- endfor %}\n{%- if add_generation_prompt %}\n    {{- '<|start_header_id|>assistant<|end_header_id|>\\\
       n\\n' }}\n{%- endif %}\n"
-    eos_token: <|eot_id|>
-    pad_token: <|eot_id|>
 cardData:
   library_name: transformers
   tags: []
@@ -92,8 +92,11 @@ safetensors:
   parameters:
     BF16: 46149632
   total: 46149632
+  totalFileSize: 92299736
 usedStorage: 109509656
-downloadsAllTime: 28
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 77
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: /home/thucdv/Desktop/ultravox/runs/exp--2025-05-22--16-02-33/checkpoint-50
@@ -127,4 +130,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 92.3
 approxSizeMb: 92.3
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

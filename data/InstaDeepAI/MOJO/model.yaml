@@ -16,13 +16,14 @@ tags:
 - epigenomics
 - multimodal
 - custom_code
+- license:apache-2.0
 - region:us
-downloads: 41
-likes: 1
+downloads: 216
+likes: 2
 modelId: InstaDeepAI/MOJO
 author: InstaDeepAI
-sha: 5d66275fde05916ea68e4ee0c521486d7b52f5f5
-lastModified: '2025-11-10T15:23:12.000Z'
+sha: d0672db6ed0d3e72201a15630cc45554ceff11c2
+lastModified: '2026-12-28T23:59:18.000Z'
 gated: false
 disabled: false
 model-index: null
@@ -36,6 +37,7 @@ config:
   tokenizer_config: {}
 cardData:
   library_name: transformers
+  license: apache-2.0
   tags:
   - bulk RNA-seq
   - DNA methylation
@@ -49,10 +51,16 @@ transformersInfo:
   pipeline_tag: feature-extraction
 siblings:
 - rfilename: .gitattributes
+- rfilename: LICENSE.md
 - rfilename: README.md
 - rfilename: config.json
 - rfilename: data/tcga_methylation_sample.csv
 - rfilename: data/tcga_rnaseq_sample.csv
+- rfilename: extended_pretraining/config.json
+- rfilename: extended_pretraining/jax_params/config.json
+- rfilename: extended_pretraining/jax_params/params.joblib
+- rfilename: extended_pretraining/model.safetensors
+- rfilename: extended_pretraining/tokenizer_config.json
 - rfilename: jax_params/config.json
 - rfilename: jax_params/params.joblib
 - rfilename: model.safetensors
@@ -60,6 +68,7 @@ siblings:
 - rfilename: special_tokens_map.json
 - rfilename: tokenizer.py
 - rfilename: tokenizer_config.json
+- rfilename: tokenizer_missing_modality.py
 - rfilename: vocab_methylation.json
 - rfilename: vocab_rnaseq.json
 spaces: []
@@ -68,8 +77,11 @@ safetensors:
   parameters:
     F32: 52294532
   total: 52294532
-usedStorage: 418407927
-downloadsAllTime: 781
+  totalFileSize: 209206776
+usedStorage: 836815854
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 1421
 inferenceProviderMapping: {}
 configJson:
   alphabet_size:
@@ -111,6 +123,6 @@ configJson:
   transformers_version: 4.51.0
   use_gene_embedding: true
 onnxFiles: {}
-safetensorsSizeMb: 209.2
+safetensorsSizeMb: 418.4
 approxSizeMb: 209.2
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

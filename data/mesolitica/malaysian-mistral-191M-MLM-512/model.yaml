@@ -13,7 +13,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 4
+downloads: 23
 likes: 0
 modelId: mesolitica/malaysian-mistral-191M-MLM-512
 author: mesolitica
@@ -21,6 +21,7 @@ sha: 97ccad047af4b393c08042ca89f305902cdb2e33
 lastModified: '2024-04-20T07:40:30.000Z'
 gated: false
 disabled: false
+mask_token: _
 model-index: null
 config:
   architectures:
@@ -31,9 +32,9 @@ config:
   tokenizer_config:
     bos_token: <s>
     eos_token: </s>
-    mask_token: _
-    pad_token: <pad>
     unk_token: <unk>
+    pad_token: <pad>
+    mask_token: _
 cardData:
   library_name: transformers
   language:
@@ -54,7 +55,6 @@ siblings:
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
 spaces:
-- eduagarcia/multilingual-tokenizer-leaderboard
 - HalalFoodNLP/halalnlp
 - HalalFoodNLP/flask-halalnlp
 createdAt: '2024-04-17T08:35:18.000Z'
@@ -62,8 +62,11 @@ safetensors:
   parameters:
     F32: 190735104
   total: 190735104
+  totalFileSize: 762956768
 usedStorage: 1525913536
-downloadsAllTime: 494
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 573
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: mistral-191M-mlm/checkpoint-106000
@@ -95,4 +98,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 763.0
 approxSizeMb: 762.9
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

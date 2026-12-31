@@ -13,7 +13,7 @@ tags:
 - v2
 - custom_code
 - region:us
-downloads: 2
+downloads: 8
 likes: 0
 modelId: ray0rf1re/nano_nano-927-v2
 author: ray0rf1re
@@ -25,11 +25,11 @@ model-index: null
 config:
   architectures:
   - NanoNanoModel
-  model_type: nano-nano
   auto_map:
     AutoConfig: configuration_nano_nano.NanoNanoConfig
     AutoModel: modeling_nano_nano.NanoNanoModel
     AutoModelForCausalLM: modeling_nano_nano.NanoNanoModel
+  model_type: nano-nano
 cardData:
   library_name: transformers
   tags:
@@ -50,8 +50,15 @@ siblings:
 - rfilename: tokenizer.json
 spaces: []
 createdAt: '2026-02-09T00:57:46.000Z'
+safetensors:
+  parameters:
+    F32: 933620
+  total: 933620
+  totalFileSize: 3744024
 usedStorage: 3744024
-downloadsAllTime: 20
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 77
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -68,5 +75,5 @@ configJson:
     AutoModelForCausalLM: modeling_nano_nano.NanoNanoModel
 onnxFiles: {}
 safetensorsSizeMb: 3.7
-approxSizeMb: 0.0
-fetchedAt: '2026-07-04T06:26:13.000Z'
+approxSizeMb: 3.7
+fetchedAt: '2026-12-31T10:30:21.000Z'

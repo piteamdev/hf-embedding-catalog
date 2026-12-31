@@ -12,7 +12,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 2
+downloads: 15
 likes: 0
 modelId: texonom/multilingual-e5-small-4096
 author: texonom
@@ -20,7 +20,7 @@ sha: cee247f1645b32c981f5c3379fbc7a65ebace698
 lastModified: '2023-11-07T13:43:01.000Z'
 gated: false
 disabled: false
-mask_token: '[MASK]'
+mask_token: <mask>
 config:
   architectures:
   - LSGBertModel
@@ -66,7 +66,9 @@ siblings:
 spaces: []
 createdAt: '2023-11-07T11:37:57.000Z'
 usedStorage: 612598082
-downloadsAllTime: 86047
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 86136
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: multilingual-e5-small-4096
@@ -115,4 +117,4 @@ onnxFiles:
   onnx/model_quantized.onnx: 119.7
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

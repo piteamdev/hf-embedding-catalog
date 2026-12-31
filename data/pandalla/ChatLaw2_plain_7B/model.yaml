@@ -10,8 +10,8 @@ tags:
 - feature-extraction
 - custom_code
 - region:us
-downloads: 12
-likes: 1
+downloads: 11
+likes: 0
 modelId: pandalla/ChatLaw2_plain_7B
 author: pandalla
 sha: c63256d0ef4ed2b5e74c5d00ff68f0d347e82583
@@ -28,6 +28,9 @@ config:
   model_type: internlm2
   tokenizer_config:
     bos_token: <s>
+    eos_token: </s>
+    unk_token: <unk>
+    pad_token: </s>
     chat_template: '{{ bos_token }}{% for message in messages %}{{''<|im_start|>'' + message[''role''] + ''
 
       '' + message[''content''] + ''<|im_end|>'' + ''
@@ -35,9 +38,6 @@ config:
       ''}}{% endfor %}{% if add_generation_prompt %}{{ ''<|im_start|>assistant
 
       '' }}{% endif %}'
-    eos_token: </s>
-    pad_token: </s>
-    unk_token: <unk>
 transformersInfo:
   auto_model: AutoModel
   custom_class: modeling_internlm2.InternLM2ForCausalLM
@@ -63,8 +63,11 @@ safetensors:
   parameters:
     BF16: 7737708544
   total: 7737708544
+  totalFileSize: 15475461107
 usedStorage: 15476920682
-downloadsAllTime: 504
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 603
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: /data03/dragon_proj/ChatLaw-MoE/models/internlm2-chat-7b
@@ -104,4 +107,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 15475.4
 approxSizeMb: 15475.4
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

@@ -12,7 +12,7 @@ tags:
 - custom_code
 - arxiv:1910.09700
 - region:us
-downloads: 3
+downloads: 7
 likes: 0
 modelId: isbondarev/Index-1.9B_adv_test
 author: isbondarev
@@ -33,8 +33,8 @@ config:
   tokenizer_config:
     bos_token: <s>
     eos_token: </s>
-    pad_token: <unk>
     unk_token: <unk>
+    pad_token: <unk>
   chat_template_jinja: '{% if messages[0][''role''] == ''system'' %}{% set loop_messages = messages[1:] %}{% set system_message
     = messages[0][''content''] %}{% else %}{% set loop_messages = messages %}{% endif %}{% if system_message is defined %}{{
     ''<unk>'' + system_message }}{% endif %}{% for message in loop_messages %}{% set content = message[''content''] %}{% if
@@ -67,8 +67,11 @@ safetensors:
   parameters:
     BF16: 2172819456
   total: 2172819456
+  totalFileSize: 4345676792
 usedStorage: 4346686839
-downloadsAllTime: 38
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 98
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -106,4 +109,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 4345.7
 approxSizeMb: 4345.6
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

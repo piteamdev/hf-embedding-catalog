@@ -16,7 +16,7 @@ tags:
 - base_model:akkikiki/LLaDA-8B-Instruct-judge-fs
 - base_model:finetune:akkikiki/LLaDA-8B-Instruct-judge-fs
 - region:us
-downloads: 9
+downloads: 16
 likes: 0
 modelId: akkikiki/LLaDA-8B-Instruct-judge-fs-ro
 author: akkikiki
@@ -35,9 +35,9 @@ config:
   model_type: llada
   tokenizer_config:
     bos_token: <|startoftext|>
-    cls_token: '[CLS]'
     eos_token: <|endoftext|>
     pad_token: <|endoftext|>
+    cls_token: '[CLS]'
   chat_template_jinja: '{% set loop_messages = messages %}{% for message in loop_messages %}{% set content = ''<|start_header_id|>''
     + message[''role''] + ''<|end_header_id|>
 
@@ -85,8 +85,11 @@ safetensors:
   parameters:
     BF16: 8015581184
   total: 8015581184
+  totalFileSize: 16031222162
 usedStorage: 16031213294
-downloadsAllTime: 212
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 334
 inferenceProviderMapping: {}
 configJson:
   activation_type: silu
@@ -144,4 +147,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 16031.2
 approxSizeMb: 16031.2
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

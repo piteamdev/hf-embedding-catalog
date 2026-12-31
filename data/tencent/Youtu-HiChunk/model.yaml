@@ -13,7 +13,7 @@ tags:
 - arxiv:2509.11552
 - license:other
 - region:us
-downloads: 29
+downloads: 164
 likes: 18
 modelId: tencent/Youtu-HiChunk
 author: tencent
@@ -32,6 +32,8 @@ config:
   model_type: utu_v1
   tokenizer_config:
     bos_token: <|begin_of_text|>
+    eos_token: <|end_of_text|>
+    pad_token: <|end_of_text|>
     chat_template: '{% if not add_generation_prompt is defined %}{% set add_generation_prompt = false %}{% endif %}{% set
       ns = namespace(is_first=false, is_tool=false, is_output_first=true, system_prompt='''', is_first_sp=true, is_last_user=false)
       %}{% for message in messages %}{% if message[''role''] == ''system'' %}{% if ns.is_first_sp %}{% set ns.system_prompt
@@ -64,8 +66,6 @@ config:
       endif %}{% endfor %}{% if add_generation_prompt and (ns.is_last_user or ns.is_tool) %}{{ ''<|Assistant|>'' }}{% if enable_thinking
       is defined and enable_thinking is false %}{{ ''<think>\n\n</think>\n\n'' }}{% elif forced_thinking is defined and forced_thinking
       is true %}{{ ''<think>\n'' }}{% endif %}{% endif %}'
-    eos_token: <|end_of_text|>
-    pad_token: <|end_of_text|>
 cardData:
   license: other
   license_name: youtu-hichunk
@@ -108,8 +108,11 @@ safetensors:
   parameters:
     BF16: 4081056256
   total: 4081056256
+  totalFileSize: 8162200749
 usedStorage: 8163960962
-downloadsAllTime: 141
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 945
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -165,4 +168,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 8162.2
 approxSizeMb: 8162.1
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

@@ -12,7 +12,7 @@ tags:
 - base_model:moonshotai/Kimi-K2.5
 - base_model:finetune:moonshotai/Kimi-K2.5
 - region:us
-downloads: 31
+downloads: 71
 likes: 1
 modelId: yujiepan/kimi-k2.5-tiny-random
 author: yujiepan
@@ -32,8 +32,8 @@ config:
   tokenizer_config:
     bos_token: '[BOS]'
     eos_token: '[EOS]'
-    pad_token: '[PAD]'
     unk_token: '[UNK]'
+    pad_token: '[PAD]'
   chat_template_jinja: "{%- macro render_content(msg) -%}\n    {%- set c = msg.get('content') -%}\n    {%- if c is string\
     \ -%}\n      {{ c }}\n    {%- elif c is not none -%}\n      {% for content in c -%}\n        {% if content['type'] ==\
     \ 'image' or content['type'] == 'image_url' -%}\n          <|media_begin|>image<|media_content|><|media_pad|><|media_end|>\n\
@@ -100,8 +100,11 @@ safetensors:
   parameters:
     BF16: 3235152
   total: 3235152
+  totalFileSize: 6489880
 usedStorage: 9285166
-downloadsAllTime: 476
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 1081
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -258,4 +261,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 6.5
 approxSizeMb: 6.5
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

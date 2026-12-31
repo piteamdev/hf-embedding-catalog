@@ -1,0 +1,190 @@
+_id: 6b182284518797c4922017e7
+id: denisalpino/FinModernBERT-embed
+private: false
+pipeline_tag: feature-extraction
+library_name: transformers
+tags:
+- transformers
+- safetensors
+- modernbert
+- feature-extraction
+- finance
+- finmteb
+- embeddings
+- sentence-embeddings
+- lora
+- lora-dapt
+- multi-adapter
+- peft
+- contrastive-learning
+- adawhite
+- long-context
+- custom_code
+- en
+- dataset:denisalpino/YahooFinanceNews
+- base_model:answerdotai/ModernBERT-base
+- base_model:adapter:answerdotai/ModernBERT-base
+- license:apache-2.0
+- text-embeddings-inference
+- endpoints_compatible
+- region:us
+downloads: 15
+likes: 1
+modelId: denisalpino/FinModernBERT-embed
+author: denisalpino
+sha: 30570b5b02cfddb00c575f12e365ac5bffc8fdab
+lastModified: '2026-12-26T11:33:41.000Z'
+gated: false
+disabled: false
+mask_token: '[MASK]'
+model-index: null
+config:
+  architectures:
+  - FinModernBertModel
+  auto_map:
+    AutoModel: modeling_fin_modernbert.FinModernBertModel
+  model_type: modernbert
+  tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
+    cls_token: '[CLS]'
+    mask_token: '[MASK]'
+cardData:
+  language:
+  - en
+  license: apache-2.0
+  library_name: transformers
+  pipeline_tag: feature-extraction
+  base_model: answerdotai/ModernBERT-base
+  tags:
+  - modernbert
+  - finance
+  - finmteb
+  - embeddings
+  - sentence-embeddings
+  - lora
+  - lora-dapt
+  - multi-adapter
+  - peft
+  - contrastive-learning
+  - adawhite
+  - long-context
+  datasets:
+  - denisalpino/YahooFinanceNews
+transformersInfo:
+  auto_model: AutoModel
+  custom_class: modeling_fin_modernbert.FinModernBertModel
+  pipeline_tag: feature-extraction
+  processor: AutoTokenizer
+siblings:
+- rfilename: .gitattributes
+- rfilename: README.md
+- rfilename: adapters/lora_classification/adapter_config.json
+- rfilename: adapters/lora_classification/adapter_model.safetensors
+- rfilename: adapters/lora_clustering/adapter_config.json
+- rfilename: adapters/lora_clustering/adapter_model.safetensors
+- rfilename: adapters/lora_pair/adapter_config.json
+- rfilename: adapters/lora_pair/adapter_model.safetensors
+- rfilename: adapters/lora_retrieval/adapter_config.json
+- rfilename: adapters/lora_retrieval/adapter_model.safetensors
+- rfilename: adapters/lora_sts/adapter_config.json
+- rfilename: adapters/lora_sts/adapter_model.safetensors
+- rfilename: adawhite/corpus_spectra.safetensors
+- rfilename: adawhite/metadata.json
+- rfilename: adawhite_runtime.py
+- rfilename: config.json
+- rfilename: model.safetensors
+- rfilename: modeling_fin_modernbert.py
+- rfilename: routing_config.json
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+spaces: []
+createdAt: '2026-12-08T15:30:12.000Z'
+safetensors:
+  parameters:
+    BF16: 149014272
+  total: 149014272
+  totalFileSize: 298041696
+usedStorage: 462690104
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 15
+inferenceProviderMapping: {}
+configJson:
+  architectures:
+  - FinModernBertModel
+  auto_map:
+    AutoModel: modeling_fin_modernbert.FinModernBertModel
+  attention_bias: false
+  attention_dropout: 0.0
+  bos_token_id: 50281
+  classifier_activation: gelu
+  classifier_bias: false
+  classifier_dropout: 0.0
+  classifier_pooling: mean
+  cls_token_id: 50281
+  decoder_bias: true
+  deterministic_flash_attn: false
+  dtype: bfloat16
+  embedding_dropout: 0.0
+  eos_token_id: 50282
+  global_attn_every_n_layers: 3
+  gradient_checkpointing: false
+  hidden_activation: gelu
+  hidden_size: 768
+  initializer_cutoff_factor: 2.0
+  initializer_range: 0.02
+  intermediate_size: 1152
+  layer_norm_eps: 1.0e-05
+  layer_types:
+  - full_attention
+  - sliding_attention
+  - sliding_attention
+  - full_attention
+  - sliding_attention
+  - sliding_attention
+  - full_attention
+  - sliding_attention
+  - sliding_attention
+  - full_attention
+  - sliding_attention
+  - sliding_attention
+  - full_attention
+  - sliding_attention
+  - sliding_attention
+  - full_attention
+  - sliding_attention
+  - sliding_attention
+  - full_attention
+  - sliding_attention
+  - sliding_attention
+  - full_attention
+  local_attention: 128
+  max_position_embeddings: 8192
+  mlp_bias: false
+  mlp_dropout: 0.0
+  model_type: modernbert
+  norm_bias: false
+  norm_eps: 1.0e-05
+  num_attention_heads: 12
+  num_hidden_layers: 22
+  pad_token_id: 50283
+  position_embedding_type: absolute
+  rope_parameters:
+    full_attention:
+      rope_theta: 160000.0
+      rope_type: default
+    sliding_attention:
+      rope_theta: 10000.0
+      rope_type: default
+  sep_token_id: 50282
+  sparse_pred_ignore_index: -100
+  sparse_prediction: false
+  tie_word_embeddings: true
+  transformers_version: 5.25.0
+  vocab_size: 50368
+onnxFiles: {}
+safetensorsSizeMb: 462.7
+approxSizeMb: 298.0
+fetchedAt: '2026-12-31T10:30:21.000Z'

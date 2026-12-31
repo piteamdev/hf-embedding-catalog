@@ -1,0 +1,82 @@
+_id: 6b35b6cac735fc000cefd893
+id: FujitsuPolycom/BGE-M3-Jetson-Flare
+private: false
+pipeline_tag: feature-extraction
+library_name: flare
+tags:
+- flare
+- xlm-roberta
+- hyperflare
+- jetson
+- orin
+- ga10b
+- sm87
+- embeddings
+- fa2
+- q8_pc
+- int8-tensor-core
+- feature-extraction
+- base_model:BAAI/bge-m3
+- base_model:quantized:BAAI/bge-m3
+- license:mit
+- region:us
+downloads: 0
+likes: 1
+modelId: FujitsuPolycom/BGE-M3-Jetson-Flare
+author: FujitsuPolycom
+sha: eceea35f44efa9e0f9a0acd833f5c107b5923539
+lastModified: '2026-12-31T01:58:50.000Z'
+gated: false
+disabled: false
+mask_token: <mask>
+model-index: null
+config:
+  architectures:
+  - XLMRobertaModel
+  model_type: xlm-roberta
+cardData:
+  license: mit
+  base_model: BAAI/bge-m3
+  base_model_relation: quantized
+  library_name: flare
+  pipeline_tag: feature-extraction
+  tags:
+  - flare
+  - hyperflare
+  - jetson
+  - orin
+  - ga10b
+  - sm87
+  - embeddings
+  - xlm-roberta
+  - fa2
+  - q8_pc
+  - int8-tensor-core
+siblings:
+- rfilename: .gitattributes
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: publisher.json
+spaces: []
+createdAt: '2026-12-31T01:58:34.000Z'
+usedStorage: 1937849158
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson:
+  model_type: xlm-roberta
+  architectures:
+  - XLMRobertaModel
+  flare:
+    format: flare-core
+    target: ga10b
+    variants:
+    - ga10b
+    - q8
+    endpoints:
+    - /v1/embeddings
+onnxFiles: {}
+safetensorsSizeMb: 0.0
+approxSizeMb: 0.0
+fetchedAt: '2026-12-31T10:30:21.000Z'

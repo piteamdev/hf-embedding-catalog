@@ -18,7 +18,7 @@ tags:
 - arxiv:2405.13386
 - license:apache-2.0
 - region:us
-downloads: 8
+downloads: 35
 likes: 2
 modelId: qihoo360/360Zhinao3-7B-Instruct
 author: qihoo360
@@ -36,6 +36,8 @@ config:
     AutoModelForCausalLM: modeling_zhinao.ZhinaoForCausalLM
   model_type: zhinao
   tokenizer_config:
+    eos_token: <|im_end|>
+    pad_token: <pad>
     chat_template: '{% for message in messages %}{% if loop.first and messages[0][''role''] != ''system'' %}{{ ''<|im_start|>system
 
       You are a helpful assistant.<|im_end|>
@@ -47,8 +49,6 @@ config:
       ''}}{% endfor %}{% if add_generation_prompt %}{{ ''<|im_start|>assistant
 
       '' }}{% endif %}'
-    eos_token: <|im_end|>
-    pad_token: <pad>
 cardData:
   license: apache-2.0
   language:
@@ -87,8 +87,11 @@ safetensors:
   parameters:
     BF16: 7774605312
   total: 7774605312
+  totalFileSize: 15549262008
 usedStorage: 15549240640
-downloadsAllTime: 150
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 386
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: /llm-align/tanglifu/Codes/qyuan/models/ziyan_7b_data_v9_variable_250327/checkpoint-2200
@@ -130,4 +133,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 15549.2
 approxSizeMb: 15549.2
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

@@ -27,12 +27,12 @@ config:
     AutoModelForCausalLM: Qwen/Qwen-1_8B--modeling_qwen.QWenLMHeadModel
   model_type: qwen
   tokenizer_config:
+    eos_token: <|endoftext|>
+    pad_token: <|endoftext|>
     chat_template: '{% if messages[0][''role''] == ''system'' %}{% set system_message = messages[0][''content''] %}{% endif
       %}{% if system_message is defined %}{{ system_message + ''\n'' }}{% endif %}{% for message in messages %}{% set content
       = message[''content''] %}{% if message[''role''] == ''user'' %}{{ ''Human: '' + content + ''\nAssistant: '' }}{% elif
       message[''role''] == ''assistant'' %}{{ content + ''<|endoftext|>'' + ''\n'' }}{% endif %}{% endfor %}'
-    eos_token: <|endoftext|>
-    pad_token: <|endoftext|>
 transformersInfo:
   auto_model: AutoModel
   custom_class: modeling_qwen.QWenLMHeadModel
@@ -63,11 +63,14 @@ safetensors:
   parameters:
     F32: 1836828672
   total: 1836828672
+  totalFileSize: 7347350308
 usedStorage: 7347335400
+hashAlgorithm: sha1
+storageVersion: 1
 downloadsAllTime: 77
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 7347.3
 approxSizeMb: 7347.3
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

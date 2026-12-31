@@ -18,7 +18,7 @@ tags:
 - arxiv:2405.13386
 - license:apache-2.0
 - region:us
-downloads: 7
+downloads: 50
 likes: 3
 modelId: qihoo360/360Zhinao3-7B-O1.5
 author: qihoo360
@@ -36,6 +36,8 @@ config:
     AutoModelForCausalLM: modeling_zhinao.ZhinaoForCausalLM
   model_type: zhinao
   tokenizer_config:
+    eos_token: <|im_end|>
+    pad_token: <pad>
     chat_template: '{% for message in messages %}{% if loop.first and messages[0][''role''] != ''system'' %}{{ ''<|im_start|>system
 
       You are a helpful assistant.<|im_end|>
@@ -47,8 +49,6 @@ config:
       ''}}{% endfor %}{% if add_generation_prompt %}{{ ''<|im_start|>assistant
 
       '' }}{% endif %}'
-    eos_token: <|im_end|>
-    pad_token: <pad>
 cardData:
   license: apache-2.0
   language:
@@ -87,8 +87,11 @@ safetensors:
   parameters:
     BF16: 7774605312
   total: 7774605312
+  totalFileSize: 15549262008
 usedStorage: 31098481280
-downloadsAllTime: 153
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 459
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -126,4 +129,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 15549.2
 approxSizeMb: 15549.2
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

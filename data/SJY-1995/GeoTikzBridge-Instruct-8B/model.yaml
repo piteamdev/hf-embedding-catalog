@@ -24,7 +24,7 @@ tags:
 - license:apache-2.0
 - model-index
 - region:us
-downloads: 8
+downloads: 33
 likes: 0
 modelId: SJY-1995/GeoTikzBridge-Instruct-8B
 author: SJY-1995
@@ -56,6 +56,9 @@ config:
   model_type: internvl_chat
   tokenizer_config:
     bos_token: <s>
+    eos_token: </s>
+    unk_token: <unk>
+    pad_token: </s>
     chat_template: '{{ bos_token }}{% for message in messages %}{{''<|im_start|>'' + message[''role''] + ''
 
       '' + message[''content''] + ''<|im_end|>'' + ''
@@ -63,9 +66,6 @@ config:
       ''}}{% endfor %}{% if add_generation_prompt %}{{ ''<|im_start|>assistant
 
       '' }}{% endif %}'
-    eos_token: </s>
-    pad_token: </s>
-    unk_token: <unk>
 cardData:
   license: apache-2.0
   library_name: transformers
@@ -142,8 +142,11 @@ safetensors:
   parameters:
     BF16: 8075398144
   total: 8075398144
+  totalFileSize: 16150917135
 usedStorage: 16152478562
-downloadsAllTime: 130
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 769
 inferenceProviderMapping: {}
 configJson:
   _commit_hash: null
@@ -336,6 +339,6 @@ configJson:
     use_bfloat16: true
     use_flash_attn: true
 onnxFiles: {}
-safetensorsSizeMb: 0.0
+safetensorsSizeMb: 16150.9
 approxSizeMb: 16150.8
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

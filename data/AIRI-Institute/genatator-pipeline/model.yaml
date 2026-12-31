@@ -12,14 +12,16 @@ tags:
 - dna-language-models
 - biology
 - ab-initio
+- multi-gpu
+- slurm
 - custom_code
 - region:us
-downloads: 40
-likes: 4
+downloads: 31
+likes: 6
 modelId: AIRI-Institute/genatator-pipeline
 author: AIRI-Institute
-sha: c23548864717b3df274cd8793c3af7670d5c42ef
-lastModified: '2026-06-02T23:45:02.000Z'
+sha: 7976d5cf9bdcdc3e03327f5bf8a3e5b8487c7fce
+lastModified: '2026-09-19T16:37:31.000Z'
 gated: false
 disabled: false
 model-index: null
@@ -38,12 +40,19 @@ cardData:
   - dna-language-models
   - biology
   - ab-initio
+  - multi-gpu
+  - slurm
 transformersInfo:
   auto_model: AutoModel
   custom_class: modeling_genatator_pipeline.GenatatorPipelineModel
   pipeline_tag: feature-extraction
 siblings:
+- rfilename: .gitignore
+- rfilename: CHANGELOG.md
+- rfilename: PACKAGE_SHA256SUMS.txt
 - rfilename: README.md
+- rfilename: UPSTREAM_MANIFEST.json
+- rfilename: VALIDATION.md
 - rfilename: __init__.py
 - rfilename: config.json
 - rfilename: configuration_genatator_pipeline.py
@@ -52,16 +61,50 @@ siblings:
 - rfilename: docker/conda-core.yml
 - rfilename: docker/requirements.txt
 - rfilename: docker/startup.sh
+- rfilename: docs/ARCHITECTURE.md
+- rfilename: docs/CPU_PREFETCH.md
+- rfilename: docs/RESUME.md
+- rfilename: docs/UPSTREAM_README.md
+- rfilename: docs/test-results.xml
+- rfilename: docs/validation-report.json
 - rfilename: environment.yml
+- rfilename: examples/runtime.json
+- rfilename: examples/slurm_multinode.sh
+- rfilename: genatator_annotation.py
+- rfilename: genatator_batching.py
+- rfilename: genatator_checkpoint.py
+- rfilename: genatator_controller.py
 - rfilename: genatator_core.py
+- rfilename: genatator_distributed.py
+- rfilename: genatator_fasta.py
 - rfilename: genatator_pipeline.py
+- rfilename: genatator_prefetch.py
+- rfilename: genatator_reconstruction.py
+- rfilename: genatator_runtime.py
+- rfilename: genatator_runtime_config.py
+- rfilename: genatator_scheduler.py
+- rfilename: genatator_storage.py
 - rfilename: gff_utils.py
 - rfilename: modeling_genatator_pipeline.py
+- rfilename: pytest.ini
+- rfilename: tests/conftest.py
+- rfilename: tests/fakes.py
+- rfilename: tests/test_batched_equivalence.py
+- rfilename: tests/test_cpu_prefetch.py
 - rfilename: tests/test_gene_memory_optimizations.py
+- rfilename: tests/test_parallel_primitives.py
+- rfilename: tests/test_real_cuda_acceptance.py
+- rfilename: tests/test_runtime_simulation.py
+- rfilename: tests/test_scheduler.py
+- rfilename: tests/test_source_preservation.py
+- rfilename: tools/compare_gff.py
+- rfilename: tools/validate_real_models.py
 spaces: []
 createdAt: '2026-06-02T23:46:01.000Z'
 usedStorage: 0
-downloadsAllTime: 50
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 311
 inferenceProviderMapping: {}
 configJson:
   model_type: genatator_pipeline
@@ -123,7 +166,36 @@ configJson:
   predict_internal_structure: true
   dtype: float32
   gene_finding_global_chunk_size: 70000000
+  parallel: true
+  devices: null
+  edge_batch_size: 32
+  region_batch_size: 32
+  transcript_type_batch_size: 32
+  segmentation_batch_size: 32
+  segmentation_is_rmt: null
+  resume: true
+  checkpoint_dir: null
+  cpu_ram_limit_gib_per_node: null
+  disk_offload_limit_gib_total: null
+  offload_dir: null
+  result_buffer_gib: 1.0
+  max_active_chromosomes_per_node: null
+  edge_prefetch_chunks: 1
+  seed: 42
+  max_task_retries: 1
+  worker_timeout_seconds: 300.0
+  startup_timeout_seconds: 900.0
+  cpu_threads_per_worker: 1
+  reference_gff_path: null
+  summary_path: null
+  model_revisions: null
+  local_files_only: false
+  coordinator_host: null
+  coordinator_port: 0
+  cpu_batch_workers_per_gpu: 4
+  cpu_prefetch_batches: 2
+  cpu_prefetch_buffer_gib_per_gpu: 0.25
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

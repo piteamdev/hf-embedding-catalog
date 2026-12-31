@@ -13,7 +13,7 @@ tags:
 - 4-bit
 - bitsandbytes
 - region:us
-downloads: 7
+downloads: 16
 likes: 6
 modelId: failspy/InternVL-Chat-V1-5-4bit
 author: failspy
@@ -35,6 +35,9 @@ config:
     quant_method: bitsandbytes
   tokenizer_config:
     bos_token: <s>
+    eos_token: </s>
+    unk_token: <unk>
+    pad_token: </s>
     chat_template: '{{ bos_token }}{% for message in messages %}{{''<|im_start|>'' + message[''role''] + ''
 
       '' + message[''content''] + ''<|im_end|>'' + ''
@@ -42,9 +45,6 @@ config:
       ''}}{% endfor %}{% if add_generation_prompt %}{{ ''<|im_start|>assistant
 
       '' }}{% endif %}'
-    eos_token: </s>
-    pad_token: </s>
-    unk_token: <unk>
 cardData:
   library_name: transformers
   tags: []
@@ -78,12 +78,14 @@ spaces: []
 createdAt: '2024-04-22T03:01:02.000Z'
 safetensors:
   parameters:
-    F32: 389073344
     BF16: 613924224
-    U8: 24900331568
-  total: 25903329136
+    U8: 24900261888
+  total: 25514186112
+  totalFileSize: 15234814091
 usedStorage: 15236070146
-downloadsAllTime: 392
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 477
 inferenceProviderMapping: {}
 configJson:
   _commit_hash: null
@@ -290,5 +292,5 @@ configJson:
     use_flash_attn: true
 onnxFiles: {}
 safetensorsSizeMb: 15234.6
-approxSizeMb: 27684.5
-fetchedAt: '2026-07-04T06:26:13.000Z'
+approxSizeMb: 26128.1
+fetchedAt: '2026-12-31T10:30:21.000Z'

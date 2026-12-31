@@ -14,7 +14,7 @@ tags:
 - base_model:finetune:internlm/internlm2-math-plus-1_8b
 - license:other
 - region:us
-downloads: 4
+downloads: 10
 likes: 0
 modelId: brando/tfa_output_2025_m05_d13_t15h_32m_47s
 author: brando
@@ -35,6 +35,9 @@ config:
   model_type: internlm2
   tokenizer_config:
     bos_token: <s>
+    eos_token: </s>
+    unk_token: <unk>
+    pad_token: </s>
     chat_template: '{{ bos_token }}{% for message in messages %}{{''<|im_start|>'' + message[''role''] + ''
 
       '' + message[''content''] + ''<|im_end|>'' + ''
@@ -42,9 +45,6 @@ config:
       ''}}{% endfor %}{% if add_generation_prompt %}{{ ''<|im_start|>assistant
 
       '' }}{% endif %}'
-    eos_token: </s>
-    pad_token: </s>
-    unk_token: <unk>
 cardData:
   library_name: transformers
   license: other
@@ -91,8 +91,11 @@ safetensors:
   parameters:
     BF16: 1889110016
   total: 1889110016
+  totalFileSize: 3778239296
 usedStorage: 3790264551
-downloadsAllTime: 69
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 119
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -129,4 +132,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 7556.5
 approxSizeMb: 3778.2
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

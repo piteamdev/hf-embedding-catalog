@@ -10,7 +10,7 @@ tags:
 - feature-extraction
 - custom_code
 - region:us
-downloads: 5
+downloads: 8
 likes: 0
 modelId: shivavardhineedi/Mini-InternVL-Chat-2B-V1-5
 author: shivavardhineedi
@@ -29,6 +29,9 @@ config:
   model_type: internvl_chat
   tokenizer_config:
     bos_token: <s>
+    eos_token: </s>
+    unk_token: <unk>
+    pad_token: </s>
     chat_template: '{{ bos_token }}{% for message in messages %}{{''<|im_start|>'' + message[''role''] + ''
 
       '' + message[''content''] + ''<|im_end|>'' + ''
@@ -36,9 +39,6 @@ config:
       ''}}{% endfor %}{% if add_generation_prompt %}{{ ''<|im_start|>assistant
 
       '' }}{% endif %}'
-    eos_token: </s>
-    pad_token: </s>
-    unk_token: <unk>
 cardData:
   library_name: transformers
   tags: []
@@ -70,8 +70,11 @@ safetensors:
   parameters:
     BF16: 2205754368
   total: 2205754368
+  totalFileSize: 4411571040
 usedStorage: 4413048794
-downloadsAllTime: 457
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 510
 inferenceProviderMapping: {}
 configJson:
   _commit_hash: null
@@ -263,4 +266,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 4411.6
 approxSizeMb: 4411.5
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

@@ -16,7 +16,7 @@ tags:
 - base_model:finetune:ontocord/1.7b-MixtureVitae-300BT-v1-decontaminated-16k
 - license:other
 - region:us
-downloads: 4
+downloads: 16
 likes: 0
 modelId: ontocord/1.7b-MixtureVitae-300BT-v1-decontaminated-16k-SFT-openthoughts30k
 author: ontocord
@@ -37,6 +37,9 @@ config:
   model_type: opensci
   tokenizer_config:
     bos_token: <|endoftext|>
+    eos_token: <end_of_turn>
+    unk_token: <|endoftext|>
+    pad_token: <end_of_turn>
     chat_template: '{{ ''<|endoftext|>'' }}{% if messages[0][''role''] == ''system'' %}{% set loop_messages = messages[1:]
       %}{% set system_message = messages[0][''content''] %}{% else %}{% set loop_messages = messages %}{% endif %}{% for message
       in loop_messages %}{% if loop.index0 == 0 and system_message is defined %}{% set content = system_message + ''
@@ -52,9 +55,6 @@ config:
       '' }}{% elif message[''role''] == ''assistant'' %}{{ content + ''<end_of_turn>
 
       '' }}{% endif %}{% endfor %}'
-    eos_token: <end_of_turn>
-    pad_token: <end_of_turn>
-    unk_token: <|endoftext|>
 cardData:
   library_name: transformers
   license: other
@@ -93,8 +93,11 @@ safetensors:
   parameters:
     BF16: 1714377728
   total: 1714377728
+  totalFileSize: 3428804400
 usedStorage: 3428812147
-downloadsAllTime: 45
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 111
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -137,4 +140,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 3428.8
 approxSizeMb: 3428.8
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

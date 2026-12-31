@@ -16,7 +16,7 @@ tags:
 - base_model:finetune:ontocord/1.7b-MixtureVitae-300BT-v1-16k
 - license:other
 - region:us
-downloads: 5
+downloads: 14
 likes: 0
 modelId: ontocord/1.7b-MixtureVitae-300BT-v1-16k
 author: ontocord
@@ -38,8 +38,8 @@ config:
   tokenizer_config:
     bos_token: <|endoftext|>
     eos_token: <|im_end|>
-    pad_token: <|im_end|>
     unk_token: <|endoftext|>
+    pad_token: <|im_end|>
   chat_template_jinja: '{% set system_message = ''You are a helpful assistant.'' %}{% if messages[0][''role''] == ''system''
     %}{% set loop_messages = messages[1:] %}{% set system_message = messages[0][''content''] %}{% else %}{% set loop_messages
     = messages %}{% endif %}{% if system_message is defined %}{{ ''<|im_start|>system
@@ -103,8 +103,11 @@ safetensors:
   parameters:
     BF16: 1714377728
   total: 1714377728
+  totalFileSize: 3428804400
 usedStorage: 6392247736
-downloadsAllTime: 561
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 627
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -145,4 +148,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 6392.2
 approxSizeMb: 3428.8
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

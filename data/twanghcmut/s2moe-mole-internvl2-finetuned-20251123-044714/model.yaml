@@ -14,7 +14,7 @@ tags:
 - base_model:finetune:OpenGVLab/InternVL2-2B
 - license:mit
 - region:us
-downloads: 3
+downloads: 9
 likes: 0
 modelId: twanghcmut/s2moe-mole-internvl2-finetuned-20251123-044714
 author: twanghcmut
@@ -36,8 +36,8 @@ config:
   tokenizer_config:
     bos_token: <s>
     eos_token: </s>
-    pad_token: </s>
     unk_token: <unk>
+    pad_token: </s>
   chat_template_jinja: '{{ bos_token }}{% for message in messages %}{{''<|im_start|>'' + message[''role''] + ''
 
     '' + message[''content''] + ''<|im_end|>'' + ''
@@ -99,8 +99,11 @@ safetensors:
   parameters:
     BF16: 2016273528
   total: 2016273528
+  totalFileSize: 4032697296
 usedStorage: 4034181019
-downloadsAllTime: 7
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 77
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -182,4 +185,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 4032.7
 approxSizeMb: 4032.5
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

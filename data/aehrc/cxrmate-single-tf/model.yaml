@@ -13,7 +13,7 @@ tags:
 - arxiv:2307.09758
 - license:apache-2.0
 - region:us
-downloads: 26
+downloads: 237
 likes: 0
 modelId: aehrc/cxrmate-single-tf
 author: aehrc
@@ -21,6 +21,7 @@ sha: 84dfcba8125c9b9296bfc1ee317749788b6b59b4
 lastModified: '2025-02-20T09:09:44.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -30,12 +31,12 @@ config:
   model_type: vision-encoder-decoder
   tokenizer_config:
     bos_token: '[BOS]'
-    cls_token: '[BOS]'
     eos_token: '[EOS]'
-    mask_token: '[MASK]'
-    pad_token: '[PAD]'
-    sep_token: '[SEP]'
     unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
+    cls_token: '[BOS]'
+    mask_token: '[MASK]'
 cardData:
   license: apache-2.0
 transformersInfo:
@@ -61,8 +62,11 @@ safetensors:
   parameters:
     F32: 112343536
   total: 112343536
+  totalFileSize: 449521072
 usedStorage: 1798658079
-downloadsAllTime: 2315
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 3130
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -2292,4 +2296,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 449.5
 approxSizeMb: 449.4
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

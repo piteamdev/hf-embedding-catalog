@@ -12,7 +12,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 4
+downloads: 28
 likes: 0
 modelId: koti-malla/bert_tokenizer
 author: koti-malla
@@ -36,11 +36,11 @@ config:
     AutoModelForTokenClassification: modeling_lsg_bert.LSGBertForTokenClassification
   model_type: bert
   tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
     cls_token: '[CLS]'
     mask_token: '[MASK]'
-    pad_token: '[PAD]'
-    sep_token: '[SEP]'
-    unk_token: '[UNK]'
 transformersInfo:
   auto_model: AutoModel
   custom_class: modeling_lsg_bert.LSGBertModel
@@ -61,8 +61,11 @@ safetensors:
   parameters:
     F32: 112627968
   total: 112627968
+  totalFileSize: 450534360
 usedStorage: 450534360
-downloadsAllTime: 33
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 138
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: efederici/e5-base-v2-4096
@@ -111,4 +114,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 450.5
 approxSizeMb: 450.5
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

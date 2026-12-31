@@ -13,7 +13,7 @@ tags:
 - 8-bit
 - bitsandbytes
 - region:us
-downloads: 2
+downloads: 7
 likes: 0
 modelId: andrewqian123/Vision
 author: andrewqian123
@@ -36,6 +36,9 @@ config:
     quant_method: bitsandbytes
   tokenizer_config:
     bos_token: <|im_start|>
+    eos_token: <|im_end|>
+    unk_token: <unk>
+    pad_token: <|endoftext|>
     chat_template: '{% for message in messages %}{% if loop.first and messages[0][''role''] != ''system'' %}{{ ''<|im_start|>system
 
       You are a helpful assistant.<|im_end|>
@@ -47,9 +50,6 @@ config:
       ''}}{% endfor %}{% if add_generation_prompt %}{{ ''<|im_start|>assistant
 
       '' }}{% endif %}'
-    eos_token: <|im_end|>
-    pad_token: <|endoftext|>
-    unk_token: <unk>
 cardData:
   library_name: transformers
   tags: []
@@ -82,8 +82,11 @@ safetensors:
     F16: 1145842416
     I8: 6953332736
   total: 8100844640
+  totalFileSize: 9251996442
 usedStorage: 9263288969
-downloadsAllTime: 31
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 78
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: openbmb/MiniCPM-V-2_6
@@ -154,4 +157,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 9251.9
 approxSizeMb: 9251.7
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

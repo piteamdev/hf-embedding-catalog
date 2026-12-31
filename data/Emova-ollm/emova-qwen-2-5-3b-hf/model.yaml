@@ -23,7 +23,7 @@ tags:
 - license:apache-2.0
 - model-index
 - region:us
-downloads: 11
+downloads: 76
 likes: 5
 modelId: Emova-ollm/emova-qwen-2-5-3b-hf
 author: Emova-ollm
@@ -197,18 +197,11 @@ config:
     AutoModel: modeling_emova.EMOVAForConditionalGeneration
     AutoModelForCausalLM: modeling_emova.EMOVAForConditionalGeneration
   model_type: emova
-  processor_config:
-    chat_template: '{% for message in messages %}{{ ''<|im_start|>'' + message[''role''] + ''\n''}}{# Render all images first
-      #}{% for content in message[''content''] | selectattr(''type'', ''equalto'', ''image'') %}{{ ''<image>
-
-      '' }}{% endfor %}{# Render all text next #}{% for content in message[''content''] | selectattr(''type'', ''equalto'',
-      ''text'') %}{{ content[''text''] + ''<|im_end|>
-
-      '' }}{% endfor %}{% endfor %}{% if add_generation_prompt %}{{ ''<|im_start|>assistant
-
-      '' }}{% endif %}'
   tokenizer_config:
     bos_token: null
+    eos_token: <|im_end|>
+    unk_token: null
+    pad_token: <pad>
     chat_template: "{%- if tools %}\n    {{- '<|im_start|>system\\n' }}\n    {%- if messages[0]['role'] == 'system' %}\n \
       \       {{- messages[0]['content'] }}\n    {%- else %}\n        {{- 'You are Qwen, created by Alibaba Cloud. You are\
       \ a helpful assistant.' }}\n    {%- endif %}\n    {{- \"\\n\\n# Tools\\n\\nYou may call one or more functions to assist\
@@ -232,9 +225,16 @@ config:
       \ }}\n        {{- '\\n</tool_response>' }}\n        {%- if loop.last or (messages[loop.index0 + 1].role != \"tool\"\
       ) %}\n            {{- '<|im_end|>\\n' }}\n        {%- endif %}\n    {%- endif %}\n{%- endfor %}\n{%- if add_generation_prompt\
       \ %}\n    {{- '<|im_start|>assistant\\n' }}\n{%- endif %}\n"
-    eos_token: <|im_end|>
-    pad_token: <pad>
-    unk_token: null
+  processor_config:
+    chat_template: '{% for message in messages %}{{ ''<|im_start|>'' + message[''role''] + ''\n''}}{# Render all images first
+      #}{% for content in message[''content''] | selectattr(''type'', ''equalto'', ''image'') %}{{ ''<image>
+
+      '' }}{% endfor %}{# Render all text next #}{% for content in message[''content''] | selectattr(''type'', ''equalto'',
+      ''text'') %}{{ content[''text''] + ''<|im_end|>
+
+      '' }}{% endfor %}{% endfor %}{% if add_generation_prompt %}{{ ''<|im_start|>assistant
+
+      '' }}{% endif %}'
 cardData:
   library_name: transformers
   tags:
@@ -445,8 +445,11 @@ safetensors:
   parameters:
     BF16: 3781100544
   total: 3781100544
+  totalFileSize: 7562375379
 usedStorage: 7582317849
-downloadsAllTime: 322
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 654
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -495,4 +498,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 7562.3
 approxSizeMb: 7562.2
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

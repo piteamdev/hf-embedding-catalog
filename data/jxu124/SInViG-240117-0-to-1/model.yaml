@@ -10,7 +10,7 @@ tags:
 - feature-extraction
 - custom_code
 - region:us
-downloads: 6
+downloads: 7
 likes: 0
 modelId: jxu124/SInViG-240117-0-to-1
 author: jxu124
@@ -18,6 +18,7 @@ sha: 98f43085cc8e274315baec40bc5dfdf726ca3de0
 lastModified: '2024-07-29T13:35:20.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 config:
   architectures:
   - TiOModel
@@ -30,6 +31,12 @@ config:
   model_type: tio
   tokenizer_config:
     bos_token: <s>
+    eos_token: </s>
+    unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
+    mask_token: <mask>
     chat_template: '{% if not add_generation_prompt is defined %}{% set add_generation_prompt = false %}{% endif %}{% for
       message in messages %}{{''<|im_start|>'' + message[''role''] + ''
 
@@ -38,12 +45,6 @@ config:
       ''}}{% endfor %}{% if add_generation_prompt %}{{ ''<|im_start|>assistant
 
       '' }}{% endif %}'
-    cls_token: <s>
-    eos_token: </s>
-    mask_token: <mask>
-    pad_token: <pad>
-    sep_token: </s>
-    unk_token: <unk>
 transformersInfo:
   auto_model: AutoModel
   custom_class: modeling_tio.TiOModel
@@ -72,8 +73,11 @@ safetensors:
     I64: 8328627
     F32: 929615744
   total: 937944371
+  totalFileSize: 3785310272
 usedStorage: 3785310272
-downloadsAllTime: 26
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 80
 inferenceProviderMapping: {}
 configJson:
   activation_dropout: 0.0
@@ -135,4 +139,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 3785.3
 approxSizeMb: 3751.8
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

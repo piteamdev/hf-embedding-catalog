@@ -10,11 +10,11 @@ tags:
 - feature-extraction
 - custom_code
 - dataset:microsoft/ms_marco
-- base_model:pranavupadhyaya52/rocky-embed
-- base_model:finetune:pranavupadhyaya52/rocky-embed
+- base_model:fermacsys/rocky-embed
+- base_model:finetune:fermacsys/rocky-embed
 - license:mit
 - region:us
-downloads: 8
+downloads: 16
 likes: 0
 modelId: fermacsys/RockyEmbed_Marco
 author: fermacsys
@@ -22,6 +22,7 @@ sha: 2ea55bd5bbabd5ccb11bb7fd5bd4c49d57c0177a
 lastModified: '2026-04-21T12:00:25.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -31,11 +32,11 @@ config:
     AutoModel: modeling_rocky.RockyForEmbeddings
   model_type: rocky
   tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
     cls_token: '[CLS]'
     mask_token: '[MASK]'
-    pad_token: '[PAD]'
-    sep_token: '[SEP]'
-    unk_token: '[UNK]'
 cardData:
   library_name: transformers
   datasets:
@@ -62,8 +63,11 @@ safetensors:
   parameters:
     F32: 90897024
   total: 90897024
+  totalFileSize: 363597664
 usedStorage: 363597664
-downloadsAllTime: 136
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 215
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -82,6 +86,6 @@ configJson:
   transformers_version: 5.0.0
   vocab_size: 30522
 onnxFiles: {}
-safetensorsSizeMb: 0.0
+safetensorsSizeMb: 363.6
 approxSizeMb: 363.6
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

@@ -13,7 +13,7 @@ tags:
 - en
 - license:apache-2.0
 - region:us
-downloads: 5
+downloads: 14
 likes: 1
 modelId: fwerkor/capai-chat-2009
 author: fwerkor
@@ -32,6 +32,9 @@ config:
   model_type: capai
   tokenizer_config:
     bos_token: <s>
+    eos_token: </s>
+    unk_token: <unk>
+    pad_token: <unk>
     chat_template: '{% if messages[0][''role''] == ''system'' %}{% set system_message = messages[0][''content''] %}{% endif
       %}{% if system_message is defined %}{{ system_message + ''
 
@@ -41,9 +44,6 @@ config:
       Assistant: '' }}{% elif message[''role''] == ''assistant'' %}{{ content + ''</s>'' + ''
 
       '' }}{% endif %}{% endfor %}'
-    eos_token: </s>
-    pad_token: <unk>
-    unk_token: <unk>
 cardData:
   license: apache-2.0
   language:
@@ -102,8 +102,11 @@ safetensors:
   parameters:
     BF16: 13896668160
   total: 13896668160
+  totalFileSize: 27793392746
 usedStorage: 27795370579
-downloadsAllTime: 142
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 197
 inferenceProviderMapping: {}
 configJson:
   _from_model_config: true
@@ -135,4 +138,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 27793.4
 approxSizeMb: 27793.3
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

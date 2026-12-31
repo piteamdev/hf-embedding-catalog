@@ -10,7 +10,7 @@ tags:
 - feature-extraction
 - custom_code
 - region:us
-downloads: 4
+downloads: 261
 likes: 1
 modelId: reach-vb/smollm2-whisper-turbo-uvx-14000
 author: reach-vb
@@ -29,6 +29,9 @@ config:
   model_type: ultravox
   tokenizer_config:
     bos_token: <|im_start|>
+    eos_token: <|im_end|>
+    unk_token: <|endoftext|>
+    pad_token: <|im_end|>
     chat_template: '{% for message in messages %}{% if loop.first and messages[0][''role''] != ''system'' %}{{ ''<|im_start|>system
 
       You are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>
@@ -40,9 +43,6 @@ config:
       ''}}{% endfor %}{% if add_generation_prompt %}{{ ''<|im_start|>assistant
 
       '' }}{% endif %}'
-    eos_token: <|im_end|>
-    pad_token: <|im_end|>
-    unk_token: <|endoftext|>
 cardData:
   library_name: transformers
 transformersInfo:
@@ -76,8 +76,11 @@ safetensors:
   parameters:
     BF16: 46149632
   total: 46149632
+  totalFileSize: 92299736
 usedStorage: 276923694
-downloadsAllTime: 265
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 583
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -126,4 +129,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 92.3
 approxSizeMb: 92.3
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

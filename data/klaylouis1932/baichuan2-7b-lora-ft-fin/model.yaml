@@ -12,7 +12,7 @@ tags:
 - custom_code
 - arxiv:1910.09700
 - region:us
-downloads: 1
+downloads: 37
 likes: 0
 modelId: klaylouis1932/baichuan2-7b-lora-ft-fin
 author: klaylouis1932
@@ -31,14 +31,14 @@ config:
   model_type: baichuan
   tokenizer_config:
     bos_token: <s>
+    eos_token: </s>
+    unk_token: <unk>
+    pad_token: <unk>
     chat_template: '{% if messages[0][''role''] == ''system'' %}{% set loop_messages = messages[1:] %}{% set system_message
       = messages[0][''content''] %}{% else %}{% set loop_messages = messages %}{% endif %}{% if system_message is defined
       %}{{ system_message }}{% endif %}{% for message in loop_messages %}{% set content = message[''content''] %}{% if message[''role'']
       == ''user'' %}{{ ''<reserved_106>'' + content + ''<reserved_107>'' }}{% elif message[''role''] == ''assistant'' %}{{
       content }}{% endif %}{% endfor %}'
-    eos_token: </s>
-    pad_token: <unk>
-    unk_token: <unk>
 cardData:
   library_name: transformers
   tags:
@@ -75,8 +75,11 @@ safetensors:
   parameters:
     BF16: 7505973248
   total: 7505973248
+  totalFileSize: 15011991482
 usedStorage: 15013973931
-downloadsAllTime: 112
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 304
 inferenceProviderMapping: {}
 configJson:
   _from_model_config: true
@@ -110,4 +113,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 15012.0
 approxSizeMb: 15011.9
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

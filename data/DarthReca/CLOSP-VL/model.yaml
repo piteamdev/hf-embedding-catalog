@@ -25,7 +25,7 @@ tags:
 - base_model:finetune:sentence-transformers/all-MiniLM-L6-v2
 - license:creativeml-openrail-m
 - region:us
-downloads: 7
+downloads: 8
 likes: 0
 modelId: DarthReca/CLOSP-VL
 author: DarthReca
@@ -37,10 +37,10 @@ model-index: null
 config:
   architectures:
   - CLOSPModel
-  model_type: closp
   auto_map:
     AutoModel: modeling_closp.CLOSPModel
     AutoConfig: modeling_closp.CLOSPConfig
+  model_type: closp
 cardData:
   license: creativeml-openrail-m
   datasets:
@@ -80,8 +80,11 @@ safetensors:
   parameters:
     F32: 632462976
   total: 632462976
+  totalFileSize: 2529928120
 usedStorage: 2540922843
-downloadsAllTime: 97
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 255
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: closp/closp-vl
@@ -106,4 +109,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 2529.9
 approxSizeMb: 2529.9
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

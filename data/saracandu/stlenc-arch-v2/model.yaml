@@ -14,7 +14,7 @@ tags:
 - base_model:finetune:saracandu/stlenc-arch-v2
 - license:mit
 - region:us
-downloads: 8
+downloads: 106
 likes: 0
 modelId: saracandu/stlenc-arch-v2
 author: saracandu
@@ -35,8 +35,8 @@ config:
   tokenizer_config:
     bos_token: /s
     eos_token: s
-    pad_token: pad
     unk_token: unk
+    pad_token: pad
 cardData:
   library_name: transformers
   license: mit
@@ -81,8 +81,11 @@ safetensors:
   parameters:
     F32: 153816576
   total: 153816576
+  totalFileSize: 615282408
 usedStorage: 318959622423
-downloadsAllTime: 756
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 1134
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -107,6 +110,6 @@ configJson:
   transformers_version: 4.57.3
   vocab_size: 35
 onnxFiles: {}
-safetensorsSizeMb: 0.0
+safetensorsSizeMb: 1230.6
 approxSizeMb: 615.3
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

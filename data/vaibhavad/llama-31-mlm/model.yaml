@@ -13,7 +13,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 2
+downloads: 8
 likes: 0
 modelId: vaibhavad/llama-31-mlm
 author: vaibhavad
@@ -30,6 +30,8 @@ config:
   model_type: llama
   tokenizer_config:
     bos_token: <|begin_of_text|>
+    eos_token: <|eot_id|>
+    pad_token: <|end_of_text|>
     chat_template: "{{- bos_token }}\n{%- if custom_tools is defined %}\n    {%- set tools = custom_tools %}\n{%- endif %}\n\
       {%- if not tools_in_user_message is defined %}\n    {%- set tools_in_user_message = true %}\n{%- endif %}\n{%- if not\
       \ date_string is defined %}\n    {%- set date_string = \"26 Jul 2024\" %}\n{%- endif %}\n{%- if not tools is defined\
@@ -71,8 +73,6 @@ config:
       \ is mapping or message.content is iterable %}\n            {{- message.content | tojson }}\n        {%- else %}\n \
       \           {{- message.content }}\n        {%- endif %}\n        {{- \"<|eot_id|>\" }}\n    {%- endif %}\n{%- endfor\
       \ %}\n{%- if add_generation_prompt %}\n    {{- '<|start_header_id|>assistant<|end_header_id|>\\n\\n' }}\n{%- endif %}\n"
-    eos_token: <|eot_id|>
-    pad_token: <|end_of_text|>
 cardData:
   library_name: transformers
   tags: []
@@ -94,7 +94,9 @@ siblings:
 spaces: []
 createdAt: '2024-09-16T15:14:46.000Z'
 usedStorage: 167829552
-downloadsAllTime: 29
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 82
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -135,4 +137,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 167.8
 approxSizeMb: 0.0
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

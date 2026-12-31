@@ -16,7 +16,7 @@ tags:
 - base_model:finetune:internlm/internlm2-math-plus-1_8b
 - license:other
 - region:us
-downloads: 5
+downloads: 21
 likes: 0
 modelId: cutelemonlili/internlm2-math-plus-1_8b_MATH_training_Qwen2.5-32B-Instruct
 author: cutelemonlili
@@ -37,6 +37,9 @@ config:
   model_type: internlm2
   tokenizer_config:
     bos_token: <s>
+    eos_token: </s>
+    unk_token: <unk>
+    pad_token: </s>
     chat_template: '{{ ''<s>'' }}{% if messages[0][''role''] == ''system'' %}{% set loop_messages = messages[1:] %}{% set
       system_message = messages[0][''content''] %}{% else %}{% set loop_messages = messages %}{% endif %}{% if system_message
       is defined %}{{ ''<|im_start|>system
@@ -53,9 +56,6 @@ config:
       '' }}{% elif message[''role''] == ''assistant'' %}{{ content + ''<|im_end|>
 
       '' }}{% endif %}{% endfor %}'
-    eos_token: </s>
-    pad_token: </s>
-    unk_token: <unk>
 cardData:
   library_name: transformers
   license: other
@@ -99,8 +99,11 @@ safetensors:
   parameters:
     BF16: 1889110016
   total: 1889110016
+  totalFileSize: 3778239296
 usedStorage: 3790265647
-downloadsAllTime: 19
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 109
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: internlm/internlm2-math-plus-1_8b
@@ -138,4 +141,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 3778.2
 approxSizeMb: 3778.2
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

@@ -13,8 +13,8 @@ tags:
 - license:cc-by-nc-4.0
 - endpoints_compatible
 - region:us
-downloads: 5
-likes: 6
+downloads: 119
+likes: 7
 modelId: insilicomedicine/precious3-gpt
 author: insilicomedicine
 sha: 198e4905c9b23ce83ccd04132dbd68bcb8215801
@@ -32,8 +32,8 @@ config:
   tokenizer_config:
     bos_token: '[BOS]'
     eos_token: '[EOS]'
-    pad_token: '[PAD]'
     unk_token: '[UNK]'
+    pad_token: '[PAD]'
 cardData:
   license: cc-by-nc-4.0
 transformersInfo:
@@ -77,8 +77,11 @@ safetensors:
   parameters:
     BF16: 88291080
   total: 88291080
+  totalFileSize: 176606344
 usedStorage: 188914743
-downloadsAllTime: 864
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 1129
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: mosaicml/mpt-7b
@@ -149,4 +152,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 176.6
 approxSizeMb: 176.6
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

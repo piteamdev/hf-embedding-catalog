@@ -11,7 +11,7 @@ tags:
 - feature-extraction
 - custom_code
 - region:us
-downloads: 19
+downloads: 42
 likes: 1
 modelId: meetkai/functionary-vision-small-v0.1
 author: meetkai
@@ -29,6 +29,9 @@ config:
   model_type: internvl_chat
   tokenizer_config:
     bos_token: <s>
+    eos_token: </s>
+    unk_token: <unk>
+    pad_token: </s>
     chat_template: '{# version=internlm2-chat #}{% for message in messages %}
 
       {% if message[''role''] == ''user'' or message[''role''] == ''system'' %}
@@ -70,9 +73,6 @@ config:
 
 
       '' }}{% endif %}'
-    eos_token: </s>
-    pad_token: </s>
-    unk_token: <unk>
 transformersInfo:
   auto_model: AutoModel
   custom_class: OpenGVLab/InternVL2-8B--modeling_internvl_chat.InternVLChatModel
@@ -112,8 +112,11 @@ safetensors:
   parameters:
     BF16: 8075365376
   total: 8075365376
+  totalFileSize: 16150851599
 usedStorage: 32864878730
-downloadsAllTime: 342
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 1169
 inferenceProviderMapping: {}
 configJson:
   _commit_hash: e110c566fb84929a5a49d5948a3f6d37e4169870
@@ -307,4 +310,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 16150.8
 approxSizeMb: 16150.7
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

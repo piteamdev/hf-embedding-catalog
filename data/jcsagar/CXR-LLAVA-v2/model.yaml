@@ -13,7 +13,7 @@ tags:
 - arxiv:2310.18341
 - license:cc-by-nc-4.0
 - region:us
-downloads: 1
+downloads: 8
 likes: 0
 modelId: jcsagar/CXR-LLAVA-v2
 author: jcsagar
@@ -30,11 +30,11 @@ config:
     AutoModel: CXR_LLAVA_HF.CXRLLAVAModel
   model_type: CXR-LLAVA
   tokenizer_config:
+    use_default_system_prompt: true
     bos_token: <s>
     eos_token: </s>
-    pad_token: <unk>
     unk_token: <unk>
-    use_default_system_prompt: true
+    pad_token: <unk>
 cardData:
   license: cc-by-nc-4.0
 transformersInfo:
@@ -67,8 +67,11 @@ safetensors:
   parameters:
     BF16: 7046371328
   total: 7046371328
+  totalFileSize: 14092866543
 usedStorage: 28186262742
-downloadsAllTime: 497
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 568
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: G:\Temp\finetune_result\LLAMA2-7B-CHAT_ViT-L-16-512_MOREKEYWORD_LN_PATCH_FINETUNE_ChexpertJSON_POSTTRAIN_25000_DIST
@@ -183,4 +186,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 14092.8
 approxSizeMb: 14092.7
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

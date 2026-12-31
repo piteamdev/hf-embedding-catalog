@@ -1,0 +1,73 @@
+_id: 6b34a29ef5870a9d06919e2e
+id: Gabriel/sv-embed-saga-v2-onnx
+private: false
+pipeline_tag: sentence-similarity
+library_name: onnx
+tags:
+- onnx
+- embeddings
+- swedish
+- matryoshka
+- webgpu
+- sentence-similarity
+- sv
+- da
+- 'no'
+- en
+- base_model:naiss-se/sv-embed-saga-v2
+- base_model:quantized:naiss-se/sv-embed-saga-v2
+- license:apache-2.0
+- region:us
+downloads: 0
+likes: 1
+modelId: Gabriel/sv-embed-saga-v2-onnx
+author: Gabriel
+sha: b52cc987521602ff016784f9e211b6921def7316
+lastModified: '2026-12-31T08:25:21.000Z'
+gated: false
+disabled: false
+mask_token: '[MASK]'
+model-index: null
+config:
+  tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
+    cls_token: '[CLS]'
+    mask_token: '[MASK]'
+cardData:
+  license: apache-2.0
+  language:
+  - sv
+  - da
+  - 'no'
+  - en
+  library_name: onnx
+  pipeline_tag: sentence-similarity
+  base_model: naiss-se/sv-embed-saga-v2
+  base_model_relation: quantized
+  tags:
+  - embeddings
+  - swedish
+  - matryoshka
+  - onnx
+  - webgpu
+siblings:
+- rfilename: .gitattributes
+- rfilename: README.md
+- rfilename: model_q4.onnx
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+spaces: []
+createdAt: '2026-12-30T06:20:14.000Z'
+usedStorage: 259924625
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson: null
+onnxFiles:
+  model_q4.onnx: 259.9
+safetensorsSizeMb: 0.0
+approxSizeMb: 0.0
+fetchedAt: '2026-12-31T10:30:21.000Z'

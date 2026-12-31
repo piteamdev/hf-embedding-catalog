@@ -27,6 +27,7 @@ config:
     AutoConfig: modeling_deepseekocr2.DeepseekOCR2Config
     AutoModel: modeling_deepseekocr2.DeepseekOCR2ForCausalLM
   model_type: DeepseekOCR2
+  num_experts_per_tok: 6
 cardData:
   library_name: transformers
   tags: []
@@ -51,8 +52,11 @@ safetensors:
   parameters:
     BF16: 3389119360
   total: 3389119360
+  totalFileSize: 6778820502
 usedStorage: 13557146112
-downloadsAllTime: 50
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 92
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -169,4 +173,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 6778.6
 approxSizeMb: 6778.2
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

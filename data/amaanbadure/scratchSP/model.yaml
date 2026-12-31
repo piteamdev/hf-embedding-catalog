@@ -10,7 +10,7 @@ tags:
 - feature-extraction
 - custom_code
 - region:us
-downloads: 2
+downloads: 11
 likes: 0
 modelId: amaanbadure/scratchSP
 author: amaanbadure
@@ -28,8 +28,8 @@ config:
   tokenizer_config:
     bos_token: <|startoftext|>
     eos_token: <|endoftext|>
-    pad_token: <unk>
     unk_token: <unk>
+    pad_token: <unk>
 transformersInfo:
   auto_model: AutoModel
   custom_class: modeling_sp.SPModel
@@ -51,8 +51,11 @@ safetensors:
   parameters:
     F32: 7875840
   total: 7875840
+  totalFileSize: 31507880
 usedStorage: 31760709
-downloadsAllTime: 34
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 91
 inferenceProviderMapping: {}
 configJson:
   activation_function: gelu_new
@@ -90,4 +93,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 31.5
 approxSizeMb: 31.5
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

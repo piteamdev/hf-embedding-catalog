@@ -23,7 +23,7 @@ tags:
 - base_model:finetune:OpenGVLab/InternVL2_5-2B
 - license:mit
 - region:us
-downloads: 0
+downloads: 11
 likes: 0
 modelId: quiyver/intern-vl-2.5-reward
 author: quiyver
@@ -43,8 +43,8 @@ config:
   tokenizer_config:
     bos_token: <s>
     eos_token: </s>
-    pad_token: </s>
     unk_token: <unk>
+    pad_token: </s>
   chat_template_jinja: '{{ bos_token }}{% for message in messages %}{{''<|im_start|>'' + message[''role''] + ''
 
     '' + message[''content''] + ''<|im_end|>'' + ''
@@ -118,8 +118,11 @@ safetensors:
     BF16: 2205754368
     F32: 2103297
   total: 2207857665
+  totalFileSize: 4420039917
 usedStorage: 4421466286
-downloadsAllTime: 0
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 74
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -206,4 +209,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 4420.0
 approxSizeMb: 4419.9
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

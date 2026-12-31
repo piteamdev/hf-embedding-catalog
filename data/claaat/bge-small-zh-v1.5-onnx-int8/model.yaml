@@ -1,0 +1,128 @@
+_id: 6b360ee4eb3ba17926157809
+id: claaat/bge-small-zh-v1.5-onnx-int8
+private: false
+pipeline_tag: feature-extraction
+library_name: sentence-transformers
+tags:
+- sentence-transformers
+- onnx
+- bert
+- feature-extraction
+- int8
+- cpu
+- chinese
+- sentence-similarity
+- text-embeddings
+- semantic-search
+- retrieval
+- rag
+- bge
+- transformers.js
+- zh
+- arxiv:2309.07597
+- base_model:BAAI/bge-small-zh-v1.5
+- base_model:quantized:BAAI/bge-small-zh-v1.5
+- license:mit
+- text-embeddings-inference
+- endpoints_compatible
+- region:us
+downloads: 0
+likes: 0
+modelId: claaat/bge-small-zh-v1.5-onnx-int8
+author: claaat
+sha: aa4e1e38eb0726a2e868fe0b6125013c320d7f62
+lastModified: '2026-12-31T08:14:42.000Z'
+gated: false
+disabled: false
+mask_token: '[MASK]'
+model-index: null
+config:
+  architectures:
+  - BertModel
+  model_type: bert
+  tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
+    cls_token: '[CLS]'
+    mask_token: '[MASK]'
+cardData:
+  license: mit
+  base_model: BAAI/bge-small-zh-v1.5
+  base_model_relation: quantized
+  pipeline_tag: feature-extraction
+  library_name: sentence-transformers
+  language:
+  - zh
+  tags:
+  - onnx
+  - int8
+  - cpu
+  - chinese
+  - sentence-similarity
+  - feature-extraction
+  - text-embeddings
+  - semantic-search
+  - retrieval
+  - rag
+  - bge
+  - transformers.js
+transformersInfo:
+  auto_model: AutoModel
+  pipeline_tag: feature-extraction
+  processor: AutoTokenizer
+siblings:
+- rfilename: .gitattributes
+- rfilename: 1_Pooling/config.json
+- rfilename: EVALUATION.md
+- rfilename: LICENSE
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: modules.json
+- rfilename: onnx/model_quantized.onnx
+- rfilename: sentence_bert_config.json
+- rfilename: special_tokens_map.json
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+spaces: []
+createdAt: '2026-12-31T08:14:28.000Z'
+usedStorage: 44377604
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson:
+  _name_or_path: /root/.cache/torch/sentence_transformers/BAAI_bge-small-zh/
+  architectures:
+  - BertModel
+  attention_probs_dropout_prob: 0.1
+  classifier_dropout: null
+  gradient_checkpointing: false
+  hidden_act: gelu
+  hidden_dropout_prob: 0.1
+  hidden_size: 512
+  id2label:
+    '0': LABEL_0
+  initializer_range: 0.02
+  intermediate_size: 2048
+  label2id:
+    LABEL_0: 0
+  layer_norm_eps: 1.0e-12
+  max_position_embeddings: 512
+  model_type: bert
+  num_attention_heads: 8
+  num_hidden_layers: 4
+  pad_token_id: 0
+  position_embedding_type: absolute
+  torch_dtype: float32
+  transformers_version: 4.30.0
+  type_vocab_size: 2
+  use_cache: true
+  vocab_size: 21128
+  transformers.js_config:
+    dtype: q8
+onnxFiles:
+  onnx/model_quantized.onnx: 44.4
+safetensorsSizeMb: 0.0
+approxSizeMb: 0.0
+fetchedAt: '2026-12-31T10:30:21.000Z'

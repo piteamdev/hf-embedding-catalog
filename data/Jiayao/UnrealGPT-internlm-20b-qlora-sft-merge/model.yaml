@@ -10,7 +10,7 @@ tags:
 - feature-extraction
 - custom_code
 - region:us
-downloads: 3
+downloads: 23
 likes: 2
 modelId: Jiayao/UnrealGPT-internlm-20b-qlora-sft-merge
 author: Jiayao
@@ -28,6 +28,9 @@ config:
   model_type: internlm2
   tokenizer_config:
     bos_token: <s>
+    eos_token: </s>
+    unk_token: <unk>
+    pad_token: </s>
     chat_template: '{{ bos_token }}{% for message in messages %}{{''<|im_start|>'' + message[''role''] + ''
 
       '' + message[''content''] + ''<|im_end|>'' + ''
@@ -35,9 +38,6 @@ config:
       ''}}{% endfor %}{% if add_generation_prompt %}{{ ''<|im_start|>assistant
 
       '' }}{% endif %}'
-    eos_token: </s>
-    pad_token: </s>
-    unk_token: <unk>
 transformersInfo:
   auto_model: AutoModel
   custom_class: internlm/internlm2-chat-20b--modeling_internlm2.InternLM2ForCausalLM
@@ -72,8 +72,11 @@ safetensors:
   parameters:
     F16: 19861149696
   total: 19861149696
+  totalFileSize: 39722364955
 usedStorage: 39723815538
-downloadsAllTime: 142
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 232
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: internlm/internlm2-chat-20b
@@ -110,4 +113,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 39722.3
 approxSizeMb: 39722.3
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

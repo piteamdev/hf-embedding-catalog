@@ -13,7 +13,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 7
+downloads: 122
 likes: 1
 modelId: mesolitica/llama2-embedding-600m-8k
 author: mesolitica
@@ -29,6 +29,7 @@ config:
     AutoModel: modeling.LlamaModelEmbedding
   model_type: llama
   tokenizer_config:
+    use_default_system_prompt: true
     bos_token:
       __type: AddedToken
       content: <s>
@@ -43,7 +44,6 @@ config:
       normalized: false
       rstrip: false
       single_word: false
-    pad_token: null
     unk_token:
       __type: AddedToken
       content: <unk>
@@ -51,7 +51,7 @@ config:
       normalized: false
       rstrip: false
       single_word: false
-    use_default_system_prompt: true
+    pad_token: null
 cardData:
   language:
   - ms
@@ -77,8 +77,11 @@ safetensors:
   parameters:
     F32: 542135808
   total: 542135808
+  totalFileSize: 2168545568
 usedStorage: 15180318699
-downloadsAllTime: 862
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 1425
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: embedding-model-llama-600m/checkpoint-211500
@@ -117,4 +120,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 2168.5
 approxSizeMb: 2168.5
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

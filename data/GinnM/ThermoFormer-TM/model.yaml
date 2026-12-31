@@ -11,7 +11,7 @@ tags:
 - custom_code
 - arxiv:1910.09700
 - region:us
-downloads: 6
+downloads: 35
 likes: 0
 modelId: GinnM/ThermoFormer-TM
 author: GinnM
@@ -19,6 +19,7 @@ sha: b643244114f62a50cfc8f771cfb6cabbdf5758e1
 lastModified: '2025-03-12T05:09:42.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -28,11 +29,11 @@ config:
     AutoModel: modeling_thermoformer.ThermoFormer
   model_type: theromoformer
   tokenizer_config:
-    cls_token: <cls>
     eos_token: <eos>
-    mask_token: <mask>
-    pad_token: <pad>
     unk_token: <unk>
+    pad_token: <pad>
+    cls_token: <cls>
+    mask_token: <mask>
 cardData:
   library_name: transformers
   tags: []
@@ -57,8 +58,11 @@ safetensors:
   parameters:
     F32: 667439171
   total: 667439171
+  totalFileSize: 2669826476
 usedStorage: 2669826476
-downloadsAllTime: 159
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 441
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: /rgzn/limc/ThermoFormer/finetune_checkpoint/TM
@@ -92,4 +96,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 2669.8
 approxSizeMb: 2669.8
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

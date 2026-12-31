@@ -12,7 +12,7 @@ tags:
 - generated_from_trainer
 - custom_code
 - region:us
-downloads: 0
+downloads: 5
 likes: 0
 modelId: SociauxLing/modernbert-CGEdit-AAE_cg_d3_final
 author: SociauxLing
@@ -20,6 +20,7 @@ sha: 8abc3d9ba2ef228e0e82774931d91fb3629fe071
 lastModified: '2026-05-18T03:56:30.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index:
 - name: modernbert-CGEdit-AAE_cg_d3_final
   results: []
@@ -31,11 +32,11 @@ config:
     AutoModel: modeling.MultitaskModel
   model_type: multitask_modernbert
   tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
     cls_token: '[CLS]'
     mask_token: '[MASK]'
-    pad_token: '[PAD]'
-    sep_token: '[SEP]'
-    unk_token: '[UNK]'
 cardData:
   library_name: transformers
   tags:
@@ -63,8 +64,11 @@ safetensors:
   parameters:
     F32: 394845246
   total: 394845246
+  totalFileSize: 1579405864
 usedStorage: 3158886538
-downloadsAllTime: 30
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 65
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -115,4 +119,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1579.4
 approxSizeMb: 1579.4
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

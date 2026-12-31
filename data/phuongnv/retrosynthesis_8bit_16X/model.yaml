@@ -13,7 +13,7 @@ tags:
 - 8-bit
 - bitsandbytes
 - region:us
-downloads: 6
+downloads: 15
 likes: 0
 modelId: phuongnv/retrosynthesis_8bit_16X
 author: phuongnv
@@ -36,10 +36,10 @@ config:
     quant_method: bitsandbytes
   tokenizer_config:
     bos_token: <s>
-    chat_template: '{% set system_message = ''You are an AI Chemist assistant}'
     eos_token: </s>
-    pad_token: </s>
     unk_token: <unk>
+    pad_token: </s>
+    chat_template: '{% set system_message = ''You are an AI Chemist assistant}'
 cardData:
   library_name: transformers
   tags: []
@@ -75,8 +75,11 @@ safetensors:
     F16: 758386688
     I8: 6979321856
   total: 7739084800
+  totalFileSize: 8501704022
 usedStorage: 8503137074
-downloadsAllTime: 179
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 267
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: phuongnv/retrosynthesis_8bit_16X
@@ -128,4 +131,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 8501.7
 approxSizeMb: 8501.6
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

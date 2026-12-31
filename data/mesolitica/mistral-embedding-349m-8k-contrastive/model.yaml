@@ -13,7 +13,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 15
+downloads: 40
 likes: 1
 modelId: mesolitica/mistral-embedding-349m-8k-contrastive
 author: mesolitica
@@ -31,8 +31,8 @@ config:
   tokenizer_config:
     bos_token: <s>
     eos_token: </s>
-    pad_token: <pad>
     unk_token: <unk>
+    pad_token: <pad>
 cardData:
   language:
   - ms
@@ -57,8 +57,11 @@ safetensors:
   parameters:
     BF16: 316708608
   total: 316708608
+  totalFileSize: 633435016
 usedStorage: 5067444416
-downloadsAllTime: 1165
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 1297
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: embedding-model-mistral-349m-contrastive/checkpoint-321300
@@ -96,4 +99,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 633.4
 approxSizeMb: 633.4
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

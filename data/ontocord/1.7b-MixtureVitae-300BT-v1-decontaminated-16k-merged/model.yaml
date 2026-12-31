@@ -16,7 +16,7 @@ tags:
 - base_model:ontocord/1.7b-MixtureVitae-300BT-v1-decontaminated-16k
 - base_model:merge:ontocord/1.7b-MixtureVitae-300BT-v1-decontaminated-16k
 - region:us
-downloads: 7
+downloads: 10
 likes: 0
 modelId: ontocord/1.7b-MixtureVitae-300BT-v1-decontaminated-16k-merged
 author: ontocord
@@ -36,8 +36,8 @@ config:
   tokenizer_config:
     bos_token: <|endoftext|>
     eos_token: <end_of_turn>
-    pad_token: <end_of_turn>
     unk_token: <|endoftext|>
+    pad_token: <end_of_turn>
 cardData:
   base_model:
   - ontocord/1.7b-MixtureVitae-300BT-v1-decontaminated
@@ -68,8 +68,11 @@ safetensors:
   parameters:
     F16: 1714377728
   total: 1714377728
+  totalFileSize: 3428803968
 usedStorage: 3428803968
-downloadsAllTime: 334
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 386
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -111,4 +114,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 3428.8
 approxSizeMb: 3428.8
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

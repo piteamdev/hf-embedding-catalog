@@ -11,7 +11,7 @@ tags:
 - custom_code
 - arxiv:1910.09700
 - region:us
-downloads: 4
+downloads: 5
 likes: 0
 modelId: KejueAI/echo-v0_1_2-32b
 author: KejueAI
@@ -30,6 +30,9 @@ config:
   model_type: ultravox
   tokenizer_config:
     bos_token: null
+    eos_token: <|im_end|>
+    unk_token: null
+    pad_token: <|im_end|>
     chat_template: "{%- if tools %}\n    {{- '<|im_start|>system\\n' }}\n    {%- if messages[0].role == 'system' %}\n    \
       \    {{- messages[0].content + '\\n\\n' }}\n    {%- endif %}\n    {{- \"# Tools\\n\\nYou may call one or more functions\
       \ to assist with the user query.\\n\\nYou are provided with function signatures within <tools></tools> XML tags:\\n<tools>\"\
@@ -67,9 +70,6 @@ config:
       ) %}\n            {{- '<|im_end|>\\n' }}\n        {%- endif %}\n    {%- endif %}\n{%- endfor %}\n{%- if add_generation_prompt\
       \ %}\n    {{- '<|im_start|>assistant\\n' }}\n    {%- if enable_thinking is defined and enable_thinking is false %}\n\
       \        {{- '<think>\\n\\n</think>\\n\\n' }}\n    {%- endif %}\n{%- endif %}"
-    eos_token: <|im_end|>
-    pad_token: <|im_end|>
-    unk_token: null
 cardData:
   library_name: transformers
   tags: []
@@ -115,8 +115,11 @@ safetensors:
   parameters:
     BF16: 52441088
   total: 52441088
+  totalFileSize: 104882656
 usedStorage: 68398397904
-downloadsAllTime: 277
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 320
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -193,4 +196,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 67008.1
 approxSizeMb: 104.9
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

@@ -1,0 +1,505 @@
+_id: 6b33d06b4a9f81a835a5cafc
+id: smokeyb2699/personaplex-omni-vision-tool-heretic
+private: false
+pipeline_tag: feature-extraction
+library_name: transformers
+tags:
+- transformers
+- safetensors
+- gguf
+- personaplex_omni
+- feature-extraction
+- personaplex
+- moshi
+- qwen2_5_vl
+- multimodal
+- tool-calling
+- speech
+- heretic
+- 4-bit
+- custom_code
+- license:other
+- endpoints_compatible
+- 8-bit
+- region:us
+- conversational
+downloads: 0
+likes: 1
+modelId: smokeyb2699/personaplex-omni-vision-tool-heretic
+author: smokeyb2699
+sha: edc1d8f87d5ad55dfa8fb441bd81de35e7bb1398
+lastModified: '2026-12-29T18:34:17.000Z'
+gated: false
+disabled: false
+model-index: null
+config:
+  architectures:
+  - PersonaPlexOmniModel
+  auto_map:
+    AutoModel: modeling_personaplex_omni.PersonaPlexOmniModel
+  model_type: personaplex_omni
+  tokenizer_config:
+    bos_token: null
+    eos_token: <|im_end|>
+    unk_token: null
+    pad_token: <|endoftext|>
+    chat_template: "{%- set image_count = namespace(value=0) -%}{%- set video_count = namespace(value=0) -%}{%- if tools %}\n\
+      \    {{- '<|im_start|>system\\n' }}\n    {%- if messages[0]['role'] == 'system' %}\n        {{- messages[0]['content']\
+      \ }}\n    {%- else %}\n        {{- 'You are PersonaPlex-VL, a helpful multimodal voice, reasoning, and tool-calling\
+      \ assistant.' }}\n    {%- endif %}\n    {{- \"\\n\\n# Tools\\n\\nYou may call one or more functions to assist with the\
+      \ user query.\\n\\nYou are provided with function signatures within <tools></tools> XML tags:\\n<tools>\" }}\n    {%-\
+      \ for tool in tools %}\n        {{- \"\\n\" }}\n        {{- tool | tojson }}\n    {%- endfor %}\n    {{- \"\\n</tools>\\\
+      n\\nFor each function call, return a json object with function name and arguments within <tool_call></tool_call> XML\
+      \ tags:\\n<tool_call>\\n{\\\"name\\\": <function-name>, \\\"arguments\\\": <args-json-object>}\\n</tool_call><|im_end|>\\\
+      n\" }}\n{%- else %}\n    {%- if messages[0]['role'] == 'system' %}\n        {{- '<|im_start|>system\\n' + messages[0]['content']\
+      \ + '<|im_end|>\\n' }}\n    {%- else %}\n        {{- '<|im_start|>system\\nYou are PersonaPlex-VL, a helpful multimodal\
+      \ voice, reasoning, and tool-calling assistant.<|im_end|>\\n' }}\n    {%- endif %}\n{%- endif %}\n{%- for message in\
+      \ messages %}\n    {%- if (message.role == \"user\") or (message.role == \"system\" and not loop.first) or (message.role\
+      \ == \"assistant\" and not message.tool_calls) %}\n        {{- '<|im_start|>' + message.role + '\\n' }}\n        {%-\
+      \ if message.content is string %}\n            {{- message.content }}\n        {%- else %}\n            {%- for content\
+      \ in message.content %}\n                {%- if content['type'] == 'image' or 'image' in content or 'image_url' in content\
+      \ %}\n                    {%- set image_count.value = image_count.value + 1 %}\n                    {%- if add_vision_id\
+      \ %}Picture {{ image_count.value }}: {% endif %}<|vision_start|><|image_pad|><|vision_end|>\n                {%- elif\
+      \ content['type'] == 'video' or 'video' in content %}\n                    {%- set video_count.value = video_count.value\
+      \ + 1 %}\n                    {%- if add_vision_id %}Video {{ video_count.value }}: {% endif %}<|vision_start|><|video_pad|><|vision_end|>\n\
+      \                {%- elif 'text' in content %}\n                    {{- content['text'] }}\n                {%- endif\
+      \ %}\n            {%- endfor %}\n        {%- endif %}\n        {{- '<|im_end|>\\n' }}\n    {%- elif message.role ==\
+      \ \"assistant\" %}\n        {{- '<|im_start|>' + message.role }}\n        {%- if message.content %}\n            {{-\
+      \ '\\n' + message.content }}\n        {%- endif %}\n        {%- for tool_call in message.tool_calls %}\n           \
+      \ {%- if tool_call.function is defined %}\n                {%- set tool_call = tool_call.function %}\n            {%-\
+      \ endif %}\n            {{- '\\n<tool_call>\\n{\"name\": \"' }}\n            {{- tool_call.name }}\n            {{-\
+      \ '\", \"arguments\": ' }}\n            {{- tool_call.arguments | tojson }}\n            {{- '}\\n</tool_call>' }}\n\
+      \        {%- endfor %}\n        {{- '<|im_end|>\\n' }}\n    {%- elif message.role == \"tool\" %}\n        {%- if (loop.index0\
+      \ == 0) or (messages[loop.index0 - 1].role != \"tool\") %}\n            {{- '<|im_start|>user' }}\n        {%- endif\
+      \ %}\n        {{- '\\n<tool_response>\\n' }}\n        {{- message.content }}\n        {{- '\\n</tool_response>' }}\n\
+      \        {%- if loop.last or (messages[loop.index0 + 1].role != \"tool\") %}\n            {{- '<|im_end|>\\n' }}\n \
+      \       {%- endif %}\n    {%- endif %}\n{%- endfor %}\n{%- if add_generation_prompt %}\n    {{- '<|im_start|>assistant\\\
+      n' }}\n{%- endif %}"
+  processor_config:
+    chat_template: "{%- set image_count = namespace(value=0) -%}{%- set video_count = namespace(value=0) -%}{%- if tools %}\n\
+      \    {{- '<|im_start|>system\\n' }}\n    {%- if messages[0]['role'] == 'system' %}\n        {{- messages[0]['content']\
+      \ }}\n    {%- else %}\n        {{- 'You are PersonaPlex-VL, a helpful multimodal voice, reasoning, and tool-calling\
+      \ assistant.' }}\n    {%- endif %}\n    {{- \"\\n\\n# Tools\\n\\nYou may call one or more functions to assist with the\
+      \ user query.\\n\\nYou are provided with function signatures within <tools></tools> XML tags:\\n<tools>\" }}\n    {%-\
+      \ for tool in tools %}\n        {{- \"\\n\" }}\n        {{- tool | tojson }}\n    {%- endfor %}\n    {{- \"\\n</tools>\\\
+      n\\nFor each function call, return a json object with function name and arguments within <tool_call></tool_call> XML\
+      \ tags:\\n<tool_call>\\n{\\\"name\\\": <function-name>, \\\"arguments\\\": <args-json-object>}\\n</tool_call><|im_end|>\\\
+      n\" }}\n{%- else %}\n    {%- if messages[0]['role'] == 'system' %}\n        {{- '<|im_start|>system\\n' + messages[0]['content']\
+      \ + '<|im_end|>\\n' }}\n    {%- else %}\n        {{- '<|im_start|>system\\nYou are PersonaPlex-VL, a helpful multimodal\
+      \ voice, reasoning, and tool-calling assistant.<|im_end|>\\n' }}\n    {%- endif %}\n{%- endif %}\n{%- for message in\
+      \ messages %}\n    {%- if (message.role == \"user\") or (message.role == \"system\" and not loop.first) or (message.role\
+      \ == \"assistant\" and not message.tool_calls) %}\n        {{- '<|im_start|>' + message.role + '\\n' }}\n        {%-\
+      \ if message.content is string %}\n            {{- message.content }}\n        {%- else %}\n            {%- for content\
+      \ in message.content %}\n                {%- if content['type'] == 'image' or 'image' in content or 'image_url' in content\
+      \ %}\n                    {%- set image_count.value = image_count.value + 1 %}\n                    {%- if add_vision_id\
+      \ %}Picture {{ image_count.value }}: {% endif %}<|vision_start|><|image_pad|><|vision_end|>\n                {%- elif\
+      \ content['type'] == 'video' or 'video' in content %}\n                    {%- set video_count.value = video_count.value\
+      \ + 1 %}\n                    {%- if add_vision_id %}Video {{ video_count.value }}: {% endif %}<|vision_start|><|video_pad|><|vision_end|>\n\
+      \                {%- elif 'text' in content %}\n                    {{- content['text'] }}\n                {%- endif\
+      \ %}\n            {%- endfor %}\n        {%- endif %}\n        {{- '<|im_end|>\\n' }}\n    {%- elif message.role ==\
+      \ \"assistant\" %}\n        {{- '<|im_start|>' + message.role }}\n        {%- if message.content %}\n            {{-\
+      \ '\\n' + message.content }}\n        {%- endif %}\n        {%- for tool_call in message.tool_calls %}\n           \
+      \ {%- if tool_call.function is defined %}\n                {%- set tool_call = tool_call.function %}\n            {%-\
+      \ endif %}\n            {{- '\\n<tool_call>\\n{\"name\": \"' }}\n            {{- tool_call.name }}\n            {{-\
+      \ '\", \"arguments\": ' }}\n            {{- tool_call.arguments | tojson }}\n            {{- '}\\n</tool_call>' }}\n\
+      \        {%- endfor %}\n        {{- '<|im_end|>\\n' }}\n    {%- elif message.role == \"tool\" %}\n        {%- if (loop.index0\
+      \ == 0) or (messages[loop.index0 - 1].role != \"tool\") %}\n            {{- '<|im_start|>user' }}\n        {%- endif\
+      \ %}\n        {{- '\\n<tool_response>\\n' }}\n        {{- message.content }}\n        {{- '\\n</tool_response>' }}\n\
+      \        {%- if loop.last or (messages[loop.index0 + 1].role != \"tool\") %}\n            {{- '<|im_end|>\\n' }}\n \
+      \       {%- endif %}\n    {%- endif %}\n{%- endfor %}\n{%- if add_generation_prompt %}\n    {{- '<|im_start|>assistant\\\
+      n' }}\n{%- endif %}"
+  chat_template_jinja: "{%- set image_count = namespace(value=0) -%}{%- set video_count = namespace(value=0) -%}{%- if tools\
+    \ %}\n    {{- '<|im_start|>system\\n' }}\n    {%- if messages[0]['role'] == 'system' %}\n        {{- messages[0]['content']\
+    \ }}\n    {%- else %}\n        {{- 'You are PersonaPlex-VL, a helpful multimodal voice, reasoning, and tool-calling assistant.'\
+    \ }}\n    {%- endif %}\n    {{- \"\\n\\n# Tools\\n\\nYou may call one or more functions to assist with the user query.\\\
+    n\\nYou are provided with function signatures within <tools></tools> XML tags:\\n<tools>\" }}\n    {%- for tool in tools\
+    \ %}\n        {{- \"\\n\" }}\n        {{- tool | tojson }}\n    {%- endfor %}\n    {{- \"\\n</tools>\\n\\nFor each function\
+    \ call, return a json object with function name and arguments within <tool_call></tool_call> XML tags:\\n<tool_call>\\\
+    n{\\\"name\\\": <function-name>, \\\"arguments\\\": <args-json-object>}\\n</tool_call><|im_end|>\\n\" }}\n{%- else %}\n\
+    \    {%- if messages[0]['role'] == 'system' %}\n        {{- '<|im_start|>system\\n' + messages[0]['content'] + '<|im_end|>\\\
+    n' }}\n    {%- else %}\n        {{- '<|im_start|>system\\nYou are PersonaPlex-VL, a helpful multimodal voice, reasoning,\
+    \ and tool-calling assistant.<|im_end|>\\n' }}\n    {%- endif %}\n{%- endif %}\n{%- for message in messages %}\n    {%-\
+    \ if (message.role == \"user\") or (message.role == \"system\" and not loop.first) or (message.role == \"assistant\" and\
+    \ not message.tool_calls) %}\n        {{- '<|im_start|>' + message.role + '\\n' }}\n        {%- if message.content is\
+    \ string %}\n            {{- message.content }}\n        {%- else %}\n            {%- for content in message.content %}\n\
+    \                {%- if content['type'] == 'image' or 'image' in content or 'image_url' in content %}\n              \
+    \      {%- set image_count.value = image_count.value + 1 %}\n                    {%- if add_vision_id %}Picture {{ image_count.value\
+    \ }}: {% endif %}<|vision_start|><|image_pad|><|vision_end|>\n                {%- elif content['type'] == 'video' or 'video'\
+    \ in content %}\n                    {%- set video_count.value = video_count.value + 1 %}\n                    {%- if\
+    \ add_vision_id %}Video {{ video_count.value }}: {% endif %}<|vision_start|><|video_pad|><|vision_end|>\n            \
+    \    {%- elif 'text' in content %}\n                    {{- content['text'] }}\n                {%- endif %}\n       \
+    \     {%- endfor %}\n        {%- endif %}\n        {{- '<|im_end|>\\n' }}\n    {%- elif message.role == \"assistant\"\
+    \ %}\n        {{- '<|im_start|>' + message.role }}\n        {%- if message.content %}\n            {{- '\\n' + message.content\
+    \ }}\n        {%- endif %}\n        {%- for tool_call in message.tool_calls %}\n            {%- if tool_call.function\
+    \ is defined %}\n                {%- set tool_call = tool_call.function %}\n            {%- endif %}\n            {{-\
+    \ '\\n<tool_call>\\n{\"name\": \"' }}\n            {{- tool_call.name }}\n            {{- '\", \"arguments\": ' }}\n \
+    \           {{- tool_call.arguments | tojson }}\n            {{- '}\\n</tool_call>' }}\n        {%- endfor %}\n      \
+    \  {{- '<|im_end|>\\n' }}\n    {%- elif message.role == \"tool\" %}\n        {%- if (loop.index0 == 0) or (messages[loop.index0\
+    \ - 1].role != \"tool\") %}\n            {{- '<|im_start|>user' }}\n        {%- endif %}\n        {{- '\\n<tool_response>\\\
+    n' }}\n        {{- message.content }}\n        {{- '\\n</tool_response>' }}\n        {%- if loop.last or (messages[loop.index0\
+    \ + 1].role != \"tool\") %}\n            {{- '<|im_end|>\\n' }}\n        {%- endif %}\n    {%- endif %}\n{%- endfor %}\n\
+    {%- if add_generation_prompt %}\n    {{- '<|im_start|>assistant\\n' }}\n{%- endif %}"
+cardData:
+  library_name: transformers
+  tags:
+  - personaplex
+  - moshi
+  - qwen2_5_vl
+  - multimodal
+  - tool-calling
+  - speech
+  - heretic
+  - 4-bit
+  license: other
+transformersInfo:
+  auto_model: AutoModel
+  custom_class: modeling_personaplex_omni.PersonaPlexOmniModel
+  pipeline_tag: feature-extraction
+gguf:
+  total: 3085938688
+  architecture: qwen2vl
+  context_length: 128000
+  chat_template: "{%- set image_count = namespace(value=0) -%}{%- set video_count = namespace(value=0) -%}{%- if tools %}\n\
+    \    {{- '<|im_start|>system\\n' }}\n    {%- if messages[0]['role'] == 'system' %}\n        {{- messages[0]['content']\
+    \ }}\n    {%- else %}\n        {{- 'You are PersonaPlex-VL, a helpful multimodal voice, reasoning, and tool-calling assistant.'\
+    \ }}\n    {%- endif %}\n    {{- \"\\n\\n# Tools\\n\\nYou may call one or more functions to assist with the user query.\\\
+    n\\nYou are provided with function signatures within <tools></tools> XML tags:\\n<tools>\" }}\n    {%- for tool in tools\
+    \ %}\n        {{- \"\\n\" }}\n        {{- tool | tojson }}\n    {%- endfor %}\n    {{- \"\\n</tools>\\n\\nFor each function\
+    \ call, return a json object with function name and arguments within <tool_call></tool_call> XML tags:\\n<tool_call>\\\
+    n{\\\"name\\\": <function-name>, \\\"arguments\\\": <args-json-object>}\\n</tool_call><|im_end|>\\n\" }}\n{%- else %}\n\
+    \    {%- if messages[0]['role'] == 'system' %}\n        {{- '<|im_start|>system\\n' + messages[0]['content'] + '<|im_end|>\\\
+    n' }}\n    {%- else %}\n        {{- '<|im_start|>system\\nYou are PersonaPlex-VL, a helpful multimodal voice, reasoning,\
+    \ and tool-calling assistant.<|im_end|>\\n' }}\n    {%- endif %}\n{%- endif %}\n{%- for message in messages %}\n    {%-\
+    \ if (message.role == \"user\") or (message.role == \"system\" and not loop.first) or (message.role == \"assistant\" and\
+    \ not message.tool_calls) %}\n        {{- '<|im_start|>' + message.role + '\\n' }}\n        {%- if message.content is\
+    \ string %}\n            {{- message.content }}\n        {%- else %}\n            {%- for content in message.content %}\n\
+    \                {%- if content['type'] == 'image' or 'image' in content or 'image_url' in content %}\n              \
+    \      {%- set image_count.value = image_count.value + 1 %}\n                    {%- if add_vision_id %}Picture {{ image_count.value\
+    \ }}: {% endif %}<|vision_start|><|image_pad|><|vision_end|>\n                {%- elif content['type'] == 'video' or 'video'\
+    \ in content %}\n                    {%- set video_count.value = video_count.value + 1 %}\n                    {%- if\
+    \ add_vision_id %}Video {{ video_count.value }}: {% endif %}<|vision_start|><|video_pad|><|vision_end|>\n            \
+    \    {%- elif 'text' in content %}\n                    {{- content['text'] }}\n                {%- endif %}\n       \
+    \     {%- endfor %}\n        {%- endif %}\n        {{- '<|im_end|>\\n' }}\n    {%- elif message.role == \"assistant\"\
+    \ %}\n        {{- '<|im_start|>' + message.role }}\n        {%- if message.content %}\n            {{- '\\n' + message.content\
+    \ }}\n        {%- endif %}\n        {%- for tool_call in message.tool_calls %}\n            {%- if tool_call.function\
+    \ is defined %}\n                {%- set tool_call = tool_call.function %}\n            {%- endif %}\n            {{-\
+    \ '\\n<tool_call>\\n{\"name\": \"' }}\n            {{- tool_call.name }}\n            {{- '\", \"arguments\": ' }}\n \
+    \           {{- tool_call.arguments | tojson }}\n            {{- '}\\n</tool_call>' }}\n        {%- endfor %}\n      \
+    \  {{- '<|im_end|>\\n' }}\n    {%- elif message.role == \"tool\" %}\n        {%- if (loop.index0 == 0) or (messages[loop.index0\
+    \ - 1].role != \"tool\") %}\n            {{- '<|im_start|>user' }}\n        {%- endif %}\n        {{- '\\n<tool_response>\\\
+    n' }}\n        {{- message.content }}\n        {{- '\\n</tool_response>' }}\n        {%- if loop.last or (messages[loop.index0\
+    \ + 1].role != \"tool\") %}\n            {{- '<|im_end|>\\n' }}\n        {%- endif %}\n    {%- endif %}\n{%- endfor %}\n\
+    {%- if add_generation_prompt %}\n    {{- '<|im_start|>assistant\\n' }}\n{%- endif %}"
+  bos_token: <|endoftext|>
+  eos_token: <|im_end|>
+  totalFileSize: 1929912064
+siblings:
+- rfilename: .gitattributes
+- rfilename: PersonaPlex_Vision_ToolCall_Abliterated.ipynb
+- rfilename: README.md
+- rfilename: chat_template.jinja
+- rfilename: chat_template.json
+- rfilename: combined_checkpoint_report.json
+- rfilename: config.json
+- rfilename: mmproj-personaplex-qwen25vl-3b-q8_0.gguf
+- rfilename: model-00001-of-00005.safetensors
+- rfilename: model-00002-of-00005.safetensors
+- rfilename: model-00003-of-00005.safetensors
+- rfilename: model-00004-of-00005.safetensors
+- rfilename: model-00005-of-00005.safetensors
+- rfilename: model.safetensors.index.json
+- rfilename: modeling_personaplex_omni.py
+- rfilename: optimization_report.json
+- rfilename: personaplex-omni-fusion/fusion_projector.safetensors
+- rfilename: personaplex-omni-fusion/fusion_report.json
+- rfilename: personaplex-omni-fusion/personaplex_heretic_recipe.safetensors
+- rfilename: personaplex-omni-fusion/personaplex_omni_model.py
+- rfilename: personaplex-omni-fusion/personaplex_omni_server.py
+- rfilename: personaplex-qwen25vl-3b-abliterated-Q4_K_M.gguf
+- rfilename: personaplex_7b_colab_report.json
+- rfilename: processor_config.json
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+- rfilename: tokenizer_spm_32k_3.model
+- rfilename: training_report.json
+- rfilename: voices.tgz
+spaces: []
+createdAt: '2026-12-29T15:23:23.000Z'
+safetensors:
+  parameters:
+    F32: 97013665
+    F16: 1508198400
+    U8: 5492279789
+  total: 7097491854
+  totalFileSize: 8898133906
+usedStorage: 11761000672
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson:
+  model_type: personaplex_omni
+  architectures:
+  - PersonaPlexOmniModel
+  auto_map:
+    AutoModel: modeling_personaplex_omni.PersonaPlexOmniModel
+  vlm_config:
+    transformers_version: 5.24.1
+    architectures:
+    - Qwen2_5_VLForConditionalGeneration
+    output_hidden_states: false
+    return_dict: true
+    dtype: bfloat16
+    chunk_size_feed_forward: 0
+    is_encoder_decoder: false
+    id2label:
+      '0': LABEL_0
+      '1': LABEL_1
+    label2id:
+      LABEL_0: 0
+      LABEL_1: 1
+    problem_type: null
+    text_config:
+      architectures: null
+      output_hidden_states: false
+      return_dict: true
+      dtype: bfloat16
+      chunk_size_feed_forward: 0
+      is_encoder_decoder: false
+      id2label:
+        '0': LABEL_0
+        '1': LABEL_1
+      label2id:
+        LABEL_0: 0
+        LABEL_1: 1
+      problem_type: null
+      vocab_size: 151936
+      hidden_size: 2048
+      intermediate_size: 11008
+      num_hidden_layers: 36
+      num_attention_heads: 16
+      num_key_value_heads: 2
+      hidden_act: silu
+      max_position_embeddings: 128000
+      initializer_range: 0.02
+      rms_norm_eps: 1.0e-06
+      use_cache: true
+      use_sliding_window: false
+      sliding_window: null
+      max_window_layers: 70
+      layer_types:
+      - full_attention
+      - full_attention
+      - full_attention
+      - full_attention
+      - full_attention
+      - full_attention
+      - full_attention
+      - full_attention
+      - full_attention
+      - full_attention
+      - full_attention
+      - full_attention
+      - full_attention
+      - full_attention
+      - full_attention
+      - full_attention
+      - full_attention
+      - full_attention
+      - full_attention
+      - full_attention
+      - full_attention
+      - full_attention
+      - full_attention
+      - full_attention
+      - full_attention
+      - full_attention
+      - full_attention
+      - full_attention
+      - full_attention
+      - full_attention
+      - full_attention
+      - full_attention
+      - full_attention
+      - full_attention
+      - full_attention
+      - full_attention
+      attention_dropout: 0.0
+      rope_parameters:
+        type: mrope
+        mrope_section:
+        - 16
+        - 24
+        - 24
+        rope_theta: 1000000.0
+        rope_type: default
+      bos_token_id: 151643
+      eos_token_id: 151645
+      pad_token_id: null
+      _name_or_path: ''
+      model_type: qwen2_5_vl_text
+      output_attentions: false
+    vision_config:
+      architectures: null
+      output_hidden_states: false
+      return_dict: true
+      dtype: null
+      chunk_size_feed_forward: 0
+      is_encoder_decoder: false
+      id2label:
+        '0': LABEL_0
+        '1': LABEL_1
+      label2id:
+        LABEL_0: 0
+        LABEL_1: 1
+      problem_type: null
+      depth: 32
+      hidden_size: 1280
+      hidden_act: silu
+      intermediate_size: 3420
+      num_heads: 16
+      in_channels: 3
+      patch_size: 14
+      spatial_merge_size: 2
+      temporal_patch_size: 2
+      tokens_per_second: 2
+      window_size: 112
+      out_hidden_size: 2048
+      fullatt_block_indexes:
+      - 7
+      - 15
+      - 23
+      - 31
+      initializer_range: 0.02
+      rope_parameters:
+        rope_theta: 10000.0
+        rope_type: axial
+      _name_or_path: ''
+      in_chans: 3
+      spatial_patch_size: 14
+      model_type: qwen2_5_vl_vision
+      output_attentions: false
+    image_token_id: 151655
+    video_token_id: 151656
+    vision_start_token_id: 151652
+    vision_end_token_id: 151653
+    tie_word_embeddings: true
+    _name_or_path: Qwen/Qwen2.5-VL-3B-Instruct
+    vision_token_id: 151654
+    model_type: qwen2_5_vl
+    output_attentions: false
+  personaplex_config:
+    dim: 4096
+    text_card: 32000
+    existing_text_padding_id: 3
+    n_q: 16
+    dep_q: 16
+    card: 2048
+    num_heads: 32
+    num_layers: 32
+    hidden_scale: 4.125
+    causal: true
+    layer_scale: null
+    context: 3000
+    max_period: 10000
+    gating: silu
+    norm: rms_norm_f32
+    positional_embedding: rope
+    depformer_dim: 1024
+    depformer_dim_feedforward: 4224
+    depformer_num_heads: 16
+    depformer_num_layers: 6
+    depformer_layer_scale: null
+    depformer_multi_linear: true
+    depformer_context: 8
+    depformer_max_period: 10000
+    depformer_gating: silu
+    depformer_pos_emb: none
+    depformer_weights_per_step: true
+    delays:
+    - 0
+    - 0
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 0
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+  mimi_config:
+    sample_rate: 24000
+    channels: 1
+    frame_rate: 12.5
+    seanet:
+      channels: 1
+      dimension: 512
+      causal: true
+      n_filters: 64
+      n_residual_layers: 1
+      activation: ELU
+      compress: 2
+      dilation_base: 2
+      disable_norm_outer_blocks: 0
+      kernel_size: 7
+      residual_kernel_size: 3
+      last_kernel_size: 3
+      norm: none
+      pad_mode: constant
+      ratios:
+      - 8
+      - 6
+      - 5
+      - 4
+      true_skip: true
+    quantizer:
+      dimension: 256
+      n_q: 32
+      bins: 2048
+      input_dimension: 512
+      output_dimension: 512
+    transformer:
+      d_model: 512
+      num_heads: 8
+      num_layers: 8
+      causal: true
+      layer_scale: 0.01
+      context: 250
+      conv_layout: true
+      max_period: 10000
+      gating: none
+      norm: layer_norm
+      positional_embedding: rope
+      dim_feedforward: 2048
+      input_dimension: 512
+      output_dimensions:
+      - 512
+  projector_config:
+    src_dim: 2048
+    dst_dim: 4096
+    num_queries: 16
+    attn_inner_dim: 1024
+    num_heads: 8
+    mlp_hidden_dim: 4096
+  quantization_metadata:
+    method: bitsandbytes_nf4_prequantized_safetensors
+    quant_type: nf4
+    double_quant: true
+    compute_dtype: float16
+    vlm_provenance: 'LoRA-SFT (eval loss 0.5202->0.0026) + Heretic Trial #10 (KL=0.0746, 95.31% sep drop) dequantized from
+      verified Q4_K_M GGUF + frozen FP16 ViT'
+    personaplex_provenance: 'nvidia/personaplex-7b-v1 + baked Heretic Trial #3 (KL=0.0175, 95.95% sep drop) across all 64
+      Helium residual-write matrices'
+    fusion_projector_provenance: CrossSpaceFusionProjector trained end-to-end through 4-bit Heretic PersonaPlex-7B (eval CE
+      loss 9.9619->2.8092)
+onnxFiles: {}
+safetensorsSizeMb: 8965.3
+approxSizeMb: 8896.7
+fetchedAt: '2026-12-31T10:30:21.000Z'

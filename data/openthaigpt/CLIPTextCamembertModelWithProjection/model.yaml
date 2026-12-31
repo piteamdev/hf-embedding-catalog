@@ -15,7 +15,7 @@ tags:
 - arxiv:1801.06146
 - license:mit
 - region:us
-downloads: 7
+downloads: 31
 likes: 6
 modelId: openthaigpt/CLIPTextCamembertModelWithProjection
 author: openthaigpt
@@ -23,6 +23,7 @@ sha: 51d4f57ff58b44851e47686ec09062a40c79dff2
 lastModified: '2024-04-22T07:10:51.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -33,12 +34,12 @@ config:
   model_type: clip_text_camembert
   tokenizer_config:
     bos_token: <s>
-    cls_token: <s>
     eos_token: </s>
-    mask_token: <mask>
-    pad_token: <pad>
-    sep_token: </s>
     unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
+    mask_token: <mask>
 cardData:
   language:
   - th
@@ -68,8 +69,11 @@ safetensors:
   parameters:
     F32: 105637632
   total: 105637632
+  totalFileSize: 422575160
 usedStorage: 423479853
-downloadsAllTime: 3592
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 3737
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: /project/lt200056-opgpth/knot/myscript/Multimodal/Continue_Training_CLIP/Experiment/contrastive/outputs/pretrained_caption_model
@@ -105,4 +109,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 422.6
 approxSizeMb: 422.6
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

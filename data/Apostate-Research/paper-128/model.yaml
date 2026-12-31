@@ -1,0 +1,72 @@
+_id: 6b353e483619b5aadca2f760
+id: Apostate-Research/paper-128
+private: false
+pipeline_tag: feature-extraction
+library_name: pytorch
+tags:
+- pytorch
+- retrieval
+- embeddings
+- safetensors
+- local
+- feature-extraction
+- dataset:Apostate-Research/paper-retrieval-2026-12
+- base_model:google/embeddinggemma-2
+- base_model:finetune:google/embeddinggemma-2
+- license:agpl-3.0
+- region:us
+downloads: 0
+likes: 1
+modelId: Apostate-Research/paper-128
+author: Apostate-Research
+sha: d527be2c45046caf6398c73f748396ad3327ce94
+lastModified: '2026-12-31T02:19:56.000Z'
+gated: false
+disabled: false
+model-index: null
+config: {}
+cardData:
+  license: agpl-3.0
+  base_model: google/embeddinggemma-2
+  datasets:
+  - Apostate-Research/paper-retrieval-2026-12
+  pipeline_tag: feature-extraction
+  library_name: pytorch
+  tags:
+  - retrieval
+  - embeddings
+  - safetensors
+  - local
+siblings:
+- rfilename: .gitattributes
+- rfilename: LICENSE
+- rfilename: README.md
+- rfilename: SHA256SUMS
+- rfilename: base-hashes
+- rfilename: encode_data.py
+- rfilename: encoders.py
+- rfilename: fit.py
+- rfilename: index.html
+- rfilename: paper-128.safetensors
+- rfilename: paper.py
+- rfilename: papers.jsonl
+- rfilename: requirements.txt
+- rfilename: results.json
+- rfilename: score.py
+- rfilename: snapshot.py
+- rfilename: test_paper.py
+- rfilename: titles.safetensors
+- rfilename: training.json
+- rfilename: verify.py
+spaces: []
+createdAt: '2026-12-30T17:24:24.000Z'
+usedStorage: 907576
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson: null
+onnxFiles: {}
+safetensorsSizeMb: 0.9
+approxSizeMb: 0.0
+fetchedAt: '2026-12-31T10:30:21.000Z'

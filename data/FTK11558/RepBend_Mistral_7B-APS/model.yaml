@@ -14,7 +14,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 73
+downloads: 9
 likes: 0
 modelId: FTK11558/RepBend_Mistral_7B-APS
 author: FTK11558
@@ -24,14 +24,18 @@ gated: false
 disabled: false
 model-index: null
 config:
-  model_type: mistral
   architectures:
   - HookedMistralForCausalLM
   auto_map:
     AutoModel: HookedMistralForCausalLM.HookedMistralForCausalLM
     AutoModelForCausalLM: HookedMistralForCausalLM.HookedMistralForCausalLM
+  model_type: mistral
   tokenizer_config:
+    use_default_system_prompt: false
     bos_token: <s>
+    eos_token: </s>
+    unk_token: <unk>
+    pad_token: </s>
     chat_template: "{%- if messages[0]['role'] == 'system' %}\n    {%- set system_message = messages[0]['content'] %}\n  \
       \  {%- set loop_messages = messages[1:] %}\n{%- else %}\n    {%- set loop_messages = messages %}\n{%- endif %}\n\n{{-\
       \ bos_token }}\n{%- for message in loop_messages %}\n    {%- if (message['role'] == 'user') != (loop.index0 % 2 == 0)\
@@ -42,10 +46,6 @@ config:
       \ == 'assistant' %}\n        {{- ' ' + message['content'] + eos_token}}\n    {%- else %}\n        {{- raise_exception('Only\
       \ user and assistant roles are supported, with the exception of an initial optional system message!') }}\n    {%- endif\
       \ %}\n{%- endfor %}\n"
-    eos_token: </s>
-    pad_token: </s>
-    unk_token: <unk>
-    use_default_system_prompt: false
 cardData:
   library_name: transformers
   tags: []
@@ -75,8 +75,11 @@ safetensors:
   parameters:
     BF16: 7241732096
   total: 7241732096
+  totalFileSize: 14483521966
 usedStorage: 14566805808
-downloadsAllTime: 73
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 128
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: FTK11558/RepBend_Mistral_7B-APS
@@ -108,4 +111,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 14483.5
 approxSizeMb: 14483.5
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

@@ -17,7 +17,7 @@ tags:
 - endpoints_compatible
 - region:us
 - conversational
-downloads: 2
+downloads: 42
 likes: 0
 modelId: maxosai/BeisenAI-7B-Chat
 author: maxosai
@@ -35,13 +35,13 @@ config:
     AutoModelForCausalLM: modeling_qwen.QWenLMHeadModel
   model_type: qwen
   tokenizer_config:
+    eos_token: <|im_end|>
+    pad_token: <|im_end|>
     chat_template: '{% set system_message = ''You are a helpful assistant.'' %}{% if messages[0][''role''] == ''system'' %}{%
       set system_message = messages[0][''content''] %}{% endif %}{% if system_message is defined %}{{ ''<|im_start|>system\n''
       + system_message + ''<|im_end|>\n'' }}{% endif %}{% for message in messages %}{% set content = message[''content'']
       %}{% if message[''role''] == ''user'' %}{{ ''<|im_start|>user\n'' + content + ''<|im_end|>\n<|im_start|>assistant\n''
       }}{% elif message[''role''] == ''assistant'' %}{{ content + ''<|im_end|>'' + ''\n'' }}{% endif %}{% endfor %}'
-    eos_token: <|im_end|>
-    pad_token: <|im_end|>
 cardData:
   license: apache-2.0
   language:
@@ -102,8 +102,11 @@ safetensors:
   parameters:
     F16: 7721324544
   total: 7721324544
+  totalFileSize: 15442696853
 usedStorage: 30892589456
-downloadsAllTime: 309
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 546
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: BeisenAI-7B-Chat
@@ -148,4 +151,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 15442.7
 approxSizeMb: 15442.6
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

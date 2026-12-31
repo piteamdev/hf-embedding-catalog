@@ -11,7 +11,7 @@ tags:
 - custom_code
 - arxiv:1910.09700
 - region:us
-downloads: 8
+downloads: 46
 likes: 0
 modelId: wandb/deberta-base-relevance
 author: wandb
@@ -19,6 +19,7 @@ sha: 95b131239ee61870d28f8e2c9811b7f75ddc6a47
 lastModified: '2024-12-15T10:16:35.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -29,12 +30,12 @@ config:
   model_type: multihead
   tokenizer_config:
     bos_token: '[CLS]'
-    cls_token: '[CLS]'
     eos_token: '[SEP]'
-    mask_token: '[MASK]'
-    pad_token: '[PAD]'
-    sep_token: '[SEP]'
     unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
+    cls_token: '[CLS]'
+    mask_token: '[MASK]'
 cardData:
   library_name: transformers
   tags: []
@@ -59,8 +60,11 @@ safetensors:
   parameters:
     F32: 183836166
   total: 183836166
+  totalFileSize: 735369560
 usedStorage: 735369560
-downloadsAllTime: 42
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 154
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -89,4 +93,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 735.4
 approxSizeMb: 735.3
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

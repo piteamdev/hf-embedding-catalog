@@ -10,7 +10,7 @@ tags:
 - feature-extraction
 - custom_code
 - region:us
-downloads: 3
+downloads: 7
 likes: 0
 modelId: screenmate/minicpm_xval_iou_8d_4500
 author: screenmate
@@ -28,6 +28,9 @@ config:
   model_type: minicpmv
   tokenizer_config:
     bos_token: <|begin_of_text|>
+    eos_token: <|end_of_text|>
+    unk_token: <unk>
+    pad_token: '!'
     chat_template: '{% set loop_messages = messages %}{% for message in loop_messages %}{% set content = ''<|start_header_id|>''
       + message[''role''] + ''<|end_header_id|>
 
@@ -37,9 +40,6 @@ config:
 
 
       '' }}'
-    eos_token: <|end_of_text|>
-    pad_token: '!'
-    unk_token: <unk>
 transformersInfo:
   auto_model: AutoModel
   custom_class: openbmb/MiniCPM-Llama3-V-2_5--modeling_minicpmv.MiniCPMV
@@ -75,8 +75,11 @@ safetensors:
   parameters:
     BF16: 8654547184
   total: 8654547184
+  totalFileSize: 17309244786
 usedStorage: 17309317480
-downloadsAllTime: 22
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 66
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: checkpoints/minicpmv2_xval_iou/checkpoint-2750
@@ -130,4 +133,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 17309.2
 approxSizeMb: 17309.1
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

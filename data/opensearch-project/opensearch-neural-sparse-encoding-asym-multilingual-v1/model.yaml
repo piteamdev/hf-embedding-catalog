@@ -1,0 +1,180 @@
+_id: 6b32961842defca945231cd9
+id: opensearch-project/opensearch-neural-sparse-encoding-asym-multilingual-v1
+private: false
+pipeline_tag: feature-extraction
+library_name: sentence-transformers
+tags:
+- sentence-transformers
+- onnx
+- safetensors
+- milco_sparse
+- sparse-encoder
+- learned-sparse
+- opensearch
+- retrieval
+- passage-retrieval
+- document-expansion
+- bag-of-words
+- sparse
+- splade
+- asymmetric
+- multilingual
+- feature-extraction
+- custom_code
+- ar
+- bn
+- de
+- en
+- es
+- fa
+- fi
+- fr
+- hi
+- id
+- ja
+- ko
+- ru
+- sw
+- te
+- th
+- yo
+- zh
+- arxiv:2510.00671
+- base_model:ibm-granite/granite-embedding-97m-multilingual-r2
+- base_model:quantized:ibm-granite/granite-embedding-97m-multilingual-r2
+- license:apache-2.0
+- endpoints_compatible
+- region:us
+downloads: 0
+likes: 11
+modelId: opensearch-project/opensearch-neural-sparse-encoding-asym-multilingual-v1
+author: opensearch-project
+sha: 78d58ddbbe5978106f3aa4708471e1bc2fe1d851
+lastModified: '2026-12-30T00:22:50.000Z'
+gated: false
+disabled: false
+mask_token: <mask>
+model-index: null
+config:
+  architectures:
+  - MilcoSparseForMaskedLM
+  auto_map:
+    AutoConfig: configuration_milco_sparse.MilcoSparseConfig
+    AutoModel: modeling_milco_sparse.MilcoSparseForMaskedLM
+    AutoModelForMaskedLM: modeling_milco_sparse.MilcoSparseForMaskedLM
+  model_type: milco_sparse
+  tokenizer_config:
+    bos_token: <s>
+    eos_token: </s>
+    unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
+    mask_token: <mask>
+cardData:
+  language:
+  - multilingual
+  - ar
+  - bn
+  - de
+  - en
+  - es
+  - fa
+  - fi
+  - fr
+  - hi
+  - id
+  - ja
+  - ko
+  - ru
+  - sw
+  - te
+  - th
+  - yo
+  - zh
+  license: apache-2.0
+  pipeline_tag: feature-extraction
+  library_name: sentence-transformers
+  base_model:
+  - ibm-granite/granite-embedding-97m-multilingual-r2
+  - omai-research/milco-300m
+  tags:
+  - sentence-transformers
+  - sparse-encoder
+  - learned-sparse
+  - opensearch
+  - retrieval
+  - passage-retrieval
+  - document-expansion
+  - bag-of-words
+  - sparse
+  - splade
+  - asymmetric
+  - multilingual
+siblings:
+- rfilename: .gitattributes
+- rfilename: README.md
+- rfilename: assets/opensearch-neural-sparse-encoding-asym-multilingual-v1-results.png
+- rfilename: assets/opensearch-neural-sparse-encoding-asym-multilingual-v1-sparsity.png
+- rfilename: config.json
+- rfilename: config_sentence_transformers.json
+- rfilename: configuration_milco_sparse.py
+- rfilename: document_1_SpladePooling/config.json
+- rfilename: model.safetensors
+- rfilename: modeling_milco_sparse.py
+- rfilename: modules.json
+- rfilename: onnx/query_encoder_int8.onnx
+- rfilename: query_0_MLMTransformer/config.json
+- rfilename: query_0_MLMTransformer/configuration_milco_sparse.py
+- rfilename: query_0_MLMTransformer/model.safetensors
+- rfilename: query_0_MLMTransformer/modeling_milco_sparse.py
+- rfilename: query_0_MLMTransformer/sentence_bert_config.json
+- rfilename: query_0_MLMTransformer/special_tokens_map.json
+- rfilename: query_0_MLMTransformer/tokenizer.json
+- rfilename: query_0_MLMTransformer/tokenizer_config.json
+- rfilename: query_1_SpladePooling/config.json
+- rfilename: router_config.json
+- rfilename: sentence_bert_config.json
+- rfilename: special_tokens_map.json
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+spaces:
+- MTEB-BR/leaderboard
+createdAt: '2026-12-28T17:02:16.000Z'
+safetensors:
+  parameters:
+    F32: 330052980
+  total: 330052980
+  totalFileSize: 1320228568
+usedStorage: 1985586103
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson:
+  architectures:
+  - MilcoSparseForMaskedLM
+  auto_map:
+    AutoConfig: configuration_milco_sparse.MilcoSparseConfig
+    AutoModel: modeling_milco_sparse.MilcoSparseForMaskedLM
+    AutoModelForMaskedLM: modeling_milco_sparse.MilcoSparseForMaskedLM
+  backbone_config:
+    _name_or_path: Alibaba-NLP/gte-multilingual-base
+    _revision: 9bbca17d9273fd0d03d5725c7a4b0f6b45142062
+    model_type: gte
+  connector_type: linear
+  en_hidden_size: 768
+  en_vocab_size: 30522
+  layer_norm_eps: 1.0e-12
+  m_hidden_size: 768
+  mlp_hidden: 1536
+  model_type: milco_sparse
+  torch_dtype: float32
+  transformers_version: 4.51.3
+  token_k: 16
+  prune_alpha: 0.0
+onnxFiles:
+  onnx/query_encoder_int8.onnx: 125.5
+safetensorsSizeMb: 1817.0
+approxSizeMb: 1320.2
+fetchedAt: '2026-12-31T10:30:21.000Z'

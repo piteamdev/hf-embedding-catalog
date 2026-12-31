@@ -11,7 +11,7 @@ tags:
 - generated_from_trainer
 - custom_code
 - region:us
-downloads: 205
+downloads: 38
 likes: 0
 modelId: liaad/srl-en_roberta-large_hf
 author: liaad
@@ -19,6 +19,7 @@ sha: 44158b366d564cca6b34e69b378bce0c54a09a28
 lastModified: '2024-07-18T16:01:22.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index:
 - name: srl-en_roberta-large_hf
   results: []
@@ -31,12 +32,12 @@ config:
   model_type: srl
   tokenizer_config:
     bos_token: <s>
-    cls_token: <s>
     eos_token: </s>
-    mask_token: <mask>
-    pad_token: <pad>
-    sep_token: </s>
     unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
+    mask_token: <mask>
 cardData:
   tags:
   - generated_from_trainer
@@ -66,8 +67,11 @@ safetensors:
   parameters:
     F32: 355453018
   total: 355453018
+  totalFileSize: 1421861880
 usedStorage: 1421866992
-downloadsAllTime: 1715
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 1931
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: liaad/srl-en_roberta-large_hf
@@ -267,4 +271,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1421.9
 approxSizeMb: 1421.8
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

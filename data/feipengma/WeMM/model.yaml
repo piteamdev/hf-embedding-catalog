@@ -10,7 +10,7 @@ tags:
 - feature-extraction
 - custom_code
 - region:us
-downloads: 2
+downloads: 10
 likes: 3
 modelId: feipengma/WeMM
 author: feipengma
@@ -19,17 +19,17 @@ lastModified: '2024-06-09T16:01:45.000Z'
 gated: false
 disabled: false
 config:
+  architectures:
+  - WemmForConditionalGeneration
   auto_map:
     AutoConfig: configuration_wemm.WeMMConfig
     AutoModel: modeling_wemm.WemmForConditionalGeneration
-  architectures:
-  - WemmForConditionalGeneration
   model_type: wemm_hf
   tokenizer_config:
     bos_token: <s>
     eos_token: </s>
-    pad_token: </s>
     unk_token: <unk>
+    pad_token: </s>
     chat_template: '{{ bos_token }}{% for message in messages %}{{''<|im_start|>'' + message[''role''] + ''
 
       '' + message[''content''] + ''<|im_end|>'' + ''
@@ -74,8 +74,11 @@ safetensors:
   parameters:
     BF16: 9557807344
   total: 9557807344
+  totalFileSize: 19115852990
 usedStorage: 19117228482
-downloadsAllTime: 2888
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 2949
 inferenceProviderMapping: {}
 configJson:
   auto_map:
@@ -480,4 +483,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 19115.8
 approxSizeMb: 19115.6
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

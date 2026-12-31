@@ -30,6 +30,8 @@ config:
   model_type: ultravox
   tokenizer_config:
     bos_token: <|begin_of_text|>
+    eos_token: <|eot_id|>
+    pad_token: <|finetune_right_pad_id|>
     chat_template: '{% set loop_messages = messages %}{% for message in loop_messages %}{% set content = ''<|start_header_id|>''
       + message[''role''] + ''<|end_header_id|>
 
@@ -39,8 +41,6 @@ config:
 
 
       '' }}{% endif %}'
-    eos_token: <|eot_id|>
-    pad_token: <|finetune_right_pad_id|>
 cardData:
   library_name: transformers
   tags: []
@@ -65,11 +65,14 @@ safetensors:
   parameters:
     F16: 50345984
   total: 50345984
+  totalFileSize: 100692440
 usedStorage: 117902360
+hashAlgorithm: sha1
+storageVersion: 1
 downloadsAllTime: 0
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 100.7
 approxSizeMb: 100.7
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

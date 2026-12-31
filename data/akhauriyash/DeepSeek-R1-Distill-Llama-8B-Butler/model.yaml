@@ -14,7 +14,7 @@ tags:
 - base_model:finetune:deepseek-ai/DeepSeek-R1-Distill-Llama-8B
 - license:mit
 - region:us
-downloads: 3
+downloads: 19
 likes: 0
 modelId: akhauriyash/DeepSeek-R1-Distill-Llama-8B-Butler
 author: akhauriyash
@@ -46,6 +46,7 @@ config:
       normalized: true
       rstrip: false
       single_word: false
+    unk_token: null
     pad_token:
       __type: AddedToken
       content: <｜end▁of▁sentence｜>
@@ -53,7 +54,6 @@ config:
       normalized: true
       rstrip: false
       single_word: false
-    unk_token: null
     chat_template: '{% if not add_generation_prompt is defined %}{% set add_generation_prompt = false %}{% endif %}{% set
       ns = namespace(is_first=false, is_tool=false, is_output_first=true, system_prompt='''') %}{%- for message in messages
       %}{%- if message[''role''] == ''system'' %}{% set ns.system_prompt = message[''content''] %}{%- endif %}{%- endfor %}{{bos_token}}{{ns.system_prompt}}{%-
@@ -113,9 +113,10 @@ safetensors:
   parameters:
     F32: 8113383424
   total: 8113383424
+  totalFileSize: 32453769963
 usedStorage: 74540173943
-downloadsAllTime: 164
-inferenceProviderMapping: {}
+hashAlgorithm: sha1
+storageVersion: 1
 configJson:
   architectures:
   - LlamaButlerForCausalLM
@@ -167,4 +168,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 32453.7
 approxSizeMb: 32453.5
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

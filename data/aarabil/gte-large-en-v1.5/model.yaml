@@ -13,7 +13,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 6
+downloads: 4
 likes: 0
 modelId: aarabil/gte-large-en-v1.5
 author: aarabil
@@ -21,6 +21,7 @@ sha: ec3cfc15f4e2d374e30da42e7870c68a498ce08d
 lastModified: '2025-09-19T10:26:20.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -35,11 +36,11 @@ config:
     AutoModelForTokenClassification: Alibaba-NLP/new-impl--modeling.NewForTokenClassification
   model_type: new
   tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
     cls_token: '[CLS]'
     mask_token: '[MASK]'
-    pad_token: '[PAD]'
-    sep_token: '[SEP]'
-    unk_token: '[UNK]'
 cardData:
   library_name: transformers
   tags: []
@@ -64,8 +65,11 @@ safetensors:
   parameters:
     F32: 434139136
   total: 434139136
+  totalFileSize: 1736585680
 usedStorage: 1736585680
-downloadsAllTime: 777
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 939
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -109,4 +113,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1736.6
 approxSizeMb: 1736.6
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

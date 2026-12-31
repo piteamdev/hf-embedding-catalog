@@ -1,0 +1,69 @@
+_id: 6b33b84a531e2eb4b7f2e25b
+id: mozhima/mozhima-ai-questions
+private: false
+pipeline_tag: sentence-similarity
+tags:
+- gguf
+- llama.cpp
+- sentence-similarity
+- en
+- hi
+- kn
+- base_model:intfloat/multilingual-e5-small
+- base_model:quantized:intfloat/multilingual-e5-small
+- license:mit
+- endpoints_compatible
+- region:us
+- feature-extraction
+downloads: 226
+likes: 1
+modelId: mozhima/mozhima-ai-questions
+author: mozhima
+sha: a4b0f3924f4779e368261cb6672d66fd2d29b41e
+lastModified: '2026-12-29T13:43:19.000Z'
+gated: false
+disabled: false
+widgetData:
+- source_sentence: That is a happy person
+  sentences:
+  - That is a happy dog
+  - That is a very happy person
+  - Today is a sunny day
+model-index: null
+config: {}
+cardData:
+  license: mit
+  base_model: intfloat/multilingual-e5-small
+  language:
+  - en
+  - hi
+  - kn
+  pipeline_tag: sentence-similarity
+  tags:
+  - gguf
+  - llama.cpp
+gguf:
+  total: 117505920
+  architecture: bert
+  context_length: 512
+  causal: false
+  bos_token: <s>
+  eos_token: </s>
+  pooling_type: 1
+  totalFileSize: 132441600
+siblings:
+- rfilename: .gitattributes
+- rfilename: README.md
+- rfilename: mozhima-e5-small-q8.gguf
+spaces: []
+createdAt: '2026-12-29T13:40:26.000Z'
+usedStorage: 132441600
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 226
+inferenceProviderMapping: {}
+configJson: null
+onnxFiles: {}
+safetensorsSizeMb: 0.0
+approxSizeMb: 0.0
+fetchedAt: '2026-12-31T10:30:21.000Z'

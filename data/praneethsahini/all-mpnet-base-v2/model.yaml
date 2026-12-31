@@ -45,7 +45,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 56
+downloads: 59
 likes: 0
 modelId: praneethsahini/all-mpnet-base-v2
 author: praneethsahini
@@ -68,10 +68,10 @@ config:
   tokenizer_config:
     bos_token: <s>
     eos_token: </s>
-    sep_token: </s>
-    cls_token: <s>
     unk_token: '[UNK]'
+    sep_token: </s>
     pad_token: <pad>
+    cls_token: <s>
     mask_token: <mask>
 cardData:
   language: en
@@ -143,7 +143,7 @@ createdAt: '2025-01-10T08:20:40.000Z'
 usedStorage: 1474
 hashAlgorithm: sha1
 storageVersion: 1
-downloadsAllTime: 598
+downloadsAllTime: 603
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: microsoft/mpnet-base
@@ -178,4 +178,4 @@ onnxFiles:
   onnx/model_quint8_avx2.onnx: 0.0
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-12-29T10:43:22.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

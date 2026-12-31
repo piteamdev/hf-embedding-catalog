@@ -10,8 +10,8 @@ tags:
 - feature-extraction
 - custom_code
 - region:us
-downloads: 2
-likes: 0
+downloads: 9
+likes: 1
 modelId: Observer/captioner-internvl-15w7
 author: Observer
 sha: af2fca04ba9b568d912a9579dccfb32197b8b2b7
@@ -28,6 +28,9 @@ config:
   model_type: internvl_chat
   tokenizer_config:
     bos_token: <s>
+    eos_token: </s>
+    unk_token: <unk>
+    pad_token: </s>
     chat_template: '{{ bos_token }}{% for message in messages %}{{''<|im_start|>'' + message[''role''] + ''
 
       '' + message[''content''] + ''<|im_end|>'' + ''
@@ -35,9 +38,6 @@ config:
       ''}}{% endfor %}{% if add_generation_prompt %}{{ ''<|im_start|>assistant
 
       '' }}{% endif %}'
-    eos_token: </s>
-    pad_token: </s>
-    unk_token: <unk>
 transformersInfo:
   auto_model: AutoModel
   custom_class: modeling_internvl_chat.InternVLChatModel
@@ -81,8 +81,11 @@ safetensors:
   parameters:
     BF16: 25514186112
   total: 25514186112
+  totalFileSize: 51028570507
 usedStorage: 51029971210
-downloadsAllTime: 19
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 97
 inferenceProviderMapping: {}
 configJson:
   _commit_hash: null
@@ -275,4 +278,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 51028.5
 approxSizeMb: 51028.4
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

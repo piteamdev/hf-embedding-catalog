@@ -17,7 +17,7 @@ tags:
 - base_model:finetune:ali-elganzory/1.7b-MixtureVitae-300BT-v1-16k-SFT-Tulu3
 - license:other
 - region:us
-downloads: 3
+downloads: 80
 likes: 0
 modelId: laion/MixtureVitae-1.7B-300B-v1-SFT-Tulu-OT3-30K
 author: laion
@@ -39,8 +39,8 @@ config:
   tokenizer_config:
     bos_token: <|endoftext|>
     eos_token: <|im_end|>
-    pad_token: <|im_end|>
     unk_token: <|endoftext|>
+    pad_token: <|im_end|>
   chat_template_jinja: "\n{%- for message in messages -%}\n\t{%- if message[\"role\"] == \"system\" -%}\n\t\t{{- \"<|system|>\n\
     \" + message[\"content\"] + \"\n\" -}}\n\t{%- elif message[\"role\"] == \"user\" -%}\n\t\t{{- \"<|user|>\n\" + message[\"\
     content\"] + \"\n\" -}}\n\t{%- elif message[\"role\"] == \"assistant\" -%}\n\t\t{%- if not loop.last -%}\n\t\t\t{{- \"\
@@ -83,8 +83,11 @@ safetensors:
   parameters:
     BF16: 1714377728
   total: 1714377728
+  totalFileSize: 3428804400
 usedStorage: 3429343514
-downloadsAllTime: 18
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 142
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -127,4 +130,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 3428.8
 approxSizeMb: 3428.8
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

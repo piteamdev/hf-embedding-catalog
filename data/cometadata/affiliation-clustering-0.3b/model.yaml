@@ -16,7 +16,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 2
+downloads: 13
 likes: 0
 modelId: cometadata/affiliation-clustering-0.3b
 author: cometadata
@@ -24,6 +24,7 @@ sha: ff2449f491efa0ca03d47924a0160353f786ee77
 lastModified: '2025-08-13T04:43:06.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -39,12 +40,12 @@ config:
   model_type: new
   tokenizer_config:
     bos_token: <s>
-    cls_token: <s>
     eos_token: </s>
-    mask_token: <mask>
-    pad_token: <pad>
-    sep_token: </s>
     unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
+    mask_token: <mask>
 cardData:
   library_name: transformers
   license: apache-2.0
@@ -73,8 +74,11 @@ safetensors:
   parameters:
     F32: 305368320
   total: 305368320
+  totalFileSize: 1221487872
 usedStorage: 1238570860
-downloadsAllTime: 102
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 164
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -122,4 +126,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1221.5
 approxSizeMb: 1221.5
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

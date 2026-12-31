@@ -13,7 +13,7 @@ tags:
 - base_model:JuyeopDang/KoMiniLLaDA-0.3B-QA
 - base_model:finetune:JuyeopDang/KoMiniLLaDA-0.3B-QA
 - region:us
-downloads: 2
+downloads: 3
 likes: 0
 modelId: JuyeopDang/KoMiniLLaDA-0.3B-QA
 author: JuyeopDang
@@ -21,6 +21,7 @@ sha: 5a75d43f41ff6deca825d604af28de625d037307
 lastModified: '2025-12-14T19:38:06.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index:
 - name: KoMiniLLaDA-0.3B-QA
   results: []
@@ -33,12 +34,12 @@ config:
   model_type: mini-llada
   tokenizer_config:
     bos_token: '[CLS]'
-    cls_token: '[CLS]'
     eos_token: '[SEP]'
-    mask_token: '[MASK]'
-    pad_token: '[PAD]'
-    sep_token: '[SEP]'
     unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
+    cls_token: '[CLS]'
+    mask_token: '[MASK]'
   chat_template_jinja: '{{ bos_token }}{% for message in messages %}{% if message[''role''] == ''user'' %}### User:
 
     {{ message[''content''] + eos_token }}{% endif %}{% if message[''role''] == ''assistant'' %}### Assistant:
@@ -89,8 +90,11 @@ safetensors:
   parameters:
     F32: 336690432
   total: 336690432
+  totalFileSize: 1346813136
 usedStorage: 2693638210
-downloadsAllTime: 7
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 41
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -148,4 +152,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 2693.6
 approxSizeMb: 1346.8
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

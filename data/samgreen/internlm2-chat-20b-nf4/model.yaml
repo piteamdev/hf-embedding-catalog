@@ -12,7 +12,7 @@ tags:
 - 4-bit
 - bitsandbytes
 - region:us
-downloads: 3
+downloads: 21
 likes: 0
 modelId: samgreen/internlm2-chat-20b-nf4
 author: samgreen
@@ -36,8 +36,8 @@ config:
   tokenizer_config:
     bos_token: <s>
     eos_token: </s>
-    pad_token: </s>
     unk_token: <unk>
+    pad_token: </s>
 cardData:
   library_name: transformers
   tags:
@@ -66,12 +66,14 @@ spaces: []
 createdAt: '2024-01-17T17:11:26.000Z'
 safetensors:
   parameters:
-    F32: 1208064
     F16: 1137776640
-    U8: 19308560970
-  total: 20447545674
+    U8: 18723373056
+  total: 19861149696
+  totalFileSize: 11934991358
 usedStorage: 11936326031
-downloadsAllTime: 203
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 289
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: internlm/internlm2-chat-20b
@@ -118,5 +120,5 @@ configJson:
   vocab_size: 92544
 onnxFiles: {}
 safetensorsSizeMb: 11934.8
-approxSizeMb: 21588.9
-fetchedAt: '2026-07-04T06:26:13.000Z'
+approxSizeMb: 20998.9
+fetchedAt: '2026-12-31T10:30:21.000Z'

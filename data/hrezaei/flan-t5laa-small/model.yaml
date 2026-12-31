@@ -16,7 +16,7 @@ tags:
 - base_model:finetune:hrezaei/flan-t5laa-small
 - model-index
 - region:us
-downloads: 4
+downloads: 6
 likes: 0
 modelId: hrezaei/flan-t5laa-small
 author: hrezaei
@@ -51,8 +51,8 @@ config:
   model_type: t5la_adapter
   tokenizer_config:
     eos_token: </s>
-    pad_token: <pad>
     unk_token: <unk>
+    pad_token: <pad>
 cardData:
   library_name: transformers
   base_model: hrezaei/flan-t5laa-small
@@ -108,8 +108,11 @@ safetensors:
   parameters:
     F32: 93410688
   total: 93410688
+  totalFileSize: 373665288
 usedStorage: 39631747171
-downloadsAllTime: 820
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 873
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -178,4 +181,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 373.7
 approxSizeMb: 373.6
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

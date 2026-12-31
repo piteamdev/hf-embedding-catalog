@@ -12,7 +12,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 2
+downloads: 10
 likes: 0
 modelId: revanth1996/gte_repro
 author: revanth1996
@@ -20,6 +20,7 @@ sha: 25e2446eccc509de95b1904713e5065d41336145
 lastModified: '2024-06-28T20:46:37.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 config:
   architectures:
   - NewModel
@@ -33,11 +34,11 @@ config:
     AutoModelForTokenClassification: Alibaba-NLP/new-impl--modeling.NewForTokenClassification
   model_type: new
   tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
     cls_token: '[CLS]'
     mask_token: '[MASK]'
-    pad_token: '[PAD]'
-    sep_token: '[SEP]'
-    unk_token: '[UNK]'
 transformersInfo:
   auto_model: AutoModel
   custom_class: Alibaba-NLP/new-impl--modeling.NewModel
@@ -58,8 +59,11 @@ safetensors:
   parameters:
     F32: 434139136
   total: 434139136
+  totalFileSize: 1736585680
 usedStorage: 1736585680
-downloadsAllTime: 9
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 60
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: Alibaba-NLP/gte-large-en-v1.5
@@ -104,4 +108,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1736.6
 approxSizeMb: 1736.6
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

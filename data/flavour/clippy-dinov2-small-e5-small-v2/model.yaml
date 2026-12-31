@@ -10,7 +10,7 @@ tags:
 - feature-extraction
 - custom_code
 - region:us
-downloads: 4
+downloads: 87
 likes: 0
 modelId: flavour/clippy-dinov2-small-e5-small-v2
 author: flavour
@@ -18,6 +18,7 @@ sha: 88a2225216873e947c556c206d9abc6a8a790bd4
 lastModified: '2023-09-04T16:39:52.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 config:
   architectures:
   - VTDE
@@ -26,11 +27,11 @@ config:
     AutoModel: modelling_vtde.VTDE
   model_type: vtde
   tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
     cls_token: '[CLS]'
     mask_token: '[MASK]'
-    pad_token: '[PAD]'
-    sep_token: '[SEP]'
-    unk_token: '[UNK]'
 transformersInfo:
   auto_model: AutoModel
   custom_class: modelling_vtde.VTDE
@@ -52,8 +53,11 @@ safetensors:
   parameters:
     F32: 55859328
   total: 55859328
+  totalFileSize: 223489116
 usedStorage: 223489116
-downloadsAllTime: 39
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 534
 inferenceProviderMapping: {}
 configJson:
   _commit_hash: 86598b489bc6043a1d3e3783923518d50e7746cf
@@ -228,4 +232,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 223.5
 approxSizeMb: 223.4
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

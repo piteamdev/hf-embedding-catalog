@@ -16,7 +16,7 @@ tags:
 - base_model:finetune:JetLM/SDAR-4B-Chat
 - license:other
 - region:us
-downloads: 1
+downloads: 3
 likes: 0
 modelId: autoprogrammer/sdar_4b_trace_sft-final
 author: autoprogrammer
@@ -24,6 +24,7 @@ sha: e682cfb656059b8d9632ba28c6c35efd6c880cec
 lastModified: '2026-03-17T17:35:18.000Z'
 gated: false
 disabled: false
+mask_token: <|MASK|>
 model-index:
 - name: sft
   results: []
@@ -38,9 +39,9 @@ config:
   tokenizer_config:
     bos_token: null
     eos_token: <|endoftext|>
-    mask_token: <|MASK|>
-    pad_token: <|endoftext|>
     unk_token: null
+    pad_token: <|endoftext|>
+    mask_token: <|MASK|>
   chat_template_jinja: "{%- if tools %}\n    {{- '<|im_start|>system\\n' }}\n    {%- if messages[0].role == 'system' %}\n\
     \        {{- messages[0].content + '\\n\\n' }}\n    {%- endif %}\n    {{- \"# Tools\\n\\nYou may call one or more functions\
     \ to assist with the user query.\\n\\nYou are provided with function signatures within <tools></tools> XML tags:\\n<tools>\"\
@@ -121,8 +122,11 @@ safetensors:
   parameters:
     BF16: 4411424256
   total: 4411424256
+  totalFileSize: 8822927381
 usedStorage: 8822902329
-downloadsAllTime: 27
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 59
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -167,4 +171,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 8822.9
 approxSizeMb: 8822.8
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

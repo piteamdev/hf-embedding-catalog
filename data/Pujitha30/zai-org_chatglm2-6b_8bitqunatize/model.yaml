@@ -13,7 +13,7 @@ tags:
 - 8-bit
 - bitsandbytes
 - region:us
-downloads: 5
+downloads: 6
 likes: 0
 modelId: Pujitha30/zai-org_chatglm2-6b_8bitqunatize
 author: Pujitha30
@@ -38,8 +38,8 @@ config:
     quant_method: bitsandbytes
   tokenizer_config:
     eos_token: </s>
-    pad_token: <unk>
     unk_token: <unk>
+    pad_token: <unk>
 cardData:
   library_name: transformers
   tags: []
@@ -70,8 +70,11 @@ safetensors:
     F16: 533039136
     I8: 5710544896
   total: 6243584000
+  totalFileSize: 6781223329
 usedStorage: 6782198010
-downloadsAllTime: 10
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 69
 inferenceProviderMapping: {}
 configJson:
   add_bias_linear: false
@@ -133,4 +136,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 6781.2
 approxSizeMb: 6781.1
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

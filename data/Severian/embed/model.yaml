@@ -36,11 +36,11 @@ config:
     AutoModelForSequenceClassification: jinaai/jina-bert-implementation--modeling_bert.JinaBertForSequenceClassification
   model_type: bert
   tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
     cls_token: '[CLS]'
     mask_token: '[MASK]'
-    pad_token: '[PAD]'
-    sep_token: '[SEP]'
-    unk_token: '[UNK]'
 cardData:
   pipeline_tag: feature-extraction
 transformersInfo:
@@ -74,7 +74,7 @@ createdAt: '2023-11-22T13:53:31.000Z'
 usedStorage: 801
 hashAlgorithm: sha1
 storageVersion: 1
-downloadsAllTime: 791
+downloadsAllTime: 793
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: jinaai/jina-bert-implementation
@@ -113,4 +113,4 @@ onnxFiles:
   model.onnx: 0.0
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-12-29T10:43:22.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

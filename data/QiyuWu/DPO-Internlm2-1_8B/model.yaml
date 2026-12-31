@@ -13,7 +13,7 @@ tags:
 - arxiv:2310.12036
 - license:apache-2.0
 - region:us
-downloads: 3
+downloads: 13
 likes: 0
 modelId: QiyuWu/DPO-Internlm2-1_8B
 author: QiyuWu
@@ -32,6 +32,9 @@ config:
   model_type: internlm2
   tokenizer_config:
     bos_token: <s>
+    eos_token: </s>
+    unk_token: <unk>
+    pad_token: </s>
     chat_template: '{{ bos_token }}{% for message in messages %}{{''<|im_start|>'' + message[''role''] + ''
 
       '' + message[''content''] + ''<|im_end|>'' + ''
@@ -39,9 +42,6 @@ config:
       ''}}{% endfor %}{% if add_generation_prompt %}{{ ''<|im_start|>assistant
 
       '' }}{% endif %}'
-    eos_token: </s>
-    pad_token: </s>
-    unk_token: <unk>
 cardData:
   library_name: transformers
   license: apache-2.0
@@ -69,8 +69,11 @@ safetensors:
   parameters:
     F16: 1889110016
   total: 1889110016
+  totalFileSize: 3778239128
 usedStorage: 3779716882
-downloadsAllTime: 388
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 465
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: internlm/internlm2-chat-1_8b-sft
@@ -105,4 +108,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 3778.2
 approxSizeMb: 3778.2
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

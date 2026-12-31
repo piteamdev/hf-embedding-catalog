@@ -16,7 +16,7 @@ tags:
 - license:apache-2.0
 - 4-bit
 - region:us
-downloads: 4
+downloads: 22
 likes: 0
 modelId: ModelCloud/internlm-2.5-7b-chat-gptq-4bit
 author: ModelCloud
@@ -38,6 +38,9 @@ config:
     quant_method: gptq
   tokenizer_config:
     bos_token: <s>
+    eos_token: </s>
+    unk_token: <unk>
+    pad_token: </s>
     chat_template: '{{ bos_token }}{% for message in messages %}{{''<|im_start|>'' + message[''role''] + ''
 
       '' + message[''content''] + ''<|im_end|>'' + ''
@@ -45,9 +48,6 @@ config:
       ''}}{% endfor %}{% if add_generation_prompt %}{{ ''<|im_start|>assistant
 
       '' }}{% endif %}'
-    eos_token: </s>
-    pad_token: </s>
-    unk_token: <unk>
 cardData:
   license: apache-2.0
   tags:
@@ -81,8 +81,11 @@ safetensors:
     I32: 6979321856
     BF16: 758386688
   total: 7737708544
+  totalFileSize: 5146760336
 usedStorage: 5148238090
-downloadsAllTime: 64
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 166
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: /model/internlm2_5-7b-chat/
@@ -135,4 +138,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 5146.8
 approxSizeMb: 29434.1
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

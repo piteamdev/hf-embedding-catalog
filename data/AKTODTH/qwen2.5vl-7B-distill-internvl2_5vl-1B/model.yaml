@@ -15,7 +15,7 @@ tags:
 - 4-bit
 - bitsandbytes
 - region:us
-downloads: 12
+downloads: 8
 likes: 0
 modelId: AKTODTH/qwen2.5vl-7B-distill-internvl2_5vl-1B
 author: AKTODTH
@@ -39,8 +39,8 @@ config:
   tokenizer_config:
     bos_token: null
     eos_token: <|im_end|>
-    pad_token: <|endoftext|>
     unk_token: null
+    pad_token: <|endoftext|>
   chat_template_jinja: "{%- if tools %}\n    {{- '<|im_start|>system\\n' }}\n    {%- if messages[0]['role'] == 'system' %}\n\
     \        {{- messages[0]['content'] }}\n    {%- else %}\n        {{- 'You are Qwen, created by Alibaba Cloud. You are\
     \ a helpful assistant.' }}\n    {%- endif %}\n    {{- \"\\n\\n# Tools\\n\\nYou may call one or more functions to assist\
@@ -92,12 +92,14 @@ spaces: []
 createdAt: '2025-04-19T02:43:25.000Z'
 safetensors:
   parameters:
-    F32: 112897
     BF16: 274985088
-    U8: 685139392
-  total: 960237377
+    U8: 664289280
+  total: 939274368
+  totalFileSize: 893275620
 usedStorage: 3623151238
-downloadsAllTime: 20
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 90
 inferenceProviderMapping: {}
 configJson:
   _commit_hash: ec696efff1e392b75c46ef1710017ea6244423d1
@@ -190,5 +192,5 @@ configJson:
     use_flash_attn: true
 onnxFiles: {}
 safetensorsSizeMb: 894.4
-approxSizeMb: 1235.6
-fetchedAt: '2026-07-04T06:26:13.000Z'
+approxSizeMb: 1214.3
+fetchedAt: '2026-12-31T10:30:21.000Z'

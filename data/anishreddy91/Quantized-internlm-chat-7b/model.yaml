@@ -13,7 +13,7 @@ tags:
 - 4-bit
 - bitsandbytes
 - region:us
-downloads: 3
+downloads: 11
 likes: 0
 modelId: anishreddy91/Quantized-internlm-chat-7b
 author: anishreddy91
@@ -37,8 +37,8 @@ config:
   tokenizer_config:
     bos_token: <s>
     eos_token: </s>
-    pad_token: </s>
     unk_token: <unk>
+    pad_token: </s>
 cardData:
   library_name: transformers
   tags: []
@@ -65,11 +65,13 @@ createdAt: '2025-05-28T11:28:57.000Z'
 safetensors:
   parameters:
     F16: 845942784
-    F32: 456192
-    U8: 6678457276
-  total: 7524856252
+    U8: 6476005376
+  total: 7321948160
+  totalFileSize: 5033263637
 usedStorage: 5034779729
-downloadsAllTime: 72
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 132
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -116,5 +118,5 @@ configJson:
   vocab_size: 103168
 onnxFiles: {}
 safetensorsSizeMb: 5033.1
-approxSizeMb: 8372.2
-fetchedAt: '2026-07-04T06:26:13.000Z'
+approxSizeMb: 8167.9
+fetchedAt: '2026-12-31T10:30:21.000Z'

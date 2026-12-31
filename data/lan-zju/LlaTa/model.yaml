@@ -11,7 +11,7 @@ tags:
 - custom_code
 - license:mit
 - region:us
-downloads: 2
+downloads: 10
 likes: 0
 modelId: lan-zju/LlaTa
 author: lan-zju
@@ -29,6 +29,9 @@ config:
   model_type: llata
   tokenizer_config:
     bos_token: null
+    eos_token: <|im_end|>
+    unk_token: null
+    pad_token: <|endoftext|>
     chat_template: '{% for message in messages %}{% if loop.first and messages[0][''role''] != ''system'' %}{{ ''<|im_start|>system
 
       You are a helpful assistant.<|im_end|>
@@ -40,9 +43,6 @@ config:
       ''}}{% endfor %}{% if add_generation_prompt %}{{ ''<|im_start|>assistant
 
       '' }}{% endif %}'
-    eos_token: <|im_end|>
-    pad_token: <|endoftext|>
-    unk_token: null
 cardData:
   license: mit
 transformersInfo:
@@ -78,8 +78,11 @@ safetensors:
     BF16: 7955512320
     U8: 83886080
   total: 8039398400
+  totalFileSize: 15995016006
 usedStorage: 22685920056
-downloadsAllTime: 23
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 67
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: checkpoints/LlaTa_codet5p-2b_qwen2-7b_proj-empty_retell_20240721_214800/checkpoint-2850
@@ -335,4 +338,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 22685.9
 approxSizeMb: 15994.9
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

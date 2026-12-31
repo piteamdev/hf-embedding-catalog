@@ -16,12 +16,12 @@ tags:
 - license:cc-by-4.0
 - text-embeddings-inference
 - region:us
-downloads: 37
+downloads: 73
 likes: 1
 modelId: dicta-il/dictabert-syntax
 author: dicta-il
-sha: 707c144a59022494add60db0b257d0d776a1d905
-lastModified: '2024-04-04T21:41:30.000Z'
+sha: fa11cb5df763e1f6412e03b3566728933121cab6
+lastModified: '2026-09-15T21:45:02.000Z'
 gated: false
 disabled: false
 mask_token: '[MASK]'
@@ -33,11 +33,11 @@ config:
     AutoModel: BertForSyntaxParsing.BertForSyntaxParsing
   model_type: bert
   tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
     cls_token: '[CLS]'
     mask_token: '[MASK]'
-    pad_token: '[PAD]'
-    sep_token: '[SEP]'
-    unk_token: '[UNK]'
 cardData:
   license: cc-by-4.0
   language:
@@ -59,14 +59,18 @@ siblings:
 - rfilename: tokenizer.json
 - rfilename: tokenizer_config.json
 - rfilename: vocab.txt
-spaces: []
+spaces:
+- danielrosehill/Hebrew-AI-Models
 createdAt: '2024-01-09T00:05:08.000Z'
 safetensors:
   parameters:
     F32: 183930034
   total: 183930034
+  totalFileSize: 735743848
 usedStorage: 2945326790
-downloadsAllTime: 1196
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 1446
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -103,4 +107,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 735.7
 approxSizeMb: 735.7
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

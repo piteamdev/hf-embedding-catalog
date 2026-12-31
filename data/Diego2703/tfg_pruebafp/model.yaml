@@ -11,7 +11,7 @@ tags:
 - custom_code
 - arxiv:1910.09700
 - region:us
-downloads: 1
+downloads: 7
 likes: 0
 modelId: Diego2703/tfg_pruebafp
 author: Diego2703
@@ -30,6 +30,9 @@ config:
   model_type: internlm2
   tokenizer_config:
     bos_token: <s>
+    eos_token: </s>
+    unk_token: <unk>
+    pad_token: </s>
     chat_template: '{{ bos_token }}{% for message in messages %}{{''<|im_start|>'' + message[''role''] + ''
 
       '' + message[''content''] + ''<|im_end|>'' + ''
@@ -37,9 +40,6 @@ config:
       ''}}{% endfor %}{% if add_generation_prompt %}{{ ''<|im_start|>assistant
 
       '' }}{% endif %}'
-    eos_token: </s>
-    pad_token: </s>
-    unk_token: <unk>
 cardData:
   library_name: transformers
   tags: []
@@ -74,8 +74,11 @@ safetensors:
   parameters:
     F32: 7737708544
   total: 7737708544
+  totalFileSize: 30950878051
 usedStorage: 30962878999
-downloadsAllTime: 13
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 60
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: internlm/internlm2_5-7b-chat
@@ -113,4 +116,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 30950.9
 approxSizeMb: 30950.8
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

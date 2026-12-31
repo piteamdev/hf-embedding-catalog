@@ -12,7 +12,7 @@ tags:
 - 4-bit
 - gptq
 - region:us
-downloads: 4
+downloads: 15
 likes: 0
 modelId: kingzzm/chatglm3-6b-gptq-4bit
 author: kingzzm
@@ -35,8 +35,8 @@ config:
     quant_method: gptq
   tokenizer_config:
     eos_token: </s>
-    pad_token: <unk>
     unk_token: <unk>
+    pad_token: <unk>
 transformersInfo:
   auto_model: AutoModel
   custom_class: modeling_chatglm.ChatGLMForConditionalGeneration
@@ -60,8 +60,11 @@ safetensors:
     I32: 5710544896
     F16: 534035488
   total: 6244580384
+  totalFileSize: 4037869352
 usedStorage: 4038887722
-downloadsAllTime: 252
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 336
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: /root/autodl-tmp/chatglm3-6b
@@ -137,4 +140,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 4037.9
 approxSizeMb: 23910.3
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

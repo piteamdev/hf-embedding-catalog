@@ -17,7 +17,7 @@ tags:
 - endpoints_compatible
 - region:us
 - conversational
-downloads: 5
+downloads: 81
 likes: 0
 modelId: maxosai/Beisen-AI
 author: maxosai
@@ -35,12 +35,12 @@ config:
     AutoModelForCausalLM: modeling_qwen.QWenLMHeadModel
   model_type: qwen
   tokenizer_config:
+    eos_token: <|endoftext|>
+    pad_token: <|endoftext|>
     chat_template: '{% if messages[0][''role''] == ''system'' %}{% set system_message = messages[0][''content''] %}{% endif
       %}{% if system_message is defined %}{{ system_message + ''\n'' }}{% endif %}{% for message in messages %}{% set content
       = message[''content''] %}{% if message[''role''] == ''user'' %}{{ ''Human: '' + content + ''\nAssistant: '' }}{% elif
       message[''role''] == ''assistant'' %}{{ content + ''<|endoftext|>'' + ''\n'' }}{% endif %}{% endfor %}'
-    eos_token: <|endoftext|>
-    pad_token: <|endoftext|>
 cardData:
   license: apache-2.0
   language:
@@ -90,8 +90,11 @@ safetensors:
   parameters:
     F16: 1836828672
   total: 1836828672
+  totalFileSize: 3673692860
 usedStorage: 16665325536
-downloadsAllTime: 1151
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 1476
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: BeisenAI-1_8B-Chat
@@ -136,4 +139,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 3673.7
 approxSizeMb: 3673.7
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

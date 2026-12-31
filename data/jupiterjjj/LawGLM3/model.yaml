@@ -12,7 +12,7 @@ tags:
 - dataset:ShengbinYue/DISC-Law-SFT
 - license:mit
 - region:us
-downloads: 5
+downloads: 13
 likes: 1
 modelId: jupiterjjj/LawGLM3
 author: jupiterjjj
@@ -32,13 +32,13 @@ config:
     AutoModelForSequenceClassification: modeling_chatglm.ChatGLMForSequenceClassification
   model_type: chatglm
   tokenizer_config:
+    eos_token: </s>
+    unk_token: <unk>
+    pad_token: <unk>
     chat_template: '{% if messages[0][''role''] == ''system'' %}{% set system_message = messages[0][''content''] %}{% endif
       %}{% if system_message is defined %}{{ system_message + ''\n'' }}{% endif %}{% for message in messages %}{% set content
       = message[''content''] %}{% if message[''role''] == ''user'' %}{{ ''Human: '' + content + ''\nAssistant: '' }}{% elif
       message[''role''] == ''assistant'' %}{{ content + ''</s>'' + ''\n'' }}{% endif %}{% endfor %}'
-    eos_token: </s>
-    pad_token: <unk>
-    unk_token: <unk>
 cardData:
   license: mit
   datasets:
@@ -73,8 +73,11 @@ safetensors:
   parameters:
     F16: 6243584032
   total: 6243584032
+  totalFileSize: 12487215342
 usedStorage: 12488213274
-downloadsAllTime: 39
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 93
 inferenceProviderMapping: {}
 configJson:
   _name_or_path: /home/jifeng/law-helper/chatglm3-6b
@@ -123,4 +126,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 12487.2
 approxSizeMb: 12487.2
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

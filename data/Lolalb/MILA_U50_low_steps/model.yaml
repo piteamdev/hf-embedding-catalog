@@ -11,7 +11,7 @@ tags:
 - custom_code
 - arxiv:1910.09700
 - region:us
-downloads: 4
+downloads: 6
 likes: 0
 modelId: Lolalb/MILA_U50_low_steps
 author: Lolalb
@@ -19,6 +19,7 @@ sha: f1226ba371be5b1a1d7744b73ab42ac16decdf27
 lastModified: '2026-01-08T18:51:15.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -30,9 +31,9 @@ config:
   tokenizer_config:
     bos_token: <bos>
     eos_token: <eos>
-    mask_token: <mask>
-    pad_token: <pad>
     unk_token: <unk>
+    pad_token: <pad>
+    mask_token: <mask>
 cardData:
   library_name: transformers
   tags: []
@@ -58,8 +59,11 @@ safetensors:
   parameters:
     F32: 118282912
   total: 118282912
+  totalFileSize: 473147680
 usedStorage: 473147680
-downloadsAllTime: 27
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 63
 inferenceProviderMapping: {}
 configJson:
   _name_: AMPLIFY
@@ -104,4 +108,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 473.1
 approxSizeMb: 473.1
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

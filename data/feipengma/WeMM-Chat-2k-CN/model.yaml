@@ -10,7 +10,7 @@ tags:
 - feature-extraction
 - custom_code
 - region:us
-downloads: 0
+downloads: 10
 likes: 0
 modelId: feipengma/WeMM-Chat-2k-CN
 author: feipengma
@@ -28,8 +28,8 @@ config:
   tokenizer_config:
     bos_token: <s>
     eos_token: </s>
-    pad_token: </s>
     unk_token: <unk>
+    pad_token: </s>
     chat_template: '{{ bos_token }}{% for message in messages %}{{''<|im_start|>'' + message[''role''] + ''
 
       '' + message[''content''] + ''<|im_end|>'' + ''
@@ -76,8 +76,11 @@ safetensors:
   parameters:
     BF16: 9472677616
   total: 9472677616
+  totalFileSize: 18945584465
 usedStorage: 18946963842
-downloadsAllTime: 552
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 607
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -483,4 +486,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 18945.5
 approxSizeMb: 18945.4
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2026-12-31T10:30:21.000Z'

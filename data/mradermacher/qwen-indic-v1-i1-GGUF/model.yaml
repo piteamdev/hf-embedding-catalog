@@ -41,8 +41,7 @@ tags:
 - endpoints_compatible
 - region:us
 - imatrix
-- conversational
-downloads: 0
+downloads: 681
 likes: 0
 modelId: mradermacher/qwen-indic-v1-i1-GGUF
 author: mradermacher
@@ -121,6 +120,7 @@ gguf:
     \ %}\n    {{- '<|im_start|>assistant\\n' }}\n{%- endif %}\n"
   bos_token: <|endoftext|>
   eos_token: <|endoftext|>
+  pooling_type: 3
   totalFileSize: 2051175680
 siblings:
 - rfilename: .gitattributes
@@ -153,10 +153,12 @@ siblings:
 spaces: []
 createdAt: '2026-07-04T09:08:44.000Z'
 usedStorage: 89232671136
-downloadsAllTime: 0
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 5548
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-07-05T06:48:07.000Z'
+fetchedAt: '2027-01-01T10:54:08.000Z'

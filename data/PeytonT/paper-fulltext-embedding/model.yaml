@@ -18,7 +18,7 @@ tags:
 - base_model:allenai/scibert_scivocab_uncased
 - base_model:adapter:allenai/scibert_scivocab_uncased
 - region:us
-downloads: 0
+downloads: 7
 likes: 0
 modelId: PeytonT/paper-fulltext-embedding
 author: PeytonT
@@ -26,14 +26,15 @@ sha: ede45b091e901fef14218d5b2c52cd64619ef53b
 lastModified: '2026-07-05T02:59:05.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
     cls_token: '[CLS]'
     mask_token: '[MASK]'
-    pad_token: '[PAD]'
-    sep_token: '[SEP]'
-    unk_token: '[UNK]'
   peft:
     base_model_name_or_path: allenai/scibert_scivocab_uncased
     task_type: FEATURE_EXTRACTION
@@ -64,10 +65,12 @@ siblings:
 spaces: []
 createdAt: '2026-07-05T02:45:14.000Z'
 usedStorage: 1191929
-downloadsAllTime: 0
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 60
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 1.2
 approxSizeMb: 0.0
-fetchedAt: '2026-07-05T06:48:07.000Z'
+fetchedAt: '2027-01-01T10:54:08.000Z'

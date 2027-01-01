@@ -1,0 +1,86 @@
+_id: 6b36f459b061e27906ba936e
+id: mulbio/ehr-jepa-base
+private: false
+pipeline_tag: feature-extraction
+library_name: mulbio
+tags:
+- mulbio
+- safetensors
+- jepa
+- pytorch
+- biomedical-world-model
+- ehr
+- feature-extraction
+- license:apache-2.0
+- region:us
+downloads: 0
+likes: 0
+modelId: mulbio/ehr-jepa-base
+author: mulbio
+sha: b806e4f5a3876f14e9c08bd130855ff449f69fba
+lastModified: '2027-01-01T00:33:31.000Z'
+gated: false
+disabled: false
+model-index: null
+config:
+  architectures:
+  - EHRJEPA
+cardData:
+  license: apache-2.0
+  library_name: mulbio
+  pipeline_tag: feature-extraction
+  tags:
+  - mulbio
+  - jepa
+  - pytorch
+  - safetensors
+  - biomedical-world-model
+  - ehr
+siblings:
+- rfilename: .gitattributes
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: model.safetensors
+spaces: []
+createdAt: '2027-01-01T00:33:29.000Z'
+safetensors:
+  parameters:
+    F32: 357952
+  total: 357952
+  totalFileSize: 1443280
+usedStorage: 1443280
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson:
+  architectures:
+  - EHRJEPA
+  category: ehr
+  cohorts: []
+  inferred_hparams:
+    depth: 2
+    embed_dim: 64
+    vocab_size: 512
+  param_count: 357954
+  provenance:
+    arch_class: EHRJEPA
+    category: ehr
+    exported_at_utc: '2027-01-01T00:33:29Z'
+    format: pt
+    git_commit: 55028ae
+    mulbio_version: 0.1.8
+    registry_model_id: mulbio-ehr-jepa-base
+  registry_model_id: mulbio-ehr-jepa-base
+  repo_id: mulbio/ehr-jepa-base
+  sha256:
+    model.safetensors: 8b49ab3a7b253d650d6faeaaa91495f1aa365baa9f41a25446c20c579c2f1fe4
+  split_subject_counts: {}
+  stage: Stage 1
+  tensor_count: 107
+  training_config: {}
+  training_metrics: {}
+onnxFiles: {}
+safetensorsSizeMb: 1.4
+approxSizeMb: 1.4
+fetchedAt: '2027-01-01T10:54:08.000Z'

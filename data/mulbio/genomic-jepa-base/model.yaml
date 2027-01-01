@@ -1,0 +1,90 @@
+_id: 6b36f45e2e575d57629e5e83
+id: mulbio/genomic-jepa-base
+private: false
+pipeline_tag: feature-extraction
+library_name: mulbio
+tags:
+- mulbio
+- safetensors
+- jepa
+- pytorch
+- biomedical-world-model
+- genomics
+- feature-extraction
+- license:apache-2.0
+- region:us
+downloads: 0
+likes: 0
+modelId: mulbio/genomic-jepa-base
+author: mulbio
+sha: a06dfac154333db6f0cbe0e3c6f148be563ebcf5
+lastModified: '2027-01-01T00:33:36.000Z'
+gated: false
+disabled: false
+model-index: null
+config:
+  architectures:
+  - GenomicJEPA
+cardData:
+  license: apache-2.0
+  library_name: mulbio
+  pipeline_tag: feature-extraction
+  tags:
+  - mulbio
+  - jepa
+  - pytorch
+  - safetensors
+  - biomedical-world-model
+  - genomics
+siblings:
+- rfilename: .gitattributes
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: model.safetensors
+spaces: []
+createdAt: '2027-01-01T00:33:34.000Z'
+safetensors:
+  parameters:
+    F32: 529152
+  total: 529152
+  totalFileSize: 2137600
+usedStorage: 2137600
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson:
+  architectures:
+  - GenomicJEPA
+  category: genomics
+  cohorts: []
+  inferred_hparams:
+    depth: 2
+    embed_dim: 64
+    ntv3_dim: 16
+    num_global_set_tokens: 4
+    num_window_set_queries: 4
+    predictor_depth: 1
+    vocab_size: 512
+  param_count: 529154
+  provenance:
+    arch_class: GenomicJEPA
+    category: genomics
+    exported_at_utc: '2027-01-01T00:33:34Z'
+    format: pt
+    git_commit: 55028ae
+    mulbio_version: 0.1.8
+    registry_model_id: mulbio-genomic-jepa-base
+  registry_model_id: mulbio-genomic-jepa-base
+  repo_id: mulbio/genomic-jepa-base
+  sha256:
+    model.safetensors: 7b4c1a5637fcb2e5d1cf306bbaf653ec9657c99b61583ddd190983667008cc9b
+  split_subject_counts: {}
+  stage: Stage 1
+  tensor_count: 190
+  training_config: {}
+  training_metrics: {}
+onnxFiles: {}
+safetensorsSizeMb: 2.1
+approxSizeMb: 2.1
+fetchedAt: '2027-01-01T10:54:08.000Z'

@@ -12,7 +12,7 @@ tags:
 - phq8
 - custom_code
 - region:us
-downloads: 4
+downloads: 6
 likes: 0
 modelId: sasasassaszzd/PHQ8-prototype
 author: sasasassaszzd
@@ -20,6 +20,7 @@ sha: 42c6c29790e2dca43a1b2476549b827b30bf1c05
 lastModified: '2025-09-25T04:32:10.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 model-index: null
 config:
   architectures:
@@ -30,12 +31,12 @@ config:
   model_type: embedder_with_mlp
   tokenizer_config:
     bos_token: <s>
-    cls_token: <s>
     eos_token: </s>
-    mask_token: <mask>
-    pad_token: <pad>
-    sep_token: </s>
     unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
+    mask_token: <mask>
 cardData:
   library_name: transformers
   tags:
@@ -64,8 +65,11 @@ safetensors:
   parameters:
     F32: 125277697
   total: 125277697
+  totalFileSize: 501135948
 usedStorage: 3638506708
-downloadsAllTime: 179
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 231
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -88,4 +92,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 501.1
 approxSizeMb: 501.1
-fetchedAt: '2026-07-05T06:48:07.000Z'
+fetchedAt: '2027-01-01T10:54:08.000Z'

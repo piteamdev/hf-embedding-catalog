@@ -14,7 +14,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 0
+downloads: 9
 likes: 0
 modelId: zhouh1981/ChEmbed-full
 author: zhouh1981
@@ -22,6 +22,7 @@ sha: 12a6906b6d54eafe49d03613f486892692554415
 lastModified: '2026-07-04T04:26:26.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index: null
 config:
   architectures:
@@ -32,11 +33,11 @@ config:
     AutoModelForMaskedLM: modeling_hf_nomic_bert.NomicBertForPreTraining
   model_type: nomic_bert
   tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
     cls_token: '[CLS]'
     mask_token: '[MASK]'
-    pad_token: '[PAD]'
-    sep_token: '[SEP]'
-    unk_token: '[UNK]'
 cardData:
   library_name: transformers
   license: cc-by-nc-4.0
@@ -64,8 +65,11 @@ safetensors:
   parameters:
     F32: 136731648
   total: 136731648
+  totalFileSize: 546938168
 usedStorage: 1093876336
-downloadsAllTime: 0
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 73
 inferenceProviderMapping: {}
 configJson:
   activation_function: swiglu
@@ -124,4 +128,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 546.9
 approxSizeMb: 546.9
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2027-01-01T10:54:08.000Z'

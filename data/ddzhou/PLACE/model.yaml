@@ -1,0 +1,77 @@
+_id: 6b377c2a6021dab3b66eaf59
+id: ddzhou/PLACE
+private: false
+pipeline_tag: feature-extraction
+library_name: place-dr
+tags:
+- place-dr
+- safetensors
+- foundation-model
+- dimension-reduction
+- dimensionality-reduction
+- data-visualization
+- tabular
+- statistics
+- pca
+- tsne
+- umap
+- feature-extraction
+- arxiv:2612.48748
+- license:mit
+- region:us
+downloads: 0
+likes: 0
+modelId: ddzhou/PLACE
+author: ddzhou
+sha: 0c679fd6bd6f9089d132b53cca83252773472d2e
+lastModified: '2027-01-01T10:14:56.000Z'
+gated: false
+disabled: false
+model-index: null
+config: {}
+cardData:
+  license: mit
+  library_name: place-dr
+  pipeline_tag: feature-extraction
+  tags:
+  - foundation-model
+  - dimension-reduction
+  - dimensionality-reduction
+  - data-visualization
+  - tabular
+  - statistics
+  - pca
+  - tsne
+  - umap
+siblings:
+- rfilename: .gitattributes
+- rfilename: LICENSE
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: model.safetensors
+spaces: []
+createdAt: '2027-01-01T10:12:58.000Z'
+safetensors:
+  parameters:
+    F32: 389743
+  total: 389743
+  totalFileSize: 1561660
+usedStorage: 1561660
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson:
+  name: PLACE
+  version: 1.0.0
+  parameters: 389518
+  layers: 6
+  hidden_units: 224
+  input: data set with observations in rows and variables in columns
+  output: coordinates of the observations, visualization, number of dimensions, recovered proportion
+  center: 2
+  scale: 1
+onnxFiles: {}
+safetensorsSizeMb: 1.6
+approxSizeMb: 1.6
+fetchedAt: '2027-01-01T10:54:08.000Z'

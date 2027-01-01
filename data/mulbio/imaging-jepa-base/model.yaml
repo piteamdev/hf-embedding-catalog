@@ -1,0 +1,86 @@
+_id: 6b36f4612e64287605fd497c
+id: mulbio/imaging-jepa-base
+private: false
+pipeline_tag: feature-extraction
+library_name: mulbio
+tags:
+- mulbio
+- safetensors
+- jepa
+- pytorch
+- biomedical-world-model
+- imaging
+- feature-extraction
+- license:apache-2.0
+- region:us
+downloads: 0
+likes: 0
+modelId: mulbio/imaging-jepa-base
+author: mulbio
+sha: 7718be25c5f7c2070072b4decf48fe47329a53fc
+lastModified: '2027-01-01T00:33:38.000Z'
+gated: false
+disabled: false
+model-index: null
+config:
+  architectures:
+  - ImagingJEPA
+cardData:
+  license: apache-2.0
+  library_name: mulbio
+  pipeline_tag: feature-extraction
+  tags:
+  - mulbio
+  - jepa
+  - pytorch
+  - safetensors
+  - biomedical-world-model
+  - imaging
+siblings:
+- rfilename: .gitattributes
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: model.safetensors
+spaces: []
+createdAt: '2027-01-01T00:33:37.000Z'
+safetensors:
+  parameters:
+    F32: 480320
+  total: 480320
+  totalFileSize: 1931976
+usedStorage: 1931976
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson:
+  architectures:
+  - ImagingJEPA
+  category: imaging
+  cohorts: []
+  inferred_hparams:
+    depth: 2
+    embed_dim: 64
+    patch_size: 8
+  param_count: 480322
+  provenance:
+    arch_class: ImagingJEPA
+    category: imaging
+    exported_at_utc: '2027-01-01T00:33:37Z'
+    format: pt
+    git_commit: 55028ae
+    mulbio_version: 0.1.8
+    registry_model_id: mulbio-imaging-jepa-base
+  registry_model_id: mulbio-imaging-jepa-base
+  repo_id: mulbio/imaging-jepa-base
+  sha256:
+    model.safetensors: 1631092498731ed450012e9770aaf2af637f5e358a1494a41ae6c33902afbef8
+  split_subject_counts: {}
+  stage: Stage 1
+  tensor_count: 99
+  training_config: {}
+  training_metrics: {}
+onnxFiles: {}
+safetensorsSizeMb: 1.9
+approxSizeMb: 1.9
+fetchedAt: '2027-01-01T10:54:08.000Z'

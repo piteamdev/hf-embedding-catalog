@@ -17,7 +17,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 4
+downloads: 23
 likes: 0
 modelId: PeteBleackley/trainer_output
 author: PeteBleackley
@@ -25,6 +25,7 @@ sha: 02020155c701a4ba2d8364ec05a81152b520079d
 lastModified: '2026-02-17T19:14:02.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 model-index:
 - name: DisambertSingleSense-base
   results: []
@@ -35,11 +36,11 @@ config:
     AutoModel: DisamBertSingleSense.DisamBertSingleSense
   model_type: modernbert
   tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
     cls_token: '[CLS]'
     mask_token: '[MASK]'
-    pad_token: '[PAD]'
-    sep_token: '[SEP]'
-    unk_token: '[UNK]'
 cardData:
   library_name: transformers
   language:
@@ -76,8 +77,11 @@ safetensors:
   parameters:
     F32: 239495579
   total: 239495579
+  totalFileSize: 957996876
 usedStorage: 958001668
-downloadsAllTime: 64
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 134
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -117818,4 +117822,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 958.0
 approxSizeMb: 958.0
-fetchedAt: '2026-07-04T06:26:13.000Z'
+fetchedAt: '2027-01-01T10:54:08.000Z'

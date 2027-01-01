@@ -1,0 +1,53 @@
+_id: 6b3756a599d3dc65db3b16e0
+id: segue/jina-v5-omni-small-wolof10min-repair
+private: false
+pipeline_tag: feature-extraction
+tags:
+- audio
+- speech
+- audio-text-retrieval
+- low-resource
+- feature-extraction
+- wo
+- base_model:jinaai/jina-embeddings-v5-omni-small
+- base_model:finetune:jinaai/jina-embeddings-v5-omni-small
+- license:cc-by-nc-4.0
+- region:us
+downloads: 0
+likes: 0
+modelId: segue/jina-v5-omni-small-wolof10min-repair
+author: segue
+sha: 5cabc70e5b73393d97df3ebea2b7ebeccd3244c7
+lastModified: '2027-01-01T07:33:00.000Z'
+gated: false
+disabled: false
+model-index: null
+config: {}
+cardData:
+  license: cc-by-nc-4.0
+  base_model: jinaai/jina-embeddings-v5-omni-small
+  language:
+  - wo
+  tags:
+  - audio
+  - speech
+  - audio-text-retrieval
+  - low-resource
+  pipeline_tag: feature-extraction
+siblings:
+- rfilename: .gitattributes
+- rfilename: README.md
+- rfilename: repair.safetensors
+- rfilename: training_history.json
+spaces: []
+createdAt: '2027-01-01T07:32:53.000Z'
+usedStorage: 167920488
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson: null
+onnxFiles: {}
+safetensorsSizeMb: 167.9
+approxSizeMb: 0.0
+fetchedAt: '2027-01-01T10:54:08.000Z'

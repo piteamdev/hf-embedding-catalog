@@ -15,23 +15,23 @@ tags:
 - custom_code
 - license:apache-2.0
 - region:us
-downloads: 41
+downloads: 20
 likes: 0
 modelId: TuKoResearch/AuriStream100M_40Pred_BigAudioDataset_500k-randinit
 author: TuKoResearch
-sha: 0808e592c5544acbe4487a46355a17f051caebd1
-lastModified: '2026-03-12T11:28:24.000Z'
+sha: 51d0857208dee304266cbd39747cb4c1b1aa1642
+lastModified: '2026-11-25T19:33:27.000Z'
 gated: false
 disabled: false
 model-index: null
 config:
-  model_type: AuriStream
   architectures:
   - AuriStreamModel
   auto_map:
     AutoConfig: TuKoResearch/AuriStream-base--configuration_auristream.AuriStreamConfig
     AutoModel: TuKoResearch/AuriStream-base--modeling_auristream.AuriStreamModel
     AutoModelForCausalLM: TuKoResearch/AuriStream-base--modeling_auristream.AuriStreamModel
+  model_type: AuriStream
 cardData:
   license: apache-2.0
   tags:
@@ -53,12 +53,16 @@ spaces: []
 createdAt: '2026-03-12T11:27:53.000Z'
 safetensors:
   parameters:
-    BF16: 342903936
+    F32: 342903936
   total: 342903936
-usedStorage: 685819808
-downloadsAllTime: 101
+  totalFileSize: 1371627728
+usedStorage: 2743267344
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 365
 inferenceProviderMapping: {}
 configJson:
+  tie_word_embeddings: false
   model_type: AuriStream
   architectures:
   - AuriStreamModel
@@ -66,7 +70,7 @@ configJson:
     AutoConfig: TuKoResearch/AuriStream-base--configuration_auristream.AuriStreamConfig
     AutoModel: TuKoResearch/AuriStream-base--modeling_auristream.AuriStreamModel
     AutoModelForCausalLM: TuKoResearch/AuriStream-base--modeling_auristream.AuriStreamModel
-  torch_dtype: bfloat16
+  torch_dtype: float32
   transformers_version: 4.40.0
   vocab_size: 8192
   n_embd: 768
@@ -76,7 +80,11 @@ configJson:
   dropout: 0.0
   bias: false
   input_conv_kernel_size: 0
+  random_init_seed: 11101994
+  random_init_source: native-training-step-zero
+  random_init_source_commit: c3ef0ac189b893a321158d6df554eca3148ccd76
+  random_init_checkpoint_iteration: 0
 onnxFiles: {}
-safetensorsSizeMb: 685.8
-approxSizeMb: 685.8
-fetchedAt: '2026-07-04T06:26:13.000Z'
+safetensorsSizeMb: 1371.6
+approxSizeMb: 1371.6
+fetchedAt: '2027-01-01T10:54:08.000Z'

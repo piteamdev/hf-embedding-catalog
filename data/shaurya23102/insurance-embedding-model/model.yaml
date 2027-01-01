@@ -19,7 +19,7 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 0
+downloads: 4
 likes: 0
 modelId: shaurya23102/insurance-embedding-model
 author: shaurya23102
@@ -27,6 +27,7 @@ sha: b1c53a09c1d7d5e1eebb1f6eb6070b9d3ff0681d
 lastModified: '2026-07-04T19:38:50.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 widgetData:
 - source_sentence: What items are to be subsumed into Procedure Charges?
   sentences:
@@ -203,12 +204,12 @@ config:
   model_type: mpnet
   tokenizer_config:
     bos_token: <s>
-    cls_token: <s>
     eos_token: </s>
-    mask_token: <mask>
-    pad_token: <pad>
-    sep_token: </s>
     unk_token: '[UNK]'
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
+    mask_token: <mask>
 cardData:
   tags:
   - sentence-transformers
@@ -408,8 +409,11 @@ safetensors:
   parameters:
     F32: 109486464
   total: 109486464
+  totalFileSize: 437967672
 usedStorage: 437967672
-downloadsAllTime: 0
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 429
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -437,4 +441,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 438.0
 approxSizeMb: 437.9
-fetchedAt: '2026-07-05T06:48:07.000Z'
+fetchedAt: '2027-01-01T10:54:08.000Z'

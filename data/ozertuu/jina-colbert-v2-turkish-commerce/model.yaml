@@ -20,7 +20,7 @@ tags:
 - base_model:finetune:jinaai/jina-colbert-v2
 - license:cc-by-nc-4.0
 - region:us
-downloads: 0
+downloads: 36
 likes: 0
 modelId: ozertuu/jina-colbert-v2-turkish-commerce
 author: ozertuu
@@ -41,12 +41,12 @@ config:
   model_type: xlm-roberta
   tokenizer_config:
     bos_token: <s>
-    cls_token: <s>
     eos_token: </s>
-    mask_token: <mask>
-    pad_token: <mask>
-    sep_token: </s>
     unk_token: <unk>
+    sep_token: </s>
+    pad_token: <mask>
+    cls_token: <s>
+    mask_token: <mask>
 cardData:
   base_model: jinaai/jina-colbert-v2
   library_name: pylate
@@ -90,8 +90,11 @@ safetensors:
   parameters:
     F32: 559366144
   total: 559366144
+  totalFileSize: 2237495760
 usedStorage: 2255103522
-downloadsAllTime: 0
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 557
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -140,4 +143,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 2238.0
 approxSizeMb: 2237.5
-fetchedAt: '2026-07-05T06:48:07.000Z'
+fetchedAt: '2027-01-01T10:54:08.000Z'

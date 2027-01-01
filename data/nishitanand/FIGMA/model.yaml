@@ -17,12 +17,12 @@ tags:
 - arxiv:2606.06615
 - license:cc-by-nc-4.0
 - region:us
-downloads: 0
-likes: 0
+downloads: 37
+likes: 1
 modelId: nishitanand/FIGMA
 author: nishitanand
-sha: 18b215fa5b6e5e7bc7f5807a7a51f50890c0a10a
-lastModified: '2026-07-05T01:23:49.000Z'
+sha: ed03b15ada20dc77f7b75d338176bec8b0f42b0a
+lastModified: '2026-09-05T22:06:39.000Z'
 gated: false
 disabled: false
 model-index: null
@@ -44,6 +44,7 @@ cardData:
 siblings:
 - rfilename: .gitattributes
 - rfilename: README.md
+- rfilename: config.json
 - rfilename: figma.ckpt
 - rfilename: figma_model.py
 - rfilename: inference.py
@@ -51,10 +52,16 @@ siblings:
 spaces: []
 createdAt: '2026-07-05T01:23:25.000Z'
 usedStorage: 3838497572
-downloadsAllTime: 0
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 128
 inferenceProviderMapping: {}
-configJson: null
+configJson:
+  model_name: FIGMA
+  task: feature-extraction
+  sample_rate: 24000
+  embed_dim: 512
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-07-05T06:48:07.000Z'
+fetchedAt: '2027-01-01T10:54:08.000Z'

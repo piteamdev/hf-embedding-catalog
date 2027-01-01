@@ -1,0 +1,94 @@
+_id: 6b36f457bf4dc02265fb9125
+id: mulbio/shared-latent-v1
+private: false
+pipeline_tag: feature-extraction
+library_name: mulbio
+tags:
+- mulbio
+- safetensors
+- jepa
+- pytorch
+- biomedical-world-model
+- latent-space
+- feature-extraction
+- license:apache-2.0
+- region:us
+downloads: 0
+likes: 0
+modelId: mulbio/shared-latent-v1
+author: mulbio
+sha: 51716efbed6cbed63d6c05de64dc897a3aca2d7d
+lastModified: '2027-01-01T00:33:28.000Z'
+gated: false
+disabled: false
+model-index: null
+config:
+  architectures:
+  - SharedLatentSpace
+cardData:
+  license: apache-2.0
+  library_name: mulbio
+  pipeline_tag: feature-extraction
+  tags:
+  - mulbio
+  - jepa
+  - pytorch
+  - safetensors
+  - biomedical-world-model
+  - latent-space
+siblings:
+- rfilename: .gitattributes
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: model.safetensors
+- rfilename: stage2_fusion_adapters.safetensors
+spaces: []
+createdAt: '2027-01-01T00:33:27.000Z'
+safetensors:
+  parameters:
+    F32: 37891
+  total: 37891
+  totalFileSize: 153900
+usedStorage: 240892
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson:
+  architectures:
+  - SharedLatentSpace
+  category: latent_space
+  cohorts: []
+  inferred_hparams:
+    ehr_dim: 64
+    genomic_dim: 64
+    imaging_dim: 64
+    shared_dim: 64
+  param_count: 37891
+  provenance:
+    arch_class: SharedLatentSpace
+    category: latent_space
+    exported_at_utc: '2027-01-01T00:33:27Z'
+    format: pt
+    git_commit: 55028ae
+    mulbio_version: 0.1.8
+    registry_model_id: mulbio-shared-latent-v1
+  registry_model_id: mulbio-shared-latent-v1
+  repo_id: mulbio/shared-latent-v1
+  sha256:
+    model.safetensors: 7ed3ccaa0eec69326f4fe7c2296f0fdab715c5f96037e845993ee80b2e5919e8
+    stage2_fusion_adapters.safetensors: 865d8323f7b2d8aa229a196aef5bee7e0bd3b68d3b7fd272796bef2872dd0cb5
+  split_subject_counts: {}
+  stage: Stage 2
+  tensor_count: 25
+  training_config:
+    cohort_subject_counts: {}
+    head_specs: {}
+    latent_dim: 256
+    modalities: []
+    stage: stage2_fusion_predictor
+  training_metrics: {}
+onnxFiles: {}
+safetensorsSizeMb: 0.2
+approxSizeMb: 0.2
+fetchedAt: '2027-01-01T10:54:08.000Z'

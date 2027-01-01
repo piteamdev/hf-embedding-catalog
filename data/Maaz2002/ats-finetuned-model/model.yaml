@@ -19,14 +19,15 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 0
-likes: 0
+downloads: 10
+likes: 1
 modelId: Maaz2002/ats-finetuned-model
 author: Maaz2002
 sha: d7d91afc8d7ea317af08af6c52aec2c203da6ebd
 lastModified: '2026-07-04T09:05:26.000Z'
 gated: false
 disabled: false
+mask_token: <mask>
 widgetData:
 - source_sentence: 'Professional SummaryExperienced Data Analyst committed to maintaining cutting edge technical skills and
     up-to-date industry knowledge. SkillsPython and R proficientTableau, Power BISQL, MySQL, HadoopMicrosoft Excel proficientExcellent
@@ -626,12 +627,12 @@ config:
   model_type: mpnet
   tokenizer_config:
     bos_token: <s>
-    cls_token: <s>
     eos_token: </s>
-    mask_token: <mask>
-    pad_token: <pad>
-    sep_token: </s>
     unk_token: '[UNK]'
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
+    mask_token: <mask>
 cardData:
   tags:
   - sentence-transformers
@@ -1267,8 +1268,15 @@ siblings:
 spaces:
 - Maaz2002/ats-resume-api
 createdAt: '2026-07-04T08:57:07.000Z'
+safetensors:
+  parameters:
+    F32: 109486464
+  total: 109486464
+  totalFileSize: 437967672
 usedStorage: 437967672
-downloadsAllTime: 0
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 413
 inferenceProviderMapping: {}
 configJson:
   architectures:
@@ -1295,5 +1303,5 @@ configJson:
   vocab_size: 30527
 onnxFiles: {}
 safetensorsSizeMb: 438.0
-approxSizeMb: 0.0
-fetchedAt: '2026-07-05T06:48:07.000Z'
+approxSizeMb: 437.9
+fetchedAt: '2027-01-01T10:54:08.000Z'

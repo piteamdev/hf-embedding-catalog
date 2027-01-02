@@ -1,0 +1,329 @@
+_id: 6b37cc2aa68e0101d139b38b
+id: Tiendat88/LaBSE-mlx-8bit
+private: false
+pipeline_tag: sentence-similarity
+library_name: mlx
+tags:
+- mlx
+- safetensors
+- bert
+- embeddings
+- 8-bit
+- sentence-similarity
+- multilingual
+- af
+- sq
+- am
+- ar
+- hy
+- as
+- az
+- eu
+- be
+- bn
+- bs
+- bg
+- my
+- ca
+- ceb
+- zh
+- co
+- hr
+- cs
+- da
+- nl
+- en
+- eo
+- et
+- fi
+- fr
+- fy
+- gl
+- ka
+- de
+- el
+- gu
+- ht
+- ha
+- haw
+- he
+- hi
+- hmn
+- hu
+- is
+- ig
+- id
+- ga
+- it
+- ja
+- jv
+- kn
+- kk
+- km
+- rw
+- ko
+- ku
+- ky
+- lo
+- la
+- lv
+- lt
+- lb
+- mk
+- mg
+- ms
+- ml
+- mt
+- mi
+- mr
+- mn
+- ne
+- 'no'
+- ny
+- or
+- fa
+- pl
+- pt
+- pa
+- ro
+- ru
+- sm
+- gd
+- sr
+- st
+- sn
+- si
+- sk
+- sl
+- so
+- es
+- su
+- sw
+- sv
+- tl
+- tg
+- ta
+- tt
+- te
+- th
+- bo
+- tr
+- tk
+- ug
+- uk
+- ur
+- uz
+- vi
+- cy
+- wo
+- xh
+- yi
+- yo
+- zu
+- base_model:sentence-transformers/LaBSE
+- base_model:quantized:sentence-transformers/LaBSE
+- license:apache-2.0
+- region:us
+downloads: 0
+likes: 0
+modelId: Tiendat88/LaBSE-mlx-8bit
+author: Tiendat88
+sha: 7980ecfcca7aae4932ce6b55f4646c056e1de1fa
+lastModified: '2027-01-01T15:55:28.000Z'
+gated: false
+disabled: false
+mask_token: '[MASK]'
+model-index: null
+config:
+  architectures:
+  - BertModel
+  model_type: bert
+  tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
+    cls_token: '[CLS]'
+    mask_token: '[MASK]'
+cardData:
+  license: apache-2.0
+  language:
+  - multilingual
+  - af
+  - sq
+  - am
+  - ar
+  - hy
+  - as
+  - az
+  - eu
+  - be
+  - bn
+  - bs
+  - bg
+  - my
+  - ca
+  - ceb
+  - zh
+  - co
+  - hr
+  - cs
+  - da
+  - nl
+  - en
+  - eo
+  - et
+  - fi
+  - fr
+  - fy
+  - gl
+  - ka
+  - de
+  - el
+  - gu
+  - ht
+  - ha
+  - haw
+  - he
+  - hi
+  - hmn
+  - hu
+  - is
+  - ig
+  - id
+  - ga
+  - it
+  - ja
+  - jv
+  - kn
+  - kk
+  - km
+  - rw
+  - ko
+  - ku
+  - ky
+  - lo
+  - la
+  - lv
+  - lt
+  - lb
+  - mk
+  - mg
+  - ms
+  - ml
+  - mt
+  - mi
+  - mr
+  - mn
+  - ne
+  - 'no'
+  - ny
+  - or
+  - fa
+  - pl
+  - pt
+  - pa
+  - ro
+  - ru
+  - sm
+  - gd
+  - sr
+  - st
+  - sn
+  - si
+  - sk
+  - sl
+  - so
+  - es
+  - su
+  - sw
+  - sv
+  - tl
+  - tg
+  - ta
+  - tt
+  - te
+  - th
+  - bo
+  - tr
+  - tk
+  - ug
+  - uk
+  - ur
+  - uz
+  - vi
+  - cy
+  - wo
+  - xh
+  - yi
+  - yo
+  - zu
+  base_model: sentence-transformers/LaBSE
+  base_model_relation: quantized
+  library_name: mlx
+  pipeline_tag: sentence-similarity
+  tags:
+  - mlx
+  - embeddings
+  - 8-bit
+siblings:
+- rfilename: .gitattributes
+- rfilename: 1_Pooling/config.json
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: config_sentence_transformers.json
+- rfilename: dense.safetensors
+- rfilename: model.safetensors
+- rfilename: model.safetensors.index.json
+- rfilename: modules.json
+- rfilename: sentence_bert_config.json
+- rfilename: special_tokens_map.json
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+spaces: []
+createdAt: '2027-01-01T15:54:18.000Z'
+safetensors:
+  parameters:
+    F16: 122112
+    U32: 470804736
+  total: 470926848
+  totalFileSize: 500513992
+usedStorage: 515327263
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson:
+  architectures:
+  - BertModel
+  attention_probs_dropout_prob: 0.1
+  directionality: bidi
+  gradient_checkpointing: false
+  hidden_act: gelu
+  hidden_dropout_prob: 0.1
+  hidden_size: 768
+  initializer_range: 0.02
+  intermediate_size: 3072
+  layer_norm_eps: 1.0e-12
+  max_position_embeddings: 512
+  model_type: bert
+  num_attention_heads: 12
+  num_hidden_layers: 12
+  pad_token_id: 0
+  pooler_fc_size: 768
+  pooler_num_attention_heads: 12
+  pooler_num_fc_layers: 3
+  pooler_size_per_head: 128
+  pooler_type: first_token_transform
+  position_embedding_type: absolute
+  quantization:
+    group_size: 64
+    bits: 8
+    mode: affine
+  transformers_version: 4.7.0
+  type_vocab_size: 2
+  use_cache: true
+  vocab_size: 501153
+onnxFiles: {}
+safetensorsSizeMb: 501.7
+approxSizeMb: 1883.5
+fetchedAt: '2027-01-02T10:07:54.000Z'

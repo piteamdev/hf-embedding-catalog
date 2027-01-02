@@ -15,8 +15,7 @@ tags:
 - license:apache-2.0
 - endpoints_compatible
 - region:us
-- conversational
-downloads: 0
+downloads: 625
 likes: 0
 modelId: rodraco/Qwen3-Embedding-4B-F16-GGUF
 author: rodraco
@@ -66,6 +65,7 @@ gguf:
     \ %}\n    {{- '<|im_start|>assistant\\n' }}\n{%- endif %}\n"
   bos_token: <|endoftext|>
   eos_token: <|endoftext|>
+  pooling_type: 3
   totalFileSize: 8049889760
 siblings:
 - rfilename: .gitattributes
@@ -74,10 +74,12 @@ siblings:
 spaces: []
 createdAt: '2026-07-05T14:30:16.000Z'
 usedStorage: 8049889760
-downloadsAllTime: 0
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 850
 inferenceProviderMapping: {}
 configJson: null
 onnxFiles: {}
 safetensorsSizeMb: 0.0
 approxSizeMb: 0.0
-fetchedAt: '2026-07-06T07:20:10.000Z'
+fetchedAt: '2027-01-02T10:07:54.000Z'

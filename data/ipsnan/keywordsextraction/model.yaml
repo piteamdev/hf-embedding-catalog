@@ -20,12 +20,12 @@ tags:
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 3
+downloads: 10
 likes: 0
 modelId: ipsnan/keywordsextraction
 author: ipsnan
-sha: 1542f1160c2d2ace71201e36549437ca20936550
-lastModified: '2026-07-05T07:57:13.000Z'
+sha: ebda712cb49e7a7314354a23c8705a8a5e1ad991
+lastModified: '2026-08-13T06:35:10.000Z'
 gated: false
 disabled: false
 mask_token: <mask>
@@ -85,12 +85,12 @@ config:
   model_type: xlm-roberta
   tokenizer_config:
     bos_token: <s>
-    cls_token: <s>
     eos_token: </s>
-    mask_token: <mask>
-    pad_token: <pad>
-    sep_token: </s>
     unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
+    mask_token: <mask>
 cardData:
   tags:
   - sentence-transformers
@@ -185,8 +185,11 @@ safetensors:
   parameters:
     F32: 278043648
   total: 278043648
-usedStorage: 1446403303
-downloadsAllTime: 15
+  totalFileSize: 1112197064
+usedStorage: 1587600264
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 1435
 inferenceProviderMapping: {}
 configJson:
   add_cross_attention: false
@@ -219,4 +222,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1112.2
 approxSizeMb: 1112.2
-fetchedAt: '2026-07-06T07:20:10.000Z'
+fetchedAt: '2027-01-02T10:07:54.000Z'

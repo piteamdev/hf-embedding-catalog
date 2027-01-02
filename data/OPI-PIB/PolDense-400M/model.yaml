@@ -13,18 +13,20 @@ tags:
 - pl
 - arxiv:2004.09813
 - arxiv:2412.19048
+- arxiv:2609.12913
 - license:gemma
 - text-embeddings-inference
 - endpoints_compatible
 - region:us
-downloads: 41
-likes: 0
+downloads: 4547
+likes: 4
 modelId: OPI-PIB/PolDense-400M
 author: OPI-PIB
-sha: 456b50ac578597aab0d65b4ce62d418816a8f038
-lastModified: '2026-07-05T08:21:27.000Z'
+sha: 56c65740d4fe82fc5e6c46438b550a7c82b29e1b
+lastModified: '2026-09-16T13:18:56.000Z'
 gated: false
 disabled: false
+mask_token: '[MASK]'
 widgetData:
 - source_sentence: 'zapytanie: Jak dożyć 100 lat?'
   sentences:
@@ -37,11 +39,11 @@ config:
   - ModernBertModel
   model_type: modernbert
   tokenizer_config:
+    unk_token: '[UNK]'
+    sep_token: '[SEP]'
+    pad_token: '[PAD]'
     cls_token: '[CLS]'
     mask_token: '[MASK]'
-    pad_token: '[PAD]'
-    sep_token: '[SEP]'
-    unk_token: '[UNK]'
 cardData:
   pipeline_tag: sentence-similarity
   tags:
@@ -79,9 +81,18 @@ safetensors:
   parameters:
     F32: 394781696
   total: 394781696
+  totalFileSize: 1579143688
+inference: warm
 usedStorage: 1579143688
-downloadsAllTime: 41
-inferenceProviderMapping: {}
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 49216
+inferenceProviderMapping:
+  hf-inference:
+    status: live
+    providerId: OPI-PIB/PolDense-400M
+    task: sentence-similarity
+    isModelAuthor: false
 configJson:
   architectures:
   - ModernBertModel
@@ -130,4 +141,4 @@ configJson:
 onnxFiles: {}
 safetensorsSizeMb: 1579.1
 approxSizeMb: 1579.1
-fetchedAt: '2026-07-06T07:20:10.000Z'
+fetchedAt: '2027-01-02T10:07:54.000Z'

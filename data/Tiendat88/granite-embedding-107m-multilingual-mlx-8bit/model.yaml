@@ -1,0 +1,136 @@
+_id: 6b37bfc2c0115c85f616d51d
+id: Tiendat88/granite-embedding-107m-multilingual-mlx-8bit
+private: false
+pipeline_tag: sentence-similarity
+library_name: mlx
+tags:
+- mlx
+- safetensors
+- xlm-roberta
+- embeddings
+- 8-bit
+- sentence-similarity
+- en
+- ar
+- cs
+- de
+- es
+- fr
+- it
+- ja
+- ko
+- nl
+- pt
+- zh
+- base_model:ibm-granite/granite-embedding-107m-multilingual
+- base_model:quantized:ibm-granite/granite-embedding-107m-multilingual
+- license:apache-2.0
+- region:us
+downloads: 0
+likes: 0
+modelId: Tiendat88/granite-embedding-107m-multilingual-mlx-8bit
+author: Tiendat88
+sha: b530e0e199ed108e47523cac61e0f8f816286a0c
+lastModified: '2027-01-01T15:01:46.000Z'
+gated: false
+disabled: false
+mask_token: <mask>
+widgetData:
+- source_sentence: That is a happy person
+  sentences:
+  - That is a happy dog
+  - That is a very happy person
+  - Today is a sunny day
+model-index: null
+config:
+  architectures:
+  - XLMRobertaModel
+  model_type: xlm-roberta
+  tokenizer_config:
+    bos_token: <s>
+    eos_token: </s>
+    unk_token: <unk>
+    sep_token: </s>
+    pad_token: <pad>
+    cls_token: <s>
+    mask_token: <mask>
+cardData:
+  license: apache-2.0
+  language:
+  - en
+  - ar
+  - cs
+  - de
+  - es
+  - fr
+  - it
+  - ja
+  - ko
+  - nl
+  - pt
+  - zh
+  base_model: ibm-granite/granite-embedding-107m-multilingual
+  base_model_relation: quantized
+  library_name: mlx
+  pipeline_tag: sentence-similarity
+  tags:
+  - mlx
+  - embeddings
+  - 8-bit
+siblings:
+- rfilename: .gitattributes
+- rfilename: 1_Pooling/config.json
+- rfilename: README.md
+- rfilename: config.json
+- rfilename: model.safetensors
+- rfilename: model.safetensors.index.json
+- rfilename: modules.json
+- rfilename: sentence_bert_config.json
+- rfilename: special_tokens_map.json
+- rfilename: tokenizer.json
+- rfilename: tokenizer_config.json
+spaces: []
+createdAt: '2027-01-01T15:01:22.000Z'
+safetensors:
+  parameters:
+    F16: 31104
+    U32: 106963200
+  total: 106994304
+  totalFileSize: 113731104
+usedStorage: 130813837
+hashAlgorithm: sha1
+storageVersion: 1
+downloadsAllTime: 0
+inferenceProviderMapping: {}
+configJson:
+  architectures:
+  - XLMRobertaModel
+  attention_probs_dropout_prob: 0.1
+  bos_token_id: 0
+  classifier_dropout: null
+  eos_token_id: 2
+  hidden_act: gelu
+  hidden_dropout_prob: 0.1
+  hidden_size: 384
+  initializer_range: 0.02
+  intermediate_size: 1536
+  layer_norm_eps: 1.0e-12
+  max_position_embeddings: 514
+  model_type: xlm-roberta
+  num_attention_heads: 12
+  num_hidden_layers: 6
+  pad_token_id: 1
+  position_embedding_type: absolute
+  quantization:
+    group_size: 64
+    bits: 8
+    mode: affine
+  torch_dtype: bfloat16
+  transformers_version: 4.15.0
+  type_vocab_size: 2
+  use_cache: true
+  vocab_size: 250002
+onnxFiles: {}
+safetensorsSizeMb: 113.7
+approxSizeMb: 427.9
+fetchedAt: '2027-01-02T10:07:54.000Z'
